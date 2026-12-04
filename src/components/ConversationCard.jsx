@@ -204,8 +204,8 @@ export default function ConversationCardModal({ card, isOpen, onClose }) {
   const showPdf = shouldShowPdfDownload(card);
   const setLabel =
     card?.set ? (t.gesprekskaart.filters?.setLabels?.[card.set] ?? card.set) : null;
-  const badgeLabel = card.afdeling ?? card.categorie;
-  const showMetaAfdeling = card.set !== "passende-zorg";
+  const badgeLabel = card ? (card.afdeling ?? card.categorie) : "";
+  const showMetaAfdeling = card ? card.set !== "passende-zorg" : false;
 
   useEffect(() => {
     if (!isOpen) return undefined;

@@ -79,6 +79,22 @@ const PACK_CONFIG = {
     bron: "Werk — v3 website (15 kaarten)",
     cleanupIds: (id) => id === "GK_MM_04" || id === "GK_MM_05" || id === "GK_MM_06",
   },
+  "social-media": {
+    packDir: "Cursor_Social_media",
+    packRoot: "import",
+    jsonFile: "cards_socialmedia.json",
+    categorie: "social-media",
+    set: "social-media-v3",
+    stap: 1,
+    status: "getest",
+    categorieEn: "SOCIAL MEDIA",
+    useTitleAlt: true,
+    altSceneNl: "Social-media-situatie",
+    altSceneEn: "Social media scene",
+    metaPath: path.join(root, "src/data/gesprekskaarten/social-media-meta.json"),
+    bron: "Social media — v3 website (15 kaarten)",
+    cleanupIds: (id) => id === "GK_MM_13" || id === "GK_MM_14",
+  },
 };
 
 function splitReflection(text) {
@@ -242,7 +258,7 @@ function main() {
   const config = PACK_CONFIG[sector];
   if (!config) {
     console.error(
-      "Gebruik: node scripts/import-sector-v3.mjs burgerschap|bestuurskunde|onderwijs|hbo-docenten|werk [--skip-cleanup] [--cleanup-only]"
+      "Gebruik: node scripts/import-sector-v3.mjs burgerschap|bestuurskunde|onderwijs|hbo-docenten|werk|social-media [--skip-cleanup] [--cleanup-only]"
     );
     process.exit(1);
   }
