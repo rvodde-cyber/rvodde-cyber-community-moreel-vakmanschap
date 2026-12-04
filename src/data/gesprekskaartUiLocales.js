@@ -112,7 +112,7 @@ export const gesprekskaartUiLocales = {
   sv: {
     bekijk: "Visa kort",
     downloadPdf: "Ladda ner PDF",
-    downloadTeaserSet: "Ladda ner fullständig uppsättning (15 kort, Word)",
+    downloadTeaserSet: "Ladda ner hela teaser-uppsättningen (PDF)",
     teaserBadge: "Exempel",
     reflectieLabel: "Reflektion",
     taalniveauLabel: "Språknivå",
@@ -142,7 +142,7 @@ export const gesprekskaartUiLocales = {
   cs: {
     bekijk: "Zobrazit kartu",
     downloadPdf: "Stáhnout PDF",
-    downloadTeaserSet: "Stáhnout celou sadu (15 karet, Word)",
+    downloadTeaserSet: "Stáhnout celou teaser sadu (PDF)",
     teaserBadge: "Ukázka",
     reflectieLabel: "Reflexe",
     taalniveauLabel: "Jazyková úroveň",
@@ -172,7 +172,7 @@ export const gesprekskaartUiLocales = {
   da: {
     bekijk: "Se kort",
     downloadPdf: "Download PDF",
-    downloadTeaserSet: "Download fuldt sæt (15 kort, Word)",
+    downloadTeaserSet: "Download den fulde teaser-sæt (PDF)",
     teaserBadge: "Eksempel",
     reflectieLabel: "Refleksion",
     taalniveauLabel: "Sprogniveau",

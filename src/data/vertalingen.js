@@ -99,7 +99,7 @@ export const vertalingen = {
     gesprekskaart: {
       bekijk: 'Bekijk kaart',
       downloadPdf: 'Download PDF',
-      downloadTeaserSet: 'Download volledige set (15 kaarten, Word)',
+      downloadTeaserSet: 'Download de volledige teaser-set (Word)',
       teaserBadge: 'Voorbeeld',
       reflectieLabel: 'Reflectie',
       moeilijkheidLabel: 'Complexiteit',
@@ -366,7 +366,7 @@ export const vertalingen = {
     gesprekskaart: {
       bekijk: 'View card',
       downloadPdf: 'Download PDF',
-      downloadTeaserSet: 'Download full set (15 cards, PDF)',
+      downloadTeaserSet: 'Download the full teaser set (PDF)',
       teaserBadge: 'Sample',
       reflectieLabel: 'Reflection',
       moeilijkheidLabel: 'Complexity',
