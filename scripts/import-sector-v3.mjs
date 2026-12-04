@@ -136,10 +136,42 @@ const PACK_CONFIG = {
     bron: "Gender en seksualiteit — v3 website (15 kaarten)",
     cleanupIds: () => false,
   },
+  werk: {
+    packDir: "Cursor_Werk",
+    packRoot: "import",
+    jsonFile: "cards_werk.json",
+    categorie: "werk",
+    set: "werk-v3",
+    stap: 1,
+    status: "getest",
+    categorieEn: "WORK",
+    useTitleAlt: true,
+    altSceneNl: "Werksituatie",
+    altSceneEn: "Workplace scene",
+    metaPath: path.join(root, "src/data/gesprekskaarten/werk-meta.json"),
+    bron: "Werk — v3 website (15 kaarten)",
+    cleanupIds: (id) => id === "GK_MM_04" || id === "GK_MM_05" || id === "GK_MM_06",
+  },
+  "social-media": {
+    packDir: "Cursor_Social_media",
+    packRoot: "import",
+    jsonFile: "cards_socialmedia.json",
+    categorie: "social-media",
+    set: "social-media-v3",
+    stap: 1,
+    status: "getest",
+    categorieEn: "SOCIAL MEDIA",
+    useTitleAlt: true,
+    altSceneNl: "Social-media-situatie",
+    altSceneEn: "Social media scene",
+    metaPath: path.join(root, "src/data/gesprekskaarten/social-media-meta.json"),
+    bron: "Social media — v3 website (15 kaarten)",
+    cleanupIds: (id) => id === "GK_MM_13" || id === "GK_MM_14",
+  },
 };
 
 const SECTOR_HELP =
-  "burgerschap|bestuurskunde|onderwijs|hbo-docenten|neurodivergentie|mensen-met-een-beperking|toegepaste-psychologie|management|gender-en-seksualiteit";
+  "burgerschap|bestuurskunde|onderwijs|hbo-docenten|werk|social-media|neurodivergentie|mensen-met-een-beperking|toegepaste-psychologie|management|gender-en-seksualiteit";
 
 function splitReflection(text) {
   const t = (text || "").trim();
@@ -184,6 +216,11 @@ function optimizeImage(srcFile, destFile) {
   }
 }
 
+function packBase(config) {
+  const base = config.packRoot ?? "_import";
+  return path.join(root, base, config.packDir);
+}
+
 function loadAltMap(config) {
   if (!config.altMapPath || !fs.existsSync(config.altMapPath)) return {};
   return JSON.parse(fs.readFileSync(config.altMapPath, "utf8"));
@@ -195,14 +232,13 @@ function toCommunityCard(entry, config, altMap = {}) {
   const refNl = splitReflection(entry.reflection.nl);
   const refEn = splitReflection(entry.reflection.en);
   const imageName = path.basename(entry.image);
+  const packDir = packBase(config);
   const srcFile = path.join(
-    root,
-    "_import",
-    config.packDir,
+    packDir,
     path.dirname(entry.image) === "." ? "" : path.dirname(entry.image),
     imageName
   );
-  const srcFileAlt = path.join(root, "_import", config.packDir, "images", imageName);
+  const srcFileAlt = path.join(packDir, "images", imageName);
   const resolvedSrc = fs.existsSync(srcFile) ? srcFile : srcFileAlt;
   const destFile = path.join(destImages, imageName);
 
@@ -311,7 +347,7 @@ function main() {
     process.exit(1);
   }
 
-  const sourceJson = path.join(root, "_import", config.packDir, config.jsonFile);
+  const sourceJson = path.join(packBase(config), config.jsonFile);
   if (!fs.existsSync(sourceJson)) {
     console.error(`Bron niet gevonden: ${sourceJson}`);
     process.exit(1);

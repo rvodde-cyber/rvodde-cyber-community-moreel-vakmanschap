@@ -1,9 +1,9 @@
 # Statusregel — Coördinatie moreelvakmanschap.nl
 
 **Onderdeel:** Gesprekskaarten TP + Management + Gender (v3, gecombineerde branch)  
-**Datum:** 23-11-2026  
-**Status:** **PR klaar voor review** (branch `feat/sets-tp-mg-gs`)
+**Datum:** 4-12-2026  
+**Status:** **PR #69** merge-ready na rebase op main (werk/sm, badges #72/#73, teaser #74); **283** kaarten.
 
 **Statusregel (plakken in Coördinatie moreelvakmanschap.nl):**
 
-> **Gesprekskaarten v3 (bundel):** Op één branch staan nu ND/MB (PR 68-basis), Toegepaste psychologie (20, #7A5195), Management (20, #3D5A73) en Gender en seksualiteit (15, #D6457A). Catalogus **258 kaarten** (+55 t.o.v. PR-68-stand 203). Preview via PR; **niet gemerged naar main**. Merge van PR 68 wordt overbodig als Richard deze PR kiest.
+> **Gesprekskaarten bundel PR #69 (`feat/sets-tp-mg-gs`):** **283** kaarten = main **198** + bundel **85** (ND/MB/TP/MG/GS v3). Main-ingebouwd: Werk, Social media, badge-fixes, teaser-downloadlabel. `cards:catalog`, `validate-v3` (bundelsets 15/15/20/20/15), `build` OK; `/gesprekskaarten` zonder crash. Nog niet op main — review PR #69.
