@@ -204,6 +204,8 @@ export default function ConversationCardModal({ card, isOpen, onClose }) {
   const showPdf = shouldShowPdfDownload(card);
   const setLabel =
     card?.set ? (t.gesprekskaart.filters?.setLabels?.[card.set] ?? card.set) : null;
+  const badgeLabel = card.afdeling ?? card.categorie;
+  const showMetaAfdeling = card.set !== "passende-zorg";
 
   useEffect(() => {
     if (!isOpen) return undefined;
@@ -252,15 +254,6 @@ export default function ConversationCardModal({ card, isOpen, onClose }) {
               style={{ backgroundColor: card.kleurLicht }}
             >
               <CardMedia card={card} variant="modal" />
-              <span
-                className="absolute left-3 top-3 rounded-full bg-white/90 px-2.5 py-1 text-xs font-semibold uppercase tracking-wide"
-                style={{ color: card.kleur }}
-              >
-                {card.afdeling ?? card.categorie}
-              </span>
-              <span className="absolute right-14 top-3">
-                <ComplexityBadge card={card} taal={taal} />
-              </span>
               <button
                 type="button"
                 onClick={onClose}
@@ -272,6 +265,10 @@ export default function ConversationCardModal({ card, isOpen, onClose }) {
             </div>
 
             <div className="border-t border-rand/60 bg-surface p-6 md:p-8">
+              <div className="mb-4 flex flex-wrap items-start gap-2">
+                {showMetaAfdeling && <SectorBadge label={badgeLabel} color={card.kleur} />}
+                <ComplexityBadge card={card} taal={taal} />
+              </div>
               <p
                 className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-secundair"
               >
