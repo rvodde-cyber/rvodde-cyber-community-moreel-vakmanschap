@@ -63,6 +63,22 @@ const PACK_CONFIG = {
     bron: "HBO-docenten — v3 website (10 kaarten)",
     cleanupIds: () => false,
   },
+  werk: {
+    packDir: "Cursor_Werk",
+    packRoot: "import",
+    jsonFile: "cards_werk.json",
+    categorie: "werk",
+    set: "werk-v3",
+    stap: 1,
+    status: "getest",
+    categorieEn: "WORK",
+    useTitleAlt: true,
+    altSceneNl: "Werksituatie",
+    altSceneEn: "Workplace scene",
+    metaPath: path.join(root, "src/data/gesprekskaarten/werk-meta.json"),
+    bron: "Werk — v3 website (15 kaarten)",
+    cleanupIds: (id) => id === "GK_MM_04" || id === "GK_MM_05" || id === "GK_MM_06",
+  },
   "social-media": {
     packDir: "Cursor_Social_media",
     packRoot: "import",
@@ -242,7 +258,7 @@ function main() {
   const config = PACK_CONFIG[sector];
   if (!config) {
     console.error(
-      "Gebruik: node scripts/import-sector-v3.mjs burgerschap|bestuurskunde|onderwijs|hbo-docenten|social-media [--skip-cleanup] [--cleanup-only]"
+      "Gebruik: node scripts/import-sector-v3.mjs burgerschap|bestuurskunde|onderwijs|hbo-docenten|werk|social-media [--skip-cleanup] [--cleanup-only]"
     );
     process.exit(1);
   }

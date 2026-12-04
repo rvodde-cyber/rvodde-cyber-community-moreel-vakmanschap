@@ -20,6 +20,7 @@ import burgerschapMeta from '../data/gesprekskaarten/burgerschap-meta.json'
 import bestuurskundeMeta from '../data/gesprekskaarten/bestuurskunde-meta.json'
 import onderwijsMeta from '../data/gesprekskaarten/onderwijs-meta.json'
 import hboDocentenMeta from '../data/gesprekskaarten/hbo-docenten-meta.json'
+import werkMeta from '../data/gesprekskaarten/werk-meta.json'
 import socialMediaMeta from '../data/gesprekskaarten/social-media-meta.json'
 import etzPassendeZorgMeta from '../data/gesprekskaarten/etz-passende-zorg-meta.json'
 import { ATTRIBUTION_COLOR, resolveCardSetId, resolveCategorieSlug } from '../data/gesprekskaarten/constants'
@@ -218,6 +219,7 @@ export default function GespreksKaartenPagina() {
     { set: 'bestuurskunde', meta: bestuurskundeMeta },
     { set: 'onderwijs-v3', meta: onderwijsMeta },
     { set: 'hoger-onderwijs-v3', meta: hboDocentenMeta },
+    { set: 'werk-v3', meta: werkMeta },
     { set: 'social-media-v3', meta: socialMediaMeta },
   ].filter((block) => displayCards.some((card) => card.set === block.set))
   const passendeZorgLabel =

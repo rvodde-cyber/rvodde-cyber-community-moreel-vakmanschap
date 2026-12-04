@@ -8,6 +8,7 @@ export const CARD_SET_ORDER = [
   "dl-compleet-a5",
   "onderwijs-v3",
   "hoger-onderwijs-v3",
+  "werk-v3",
   "social-media-v3",
   "passende-zorg",
   "nucleaire-geneeskunde",

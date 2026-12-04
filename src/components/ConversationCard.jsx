@@ -17,9 +17,21 @@ function ComplexityBadge({ card, taal, className = "" }) {
 
   return (
     <span
-      className={`inline-flex items-center gap-1.5 rounded-full border border-rand bg-white/95 py-1 pl-2 pr-2.5 text-xs font-semibold text-complexiteit ${className}`}
+      className={`inline-flex max-w-full items-center gap-1.5 rounded-full border border-rand bg-white py-1 pl-2 pr-2.5 text-xs font-semibold leading-snug text-complexiteit whitespace-normal ${className}`}
       style={{ borderLeftWidth: 3, borderLeftColor: "var(--complexity-color)" }}
       title={tooltip}
+    >
+      {label}
+    </span>
+  );
+}
+
+function SectorBadge({ label, color, className = "" }) {
+  if (!label) return null;
+  return (
+    <span
+      className={`inline-flex max-w-full rounded-full border bg-white px-2.5 py-1 text-xs font-semibold uppercase tracking-wide leading-snug whitespace-normal ${className}`}
+      style={{ color, borderColor: color }}
     >
       {label}
     </span>
@@ -56,9 +68,6 @@ function CardMedia({ card, variant = "preview" }) {
         />
         {!a5 && variant === "modal" && (
           <div className="absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-transparent" />
-        )}
-        {!a5 && variant === "preview" && (
-          <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-black/5 to-transparent" />
         )}
       </>
     );
@@ -146,37 +155,22 @@ export function ConversationCardPreview({ card, onOpen }) {
         style={{ backgroundColor: card.kleurLicht }}
       >
         <CardMedia card={card} variant="preview" />
-        <span
-          className="absolute left-3 top-3 rounded-full bg-white/90 px-2.5 py-1 text-xs font-semibold uppercase tracking-wide"
-          style={{ color: card.kleur }}
-        >
-          {badgeLabel}
-        </span>
-        <span className="absolute right-3 top-3">
-          <ComplexityBadge card={card} taal={taal} />
-        </span>
       </div>
 
       <div className="flex flex-1 flex-col p-5">
-        <div className="flex flex-wrap items-center gap-2 text-xs text-secundair">
-          {showMetaAfdeling && (
-            <span className="font-semibold uppercase tracking-wide" style={{ color: card.kleur }}>
-              {badgeLabel}
-            </span>
-          )}
-          {card.taalniveau && (
-            <>
-              {showMetaAfdeling && <span aria-hidden="true">·</span>}
-              <span>{card.taalniveau}</span>
-            </>
-          )}
-          {card.woorden != null && (
-            <>
-              <span aria-hidden="true">·</span>
-              <span>{t.gesprekskaart.woordenLabel.replace("{count}", String(card.woorden))}</span>
-            </>
-          )}
+        <div className="flex flex-wrap items-start gap-2">
+          {showMetaAfdeling && <SectorBadge label={badgeLabel} color={card.kleur} />}
+          <ComplexityBadge card={card} taal={taal} />
         </div>
+        {(card.taalniveau || card.woorden != null) && (
+          <div className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-secundair">
+            {card.taalniveau && <span>{card.taalniveau}</span>}
+            {card.taalniveau && card.woorden != null && <span aria-hidden="true">·</span>}
+            {card.woorden != null && (
+              <span>{t.gesprekskaart.woordenLabel.replace("{count}", String(card.woorden))}</span>
+            )}
+          </div>
+        )}
         <p className="mt-2 font-display text-xl font-semibold leading-snug text-primair md:text-2xl">
           {card.titel || card.vraag}
         </p>
@@ -210,6 +204,8 @@ export default function ConversationCardModal({ card, isOpen, onClose }) {
   const showPdf = shouldShowPdfDownload(card);
   const setLabel =
     card?.set ? (t.gesprekskaart.filters?.setLabels?.[card.set] ?? card.set) : null;
+  const badgeLabel = card.afdeling ?? card.categorie;
+  const showMetaAfdeling = card.set !== "passende-zorg";
 
   useEffect(() => {
     if (!isOpen) return undefined;
@@ -258,15 +254,6 @@ export default function ConversationCardModal({ card, isOpen, onClose }) {
               style={{ backgroundColor: card.kleurLicht }}
             >
               <CardMedia card={card} variant="modal" />
-              <span
-                className="absolute left-3 top-3 rounded-full bg-white/90 px-2.5 py-1 text-xs font-semibold uppercase tracking-wide"
-                style={{ color: card.kleur }}
-              >
-                {card.afdeling ?? card.categorie}
-              </span>
-              <span className="absolute right-14 top-3">
-                <ComplexityBadge card={card} taal={taal} />
-              </span>
               <button
                 type="button"
                 onClick={onClose}
@@ -278,6 +265,10 @@ export default function ConversationCardModal({ card, isOpen, onClose }) {
             </div>
 
             <div className="border-t border-rand/60 bg-surface p-6 md:p-8">
+              <div className="mb-4 flex flex-wrap items-start gap-2">
+                {showMetaAfdeling && <SectorBadge label={badgeLabel} color={card.kleur} />}
+                <ComplexityBadge card={card} taal={taal} />
+              </div>
               <p
                 className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-secundair"
               >
