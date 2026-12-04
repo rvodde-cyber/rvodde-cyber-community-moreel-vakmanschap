@@ -34,6 +34,8 @@
     "cards:import-v3-website": "python scripts/import-v3-website-all.py",
     "cards:export-firefly-prompts": "python scripts/export-firefly-prompts-website.py",
     "worksheets:gen-vier-werkvormen": "python scripts/gen-werkblad-vier-werkvormen-docx.py",
+    "woordenboek:batch": "node scripts/woordenboek-batch-export.mjs",
+    "woordenboek:apply": "node scripts/woordenboek-batch-apply.mjs",
     "woordenboek:import": "python scripts/import-moreel-woordenboek.py",
     "woordenboek:gen-werkvormen": "python scripts/gen-werkblad-woordenboek-werkvormen-docx.py"
   },
