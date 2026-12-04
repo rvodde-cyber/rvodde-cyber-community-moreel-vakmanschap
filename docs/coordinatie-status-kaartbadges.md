@@ -2,8 +2,8 @@
 
 **Onderdeel:** Gesprekskaarten — badges op overzichtskaarten  
 **Datum:** 4-12-2026  
-**Status:** **PR open op `fix/kaartbadges`** — geen merge zonder akkoord.
+**Status:** Overzicht **gemerged** (#72 op `main`); detail **PR open** op `fix/kaartbadges-detail`.
 
 **Statusregel (plakken in Coördinatie moreelvakmanschap.nl):**
 
-> **Gesprekskaarten UI:** Sector- en complexiteitsbadge op het overzicht niet meer op de foto; beide onder de foto in de kaarttekst (wrap, volledige labels). Sector in sectorkleur, complexiteit #993556. Alleen `ConversationCard.jsx` (geen kaartdata). Branch `fix/kaartbadges`; `npm run build` OK.
+> **Gesprekskaarten UI — badges:** Overzicht en detailmodal: sector- en complexiteitsbadge onder de foto (wrap, volledige labels; sectorkleur + #993556). Geen overlay op foto; alleen `ConversationCard.jsx`. Overzicht op main (#72); detail op `fix/kaartbadges-detail`; merge detail-PR na akkoord.
