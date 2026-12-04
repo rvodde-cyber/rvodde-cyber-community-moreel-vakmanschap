@@ -63,6 +63,22 @@ const PACK_CONFIG = {
     bron: "HBO-docenten — v3 website (10 kaarten)",
     cleanupIds: () => false,
   },
+  "social-media": {
+    packDir: "Cursor_Social_media",
+    packRoot: "import",
+    jsonFile: "cards_socialmedia.json",
+    categorie: "social-media",
+    set: "social-media-v3",
+    stap: 1,
+    status: "getest",
+    categorieEn: "SOCIAL MEDIA",
+    useTitleAlt: true,
+    altSceneNl: "Social-media-situatie",
+    altSceneEn: "Social media scene",
+    metaPath: path.join(root, "src/data/gesprekskaarten/social-media-meta.json"),
+    bron: "Social media — v3 website (15 kaarten)",
+    cleanupIds: (id) => id === "GK_MM_13" || id === "GK_MM_14",
+  },
 };
 
 function splitReflection(text) {
@@ -108,20 +124,24 @@ function optimizeImage(srcFile, destFile) {
   }
 }
 
+function packBase(config) {
+  const base = config.packRoot ?? "_import";
+  return path.join(root, base, config.packDir);
+}
+
 function toCommunityCard(entry, config) {
   const verhaalNl = entry.story.nl.join("\n\n");
   const verhaalEn = entry.story.en.join("\n\n");
   const refNl = splitReflection(entry.reflection.nl);
   const refEn = splitReflection(entry.reflection.en);
   const imageName = path.basename(entry.image);
+  const packDir = packBase(config);
   const srcFile = path.join(
-    root,
-    "_import",
-    config.packDir,
+    packDir,
     path.dirname(entry.image) === "." ? "" : path.dirname(entry.image),
     imageName
   );
-  const srcFileAlt = path.join(root, "_import", config.packDir, "images", imageName);
+  const srcFileAlt = path.join(packDir, "images", imageName);
   const resolvedSrc = fs.existsSync(srcFile) ? srcFile : srcFileAlt;
   const destFile = path.join(destImages, imageName);
 
@@ -222,12 +242,12 @@ function main() {
   const config = PACK_CONFIG[sector];
   if (!config) {
     console.error(
-      "Gebruik: node scripts/import-sector-v3.mjs burgerschap|bestuurskunde|onderwijs|hbo-docenten [--skip-cleanup] [--cleanup-only]"
+      "Gebruik: node scripts/import-sector-v3.mjs burgerschap|bestuurskunde|onderwijs|hbo-docenten|social-media [--skip-cleanup] [--cleanup-only]"
     );
     process.exit(1);
   }
 
-  const sourceJson = path.join(root, "_import", config.packDir, config.jsonFile);
+  const sourceJson = path.join(packBase(config), config.jsonFile);
   if (!fs.existsSync(sourceJson)) {
     console.error(`Bron niet gevonden: ${sourceJson}`);
     process.exit(1);

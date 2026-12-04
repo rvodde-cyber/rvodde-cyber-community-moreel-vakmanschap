@@ -324,78 +324,6 @@
     }
   },
   {
-    "id": "GK_MM_13",
-    "set": "morele-moed-teaser",
-    "stap": 4,
-    "categorie": "social-media",
-    "moeilijkheid": 1,
-    "complexiteit": "micro",
-    "taalniveau": "B2",
-    "status": "getest",
-    "nl": {
-      "titel": "De foto zonder toestemming",
-      "verhaal": "Je plaatste de foto zonder er lang bij na te denken — een hilarisch moment van je vriend tijdens het feestje van afgelopen weekend, precies op het verkeerde moment vastgelegd. Binnen een uur had je tientallen likes en grappige reacties.\n\nDan appt je vriend, met een toon die je niet van hem kent: \"Kun je die foto weghalen? Iedereen op mijn werk heeft hem inmiddels gezien.\" Je beseft dat je nooit hebt gevraagd of het mocht, en dat de foto inmiddels door meerdere mensen is gedeeld buiten jouw eigen kring.\n\nJe kijkt naar je telefoon, waar de foto nog altijd bovenaan je profiel staat, terwijl het aantal reacties blijft groeien. Verwijder je hem meteen en app je een excuus, laat je hem staan omdat de schade toch al is aangericht, of vraag je hem eerst hoe erg het precies is?",
-      "vraag1": "Wat zou jij doen en waarom?",
-      "vraag2": "Welke waarden zijn hier in het spel?"
-    },
-    "en": {
-      "titel": "The photo without permission",
-      "verhaal": "You posted the photo without thinking much about it, a hilarious moment of your friend at last weekend's party, caught at exactly the wrong time. Within an hour you had dozens of likes and funny comments.\n\nThen your friend messages you, in a tone you do not know from him: \"Can you take that photo down? Everyone at work has seen it by now.\" You realise you never asked whether it was okay, and that the photo has since been shared by several people outside your own circle.\n\nYou look at your phone, where the photo is still at the top of your profile while the number of comments keeps growing. Do you delete it immediately and send an apology, leave it up because the damage is done anyway, or first ask him how bad it really is?",
-      "vraag1": "What would you do, and why?",
-      "vraag2": "What values are at stake here?"
-    },
-    "assets": {
-      "afbeelding": "/images/gesprekskaarten/GK_MM_13.jpeg",
-      "fireflyPrompt": "A young man looking at his phone with a guilty expression after reading a message, sitting on a couch at home, evening lamp light.. Photorealistic, editorial photography style, natural lighting with slight drama, shallow depth of field, real people in authentic settings, no text, no graphics, no illustrations, cinematic composition, suitable for A5 print, portrait orientation 3:4, bottom 20% slightly dark or uncluttered for text overlay.",
-      "pdfNl": null,
-      "pdfEn": null
-    },
-    "meta": {
-      "woordenNl": 140,
-      "woordenEn": 138,
-      "bron": "v3-docx: socialmedia 2 foto.docx",
-      "tekstVersie": "3.0",
-      "afbeeldingStatus": "oud",
-      "sectorColor": "#E8820A"
-    }
-  },
-  {
-    "id": "GK_MM_14",
-    "set": "morele-moed-teaser",
-    "stap": 4,
-    "categorie": "social-media",
-    "moeilijkheid": 1,
-    "complexiteit": "micro",
-    "taalniveau": "B2",
-    "status": "getest",
-    "nl": {
-      "titel": "De valse recensie",
-      "verhaal": "Na een bijzonder stressvolle week, waarin een grote klant naar de concurrent overstapte, type je in een opwelling een uitgebreide, vlammende recensie over dat concurrerende bedrijf — met details die je zelf hebt verzonnen om extra overtuigend te klinken. Je post hem onder een neutraal ogend account.\n\nDe recensie verspreidt zich sneller dan je had verwacht, gedeeld in een paar lokale ondernemersgroepen. Een week later hoor je via via dat het bedrijf, gerund door een klein team dat je persoonlijk kent van netwerkbijeenkomsten, een merkbare daling in nieuwe klanten ziet.\n\nNiemand heeft jouw account gelinkt aan de recensie. Je ziet de eigenaar van het bedrijf soms nog bij dezelfde bijeenkomsten, nietsvermoedend. Verwijder je de recensie stilletjes, plaats je een rectificatie onder je eigen naam, of laat je hem staan omdat niemand het ooit zal ontdekken?",
-      "vraag1": "Wat zou jij doen en waarom?",
-      "vraag2": "Welke waarden zijn hier in het spel?"
-    },
-    "en": {
-      "titel": "The fake review",
-      "verhaal": "After an exceptionally stressful week, in which a major client switched to the competition, you impulsively type a long, fiery review of that competing company, with details you made up yourself to sound more convincing. You post it under a neutral-looking account.\n\nThe review spreads faster than you expected, shared in a few local business groups. A week later you hear through the grapevine that the company, run by a small team you know personally from networking events, is seeing a noticeable drop in new customers.\n\nNobody has linked your account to the review. You still sometimes see the owner at the same events, suspecting nothing. Do you quietly delete the review, post a correction under your own name, or leave it up because nobody will ever find out?",
-      "vraag1": "What would you do, and why?",
-      "vraag2": "What values are at stake here?"
-    },
-    "assets": {
-      "afbeelding": "/images/gesprekskaarten/GK_MM_14.jpeg",
-      "fireflyPrompt": "A person typing a review on a laptop late at night with a tense conflicted expression, dim home office lighting.. Photorealistic, editorial photography style, natural lighting with slight drama, shallow depth of field, real people in authentic settings, no text, no graphics, no illustrations, cinematic composition, suitable for A5 print, portrait orientation 3:4, bottom 20% slightly dark or uncluttered for text overlay.",
-      "pdfNl": null,
-      "pdfEn": null
-    },
-    "meta": {
-      "woordenNl": 135,
-      "woordenEn": 129,
-      "bron": "v3-docx: socialmedia 6 reputatie.docx",
-      "tekstVersie": "3.0",
-      "afbeeldingStatus": "oud",
-      "sectorColor": "#E8820A"
-    }
-  },
-  {
     "id": "GK_MM_15",
     "set": "morele-moed-teaser",
     "stap": 4,
@@ -7621,6 +7549,681 @@
       "kaartNummer": "HD10",
       "sectorColor": "#6C5B7B",
       "categorieEn": "HIGHER EDUCATION",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "sm-01",
+    "set": "social-media-v3",
+    "stap": 1,
+    "categorie": "social-media",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Adverteren zonder het te zeggen",
+      "verhaal": "Noor scrolt door haar feed en ziet Flora, haar beste vriendin, stralend een huidverzorgingslijn aanprijzen: ‘Dit heeft echt mijn huid veranderd!’ Nergens staat dat het merk haar ervoor betaalde. Noor weet het, omdat Flora het zelf vertelde, opgewonden over het bedrag.\n\nOnder de post vragen Floras volgers, onder wie vriendinnen van Noor, al waar ze het product kunnen kopen. Flora lijkt zich niet bewust van de regel dat gesponsorde content gelabeld moet worden.\n\nMorgen volgt een nieuwe post voor hetzelfde merk. Appt Noor haar, reageert ze publiek onder de post, of laat ze het gaan?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "Naast de vriendschap spelen reclameregels, het merk en de volgers van Flora een rol."
+    },
+    "en": {
+      "titel": "Advertising Without Saying So",
+      "verhaal": "Noor scrolls through her feed and sees Flora, her best friend, beaming as she praises a skincare line: ‘This has really changed my skin!’ Nowhere does it say the brand paid her. Noor knows, because Flora told her herself, excited about the fee.\n\nUnder the post, Flora’s followers, among them friends of Noor’s, are already asking where to buy the product. Flora does not seem aware of the rule that sponsored content must be labelled.\n\nTomorrow a new post for the same brand follows. Does Noor message her, comment publicly under the post, or let it go?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "Besides the friendship, advertising rules, the brand and Flora’s followers all play a part."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/sm-01.jpg",
+      "altNl": "Social-media-situatie: Adverteren zonder het te zeggen",
+      "altEn": "Social media scene: Advertising Without Saying So",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 95,
+      "woordenEn": 97,
+      "bron": "Social media — v3 website (15 kaarten)",
+      "kaartNummer": "SM1",
+      "sectorColor": "#E8820A",
+      "categorieEn": "SOCIAL MEDIA",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "sm-02",
+    "set": "social-media-v3",
+    "stap": 1,
+    "categorie": "social-media",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De foto zonder toestemming",
+      "verhaal": "Aisha plaatste de foto zonder er lang bij na te denken: een hilarisch moment van haar vriend Mo tijdens het feest, precies op het verkeerde moment vastgelegd. Binnen een uur had ze tientallen likes en grappige reacties.\n\nDan appt Mo, met een toon die ze niet van hem kent: ‘Kun je die foto weghalen? Iedereen op mijn werk heeft hem gezien.’ Ze realiseert zich dat ze nooit vroeg of het mocht, en dat de foto al buiten haar kring wordt gedeeld.\n\nDe reacties blijven binnenkomen. Verwijdert Aisha de foto meteen en biedt ze excuses aan, laat ze hem staan omdat de schade al is gedaan, of vraagt ze Mo eerst hoe erg het is?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "Aisha beslist zelf over haar eigen post; het is een directe keuze tussen twee personen."
+    },
+    "en": {
+      "titel": "The Photo Without Permission",
+      "verhaal": "Aisha posted the photo without thinking twice: a hilarious moment of her boyfriend Mo at the party, caught at exactly the wrong moment. Within an hour she had dozens of likes and funny comments.\n\nThen Mo texts, in a tone she does not know from him: ‘Can you take that photo down? Everyone at my work has seen it.’ She realises she never asked if it was okay, and that the photo is already being shared outside her circle.\n\nThe reactions keep coming in. Does Aisha delete the photo at once and apologise, leave it up because the damage is done, or first ask Mo how bad it is?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "Aisha decides for herself about her own post; it is a direct choice between two people."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/sm-02.jpg",
+      "altNl": "Social-media-situatie: De foto zonder toestemming",
+      "altEn": "Social media scene: The Photo Without Permission",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 114,
+      "woordenEn": 109,
+      "bron": "Social media — v3 website (15 kaarten)",
+      "kaartNummer": "SM2",
+      "sectorColor": "#E8820A",
+      "categorieEn": "SOCIAL MEDIA",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
+  },
+  {
+    "id": "sm-03",
+    "set": "social-media-v3",
+    "stap": 1,
+    "categorie": "social-media",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Het gerucht",
+      "verhaal": "In een vlaag van boosheid, na een vervelende woordenwisseling op kantoor, typt Joyce een korte, insinuerende post over haar collega Sanne. Niets expliciets, maar duidelijk genoeg voor iedereen die haar kent. Ze plaatst hem en legt haar telefoon weg, nog nagloeiend.\n\nDe volgende ochtend is de post gedeeld door collega’s, met speculatieve reacties eronder. Op kantoor stoppen gesprekken als ze binnenkomt. Sanne zegt niets, maar Joyce ziet aan Sannes blik dat ze weet wat er speelt.\n\nDe post staat nog online. Verwijdert Joyce hem en plaatst ze een rechtzetting, praat ze eerst persoonlijk met Sanne, of hoopt ze dat het overwaait?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "Joyce beslist als individu hoe ze haar eigen post herstelt."
+    },
+    "en": {
+      "titel": "The Rumour",
+      "verhaal": "In a fit of anger, after an unpleasant argument at the office, Joyce types a short, insinuating post about her colleague Sanne. Nothing explicit, but clear enough for anyone who knows her. She posts it and puts her phone away, still seething.\n\nThe next morning the post has been shared by colleagues, with speculative comments underneath. At the office, conversations stop when she walks in. Sanne says nothing, but Joyce can tell from Sanne’s look that she knows what is going on.\n\nThe post is still online. Does Joyce delete it and post a correction, talk to Sanne in person first, or hope it blows over?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "Joyce decides as an individual how she puts her own post right."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/sm-03.jpg",
+      "altNl": "Social-media-situatie: Het gerucht",
+      "altEn": "Social media scene: The Rumour",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 101,
+      "woordenEn": 106,
+      "bron": "Social media — v3 website (15 kaarten)",
+      "kaartNummer": "SM3",
+      "sectorColor": "#E8820A",
+      "categorieEn": "SOCIAL MEDIA",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
+  },
+  {
+    "id": "sm-04",
+    "set": "social-media-v3",
+    "stap": 1,
+    "categorie": "social-media",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De oude foto",
+      "verhaal": "Bij het doorscrollen van een oud account stuit Ruben op een foto van een kennis: een gênant moment uit een mislukte relatie van jaren terug, nooit bedoeld voor een breed publiek. Niet schadelijk, maar wel iets om smakelijk om te lachen.\n\nDe kennis weet niet dat het account en de foto nog bestaan. In de vriendenapp zou het voor grappen zorgen, niemand kwaadaardig, gewoon een leuk verhaal aan de borreltafel.\n\nZijn vinger zweeft boven de deelknop. Deelt Ruben de foto, laat hij hem staan waar hij is, of vraagt hij de kennis of dit hem uitkomt?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "Ruben beslist zelf wat hij doet; er is geen organisatie of regel die de keuze beïnvloedt."
+    },
+    "en": {
+      "titel": "The Old Photo",
+      "verhaal": "Scrolling through an old account, Ruben comes across a photo of an acquaintance: an embarrassing moment from a failed relationship years ago, never meant for a wide audience. Not harmful, but something to have a good laugh about.\n\nThe acquaintance does not know the account and the photo still exist. In the friends’ chat it would cause jokes, nobody malicious, just a fun story at the pub.\n\nHis finger hovers over the share button. Does Ruben share the photo, leave it where it is, or ask the acquaintance whether this suits him?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "Ruben decides for himself what to do; no organisation or rule influences the choice."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/sm-04.jpg",
+      "altNl": "Social-media-situatie: De oude foto",
+      "altEn": "Social media scene: The Old Photo",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 96,
+      "woordenEn": 92,
+      "bron": "Social media — v3 website (15 kaarten)",
+      "kaartNummer": "SM4",
+      "sectorColor": "#E8820A",
+      "categorieEn": "SOCIAL MEDIA",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
+  },
+  {
+    "id": "sm-05",
+    "set": "social-media-v3",
+    "stap": 1,
+    "categorie": "social-media",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Geschonden vertrouwen",
+      "verhaal": "Lisa plaatst een screenshot van een privégesprek op haar social media: gevoelige details over de relatiebreuk van een gemeenschappelijke kennis, ooit in vertrouwen gedeeld. Ze voegt een sarcastische opmerking toe, zonder erbij stil te staan wie meeleest.\n\nCollega Emre ziet dat de betrokken persoon zelf ook actief is op het platform en de post waarschijnlijk al zag. Hij herinnert zich dat Lisa ooit iets vergelijkbaars over hem deelde, wat hij liet gaan.\n\nZe zien elkaar morgen op kantoor. Spreekt Emre Lisa er direct op aan, neemt hij contact op met de betrokkene, of blijft hij erbuiten?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "Emre beslist als collega-individu wat hij doet, binnen een directe relatie."
+    },
+    "en": {
+      "titel": "Broken Trust",
+      "verhaal": "Lisa posts a screenshot of a private conversation on her social media: sensitive details about the break-up of a mutual acquaintance, once shared in confidence. She adds a sarcastic remark, without thinking about who is reading.\n\nColleague Emre sees that the person involved is also active on the platform and has probably already seen the post. He remembers that Lisa once shared something similar about him, which he let pass.\n\nThey will see each other at the office tomorrow. Does Emre confront Lisa directly, contact the person involved, or stay out of it?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "Emre decides as a colleague, as an individual, what to do, within a direct relationship."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/sm-05.jpg",
+      "altNl": "Social-media-situatie: Geschonden vertrouwen",
+      "altEn": "Social media scene: Broken Trust",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 96,
+      "woordenEn": 93,
+      "bron": "Social media — v3 website (15 kaarten)",
+      "kaartNummer": "SM5",
+      "sectorColor": "#E8820A",
+      "categorieEn": "SOCIAL MEDIA",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
+  },
+  {
+    "id": "sm-06",
+    "set": "social-media-v3",
+    "stap": 1,
+    "categorie": "social-media",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De valse recensie",
+      "verhaal": "Na een stressvolle week waarin een grote klant naar de concurrent overstapte, typt Bas in een opwelling een vlammende recensie over dat bedrijf, met details die hij zelf verzon. Hij plaatst hem onder een neutraal account.\n\nDe recensie verspreidt zich door lokale ondernemersgroepen. Een week later merkt het kleine team van de concurrent, dat Bas kent van netwerkbijeenkomsten, minder nieuwe klanten.\n\nNiemand heeft het account aan hem gelinkt. Verwijdert Bas de recensie stilletjes, plaatst hij een rectificatie onder zijn eigen naam, of laat hij hem staan?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "Het speelt in de zakelijke context: concurrentie, netwerk en klantvertrouwen, naast zijn persoonlijke eerlijkheid."
+    },
+    "en": {
+      "titel": "The Fake Review",
+      "verhaal": "After a stressful week in which a major client switched to the competition, Bas impulsively types a scathing review of that company, with details he made up himself. He posts it under a neutral account.\n\nThe review spreads through local business groups. A week later the competitor’s small team, whom Bas knows from networking events, notices fewer new customers.\n\nNobody has linked the account to him. Does Bas quietly delete the review, post a correction under his own name, or leave it up?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "It plays out in a business context: competition, network and customer trust, alongside his personal honesty."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/sm-06.jpg",
+      "altNl": "Social-media-situatie: De valse recensie",
+      "altEn": "Social media scene: The Fake Review",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 86,
+      "woordenEn": 83,
+      "bron": "Social media — v3 website (15 kaarten)",
+      "kaartNummer": "SM6",
+      "sectorColor": "#E8820A",
+      "categorieEn": "SOCIAL MEDIA",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "sm-07",
+    "set": "social-media-v3",
+    "stap": 1,
+    "categorie": "social-media",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Het ongecontroleerde artikel",
+      "verhaal": "Edo ziet een sensationele kop voorbijkomen, over een gevaarlijke stof in een veelgebruikt product, en deelt het meteen met zijn duizenden volgers, met een korte verontruste eigen tekst. De bron checkt hij niet; de kop voelt urgent genoeg.\n\nBinnen een paar uur ontploffen de reacties: bezorgde ouders, mensen die het product weggooien. Dan wijst iemand erop dat de bron een niet-gecontroleerde website is en het onderzoek nooit plaatsvond.\n\nZijn volgers vertrouwen hem. De post staat nog bovenaan zijn profiel. Verwijdert Edo hem en rectificeert hij, laat hij hem staan, of zoekt hij eerst alles uit?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "Edo’s publiek, het platform en de gevolgen voor derden maken dit meer dan een persoonlijke vraag."
+    },
+    "en": {
+      "titel": "The Unchecked Article",
+      "verhaal": "Edo sees a sensational headline go by, about a dangerous substance in a widely used product, and shares it straight away with his thousands of followers, with a short, worried text of his own. He does not check the source; the headline feels urgent enough.\n\nWithin a few hours the reactions explode: worried parents, people throwing the product away. Then someone points out that the source is an unchecked website and the research never took place.\n\nHis followers trust him. The post is still at the top of his profile. Does Edo delete it and correct it, leave it up, or first find out everything?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "Edo’s audience, the platform and the consequences for others make this more than a personal question."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/sm-07.jpg",
+      "altNl": "Social-media-situatie: Het ongecontroleerde artikel",
+      "altEn": "Social media scene: The Unchecked Article",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 95,
+      "woordenEn": 105,
+      "bron": "Social media — v3 website (15 kaarten)",
+      "kaartNummer": "SM7",
+      "sectorColor": "#E8820A",
+      "categorieEn": "SOCIAL MEDIA",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "sm-08",
+    "set": "social-media-v3",
+    "stap": 1,
+    "categorie": "social-media",
+    "complexiteit": "macro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Haatzaaiende uitlatingen",
+      "verhaal": "Mirjam stuit op een reeks posts van David, een oude studievriend met wie ze nog af en toe contact heeft. Zijn toon is de laatste maanden veranderd, van onschuldige observaties naar scherpe uitlatingen tegen een bevolkingsgroep, in termen die ze nooit eerder van hem hoorde.\n\nZijn volgersaantal groeit en onder zijn posts verzamelen zich reacties die zijn woorden aanscherpen. Een paar gemeenschappelijke vrienden liken ze, alsof het normaal is geworden.\n\nEen reactie kan de vriendschap definitief onder druk zetten. Confronteert Mirjam David rechtstreeks, meldt ze zijn posts bij het platform, of blokkeert ze hem stilletjes?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★★  MACRO — systemisch",
+      "rechtvaardiging": "De kern ligt bij wet en platformbeleid rond haatzaaien en vrijheid van meningsuiting; Mirjam alleen kan dat niet veranderen."
+    },
+    "en": {
+      "titel": "Hate Speech",
+      "verhaal": "Mirjam comes across a series of posts by David, an old friend from university whom she still occasionally keeps in touch with. His tone has changed over recent months, from innocent observations to sharp statements against a population group, in terms she never heard from him before.\n\nHis follower count is growing, and under his posts reactions gather that sharpen his words. A few mutual friends like them, as if it has become normal.\n\nA reaction could put the friendship under permanent strain. Does Mirjam confront David directly, report his posts to the platform, or quietly block him?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★★  MACRO — systemic",
+      "rechtvaardiging": "The core lies with law and platform policy on hate speech and freedom of expression; Mirjam alone cannot change that."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/sm-08.jpg",
+      "altNl": "Social-media-situatie: Haatzaaiende uitlatingen",
+      "altEn": "Social media scene: Hate Speech",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 95,
+      "woordenEn": 98,
+      "bron": "Social media — v3 website (15 kaarten)",
+      "kaartNummer": "SM8",
+      "sectorColor": "#E8820A",
+      "categorieEn": "SOCIAL MEDIA",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 3
+  },
+  {
+    "id": "sm-09",
+    "set": "social-media-v3",
+    "stap": 1,
+    "categorie": "social-media",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De foto op het strand",
+      "verhaal": "Dilara’s telefoon licht op met tientallen meldingen: haar vriendin Rachel plaatste zonder te vragen een foto van haar op het strand, in een moment dat ze liever privé hield. Binnen een paar uur is hij gedeeld en van commentaar voorzien door onbekenden.\n\nDilara voelt woede en ongemak, geschonden privacy en ongewenste aandacht. Rachel lijkt zich van geen kwaad bewust; ze tagde haar eerder ook al zonder te vragen en toen reageerde Dilara relaxed.\n\nDe foto blijft online terwijl de reacties groeien. Belt Dilara Rachel direct, stuurt ze eerst een rustig bericht om uit te leggen waarom dit haar stoort, of wacht ze af?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "Dilara beslist zelf hoe ze reageert op haar vriendin; het is een directe persoonlijke keuze."
+    },
+    "en": {
+      "titel": "The Beach Photo",
+      "verhaal": "Dilara’s phone lights up with dozens of notifications: her friend Rachel posted a photo of her on the beach without asking, in a moment she would rather have kept private. Within a few hours it has been shared and commented on by strangers.\n\nDilara feels anger and discomfort, violated privacy and unwanted attention. Rachel seems unaware of any harm; she tagged her before without asking, and back then Dilara was relaxed about it.\n\nThe photo stays online while the comments grow. Does Dilara call Rachel right away, first send a calm message explaining why this bothers her, or wait and see?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "Dilara decides for herself how to react to her friend; it is a direct personal choice."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/sm-09.jpg",
+      "altNl": "Social-media-situatie: De foto op het strand",
+      "altEn": "Social media scene: The Beach Photo",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 103,
+      "woordenEn": 101,
+      "bron": "Social media — v3 website (15 kaarten)",
+      "kaartNummer": "SM9",
+      "sectorColor": "#E8820A",
+      "categorieEn": "SOCIAL MEDIA",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
+  },
+  {
+    "id": "sm-10",
+    "set": "social-media-v3",
+    "stap": 1,
+    "categorie": "social-media",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De gekochte volgers",
+      "verhaal": "Stagiair Jorrit mag de Instagram van een lokale sportschool beheren. Zijn begeleider, Pieter, vindt de groei te traag: ‘Koop er gewoon duizend volgers bij, dat doet iedereen, en dan lijkt het alsof we serieus zijn.’\n\nJorrit weet dat het nep is en tegen de regels van het platform. Het project bepaalt zijn stagebeoordeling en Pieter staat erom bekend dat hij weigeraars onthoudt.\n\nPieter wacht op een antwoord. Koopt Jorrit de volgers, legt hij uit waarom hij het niet doet, of doet hij het zelf stilletjes voor de vorm?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "Een begeleider, stagebeoordeling en bedrijfscultuur spelen een rol naast Jorrits eerlijkheid."
+    },
+    "en": {
+      "titel": "The Bought Followers",
+      "verhaal": "Intern Jorrit is allowed to run the Instagram of a local gym. His supervisor, Pieter, finds the growth too slow: ‘Just buy a thousand followers, everyone does, and then it looks like we’re serious.’\n\nJorrit knows it is fake and against the platform’s rules. The project determines his internship assessment, and Pieter is known for remembering who refuses.\n\nPieter is waiting for an answer. Does Jorrit buy the followers, explain why he will not, or quietly do it himself just for show?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "A supervisor, the internship assessment and company culture play a role alongside Jorrit’s honesty."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/sm-10.jpg",
+      "altNl": "Social-media-situatie: De gekochte volgers",
+      "altEn": "Social media scene: The Bought Followers",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 88,
+      "woordenEn": 82,
+      "bron": "Social media — v3 website (15 kaarten)",
+      "kaartNummer": "SM10",
+      "sectorColor": "#E8820A",
+      "categorieEn": "SOCIAL MEDIA",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "sm-11",
+    "set": "social-media-v3",
+    "stap": 1,
+    "categorie": "social-media",
+    "complexiteit": "macro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De deepfake",
+      "verhaal": "Een filmpje gaat rond in de groepsapp van Rania’s opleiding: een docent lijkt in een opname iets kwetsends te zeggen over studenten. Binnen een uur weet Rania, die aan videobewerking studeert, zeker dat het nep is: een AI-stem, een gemanipuleerd beeld.\n\nDe docent weet van niets. Het filmpje verspreidt zich ook buiten de opleiding. Platformen reageren traag en de wet is onduidelijk over wie aansprakelijk is.\n\nRania kent de maker niet, maar ze kan de herkomst aantonen. Meldt ze het bij de opleiding en het platform, plaatst ze een publieke uitleg, of zwijgt ze om zichzelf te beschermen?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★★  MACRO — systemisch",
+      "rechtvaardiging": "Het gaat om wetgeving, platformverantwoordelijkheid en desinformatie; Rania alleen kan dat niet veranderen."
+    },
+    "en": {
+      "titel": "The Deepfake",
+      "verhaal": "A clip is doing the rounds in the group chat of Rania’s programme: a lecturer seems to say something hurtful about students in a recording. Within an hour Rania, who studies video editing, is certain it is fake: an AI voice, a manipulated image.\n\nThe lecturer knows nothing about it. The clip is also spreading beyond the programme. Platforms respond slowly and the law is unclear about who is liable.\n\nRania does not know the maker, but she can prove where it came from. Does she report it to the programme and the platform, post a public explanation, or stay silent to protect herself?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★★  MACRO — systemic",
+      "rechtvaardiging": "It concerns legislation, platform responsibility and disinformation; Rania alone cannot change that."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/sm-11.jpg",
+      "altNl": "Social-media-situatie: De deepfake",
+      "altEn": "Social media scene: The Deepfake",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 98,
+      "woordenEn": 104,
+      "bron": "Social media — v3 website (15 kaarten)",
+      "kaartNummer": "SM11",
+      "sectorColor": "#E8820A",
+      "categorieEn": "SOCIAL MEDIA",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 3
+  },
+  {
+    "id": "sm-12",
+    "set": "social-media-v3",
+    "stap": 1,
+    "categorie": "social-media",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De livestream",
+      "verhaal": "Voor de livestream van zijn vriendengroep wil Jamal een grap uithalen in de binnenstad: een ‘sociaal experiment’ met voorbijgangers die niet weten dat ze worden gefilmd. De kijkers stromen al binnen.\n\nHij ziet de reacties oplopen en wil niet de saaie zijn. Tegelijk voelt hij dat een oudere vrouw, die net in beeld komt, zich overvallen voelt. Ze heeft de camera nog niet gezien.\n\nZijn vrienden staan klaar. Gaat Jamal door met de grap, stopt hij de stream, of vraagt hij haar achteraf om toestemming?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "Jamal beslist ter plekke zelf; het is een directe keuze tussen groepsdruk en respect voor een voorbijganger."
+    },
+    "en": {
+      "titel": "The Livestream",
+      "verhaal": "For his friend group’s livestream, Jamal wants to pull a prank in the city centre: a ‘social experiment’ with passers-by who do not know they are being filmed. Viewers are already pouring in.\n\nHe sees the reactions climb and does not want to be the boring one. At the same time he senses that an older woman, who has just come into frame, feels ambushed. She has not seen the camera yet.\n\nHis friends are ready. Does Jamal go ahead with the prank, stop the stream, or ask her for permission afterwards?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "Jamal decides on the spot himself; it is a direct choice between peer pressure and respect for a passer-by."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/sm-12.jpg",
+      "altNl": "Social-media-situatie: De livestream",
+      "altEn": "Social media scene: The Livestream",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 85,
+      "woordenEn": 92,
+      "bron": "Social media — v3 website (15 kaarten)",
+      "kaartNummer": "SM12",
+      "sectorColor": "#E8820A",
+      "categorieEn": "SOCIAL MEDIA",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
+  },
+  {
+    "id": "sm-13",
+    "set": "social-media-v3",
+    "stap": 1,
+    "categorie": "social-media",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Het bedrijfsaccount",
+      "verhaal": "Communicatiemedewerker Fenna beheert het Instagram-account van een gemeente. Na een verhitte raadsvergadering schrijft ze een persoonlijke reactie op haar eigen account over een omstreden besluit, niet namens de gemeente, maar iedereen weet waar ze werkt.\n\nBinnen een uur wordt haar post gedeeld door lokale politici en door de eigen accounts van de gemeente aangehaald als ‘een medewerker’. Haar leidinggevende appt dat ze moet bellen.\n\nFenna ziet haar opmerking verspreiden. Haalt ze de post weg, houdt ze vol dat het privé is, of zoekt ze het gesprek met haar leidinggevende?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "Haar loyaliteit aan de gemeente, haar vrijheid van meningsuiting en de social-mediarichtlijnen van de organisatie botsen."
+    },
+    "en": {
+      "titel": "The Company Account",
+      "verhaal": "Communications officer Fenna manages a municipality’s Instagram account. After a heated council meeting she writes a personal reaction on her own account about a controversial decision, not on behalf of the municipality, but everyone knows where she works.\n\nWithin an hour her post is shared by local politicians and quoted by the municipality’s own accounts as ‘an employee’. Her manager texts that she needs to call.\n\nFenna watches her remark spread. Does she take the post down, insist that it is private, or seek a conversation with her manager?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "Her loyalty to the municipality, her freedom of expression and the organisation’s social media guidelines collide."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/sm-13.jpg",
+      "altNl": "Social-media-situatie: Het bedrijfsaccount",
+      "altEn": "Social media scene: The Company Account",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 89,
+      "woordenEn": 89,
+      "bron": "Social media — v3 website (15 kaarten)",
+      "kaartNummer": "SM13",
+      "sectorColor": "#E8820A",
+      "categorieEn": "SOCIAL MEDIA",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "sm-14",
+    "set": "social-media-v3",
+    "stap": 1,
+    "categorie": "social-media",
+    "complexiteit": "macro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De data van de volgers",
+      "verhaal": "Stagiair Kwame bouwt voor een start-up een app die studenten korting geeft bij lokale winkels. De app verzamelt, naast locatiegegevens, ook welke accounts gebruikers volgen. Zijn baas noemt het ‘waardevolle data’ die ze kunnen doorverkopen.\n\nKwame weet dat de gebruikers daar niet echt toestemming voor gaven, verborgen in de voorwaarden. De start-up heeft het geld hard nodig en de wet is onduidelijk over wat nog mag.\n\nHet product moet maandag live. Waarschuwt Kwame zijn baas, bouwt hij het zoals gevraagd, of meldt hij het bij de toezichthouder?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★★  MACRO — systemisch",
+      "rechtvaardiging": "Privacywetgeving, handhaving en de verdienmodellen van het internet liggen buiten het bereik van één stagiair of bedrijf."
+    },
+    "en": {
+      "titel": "The Followers’ Data",
+      "verhaal": "Intern Kwame is building an app for a start-up that gives students discounts at local shops. Besides location data, the app also collects which accounts users follow. His boss calls it ‘valuable data’ they can resell.\n\nKwame knows users did not really consent to this, hidden away in the terms. The start-up badly needs the money and the law is unclear about what is still allowed.\n\nThe product has to go live on Monday. Does Kwame warn his boss, build it as asked, or report it to the regulator?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★★  MACRO — systemic",
+      "rechtvaardiging": "Privacy legislation, enforcement and the internet’s business models lie beyond the reach of one intern or company."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/sm-14.jpg",
+      "altNl": "Social-media-situatie: De data van de volgers",
+      "altEn": "Social media scene: The Followers’ Data",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 87,
+      "woordenEn": 89,
+      "bron": "Social media — v3 website (15 kaarten)",
+      "kaartNummer": "SM14",
+      "sectorColor": "#E8820A",
+      "categorieEn": "SOCIAL MEDIA",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 3
+  },
+  {
+    "id": "sm-15",
+    "set": "social-media-v3",
+    "stap": 1,
+    "categorie": "social-media",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De anonieme thread",
+      "verhaal": "Sander plaatst anoniem op een forum een lang verhaal over de sfeer bij zijn werkgever: een chef die mensen publiek vernedert en een HR-afdeling die wegkijkt. Het verhaal wordt veel gedeeld en een journalist neemt contact op.\n\nZijn collega Femke herkent het verhaal meteen en weet dat het Sander is. Ze is het inhoudelijk eens, maar de directie begint een zoektocht naar de schrijver en vraagt iedereen om mee te werken.\n\nFemke wordt in een gesprek gevraagd of ze weet wie het schreef. Zegt ze wat ze weet, houdt ze Sanders naam voor zich, of vertelt ze hem dat ze het weet?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "Loyaliteit aan een collega, de organisatiecultuur en het meldsysteem van de werkgever botsen."
+    },
+    "en": {
+      "titel": "The Anonymous Thread",
+      "verhaal": "Sander posts a long story anonymously on a forum about the atmosphere at his employer: a boss who humiliates people in public and an HR department that looks away. The story is widely shared and a journalist gets in touch.\n\nHis colleague Femke recognises the story straight away and knows it is Sander. She agrees with the substance, but management starts a hunt for the writer and asks everyone to cooperate.\n\nIn a meeting, Femke is asked whether she knows who wrote it. Does she say what she knows, keep Sander’s name to herself, or tell him that she knows?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "Loyalty to a colleague, the organisational culture and the employer’s reporting system collide."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/sm-15.jpg",
+      "altNl": "Social-media-situatie: De anonieme thread",
+      "altEn": "Social media scene: The Anonymous Thread",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 102,
+      "woordenEn": 100,
+      "bron": "Social media — v3 website (15 kaarten)",
+      "kaartNummer": "SM15",
+      "sectorColor": "#E8820A",
+      "categorieEn": "SOCIAL MEDIA",
       "tekstVersie": "3.0",
       "afbeeldingStatus": "v3",
       "project": "Lectoraat Ethisch Werken"
