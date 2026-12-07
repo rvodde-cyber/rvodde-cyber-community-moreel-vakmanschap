@@ -17,6 +17,7 @@ import {
   parseThemasParam,
 } from "../lib/bibliotheekZoek";
 import { themaLabel, THEMA_IDS } from "../lib/themas";
+import ZelftestsSectie from "../components/ZelftestsSectie";
 
 const uiTekst = {
   nl: {
@@ -42,6 +43,7 @@ const uiTekst = {
     geenResultaten:
       "Geen resultaten. Probeer een ander woord of laat een thema los.",
     stapLabelResult: "Stap",
+    zelftests: "Zelftests",
   },
   en: {
     label: "Materials",
@@ -65,6 +67,7 @@ const uiTekst = {
     kiezerLaden: "Calculating count…",
     geenResultaten: "No results. Try another word or remove a theme.",
     stapLabelResult: "Step",
+    zelftests: "Self-assessments",
   },
 };
 const stapSlug = {
@@ -620,6 +623,8 @@ export default function BiblioteekOverzicht() {
           ))}
         </div>
       </section>
+
+      {!usesEnglishRoutes(taal) && <ZelftestsSectie sectieTitel={ui.zelftests} />}
 
       <section
         style={{
