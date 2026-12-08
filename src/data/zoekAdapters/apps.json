@@ -1,0 +1,24 @@
+{
+  "versie": 1,
+  "items": [],
+  "_voorbeeld": {
+    "id": "app:voorbeeld-demo",
+    "type": "app",
+    "titel": { "nl": "Voorbeeld-app", "en": "Example app" },
+    "tekst": {
+      "nl": "Korte beschrijving van een interactieve tool op moreelvakmanschap.nl.",
+      "en": "Short description of an interactive tool on moreelvakmanschap.nl."
+    },
+    "thema_ids": ["dialoog"],
+    "fasen": ["wegen"],
+    "complexiteit": "meso",
+    "niveaus": ["HBO"],
+    "duur": null,
+    "groep": null,
+    "herkomst": null,
+    "doel": null,
+    "link": { "nl": "/voorbeeld-app", "en": "/example-app" },
+    "licentie": "CC BY-NC-SA 4.0",
+    "zoektekst": "voorbeeld app dialoog"
+  }
+}

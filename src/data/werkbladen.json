@@ -33,7 +33,7 @@
     "bronnen_apa": [
       "Heckmann, G. (1981). Das sokratische Gespräch: Erfahrungen in philosophischen Hochschulseminaren. Schroedel. | Kessels, J., Boers, E., & Mostert, P. (2002). Vrije ruimte: Filosoferen in organisaties. Boom."
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -42,7 +42,10 @@
       "student_en": "WB-MW01-HRM-EN_student-version.docx",
       "docent_en": "WB-MW01-HRM-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW01-HRM-NL.jpg"
+    "sfeerbeeld": "WB-MW01-HRM-NL.jpg",
+    "thema_ids": [
+      "dialoog"
+    ]
   },
   {
     "id": "MV_24",
@@ -80,7 +83,7 @@
     "bronnen_apa": [
       "Stolper, M., Molewijk, B., & Widdershoven, G. (2016). Bioethics education in clinical settings: Theory and practice of the dilemma method of moral case deliberation. BMC Medical Ethics, 17, Article 45. https://doi.org/10.1186/s12910-016-0125-1"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -90,7 +93,8 @@
       "docent_en": "WB-MW02-HRM-EN_teacher-version.docx"
     },
     "sfeerbeeld": "WB-MW02-HRM-NL.jpg",
-    "naamsvermelding_bron": "Methode gebaseerd op Stolper, M., Molewijk, B., & Widdershoven, G. (2016), BMC Medical Ethics, CC BY 4.0."
+    "naamsvermelding_bron": "Methode gebaseerd op Stolper, M., Molewijk, B., & Widdershoven, G. (2016), BMC Medical Ethics, CC BY 4.0.",
+    "thema_ids": []
   },
   {
     "id": "MV_25",
@@ -128,7 +132,7 @@
     "bronnen_apa": [
       "Steinkamp, N., & Gordijn, B. (2003). Ethical case deliberation on the ward: A comparison of four methods. Medicine, Health Care and Philosophy, 6(3), 235–246. https://doi.org/10.1023/A:1025928617468"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -137,7 +141,8 @@
       "student_en": "WB-MW03-HRM-EN_student-version.docx",
       "docent_en": "WB-MW03-HRM-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW03-HRM-NL.jpg"
+    "sfeerbeeld": "WB-MW03-HRM-NL.jpg",
+    "thema_ids": []
   },
   {
     "id": "MV_26",
@@ -172,7 +177,7 @@
     "bronnen_apa": [
       "Lipman, M. (2003). Thinking in education (2nd ed.). Cambridge University Press."
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -181,7 +186,8 @@
       "student_en": "WB-MW04-HRM-EN_student-version.docx",
       "docent_en": "WB-MW04-HRM-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW04-HRM-NL.jpg"
+    "sfeerbeeld": "WB-MW04-HRM-NL.jpg",
+    "thema_ids": []
   },
   {
     "id": "MV_27",
@@ -219,7 +225,7 @@
     "bronnen_apa": [
       "Freire, P. (1970). Pedagogy of the oppressed. Herder and Herder."
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -228,7 +234,8 @@
       "student_en": "WB-MW05-HRM-EN_student-version.docx",
       "docent_en": "WB-MW05-HRM-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW05-HRM-NL.jpg"
+    "sfeerbeeld": "WB-MW05-HRM-NL.jpg",
+    "thema_ids": []
   },
   {
     "id": "MV_28",
@@ -266,7 +273,7 @@
     "bronnen_apa": [
       "Pranis, K. (2005). The little book of circle processes: A new/old approach to peacemaking. Good Books."
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -275,7 +282,8 @@
       "student_en": "WB-MW06-HRM-EN_student-version.docx",
       "docent_en": "WB-MW06-HRM-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW06-HRM-NL.jpg"
+    "sfeerbeeld": "WB-MW06-HRM-NL.jpg",
+    "thema_ids": []
   },
   {
     "id": "MV_29",
@@ -312,7 +320,7 @@
     "bronnen_apa": [
       "Metz, T. (2011). Ubuntu as a moral theory and human rights in South Africa. African Human Rights Law Journal, 11(2), 532–559."
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -321,7 +329,8 @@
       "student_en": "WB-MW07-HRM-EN_student-version.docx",
       "docent_en": "WB-MW07-HRM-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW07-HRM-NL.jpg"
+    "sfeerbeeld": "WB-MW07-HRM-NL.jpg",
+    "thema_ids": []
   },
   {
     "id": "MV_30",
@@ -360,7 +369,7 @@
     "bronnen_apa": [
       "Van de Poel, I., & Royakkers, L. (2011). Ethics, technology, and engineering. Wiley-Blackwell."
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -369,7 +378,8 @@
       "student_en": "WB-MW08-HRM-EN_student-version.docx",
       "docent_en": "WB-MW08-HRM-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW08-HRM-NL.jpg"
+    "sfeerbeeld": "WB-MW08-HRM-NL.jpg",
+    "thema_ids": []
   },
   {
     "id": "MV_31",
@@ -407,7 +417,7 @@
     "bronnen_apa": [
       "Jonsen, A. R., Siegler, M., & Winslade, W. J. (2022). Clinical ethics (9th ed.). McGraw Hill."
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -416,7 +426,8 @@
       "student_en": "WB-MW09-HRM-EN_student-version.docx",
       "docent_en": "WB-MW09-HRM-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW09-HRM-NL.jpg"
+    "sfeerbeeld": "WB-MW09-HRM-NL.jpg",
+    "thema_ids": []
   },
   {
     "id": "MV_32",
@@ -454,7 +465,7 @@
     "bronnen_apa": [
       "Mepham, B. (2000). A framework for the ethical analysis of novel foods: The ethical matrix. Journal of Agricultural and Environmental Ethics, 12(2), 165–176."
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -463,7 +474,10 @@
       "student_en": "WB-MW10-HRM-EN_student-version.docx",
       "docent_en": "WB-MW10-HRM-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW10-HRM-NL.jpg"
+    "sfeerbeeld": "WB-MW10-HRM-NL.jpg",
+    "thema_ids": [
+      "leiderschap-organisatiecultuur"
+    ]
   },
   {
     "id": "MV_33",
@@ -500,7 +514,7 @@
     "bronnen_apa": [
       "Velasquez, M., Moberg, D., Meyer, M. J., Shanks, T., McLean, M. R., DeCosse, D., André, C., Hanson, K. O., Raicu, I., & Kwan, J. (2021). A framework for ethical decision making. Markkula Center for Applied Ethics, Santa Clara University. https://www.scu.edu/ethics/ethics-resources/a-framework-for-ethical-decision-making/"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -509,7 +523,8 @@
       "student_en": "WB-MW11-HRM-EN_student-version.docx",
       "docent_en": "WB-MW11-HRM-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW11-HRM-NL.jpg"
+    "sfeerbeeld": "WB-MW11-HRM-NL.jpg",
+    "thema_ids": []
   },
   {
     "id": "MV_34",
@@ -547,7 +562,7 @@
     "bronnen_apa": [
       "Kidder, R. M. (1995). How good people make tough choices: Resolving the dilemmas of ethical living. William Morrow."
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -556,7 +571,8 @@
       "student_en": "WB-MW12-HRM-EN_student-version.docx",
       "docent_en": "WB-MW12-HRM-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW12-HRM-NL.jpg"
+    "sfeerbeeld": "WB-MW12-HRM-NL.jpg",
+    "thema_ids": []
   },
   {
     "id": "MV_35",
@@ -593,7 +609,7 @@
     "bronnen_apa": [
       "Rawls, J. (1971). A theory of justice. Harvard University Press."
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -602,7 +618,8 @@
       "student_en": "WB-MW13-HRM-EN_student-version.docx",
       "docent_en": "WB-MW13-HRM-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW13-HRM-NL.jpg"
+    "sfeerbeeld": "WB-MW13-HRM-NL.jpg",
+    "thema_ids": []
   },
   {
     "id": "MV_36",
@@ -639,7 +656,7 @@
     "bronnen_apa": [
       "Freeman, R. E. (1984). Strategic management: A stakeholder approach. Pitman."
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -648,7 +665,8 @@
       "student_en": "WB-MW14-HRM-EN_student-version.docx",
       "docent_en": "WB-MW14-HRM-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW14-HRM-NL.jpg"
+    "sfeerbeeld": "WB-MW14-HRM-NL.jpg",
+    "thema_ids": []
   },
   {
     "id": "MV_37",
@@ -687,7 +705,7 @@
     "bronnen_apa": [
       "Verbeek, P.-P., & Tijink, D. (2019). Aanpak begeleidingsethiek: Een methode om ethisch te kijken naar technologie in de praktijk. ECP | Platform voor de InformatieSamenleving. https://ecp.nl/project/aanpak-begeleidingsethiek/"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -696,7 +714,8 @@
       "student_en": "WB-MW15-HRM-EN_student-version.docx",
       "docent_en": "WB-MW15-HRM-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW15-HRM-NL.jpg"
+    "sfeerbeeld": "WB-MW15-HRM-NL.jpg",
+    "thema_ids": []
   },
   {
     "id": "MV_38",
@@ -734,7 +753,7 @@
     "bronnen_apa": [
       "Gentile, M. C. (2010). Giving voice to values: How to speak your mind when you know what's right. Yale University Press."
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -744,7 +763,10 @@
       "docent_en": "WB-MW16-HRM-EN_teacher-version.docx"
     },
     "sfeerbeeld": "WB-MW16-HRM-NL.jpg",
-    "zieOok": ["MV_61"]
+    "zieOok": [
+      "MV_61"
+    ],
+    "thema_ids": []
   },
   {
     "id": "MV_39",
@@ -782,7 +804,7 @@
     "bronnen_apa": [
       "Boal, A. (1979). Theatre of the oppressed. Urizen Books."
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -791,7 +813,8 @@
       "student_en": "WB-MW17-HRM-EN_student-version.docx",
       "docent_en": "WB-MW17-HRM-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW17-HRM-NL.jpg"
+    "sfeerbeeld": "WB-MW17-HRM-NL.jpg",
+    "thema_ids": []
   },
   {
     "id": "MV_40",
@@ -829,7 +852,7 @@
     "bronnen_apa": [
       "Klein, G. (2007). Performing a project premortem. Harvard Business Review, 85(9), 18–19."
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -838,7 +861,8 @@
       "student_en": "WB-MW18-HRM-EN_student-version.docx",
       "docent_en": "WB-MW18-HRM-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW18-HRM-NL.jpg"
+    "sfeerbeeld": "WB-MW18-HRM-NL.jpg",
+    "thema_ids": []
   },
   {
     "id": "MV_41",
@@ -876,7 +900,7 @@
     "bronnen_apa": [
       "Pyarelal. (1958). Mahatma Gandhi: The last phase (Vol. 2). Navajivan."
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -885,7 +909,8 @@
       "student_en": "WB-MW19-HRM-EN_student-version.docx",
       "docent_en": "WB-MW19-HRM-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW19-HRM-NL.jpg"
+    "sfeerbeeld": "WB-MW19-HRM-NL.jpg",
+    "thema_ids": []
   },
   {
     "id": "MV_42",
@@ -922,7 +947,7 @@
     "bronnen_apa": [
       "Ladenson, R. F. (2001). The educational significance of the Ethics Bowl. Teaching Ethics, 1(1), 63–78."
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -931,7 +956,10 @@
       "student_en": "WB-MW20-HRM-EN_student-version.docx",
       "docent_en": "WB-MW20-HRM-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW20-HRM-NL.jpg"
+    "sfeerbeeld": "WB-MW20-HRM-NL.jpg",
+    "thema_ids": [
+      "afweging-besluitvorming"
+    ]
   },
   {
     "id": "MV_43",
@@ -968,7 +996,7 @@
     "bronnen_apa": [
       "Johnson, D. W., & Johnson, R. T. (1993). Creative and critical thinking through academic controversy. American Behavioral Scientist, 37(1), 40–53. https://doi.org/10.1177/0002764293037001005"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -977,7 +1005,8 @@
       "student_en": "WB-MW21-HRM-EN_student-version.docx",
       "docent_en": "WB-MW21-HRM-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW21-HRM-NL.jpg"
+    "sfeerbeeld": "WB-MW21-HRM-NL.jpg",
+    "thema_ids": []
   },
   {
     "id": "MV_44",
@@ -1014,7 +1043,7 @@
     "bronnen_apa": [
       "Blatt, M. M., & Kohlberg, L. (1975). The effects of classroom moral discussion upon children's level of moral judgment. Journal of Moral Education, 4(2), 129–161. https://doi.org/10.1080/0305724750040207"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -1023,7 +1052,10 @@
       "student_en": "WB-MW22-HRM-EN_student-version.docx",
       "docent_en": "WB-MW22-HRM-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW22-HRM-NL.jpg"
+    "sfeerbeeld": "WB-MW22-HRM-NL.jpg",
+    "thema_ids": [
+      "waarden-integriteit"
+    ]
   },
   {
     "id": "MV_45",
@@ -1061,7 +1093,7 @@
     "bronnen_apa": [
       "Geen eigenaar; algemeen didactisch repertoire (achtergrond: Raths, Harmin & Simon, 1966)"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -1070,7 +1102,10 @@
       "student_en": "WB-MW23-HRM-EN_student-version.docx",
       "docent_en": "WB-MW23-HRM-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW23-HRM-NL.jpg"
+    "sfeerbeeld": "WB-MW23-HRM-NL.jpg",
+    "thema_ids": [
+      "waarden-integriteit"
+    ]
   },
   {
     "id": "MV_46",
@@ -1108,7 +1143,7 @@
     "bronnen_apa": [
       "Geen eigenaar; algemeen didactisch repertoire (geen bron in dataset)"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -1117,7 +1152,10 @@
       "student_en": "WB-MW24-HRM-EN_student-version.docx",
       "docent_en": "WB-MW24-HRM-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW24-HRM-NL.jpg"
+    "sfeerbeeld": "WB-MW24-HRM-NL.jpg",
+    "thema_ids": [
+      "waarden-integriteit"
+    ]
   },
   {
     "id": "MV_47",
@@ -1154,7 +1192,7 @@
     "bronnen_apa": [
       "Geen eigenaar; algemeen didactisch repertoire (geen bron in dataset)"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -1163,7 +1201,8 @@
       "student_en": "WB-MW25-HRM-EN_student-version.docx",
       "docent_en": "WB-MW25-HRM-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW25-HRM-NL.jpg"
+    "sfeerbeeld": "WB-MW25-HRM-NL.jpg",
+    "thema_ids": []
   },
   {
     "id": "MV_48",
@@ -1200,7 +1239,7 @@
     "bronnen_apa": [
       "Geen eigenaar; algemeen repertoire tegen groepsdenken (achtergrond: Janis, 1972)"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -1209,7 +1248,8 @@
       "student_en": "WB-MW26-HRM-EN_student-version.docx",
       "docent_en": "WB-MW26-HRM-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW26-HRM-NL.jpg"
+    "sfeerbeeld": "WB-MW26-HRM-NL.jpg",
+    "thema_ids": []
   },
   {
     "id": "MV_49",
@@ -1246,7 +1286,7 @@
     "bronnen_apa": [
       "Raths, L. E., Harmin, M., & Simon, S. B. (1966). Values and teaching: Working with values in the classroom. Charles E. Merrill."
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -1255,7 +1295,8 @@
       "student_en": "WB-MW27-HRM-EN_student-version.docx",
       "docent_en": "WB-MW27-HRM-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW27-HRM-NL.jpg"
+    "sfeerbeeld": "WB-MW27-HRM-NL.jpg",
+    "thema_ids": []
   },
   {
     "id": "MV_50",
@@ -1294,7 +1335,7 @@
     "bronnen_apa": [
       "Flanagan, J. C. (1954). The critical incident technique. Psychological Bulletin, 51(4), 327–358. https://doi.org/10.1037/h0061470"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -1303,7 +1344,10 @@
       "student_en": "WB-MW28-HRM-EN_student-version.docx",
       "docent_en": "WB-MW28-HRM-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW28-HRM-NL.jpg"
+    "sfeerbeeld": "WB-MW28-HRM-NL.jpg",
+    "thema_ids": [
+      "zelfkennis-reflectie"
+    ]
   },
   {
     "id": "MV_51",
@@ -1351,7 +1395,8 @@
       "docent_en": "WB-MW29-HRM-EN_teacher-version.docx"
     },
     "sfeerbeeld": "WB-MW29-HRM-NL.jpg",
-    "naamsvermelding_bron": "Gebaseerd op The Ethics Canvas – ADAPT Centre & Trinity College Dublin – CC BY-SA 3.0 – https://www.ethicscanvas.org/"
+    "naamsvermelding_bron": "Gebaseerd op The Ethics Canvas – ADAPT Centre & Trinity College Dublin – CC BY-SA 3.0 – https://www.ethicscanvas.org/",
+    "thema_ids": []
   },
   {
     "id": "MV_52",
@@ -1400,7 +1445,8 @@
       "docent_en": "WB-MW30-HRM-EN_teacher-version.docx"
     },
     "sfeerbeeld": "WB-MW30-HRM-NL.jpg",
-    "naamsvermelding_bron": "Gebaseerd op The Data Ethics Canvas – Open Data Institute – CC BY-SA 4.0 – https://theodi.org/"
+    "naamsvermelding_bron": "Gebaseerd op The Data Ethics Canvas – Open Data Institute – CC BY-SA 4.0 – https://theodi.org/",
+    "thema_ids": []
   },
   {
     "id": "MV_53",
@@ -1448,7 +1494,8 @@
       "docent_en": "WB-MW31-HRM-EN_teacher-version.docx"
     },
     "sfeerbeeld": "WB-MW31-HRM-NL.jpg",
-    "naamsvermelding_bron": "Gebaseerd op AI Ethics Canvas – Trystan S. Goetze – CC BY-SA 4.0 – https://www.trystangoetze.ca/aicanvas.html"
+    "naamsvermelding_bron": "Gebaseerd op AI Ethics Canvas – Trystan S. Goetze – CC BY-SA 4.0 – https://www.trystangoetze.ca/aicanvas.html",
+    "thema_ids": []
   },
   {
     "id": "MV_54",
@@ -1486,7 +1533,7 @@
     "bronnen_apa": [
       "Doteveryone. (2019). Consequence scanning: An agile practice for responsible innovators. https://doteveryone.org.uk/project/consequence-scanning/"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -1496,7 +1543,8 @@
       "docent_en": "WB-MW32-HRM-EN_teacher-version.docx"
     },
     "sfeerbeeld": "WB-MW32-HRM-NL.jpg",
-    "naamsvermelding_bron": "Gebaseerd op Consequence Scanning – Doteveryone – https://doteveryone.org.uk/project/consequence-scanning/"
+    "naamsvermelding_bron": "Gebaseerd op Consequence Scanning – Doteveryone – https://doteveryone.org.uk/project/consequence-scanning/",
+    "thema_ids": []
   },
   {
     "id": "MV_55",
@@ -1533,7 +1581,7 @@
     "bronnen_apa": [
       "Institute for the Future & Omidyar Network. (2018). Ethical OS toolkit: A guide to anticipating the future impact of today's technology. https://ethicalos.org/"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -1543,7 +1591,8 @@
       "docent_en": "WB-MW33-HRM-EN_teacher-version.docx"
     },
     "sfeerbeeld": "WB-MW33-HRM-NL.jpg",
-    "naamsvermelding_bron": "Gebaseerd op Ethical OS Toolkit – Institute for the Future & Omidyar Network – https://ethicalos.org/"
+    "naamsvermelding_bron": "Gebaseerd op Ethical OS Toolkit – Institute for the Future & Omidyar Network – https://ethicalos.org/",
+    "thema_ids": []
   },
   {
     "id": "MV_56",
@@ -1582,7 +1631,7 @@
     "bronnen_apa": [
       "Urquhart, L. D., & Craigon, P. J. (2021). The Moral-IT Deck: A tool for ethics by design. Journal of Responsible Innovation, 8(1), 94–126. https://doi.org/10.1080/23299460.2021.1880112"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -1592,7 +1641,8 @@
       "docent_en": "WB-MW34-HRM-EN_teacher-version.docx"
     },
     "sfeerbeeld": "WB-MW34-HRM-NL.jpg",
-    "naamsvermelding_bron": "Gebaseerd op The Moral-IT Deck – Urquhart & Craigon, University of Nottingham"
+    "naamsvermelding_bron": "Gebaseerd op The Moral-IT Deck – Urquhart & Craigon, University of Nottingham",
+    "thema_ids": []
   },
   {
     "id": "MV_57",
@@ -1630,7 +1680,7 @@
     "bronnen_apa": [
       "Embedded EthiCS @ Harvard. (z.d.). Instructor guides and modules. Harvard University. https://embeddedethics.seas.harvard.edu/modules/"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -1640,7 +1690,8 @@
       "docent_en": "WB-MW35-HRM-EN_teacher-version.docx"
     },
     "sfeerbeeld": "WB-MW35-HRM-NL.jpg",
-    "naamsvermelding_bron": "Gebaseerd op Embedded EthiCS @ Harvard – Harvard University – CC BY 4.0 – https://embeddedethics.seas.harvard.edu/"
+    "naamsvermelding_bron": "Gebaseerd op Embedded EthiCS @ Harvard – Harvard University – CC BY 4.0 – https://embeddedethics.seas.harvard.edu/",
+    "thema_ids": []
   },
   {
     "id": "MV_58",
@@ -1677,7 +1728,7 @@
     "bronnen_apa": [
       "Matthews, G. (Red.). (2019). Introduction to philosophy: Ethics. Rebus Community. https://press.rebus.community/intro-to-phil-ethics/"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -1687,7 +1738,8 @@
       "docent_en": "WB-MW36-HRM-EN_teacher-version.docx"
     },
     "sfeerbeeld": "WB-MW36-HRM-NL.jpg",
-    "naamsvermelding_bron": "Gebaseerd op Introduction to Philosophy: Ethics – G. Matthews (Red.), Rebus Community – CC BY 4.0"
+    "naamsvermelding_bron": "Gebaseerd op Introduction to Philosophy: Ethics – G. Matthews (Red.), Rebus Community – CC BY 4.0",
+    "thema_ids": []
   },
   {
     "id": "MV_59",
@@ -1724,7 +1776,7 @@
     "bronnen_apa": [
       "Shea, B. (2023). Ethical explorations: Moral dilemmas in a universe of possibilities. Thoughtful Noodle Books. https://mlpp.pressbooks.pub/ethicalexplorations/"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -1734,7 +1786,8 @@
       "docent_en": "WB-MW37-HRM-EN_teacher-version.docx"
     },
     "sfeerbeeld": "WB-MW37-HRM-NL.jpg",
-    "naamsvermelding_bron": "Geïnspireerd op Ethical Explorations – Brendan Shea – CC BY-NC 4.0 (alleen de aanpak; geen tekst overgenomen)"
+    "naamsvermelding_bron": "Geïnspireerd op Ethical Explorations – Brendan Shea – CC BY-NC 4.0 (alleen de aanpak; geen tekst overgenomen)",
+    "thema_ids": []
   },
   {
     "id": "MV_60",
@@ -1772,7 +1825,7 @@
     "bronnen_apa": [
       "Stolper, M., Molewijk, B., & Widdershoven, G. (2016). Bioethics education in clinical settings: Theory and practice of the dilemma method of moral case deliberation. BMC Medical Ethics, 17, Article 45. https://doi.org/10.1186/s12910-016-0125-1"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -1782,7 +1835,8 @@
       "docent_en": "WB-EX01-HRM-EN_teacher-version.docx"
     },
     "sfeerbeeld": "WB-EX01-HRM-NL.jpg",
-    "naamsvermelding_bron": "Methode gebaseerd op Stolper, M., Molewijk, B., & Widdershoven, G. (2016), BMC Medical Ethics, CC BY 4.0."
+    "naamsvermelding_bron": "Methode gebaseerd op Stolper, M., Molewijk, B., & Widdershoven, G. (2016), BMC Medical Ethics, CC BY 4.0.",
+    "thema_ids": []
   },
   {
     "id": "MV_61",
@@ -1843,7 +1897,7 @@
       "Ross, W. D. (1930). The right and the good. Clarendon Press.",
       "van Tongeren, P. (2003). Deugdelijk leven: Een inleiding in de deugdethiek. SUN."
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Lectoraat Ethisch Werken, Fontys Hogeschool HRM en Psychologie",
     "niveau": "aanbevolen",
     "bestanden": {
@@ -1875,7 +1929,8 @@
       "MV_20",
       "MV_18",
       "MV_38"
-    ]
+    ],
+    "thema_ids": []
   },
   {
     "id": "MV_62",
@@ -1913,7 +1968,7 @@
       "Bascom, W. R. (1975). African dilemma tales. Mouton.",
       "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -1922,7 +1977,8 @@
       "student_en": "WB-MW45-ONDERWIJS-EN_student-version.docx",
       "docent_en": "WB-MW45-ONDERWIJS-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW45-ONDERWIJS-NL.jpg"
+    "sfeerbeeld": "WB-MW45-ONDERWIJS-NL.jpg",
+    "thema_ids": []
   },
   {
     "id": "MV_63",
@@ -1961,7 +2017,7 @@
       "Bidima, J.-G. (1997). La palabre: Une juridiction de la parole. Michalon.",
       "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -1970,7 +2026,8 @@
       "student_en": "WB-MW46-SOCIAALWERK-EN_student-version.docx",
       "docent_en": "WB-MW46-SOCIAALWERK-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW46-SOCIAALWERK-NL.jpg"
+    "sfeerbeeld": "WB-MW46-SOCIAALWERK-NL.jpg",
+    "thema_ids": []
   },
   {
     "id": "MV_64",
@@ -2009,7 +2066,7 @@
       "Moumakwa, P. C. (2011). The Botswana kgotla system: A mechanism for traditional conflict resolution in modern Botswana [Masterscriptie, Universitetet i Tromsø]. https://munin.uit.no/handle/10037/3211",
       "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -2018,7 +2075,10 @@
       "student_en": "WB-MW47-HRM-EN_student-version.docx",
       "docent_en": "WB-MW47-HRM-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW47-HRM-NL.jpg"
+    "sfeerbeeld": "WB-MW47-HRM-NL.jpg",
+    "thema_ids": [
+      "leiderschap-organisatiecultuur"
+    ]
   },
   {
     "id": "MV_65",
@@ -2057,7 +2117,7 @@
       "Wiredu, K. (1996). Cultural universals and particulars: An African perspective. Indiana University Press.",
       "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -2066,7 +2126,8 @@
       "student_en": "WB-MW48-BESTUURSKUNDE-EN_student-version.docx",
       "docent_en": "WB-MW48-BESTUURSKUNDE-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW48-BESTUURSKUNDE-NL.jpg"
+    "sfeerbeeld": "WB-MW48-BESTUURSKUNDE-NL.jpg",
+    "thema_ids": []
   },
   {
     "id": "MV_66",
@@ -2106,7 +2167,7 @@
       "Presbey, G. M. (z.d.). African sage philosophy. Internet Encyclopedia of Philosophy. https://iep.utm.edu/african-sage/",
       "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -2115,7 +2176,8 @@
       "student_en": "WB-MW49-PSYCHOLOGIE-EN_student-version.docx",
       "docent_en": "WB-MW49-PSYCHOLOGIE-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW49-PSYCHOLOGIE-NL.jpg"
+    "sfeerbeeld": "WB-MW49-PSYCHOLOGIE-NL.jpg",
+    "thema_ids": []
   },
   {
     "id": "MV_67",
@@ -2154,7 +2216,7 @@
       "Gyekye, K. (1995). An essay on African philosophical thought: The Akan conceptual scheme (Rev. ed.). Temple University Press.",
       "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -2163,7 +2225,8 @@
       "student_en": "WB-MW50-FACILITAIR-EN_student-version.docx",
       "docent_en": "WB-MW50-FACILITAIR-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW50-FACILITAIR-NL.jpg"
+    "sfeerbeeld": "WB-MW50-FACILITAIR-NL.jpg",
+    "thema_ids": []
   },
   {
     "id": "MV_68",
@@ -2202,7 +2265,7 @@
       "Rattray, R. S. (1930). Akan-Ashanti folk-tales. Clarendon Press.",
       "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -2212,7 +2275,8 @@
       "docent_en": "WB-MW51-ZORG-EN_teacher-version.docx"
     },
     "sfeerbeeld": "WB-MW51-ZORG-NL.jpg",
-    "naamsvermelding_bron": "Verhaal naar Rattray, R. S. (1930), Akan-Ashanti folk-tales – publiek domein."
+    "naamsvermelding_bron": "Verhaal naar Rattray, R. S. (1930), Akan-Ashanti folk-tales – publiek domein.",
+    "thema_ids": []
   },
   {
     "id": "MV_69",
@@ -2252,7 +2316,7 @@
       "Karenga, M. (2004). Maat, the moral ideal in ancient Egypt: A study in classical African ethics. Routledge.",
       "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -2262,7 +2326,10 @@
       "docent_en": "WB-MW52-ONDERZOEKSINTEGRITEIT-EN_teacher-version.docx"
     },
     "sfeerbeeld": "WB-MW52-ONDERZOEKSINTEGRITEIT-NL.jpg",
-    "naamsvermelding_bron": "Gebaseerd op Budge, E. A. W. (1895), The Book of the Dead – publiek domein."
+    "naamsvermelding_bron": "Gebaseerd op Budge, E. A. W. (1895), The Book of the Dead – publiek domein.",
+    "thema_ids": [
+      "waarden-integriteit"
+    ]
   },
   {
     "id": "MV_70",
@@ -2301,7 +2368,7 @@
       "Lichtheim, M. (1973). Ancient Egyptian literature: Vol. 1. The Old and Middle Kingdoms. University of California Press.",
       "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -2310,7 +2377,10 @@
       "student_en": "WB-MW53-OVERHEID-EN_student-version.docx",
       "docent_en": "WB-MW53-OVERHEID-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW53-OVERHEID-NL.jpg"
+    "sfeerbeeld": "WB-MW53-OVERHEID-NL.jpg",
+    "thema_ids": [
+      "koers-houden"
+    ]
   },
   {
     "id": "MV_71",
@@ -2349,7 +2419,7 @@
       "Temple, C. N. (2010). The emergence of Sankofa practice in the United States: A modern history. Journal of Black Studies, 41(1), 127–150. https://doi.org/10.1177/0021934709332464",
       "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -2358,7 +2428,10 @@
       "student_en": "WB-MW54-PEDAGOGIEK-EN_student-version.docx",
       "docent_en": "WB-MW54-PEDAGOGIEK-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW54-PEDAGOGIEK-NL.jpg"
+    "sfeerbeeld": "WB-MW54-PEDAGOGIEK-NL.jpg",
+    "thema_ids": [
+      "zelfkennis-reflectie"
+    ]
   },
   {
     "id": "MV_72",
@@ -2396,7 +2469,7 @@
       "Willis, W. B. (1998). The Adinkra dictionary: A visual primer on the language of Adinkra. Pyramid Complex.",
       "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -2405,7 +2478,11 @@
       "student_en": "WB-MW55-MANAGEMENT-EN_student-version.docx",
       "docent_en": "WB-MW55-MANAGEMENT-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW55-MANAGEMENT-NL.jpg"
+    "sfeerbeeld": "WB-MW55-MANAGEMENT-NL.jpg",
+    "thema_ids": [
+      "waarden-integriteit",
+      "leiderschap-organisatiecultuur"
+    ]
   },
   {
     "id": "MV_73",
@@ -2444,7 +2521,7 @@
       "Gbadegesin, S. (1991). African philosophy: Traditional Yoruba philosophy and contemporary African realities. Peter Lang.",
       "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -2453,7 +2530,10 @@
       "student_en": "WB-MW56-POLITIE-EN_student-version.docx",
       "docent_en": "WB-MW56-POLITIE-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW56-POLITIE-NL.jpg"
+    "sfeerbeeld": "WB-MW56-POLITIE-NL.jpg",
+    "thema_ids": [
+      "waarden-integriteit"
+    ]
   },
   {
     "id": "MV_74",
@@ -2493,7 +2573,7 @@
       "Ncube, N. (2006). The Tree of Life Project: Using narrative ideas in work with vulnerable children in Southern Africa. International Journal of Narrative Therapy and Community Work, 2006(1), 3–16.",
       "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -2502,7 +2582,8 @@
       "student_en": "WB-MW57-ZORG-EN_student-version.docx",
       "docent_en": "WB-MW57-ZORG-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW57-ZORG-NL.jpg"
+    "sfeerbeeld": "WB-MW57-ZORG-NL.jpg",
+    "thema_ids": []
   },
   {
     "id": "MV_75",
@@ -2540,7 +2621,7 @@
       "Morgan, J. (2006). Making a hero book: A guide for facilitators. REPSSI.",
       "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -2549,7 +2630,8 @@
       "student_en": "WB-MW58-SCHOONMAAK-EN_student-version.docx",
       "docent_en": "WB-MW58-SCHOONMAAK-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW58-SCHOONMAAK-NL.jpg"
+    "sfeerbeeld": "WB-MW58-SCHOONMAAK-NL.jpg",
+    "thema_ids": []
   },
   {
     "id": "MV_76",
@@ -2588,7 +2670,7 @@
       "Mda, Z. (1993). When people play people: Development communication through theatre. Witwatersrand University Press.",
       "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -2597,7 +2679,8 @@
       "student_en": "WB-MW60-DUURZAAMHEID-EN_student-version.docx",
       "docent_en": "WB-MW60-DUURZAAMHEID-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW60-DUURZAAMHEID-NL.jpg"
+    "sfeerbeeld": "WB-MW60-DUURZAAMHEID-NL.jpg",
+    "thema_ids": []
   },
   {
     "id": "MV_77",
@@ -2637,7 +2720,7 @@
       "Gobodo-Madikizela, P. (2003). A human being died that night: A South African story of forgiveness. Houghton Mifflin.",
       "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -2646,7 +2729,8 @@
       "student_en": "WB-MW61-JURIDISCHEZAKEN-EN_student-version.docx",
       "docent_en": "WB-MW61-JURIDISCHEZAKEN-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW61-JURIDISCHEZAKEN-NL.jpg"
+    "sfeerbeeld": "WB-MW61-JURIDISCHEZAKEN-NL.jpg",
+    "thema_ids": []
   },
   {
     "id": "MV_78",
@@ -2685,7 +2769,7 @@
       "Catalyst for Peace & Fambul Tok Sierra Leone. (z.d.). The nuts and bolts of the Fambul Tok process. https://www.fambultok.org/programs/reconciliation",
       "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -2694,7 +2778,8 @@
       "student_en": "WB-MW62-STUDENTENLEVEN-EN_student-version.docx",
       "docent_en": "WB-MW62-STUDENTENLEVEN-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW62-STUDENTENLEVEN-NL.jpg"
+    "sfeerbeeld": "WB-MW62-STUDENTENLEVEN-NL.jpg",
+    "thema_ids": []
   },
   {
     "id": "MV_79",
@@ -2733,7 +2818,7 @@
       "Huyse, L., & Salter, M. (Red.). (2008). Traditional justice and reconciliation after violent conflict: Learning from African experiences. International IDEA.",
       "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -2742,7 +2827,10 @@
       "student_en": "WB-MW63-LOBBYISTEN-EN_student-version.docx",
       "docent_en": "WB-MW63-LOBBYISTEN-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW63-LOBBYISTEN-NL.jpg"
+    "sfeerbeeld": "WB-MW63-LOBBYISTEN-NL.jpg",
+    "thema_ids": [
+      "waarden-integriteit"
+    ]
   },
   {
     "id": "MV_80",
@@ -2781,7 +2869,7 @@
       "Ngau, P. M. (1987). Tensions in empowerment: The experience of the Harambee (self-help) movement in Kenya. Economic Development and Cultural Change, 35(3), 523–538.",
       "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -2790,7 +2878,8 @@
       "student_en": "WB-MW64-DIVERSITEIT-EN_student-version.docx",
       "docent_en": "WB-MW64-DIVERSITEIT-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW64-DIVERSITEIT-NL.jpg"
+    "sfeerbeeld": "WB-MW64-DIVERSITEIT-NL.jpg",
+    "thema_ids": []
   },
   {
     "id": "MV_81",
@@ -2828,7 +2917,7 @@
       "African Storybook. (z.d.). African Storybook [Open digitale bibliotheek]. Saide. https://www.africanstorybook.org/",
       "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
     ],
-    "licentie": "CC BY-SA 4.0",
+    "licentie": "CC BY-NC-SA 4.0",
     "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
     "niveau": "concept",
     "bestanden": {
@@ -2838,6 +2927,1254 @@
       "docent_en": "WB-MW65-DAGELIJKSLEVEN-EN_teacher-version.docx"
     },
     "sfeerbeeld": "WB-MW65-DAGELIJKSLEVEN-NL.jpg",
-    "naamsvermelding_bron": "Werkvorm geïnspireerd op African Storybook (Saide), CC BY 4.0. Bij gebruik van een verhaal vermeldt u titel, auteur en illustrator."
+    "naamsvermelding_bron": "Werkvorm geïnspireerd op African Storybook (Saide), CC BY 4.0. Bij gebruik van een verhaal vermeldt u titel, auteur en illustrator.",
+    "thema_ids": []
+  },
+  {
+    "id": "MV_82",
+    "werkblad_code": "WB-MW89-COMMUNICATIE-NL",
+    "titel": {
+      "nl": "Namen rechtzetten",
+      "en": "Rectifying names"
+    },
+    "omschrijving": {
+      "nl": "Een communicatieadviseur moet een bericht over 42 vervallen functies schrijven. De casus laat zien hoe woorden de werkelijkheid verhullen of zichtbaar maken, met de Chinese gedachte van de namen rechtzetten.",
+      "en": "A communications adviser has to write a message about 42 jobs being cut. The case shows how words hide or reveal reality, using the Chinese idea of rectifying names."
+    },
+    "themas": {
+      "nl": [
+        "Eerlijkheid",
+        "Taal",
+        "Reorganisatie"
+      ],
+      "en": [
+        "Honesty",
+        "Language",
+        "Reorganisation"
+      ]
+    },
+    "fasen": [
+      "zien",
+      "wegen"
+    ],
+    "opleidingsniveau": "MBO, HBO, WO",
+    "vakgebied": "Communicatie",
+    "complexiteit": "meso",
+    "duur": "45 min",
+    "groep": "4–30 deelnemers",
+    "oorspronkelijke_werkvorm": "Namen rechtzetten (zhengming)",
+    "bronnen_apa": [
+      "Legge, J. (Trans.). (1861). The Chinese classics: Vol. 1. Confucian analects, the great learning, and the doctrine of the mean. Trübner.",
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
+    ],
+    "licentie": "CC BY-NC-SA 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW89-COMMUNICATIE-NL_studentenversie.docx",
+      "docent_nl": "WB-MW89-COMMUNICATIE-NL_docentenversie.docx",
+      "student_en": "WB-MW89-COMMUNICATIE-EN_student-version.docx",
+      "docent_en": "WB-MW89-COMMUNICATIE-EN_teacher-version.docx"
+    },
+    "sfeerbeeld": "WB-MW89-COMMUNICATIE-NL.jpg",
+    "naamsvermelding_bron": "Tekst naar Legge, J. (1861), The Chinese classics, Vol. 1 – publiek domein.",
+    "thema_ids": []
+  },
+  {
+    "id": "MV_83",
+    "werkblad_code": "WB-MW90-FACILITAIR-NL",
+    "titel": {
+      "nl": "Kind bij de put",
+      "en": "Child at the well"
+    },
+    "omschrijving": {
+      "nl": "Een beveiliger treft na zijn dienst een verwarde vrouw in de regen en moet kiezen tussen zijn laatste trein en haar. Met Mencius’ kind bij de put onderzoeken studenten de eerste reactie en de morele kiemen daarin.",
+      "en": "A security guard finds a confused woman in the rain after his shift and must choose between his last train and her. With Mencius’s child at the well, students explore the first reaction and the moral sprouts in it."
+    },
+    "themas": {
+      "nl": [
+        "Medeleven",
+        "Eerste reactie",
+        "Zorg en grenzen"
+      ],
+      "en": [
+        "Compassion",
+        "First reaction",
+        "Care and limits"
+      ]
+    },
+    "fasen": [
+      "voelen",
+      "zien"
+    ],
+    "opleidingsniveau": "MBO, HBO, WO",
+    "vakgebied": "Facilitair",
+    "complexiteit": "micro",
+    "duur": "30–45 min",
+    "groep": "2–30 deelnemers",
+    "oorspronkelijke_werkvorm": "Kind bij de put (vier kiemen)",
+    "bronnen_apa": [
+      "Legge, J. (Trans.). (1861). The Chinese classics: Vol. 2. The works of Mencius. Trübner.",
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
+    ],
+    "licentie": "CC BY-NC-SA 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW90-FACILITAIR-NL_studentenversie.docx",
+      "docent_nl": "WB-MW90-FACILITAIR-NL_docentenversie.docx",
+      "student_en": "WB-MW90-FACILITAIR-EN_student-version.docx",
+      "docent_en": "WB-MW90-FACILITAIR-EN_teacher-version.docx"
+    },
+    "sfeerbeeld": "WB-MW90-FACILITAIR-NL.jpg",
+    "naamsvermelding_bron": "Tekst naar Legge, J. (1861), The Chinese classics, Vol. 2 – publiek domein.",
+    "thema_ids": []
+  },
+  {
+    "id": "MV_84",
+    "werkblad_code": "WB-MW91-MANAGEMENT-NL",
+    "titel": {
+      "nl": "De onderste tien procent",
+      "en": "The bottom ten percent"
+    },
+    "omschrijving": {
+      "nl": "Een teamleider in een distributiecentrum moet de tien procent minst productieve medewerkers aanleveren, en daar staat ook Ans, die iedereen inwerkt. Met het verhaal van de nutteloze boom onderzoeken studenten wat een maatstaf laat zien en wat niet.",
+      "en": "A team leader in a distribution centre must supply the ten percent least productive staff, and Ans, who trains everyone, is among them. With the story of the useless tree, students explore what a measure shows and what it does not."
+    },
+    "themas": {
+      "nl": [
+        "Maatstaven",
+        "Rechtvaardigheid",
+        "Prestatiemeting"
+      ],
+      "en": [
+        "Measures",
+        "Justice",
+        "Performance measurement"
+      ]
+    },
+    "fasen": [
+      "zien",
+      "wegen"
+    ],
+    "opleidingsniveau": "MBO, HBO, WO",
+    "vakgebied": "Management",
+    "complexiteit": "meso",
+    "duur": "30–45 min",
+    "groep": "4–30 deelnemers",
+    "oorspronkelijke_werkvorm": "De nutteloze boom",
+    "bronnen_apa": [
+      "Giles, H. A. (Trans.). (1889). Chuang Tzŭ: Mystic, moralist, and social reformer. Bernard Quaritch.",
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
+    ],
+    "licentie": "CC BY-NC-SA 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW91-MANAGEMENT-NL_studentenversie.docx",
+      "docent_nl": "WB-MW91-MANAGEMENT-NL_docentenversie.docx",
+      "student_en": "WB-MW91-MANAGEMENT-EN_student-version.docx",
+      "docent_en": "WB-MW91-MANAGEMENT-EN_teacher-version.docx"
+    },
+    "sfeerbeeld": "WB-MW91-MANAGEMENT-NL.jpg",
+    "naamsvermelding_bron": "Verhaal naar Giles, H. A. (1889), Chuang Tzŭ – publiek domein.",
+    "thema_ids": []
+  },
+  {
+    "id": "MV_85",
+    "werkblad_code": "WB-MW92-ICT-NL",
+    "titel": {
+      "nl": "De knop onderaan",
+      "en": "The button at the bottom"
+    },
+    "omschrijving": {
+      "nl": "Een junior developer moet een opzegknop verstoppen die hij als dark pattern herkent. Met Wang Yangmings gedachte dat kennen en doen één zijn onderzoeken studenten het gat tussen weten en handelen.",
+      "en": "A junior developer has to hide a cancel button that he recognises as a dark pattern. With Wang Yangming’s idea that knowing and doing are one, students explore the gap between knowing and acting."
+    },
+    "themas": {
+      "nl": [
+        "Weten en doen",
+        "Dark patterns",
+        "Moed"
+      ],
+      "en": [
+        "Knowing and doing",
+        "Dark patterns",
+        "Courage"
+      ]
+    },
+    "fasen": [
+      "handelen",
+      "zien"
+    ],
+    "opleidingsniveau": "MBO, HBO, WO",
+    "vakgebied": "ICT",
+    "complexiteit": "micro",
+    "duur": "30–45 min",
+    "groep": "2–30 deelnemers",
+    "oorspronkelijke_werkvorm": "Weten is doen (naar wang yangming)",
+    "bronnen_apa": [
+      "Ivanhoe, P. J. (Trans.). (2009). Readings from the Lu-Wang school of Neo-Confucianism. Hackett.",
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
+    ],
+    "licentie": "CC BY-NC-SA 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW92-ICT-NL_studentenversie.docx",
+      "docent_nl": "WB-MW92-ICT-NL_docentenversie.docx",
+      "student_en": "WB-MW92-ICT-EN_student-version.docx",
+      "docent_en": "WB-MW92-ICT-EN_teacher-version.docx"
+    },
+    "sfeerbeeld": "WB-MW92-ICT-NL.jpg",
+    "thema_ids": []
+  },
+  {
+    "id": "MV_86",
+    "werkblad_code": "WB-MW93-BESTUURSKUNDE-NL",
+    "titel": {
+      "nl": "Wie bezit de warmte?",
+      "en": "Who owns the heat?"
+    },
+    "omschrijving": {
+      "nl": "Een beleidsmedewerker moet de raad adviseren over publiek of commercieel eigendom van een warmtenet. Met het oude Chinese debat over zout en ijzer spelen studenten een beleidsdebat in twee kampen.",
+      "en": "A policy adviser has to advise the council on public or commercial ownership of a district heating network. With the ancient Chinese debate on salt and iron, students play out a policy debate in two camps."
+    },
+    "themas": {
+      "nl": [
+        "Rechtvaardigheid",
+        "Publiek eigendom",
+        "Beleid"
+      ],
+      "en": [
+        "Justice",
+        "Public ownership",
+        "Policy"
+      ]
+    },
+    "fasen": [
+      "wegen"
+    ],
+    "opleidingsniveau": "HBO, WO",
+    "vakgebied": "Bestuurskunde",
+    "complexiteit": "macro",
+    "duur": "60–90 min",
+    "groep": "8–30 deelnemers",
+    "oorspronkelijke_werkvorm": "Debat over zout en ijzer",
+    "bronnen_apa": [
+      "Gale, E. M. (Trans.). (1931). Discourses on salt and iron: A debate on state control of commerce and industry in ancient China. Brill.",
+      "Loewe, M. (2006). The government of the Qin and Han empires, 221 BCE–220 CE. Hackett.",
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
+    ],
+    "licentie": "CC BY-NC-SA 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW93-BESTUURSKUNDE-NL_studentenversie.docx",
+      "docent_nl": "WB-MW93-BESTUURSKUNDE-NL_docentenversie.docx",
+      "student_en": "WB-MW93-BESTUURSKUNDE-EN_student-version.docx",
+      "docent_en": "WB-MW93-BESTUURSKUNDE-EN_teacher-version.docx"
+    },
+    "sfeerbeeld": "WB-MW93-BESTUURSKUNDE-NL.jpg",
+    "thema_ids": []
+  },
+  {
+    "id": "MV_87",
+    "werkblad_code": "WB-MW67-ZORG-NL",
+    "titel": {
+      "nl": "Eerst raadplegen",
+      "en": "Consult first"
+    },
+    "omschrijving": {
+      "nl": "Een afdelingshoofd in een verpleeghuis vraagt haar team om advies over het afschaffen van de vaste nachtploeg, maar het besluit lijkt al genomen. De casus laat zien wanneer raadplegen echt is en wanneer schijn, met het principe van raadplegen vóór een besluit.",
+      "en": "A unit manager in a nursing home asks her team for advice on abolishing the permanent night team, but the decision seems to have been made already. The case shows when consultation is genuine and when it is a pretence, using the principle of consulting before deciding."
+    },
+    "themas": {
+      "nl": [
+        "Raadpleging",
+        "Eerlijkheid",
+        "Besluitvorming"
+      ],
+      "en": [
+        "Consultation",
+        "Honesty",
+        "Decision-making"
+      ]
+    },
+    "fasen": [
+      "wegen",
+      "handelen"
+    ],
+    "opleidingsniveau": "MBO, HBO, WO",
+    "vakgebied": "Zorg",
+    "complexiteit": "meso",
+    "duur": "45–60 min",
+    "groep": "4–12 deelnemers",
+    "oorspronkelijke_werkvorm": "Shura-beraad (raadplegen vóór besluiten)",
+    "bronnen_apa": [
+      "Al-Raysuni, A. (2011). Al-shura: The Qur’anic principle of consultation. International Institute of Islamic Thought.",
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
+    ],
+    "licentie": "CC BY-NC-SA 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW67-ZORG-NL_studentenversie.docx",
+      "docent_nl": "WB-MW67-ZORG-NL_docentenversie.docx",
+      "student_en": "WB-MW67-ZORG-EN_student-version.docx",
+      "docent_en": "WB-MW67-ZORG-EN_teacher-version.docx"
+    },
+    "sfeerbeeld": null,
+    "thema_ids": [
+      "waarden-integriteit",
+      "leiderschap-organisatiecultuur"
+    ]
+  },
+  {
+    "id": "MV_88",
+    "werkblad_code": "WB-MW68-STUDENTENLEVEN-NL",
+    "titel": {
+      "nl": "Het huis herstellen",
+      "en": "Mending the house"
+    },
+    "omschrijving": {
+      "nl": "Na een ruzie in een studentenhuis vraagt de ene huisgenoot een oud-bewoner te bemiddelen, terwijl de ander dat afhoudt. De casus laat de stappen van afkoelen tot verzoening zien, naar de Arabische verzoeningspraktijk sulha.",
+      "en": "After a quarrel in a student house, one housemate asks a former resident to mediate while the other holds back. The case walks through the steps from cooling off to reconciliation, after the Arab reconciliation practice of sulha."
+    },
+    "themas": {
+      "nl": [
+        "Verzoening",
+        "Vriendschap",
+        "Bemiddeling"
+      ],
+      "en": [
+        "Reconciliation",
+        "Friendship",
+        "Mediation"
+      ]
+    },
+    "fasen": [
+      "voelen",
+      "handelen"
+    ],
+    "opleidingsniveau": "HBO, WO",
+    "vakgebied": "Studentenleven",
+    "complexiteit": "micro",
+    "duur": "60–90 min",
+    "groep": "5–15 deelnemers",
+    "oorspronkelijke_werkvorm": "Sulha – bemiddeling en verzoening",
+    "bronnen_apa": [
+      "Irani, G. E., & Funk, N. C. (1998). Rituals of reconciliation: Arab-Islamic perspectives. Arab Studies Quarterly, 20(4), 53–73.",
+      "Pely, D. (2016). Muslim/Arab mediation and conflict resolution: Understanding sulha. Routledge.",
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
+    ],
+    "licentie": "CC BY-NC-SA 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW68-STUDENTENLEVEN-NL_studentenversie.docx",
+      "docent_nl": "WB-MW68-STUDENTENLEVEN-NL_docentenversie.docx",
+      "student_en": "WB-MW68-STUDENTENLEVEN-EN_student-version.docx",
+      "docent_en": "WB-MW68-STUDENTENLEVEN-EN_teacher-version.docx"
+    },
+    "sfeerbeeld": null,
+    "thema_ids": [
+      "vertrouwen-relaties",
+      "moed-handelen"
+    ]
+  },
+  {
+    "id": "MV_89",
+    "werkblad_code": "WB-MW69-SOCIALMEDIA-NL",
+    "titel": {
+      "nl": "Eerst begrijpen, dan bevragen",
+      "en": "Understand first, then question"
+    },
+    "omschrijving": {
+      "nl": "Twee studenten voeren een fel online debat over een bericht van hun docent. De casus oefent met debatetiquette: eerst de bewering precies herhalen, dan bewijs vragen of een tegenvoorbeeld geven, naar de klassieke munazara.",
+      "en": "Two students conduct a heated online debate about a post by their lecturer. The case practises debate etiquette: first repeat the claim precisely, then ask for evidence or give a counterexample, after the classical munazara."
+    },
+    "themas": {
+      "nl": [
+        "Debat",
+        "Respect",
+        "Sociale media"
+      ],
+      "en": [
+        "Debate",
+        "Respect",
+        "Social media"
+      ]
+    },
+    "fasen": [
+      "wegen"
+    ],
+    "opleidingsniveau": "MBO, HBO, WO",
+    "vakgebied": "Social Media",
+    "complexiteit": "micro",
+    "duur": "60–90 min",
+    "groep": "6–30 deelnemers",
+    "oorspronkelijke_werkvorm": "Munazara – debat met etiquette",
+    "bronnen_apa": [
+      "Miller, L. B. (2020). Islamic disputation theory: The uses & rules of argument in medieval Islam. Springer.",
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
+    ],
+    "licentie": "CC BY-NC-SA 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW69-SOCIALMEDIA-NL_studentenversie.docx",
+      "docent_nl": "WB-MW69-SOCIALMEDIA-NL_docentenversie.docx",
+      "student_en": "WB-MW69-SOCIALMEDIA-EN_student-version.docx",
+      "docent_en": "WB-MW69-SOCIALMEDIA-EN_teacher-version.docx"
+    },
+    "sfeerbeeld": null,
+    "thema_ids": [
+      "dialoog",
+      "empathie-perspectief"
+    ]
+  },
+  {
+    "id": "MV_90",
+    "werkblad_code": "WB-MW70-OVERHEID-NL",
+    "titel": {
+      "nl": "Wat beschermen we eerst?",
+      "en": "What do we protect first?"
+    },
+    "omschrijving": {
+      "nl": "Een beleidsmedewerker weegt tijdens een hittegolf welke groep de gemeente eerst beschermt. De casus gebruikt een matrix van te beschermen goederen, naar de klassieke maqasid-gedachte.",
+      "en": "During a heatwave a policy officer weighs which group the municipality protects first. The case uses a matrix of goods to be protected, after the classical maqasid idea."
+    },
+    "themas": {
+      "nl": [
+        "Rechtvaardigheid",
+        "Beleid",
+        "Bescherming"
+      ],
+      "en": [
+        "Justice",
+        "Policy",
+        "Protection"
+      ]
+    },
+    "fasen": [
+      "zien",
+      "wegen"
+    ],
+    "opleidingsniveau": "HBO, WO",
+    "vakgebied": "Overheid (gemeente)",
+    "complexiteit": "macro",
+    "duur": "45–60 min",
+    "groep": "3–6 deelnemers",
+    "oorspronkelijke_werkvorm": "Maqasid-afweging (te beschermen goederen)",
+    "bronnen_apa": [
+      "Auda, J. (2008). Maqasid al-shariah as philosophy of Islamic law: A systems approach. International Institute of Islamic Thought.",
+      "Kamali, M. H. (2008). Maqasid al-shariah made simple. International Institute of Islamic Thought.",
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
+    ],
+    "licentie": "CC BY-NC-SA 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW70-OVERHEID-NL_studentenversie.docx",
+      "docent_nl": "WB-MW70-OVERHEID-NL_docentenversie.docx",
+      "student_en": "WB-MW70-OVERHEID-EN_student-version.docx",
+      "docent_en": "WB-MW70-OVERHEID-EN_teacher-version.docx"
+    },
+    "sfeerbeeld": null,
+    "thema_ids": [
+      "afweging-besluitvorming",
+      "waarden-integriteit"
+    ]
+  },
+  {
+    "id": "MV_91",
+    "werkblad_code": "WB-MW71-JURIDISCHEZAKEN-NL",
+    "titel": {
+      "nl": "Zekerheid of twijfel?",
+      "en": "Certainty or doubt?"
+    },
+    "omschrijving": {
+      "nl": "Een juridisch medewerker van een woningcorporatie beoordeelt een ontruiming terwijl de huurachterstand onzeker is. De casus toetst het dossier aan vijf klassieke rechtsmaximes.",
+      "en": "A legal officer at a housing association assesses an eviction while the rent arrear is uncertain. The case tests the file against five classical legal maxims."
+    },
+    "themas": {
+      "nl": [
+        "Rechtvaardigheid",
+        "Zekerheid",
+        "Wonen"
+      ],
+      "en": [
+        "Justice",
+        "Certainty",
+        "Housing"
+      ]
+    },
+    "fasen": [
+      "wegen"
+    ],
+    "opleidingsniveau": "HBO, WO",
+    "vakgebied": "Juridische zaken",
+    "complexiteit": "meso",
+    "duur": "30–45 min",
+    "groep": "2–6 deelnemers",
+    "oorspronkelijke_werkvorm": "Rechtsmaximes-toets",
+    "bronnen_apa": [
+      "Kamali, M. H. (2006). Legal maxims and other genres of literature in Islamic jurisprudence. Arab Law Quarterly, 20(1), 77–101.",
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
+    ],
+    "licentie": "CC BY-NC-SA 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW71-JURIDISCHEZAKEN-NL_studentenversie.docx",
+      "docent_nl": "WB-MW71-JURIDISCHEZAKEN-NL_docentenversie.docx",
+      "student_en": "WB-MW71-JURIDISCHEZAKEN-EN_student-version.docx",
+      "docent_en": "WB-MW71-JURIDISCHEZAKEN-EN_teacher-version.docx"
+    },
+    "sfeerbeeld": null,
+    "thema_ids": [
+      "afweging-besluitvorming",
+      "denkfouten-valkuilen"
+    ]
+  },
+  {
+    "id": "MV_92",
+    "werkblad_code": "WB-MW129-SOCIAALWERK-NL",
+    "titel": {
+      "nl": "Stereotypenronde: het buurthuis aan de Kanaalweg",
+      "en": "Stereotype Round: the community centre on Kanaalweg"
+    },
+    "omschrijving": {
+      "nl": "Een begeleider in een buurthuis wil neutraal blijven, maar merkt dat ze zelf een kant kiest. Studenten spelen twee groepen bewoners die elkaars stereotypen horen en daarin een kern van waarheid zoeken.",
+      "en": "A community worker wants to stay neutral but notices she is taking sides. Students play two resident groups who hear each other's stereotypes and look for the grain of truth in them."
+    },
+    "themas": {
+      "nl": [
+        "Stereotypen",
+        "Neutraliteit",
+        "Gemeenschap"
+      ],
+      "en": [
+        "Stereotypes",
+        "Neutrality",
+        "Community"
+      ]
+    },
+    "fasen": [
+      "zien",
+      "voelen"
+    ],
+    "opleidingsniveau": "MBO, HBO, WO",
+    "vakgebied": "Sociaal werk",
+    "complexiteit": "meso",
+    "duur": "60 min",
+    "groep": "8–24 deelnemers, in twee groepen",
+    "oorspronkelijke_werkvorm": "Stereotypenronde (Braver Angels)",
+    "bronnen_apa": [
+      "Braver Angels. (z.d.). Red/Blue workshops. https://braverangels.org",
+      "Brown University. (2021, 1 juli). Political 'couples therapy' could heal a divided America, study finds. https://www.brown.edu/news/2021-07-01/blair",
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
+    ],
+    "licentie": "CC BY-NC-SA 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW129-SOCIAALWERK-NL_studentenversie.docx",
+      "docent_nl": "WB-MW129-SOCIAALWERK-NL_docentenversie.docx",
+      "student_en": "WB-MW129-SOCIAALWERK-EN_student-version.docx",
+      "docent_en": "WB-MW129-SOCIAALWERK-EN_teacher-version.docx"
+    },
+    "sfeerbeeld": "WB-MW129-SOCIAALWERK-NL.jpg",
+    "thema_ids": [
+      "empathie-perspectief",
+      "identiteit-achtergrond"
+    ]
+  },
+  {
+    "id": "MV_93",
+    "werkblad_code": "WB-MW129-BESTUURSKUNDE-NL",
+    "titel": {
+      "nl": "Stereotypenronde: windmolens op land",
+      "en": "Stereotype Round: onshore wind turbines"
+    },
+    "omschrijving": {
+      "nl": "Beleid voor windenergie op land botst met leefomgeving en gemeenschapsgevoel, en beide kampen houden elkaar vast in beelden. In een binnen- en buitenkring horen groepen hoe de ander hen ziet.",
+      "en": "Onshore wind policy clashes with living environment and community feeling, and both camps are stuck in images of each other. In an inner and outer circle, groups hear how the other sees them."
+    },
+    "themas": {
+      "nl": [
+        "Stereotypen",
+        "Windenergie",
+        "Leefomgeving"
+      ],
+      "en": [
+        "Stereotypes",
+        "Wind energy",
+        "Living environment"
+      ]
+    },
+    "fasen": [
+      "zien",
+      "voelen"
+    ],
+    "opleidingsniveau": "MBO, HBO, WO",
+    "vakgebied": "Bestuurskunde",
+    "complexiteit": "macro",
+    "duur": "60 min",
+    "groep": "8–24 deelnemers, in twee groepen",
+    "oorspronkelijke_werkvorm": "Stereotypenronde (Braver Angels)",
+    "bronnen_apa": [
+      "Braver Angels. (z.d.). Red/Blue workshops. https://braverangels.org",
+      "Brown University. (2021, 1 juli). Political 'couples therapy' could heal a divided America, study finds. https://www.brown.edu/news/2021-07-01/blair",
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
+    ],
+    "licentie": "CC BY-NC-SA 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW129-BESTUURSKUNDE-NL_studentenversie.docx",
+      "docent_nl": "WB-MW129-BESTUURSKUNDE-NL_docentenversie.docx",
+      "student_en": "WB-MW129-BESTUURSKUNDE-EN_student-version.docx",
+      "docent_en": "WB-MW129-BESTUURSKUNDE-EN_teacher-version.docx"
+    },
+    "sfeerbeeld": "WB-MW129-BESTUURSKUNDE-NL.jpg",
+    "thema_ids": [
+      "empathie-perspectief",
+      "identiteit-achtergrond"
+    ]
+  },
+  {
+    "id": "MV_94",
+    "werkblad_code": "WB-MW130-HRM-NL",
+    "titel": {
+      "nl": "Ideologische Turingtest: de verplichte kantoordag",
+      "en": "Ideological Turing Test: the mandatory office day"
+    },
+    "omschrijving": {
+      "nl": "Een HR-medewerker moet één boodschap schrijven over de verplichte kantoordag, terwijl twee kampen elkaar niet begrijpen. Studenten verwoorden de tegenpartij zo sterk dat die zich erin herkent.",
+      "en": "An HR officer has to write one message about the mandatory office day while two camps do not understand each other. Students put the other side so well that its holders recognise themselves."
+    },
+    "themas": {
+      "nl": [
+        "Perspectief nemen",
+        "Polarisatie",
+        "Hybride werken"
+      ],
+      "en": [
+        "Perspective-taking",
+        "Polarisation",
+        "Hybrid working"
+      ]
+    },
+    "fasen": [
+      "zien",
+      "wegen"
+    ],
+    "opleidingsniveau": "MBO, HBO, WO",
+    "vakgebied": "HRM",
+    "complexiteit": "meso",
+    "duur": "75 min",
+    "groep": "8–24 deelnemers, twee kanten",
+    "oorspronkelijke_werkvorm": "Ideologische Turingtest (Caplan)",
+    "bronnen_apa": [
+      "Caplan, B. (2011, 20 juni). The ideological Turing test. EconLog. https://www.econlib.org/archives/2011/06/the_ideological.html",
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
+    ],
+    "licentie": "CC BY-NC-SA 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW130-HRM-NL_studentenversie.docx",
+      "docent_nl": "WB-MW130-HRM-NL_docentenversie.docx",
+      "student_en": "WB-MW130-HRM-EN_student-version.docx",
+      "docent_en": "WB-MW130-HRM-EN_teacher-version.docx"
+    },
+    "sfeerbeeld": "WB-MW130-HRM-NL.jpg",
+    "thema_ids": [
+      "empathie-perspectief",
+      "dialoog"
+    ]
+  },
+  {
+    "id": "MV_95",
+    "werkblad_code": "WB-MW130-TECHNIEK-NL",
+    "titel": {
+      "nl": "Ideologische Turingtest: kernenergie",
+      "en": "Ideological Turing Test: nuclear energy"
+    },
+    "omschrijving": {
+      "nl": "Energiebeleid vraagt keuzes over veiligheid, kosten en afval, en voor- en tegenstanders begrijpen elkaars kernwaarden niet. Studenten verwoorden de standpunten van de ander tot die zich herkent.",
+      "en": "Energy policy demands choices on safety, cost and waste, and supporters and opponents do not understand each other's core values. Students voice the other side's position until it recognises itself."
+    },
+    "themas": {
+      "nl": [
+        "Perspectief nemen",
+        "Kernenergie",
+        "Beleidskeuzes"
+      ],
+      "en": [
+        "Perspective-taking",
+        "Nuclear energy",
+        "Policy choices"
+      ]
+    },
+    "fasen": [
+      "zien",
+      "wegen"
+    ],
+    "opleidingsniveau": "MBO, HBO, WO",
+    "vakgebied": "Techniek",
+    "complexiteit": "macro",
+    "duur": "75 min",
+    "groep": "8–24 deelnemers, twee kanten",
+    "oorspronkelijke_werkvorm": "Ideologische Turingtest (Caplan)",
+    "bronnen_apa": [
+      "Caplan, B. (2011, 20 juni). The ideological Turing test. EconLog. https://www.econlib.org/archives/2011/06/the_ideological.html",
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
+    ],
+    "licentie": "CC BY-NC-SA 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW130-TECHNIEK-NL_studentenversie.docx",
+      "docent_nl": "WB-MW130-TECHNIEK-NL_docentenversie.docx",
+      "student_en": "WB-MW130-TECHNIEK-EN_student-version.docx",
+      "docent_en": "WB-MW130-TECHNIEK-EN_teacher-version.docx"
+    },
+    "sfeerbeeld": "WB-MW130-TECHNIEK-NL.jpg",
+    "thema_ids": [
+      "empathie-perspectief",
+      "dialoog"
+    ]
+  },
+  {
+    "id": "MV_96",
+    "werkblad_code": "WB-MW131-ZORG-NL",
+    "titel": {
+      "nl": "Luistercirkel: zeggen of zwijgen op afdeling B2",
+      "en": "Listening Circle: speak or stay silent on ward B2"
+    },
+    "omschrijving": {
+      "nl": "Twee collega's op een zorgafdeling hebben tegengestelde opvattingen over eerlijkheid en zorgvuldigheid, en Noor moet kiezen hoe ze het gesprek opent. In drietallen oefenen studenten luisteren en teruggeven.",
+      "en": "Two colleagues on a care ward hold opposing views on honesty and carefulness, and Noor has to choose how to open the conversation. In groups of three, students practise listening and reflecting back."
+    },
+    "themas": {
+      "nl": [
+        "Luisteren",
+        "Eerlijkheid",
+        "Zorgvuldigheid"
+      ],
+      "en": [
+        "Listening",
+        "Honesty",
+        "Carefulness"
+      ]
+    },
+    "fasen": [
+      "zien",
+      "voelen"
+    ],
+    "opleidingsniveau": "MBO, HBO, WO",
+    "vakgebied": "Zorg",
+    "complexiteit": "micro",
+    "duur": "60 min",
+    "groep": "6–30 deelnemers, in groepjes van 3",
+    "oorspronkelijke_werkvorm": "Luistercirkel met teruggeven (Rogers & Farson)",
+    "bronnen_apa": [
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/",
+      "Rogers, C. R., & Farson, R. E. (1957). Active listening. Industrial Relations Center, University of Chicago.",
+      "Rosenberg, M. B. (2003). Nonviolent communication: A language of life (2e ed.). PuddleDancer Press."
+    ],
+    "licentie": "CC BY-NC-SA 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW131-ZORG-NL_studentenversie.docx",
+      "docent_nl": "WB-MW131-ZORG-NL_docentenversie.docx",
+      "student_en": "WB-MW131-ZORG-EN_student-version.docx",
+      "docent_en": "WB-MW131-ZORG-EN_teacher-version.docx"
+    },
+    "sfeerbeeld": "WB-MW131-ZORG-NL.jpg",
+    "thema_ids": [
+      "dialoog",
+      "empathie-perspectief"
+    ]
+  },
+  {
+    "id": "MV_97",
+    "werkblad_code": "WB-MW131-GEMEENTE-NL",
+    "titel": {
+      "nl": "Luistercirkel: opvang van asielzoekers in de gemeente",
+      "en": "Listening Circle: reception of asylum seekers in the municipality"
+    },
+    "omschrijving": {
+      "nl": "Opvangbeleid botst met zorgen over veiligheid en voorzieningen en met de plicht tot hulp, en gesprekken blijven steken in overtuigen. In drietallen oefenen studenten luisteren en teruggeven voordat ze reageren.",
+      "en": "Reception policy clashes with concerns about safety and services and with the duty to help, and conversations get stuck in persuading. In groups of three, students practise listening and reflecting back before responding."
+    },
+    "themas": {
+      "nl": [
+        "Luisteren",
+        "Opvang",
+        "Polarisatie"
+      ],
+      "en": [
+        "Listening",
+        "Reception policy",
+        "Polarisation"
+      ]
+    },
+    "fasen": [
+      "zien",
+      "voelen"
+    ],
+    "opleidingsniveau": "MBO, HBO, WO",
+    "vakgebied": "Gemeente",
+    "complexiteit": "macro",
+    "duur": "60 min",
+    "groep": "6–30 deelnemers, in groepjes van 3",
+    "oorspronkelijke_werkvorm": "Luistercirkel met teruggeven (Rogers & Farson)",
+    "bronnen_apa": [
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/",
+      "Rogers, C. R., & Farson, R. E. (1957). Active listening. Industrial Relations Center, University of Chicago.",
+      "Rosenberg, M. B. (2003). Nonviolent communication: A language of life (2e ed.). PuddleDancer Press."
+    ],
+    "licentie": "CC BY-NC-SA 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW131-GEMEENTE-NL_studentenversie.docx",
+      "docent_nl": "WB-MW131-GEMEENTE-NL_docentenversie.docx",
+      "student_en": "WB-MW131-GEMEENTE-EN_student-version.docx",
+      "docent_en": "WB-MW131-GEMEENTE-EN_teacher-version.docx"
+    },
+    "sfeerbeeld": "WB-MW131-GEMEENTE-NL.jpg",
+    "thema_ids": [
+      "dialoog",
+      "empathie-perspectief"
+    ]
+  },
+  {
+    "id": "MV_98",
+    "werkblad_code": "WB-MW132-STUDENTLIFE-NL",
+    "titel": {
+      "nl": "Van belediging naar behoefte: de groepsapp",
+      "en": "From Insult to Need: the group chat"
+    },
+    "omschrijving": {
+      "nl": "Twee studenten beledigen elkaar in een groepsapp terwijl er onder de woorden een onuitgesproken behoefte zit. Studenten vertalen de belediging naar de behoefte erachter.",
+      "en": "Two students insult each other in a group chat while an unspoken need lies beneath the words. Students translate the insult into the need behind it."
+    },
+    "themas": {
+      "nl": [
+        "Behoeften",
+        "Conflict",
+        "Online communicatie"
+      ],
+      "en": [
+        "Needs",
+        "Conflict",
+        "Online communication"
+      ]
+    },
+    "fasen": [
+      "voelen",
+      "wegen",
+      "handelen"
+    ],
+    "opleidingsniveau": "MBO, HBO, WO",
+    "vakgebied": "Studentenleven",
+    "complexiteit": "micro",
+    "duur": "60 min",
+    "groep": "8–24 deelnemers, in groepjes van 4–6",
+    "oorspronkelijke_werkvorm": "IFIT-oefeningen: Pat on the back en Transform your insult",
+    "bronnen_apa": [
+      "Institute for Integrated Transitions. (z.d.). Website. https://ifit-transitions.org",
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/",
+      "Rosenberg, M. B. (2003). Nonviolent communication: A language of life (2e ed.). PuddleDancer Press."
+    ],
+    "licentie": "CC BY-NC-SA 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW132-STUDENTLIFE-NL_studentenversie.docx",
+      "docent_nl": "WB-MW132-STUDENTLIFE-NL_docentenversie.docx",
+      "student_en": "WB-MW132-STUDENTLIFE-EN_student-version.docx",
+      "docent_en": "WB-MW132-STUDENTLIFE-EN_teacher-version.docx"
+    },
+    "sfeerbeeld": "WB-MW132-STUDENTLIFE-NL.jpg",
+    "thema_ids": [
+      "empathie-perspectief",
+      "dialoog"
+    ]
+  },
+  {
+    "id": "MV_99",
+    "werkblad_code": "WB-MW132-DAILYLIFE-NL",
+    "titel": {
+      "nl": "Van belediging naar behoefte: het vuurwerkverbod",
+      "en": "From Insult to Need: the fireworks ban"
+    },
+    "omschrijving": {
+      "nl": "Het vuurwerkverbod botst met traditie en vrijheid, en de discussie wordt gevoerd met scherpe woorden die behoeften verbergen. Studenten vertalen de belediging naar de behoefte erachter.",
+      "en": "The fireworks ban clashes with tradition and freedom, and the debate is conducted in sharp words that hide needs. Students translate the insult into the need behind it."
+    },
+    "themas": {
+      "nl": [
+        "Behoeften",
+        "Traditie",
+        "Vrijheid"
+      ],
+      "en": [
+        "Needs",
+        "Tradition",
+        "Freedom"
+      ]
+    },
+    "fasen": [
+      "voelen",
+      "wegen",
+      "handelen"
+    ],
+    "opleidingsniveau": "MBO, HBO, WO",
+    "vakgebied": "Dagelijks leven",
+    "complexiteit": "macro",
+    "duur": "60 min",
+    "groep": "8–24 deelnemers, in groepjes van 4–6",
+    "oorspronkelijke_werkvorm": "IFIT-oefeningen: Pat on the back en Transform your insult",
+    "bronnen_apa": [
+      "Institute for Integrated Transitions. (z.d.). Website. https://ifit-transitions.org",
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/",
+      "Rosenberg, M. B. (2003). Nonviolent communication: A language of life (2e ed.). PuddleDancer Press."
+    ],
+    "licentie": "CC BY-NC-SA 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW132-DAILYLIFE-NL_studentenversie.docx",
+      "docent_nl": "WB-MW132-DAILYLIFE-NL_docentenversie.docx",
+      "student_en": "WB-MW132-DAILYLIFE-EN_student-version.docx",
+      "docent_en": "WB-MW132-DAILYLIFE-EN_teacher-version.docx"
+    },
+    "sfeerbeeld": "WB-MW132-DAILYLIFE-NL.jpg",
+    "thema_ids": [
+      "empathie-perspectief",
+      "dialoog"
+    ]
+  },
+  {
+    "id": "MV_100",
+    "werkblad_code": "WB-MW133-GEMEENTE-NL",
+    "titel": {
+      "nl": "Dialoogtafels: weekmarkt of woonwijk?",
+      "en": "Dialogue Tables: weekly market or residential area?"
+    },
+    "omschrijving": {
+      "nl": "Een beleidsmedewerker moet kiezen tussen een eerlijk gesprek met open uitkomst en de wens van haar bestuurder om draagvlak. Aan dialoogtafels onderzoeken studenten wat dat gesprek vraagt.",
+      "en": "A policy officer has to choose between an honest conversation with an open outcome and her alderman's wish for public support. At dialogue tables, students explore what that conversation requires."
+    },
+    "themas": {
+      "nl": [
+        "Dialoog",
+        "Draagvlak",
+        "Open uitkomst"
+      ],
+      "en": [
+        "Dialogue",
+        "Public support",
+        "Open outcome"
+      ]
+    },
+    "fasen": [
+      "zien",
+      "wegen",
+      "handelen"
+    ],
+    "opleidingsniveau": "MBO, HBO, WO",
+    "vakgebied": "Gemeente",
+    "complexiteit": "meso",
+    "duur": "95 min",
+    "groep": "12–60 deelnemers, tafels van 4–10",
+    "oorspronkelijke_werkvorm": "Dialoogtafels (PAX)",
+    "bronnen_apa": [
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/",
+      "PAX. (z.d.). Dialoogtafels. https://paxforpeace.nl"
+    ],
+    "licentie": "CC BY-NC-SA 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW133-GEMEENTE-NL_studentenversie.docx",
+      "docent_nl": "WB-MW133-GEMEENTE-NL_docentenversie.docx",
+      "student_en": "WB-MW133-GEMEENTE-EN_student-version.docx",
+      "docent_en": "WB-MW133-GEMEENTE-EN_teacher-version.docx"
+    },
+    "sfeerbeeld": "WB-MW133-GEMEENTE-NL.jpg",
+    "thema_ids": [
+      "dialoog",
+      "leiderschap-organisatiecultuur"
+    ]
+  },
+  {
+    "id": "MV_101",
+    "werkblad_code": "WB-MW133-ONDERNEMEN-NL",
+    "titel": {
+      "nl": "Dialoogtafels: stikstof en landbouw",
+      "en": "Dialogue Tables: nitrogen and farming"
+    },
+    "omschrijving": {
+      "nl": "Stikstofbeleid botst met het voortbestaan van boerenbedrijven, natuurbescherming en bouwopgaven, en alle partijen voelen zich niet gehoord. Aan dialoogtafels oefenen studenten luisteren naar elk belang.",
+      "en": "Nitrogen policy clashes with the survival of farms, nature protection and housing needs, and all parties feel unheard. At dialogue tables, students practise listening to each interest."
+    },
+    "themas": {
+      "nl": [
+        "Dialoog",
+        "Stikstof",
+        "Landbouw"
+      ],
+      "en": [
+        "Dialogue",
+        "Nitrogen",
+        "Farming"
+      ]
+    },
+    "fasen": [
+      "zien",
+      "wegen",
+      "handelen"
+    ],
+    "opleidingsniveau": "MBO, HBO, WO",
+    "vakgebied": "Ondernemen",
+    "complexiteit": "macro",
+    "duur": "95 min",
+    "groep": "12–60 deelnemers, tafels van 4–10",
+    "oorspronkelijke_werkvorm": "Dialoogtafels (PAX)",
+    "bronnen_apa": [
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/",
+      "PAX. (z.d.). Dialoogtafels. https://paxforpeace.nl"
+    ],
+    "licentie": "CC BY-NC-SA 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW133-ONDERNEMEN-NL_studentenversie.docx",
+      "docent_nl": "WB-MW133-ONDERNEMEN-NL_docentenversie.docx",
+      "student_en": "WB-MW133-ONDERNEMEN-EN_student-version.docx",
+      "docent_en": "WB-MW133-ONDERNEMEN-EN_teacher-version.docx"
+    },
+    "sfeerbeeld": "WB-MW133-ONDERNEMEN-NL.jpg",
+    "thema_ids": [
+      "dialoog",
+      "leiderschap-organisatiecultuur"
+    ]
+  },
+  {
+    "id": "MV_102",
+    "werkblad_code": "WB-MW38-HRM-NL",
+    "titel": {
+      "nl": "Nul tolerantie",
+      "en": "Zero tolerance"
+    },
+    "omschrijving": {
+      "nl": "Een heftruckchauffeur in een transportbedrijf reed bijna een collega aan en blijkt gedronken te hebben. Het beleid zegt ontslag, maar hij vraagt om hulp. Studenten wegen waarden, plichten en gevolgen per optie af en komen tot een beargumenteerd besluit.",
+      "en": "A forklift driver at a transport company nearly hit a colleague and turns out to have been drinking. Policy says dismissal, yet he asks for help. Students weigh values, duties and consequences per option and reach a reasoned decision."
+    },
+    "themas": {
+      "nl": [
+        "Alcohol op het werk",
+        "Rechtvaardigheid",
+        "Zorgplicht"
+      ],
+      "en": [
+        "Alcohol at work",
+        "Justice",
+        "Duty of care"
+      ]
+    },
+    "fasen": [
+      "wegen",
+      "handelen"
+    ],
+    "opleidingsniveau": "HBO",
+    "vakgebied": "HRM",
+    "complexiteit": "meso",
+    "duur": "60 min",
+    "groep": "4–5 deelnemers",
+    "oorspronkelijke_werkvorm": "Dilemmamethode (moreel beraad)",
+    "bronnen_apa": [
+      "Stolper, M., Molewijk, B., & Widdershoven, G. (2016). Bioethics education in clinical settings: Theory and practice of the dilemma method of moral case deliberation. BMC Medical Ethics, 17, Article 45. https://doi.org/10.1186/s12910-016-0125-1",
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
+    ],
+    "licentie": "CC BY-NC-SA 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW38-HRM-NL_studentenversie.docx",
+      "docent_nl": "WB-MW38-HRM-NL_docentenversie.docx",
+      "student_en": null,
+      "docent_en": null
+    },
+    "sfeerbeeld": null,
+    "thema_ids": [
+      "waarden-integriteit",
+      "afweging-besluitvorming"
+    ]
+  },
+  {
+    "id": "MV_103",
+    "werkblad_code": "WB-MW73-HRM-NL",
+    "titel": {
+      "nl": "Een week lang terugkijken",
+      "en": "Looking back for a week"
+    },
+    "omschrijving": {
+      "nl": "Een medewerker overweegt dagelijks tien minuten terug te kijken op zijn eigen motieven en daden. Een week lang oefenen studenten met een voornemen, aandacht en een terugblik, geïnspireerd op de muhasaba van al-Muhasibi.",
+      "en": "An employee considers taking ten minutes each day to look back on his own motives and actions. For a week, students practise with an intention, attention and a review, inspired by al-Muhasibi's muhasaba."
+    },
+    "themas": {
+      "nl": [
+        "Zelfreflectie",
+        "Gewoontevorming",
+        "Zelfrekenschap"
+      ],
+      "en": [
+        "Self-reflection",
+        "Habit formation",
+        "Self-accounting"
+      ]
+    },
+    "fasen": [
+      "voelen",
+      "volhouden"
+    ],
+    "opleidingsniveau": "HBO",
+    "vakgebied": "HRM",
+    "complexiteit": "micro",
+    "duur": "10 min per dag",
+    "groep": "Individueel",
+    "oorspronkelijke_werkvorm": "Muhasaba (zelfrekenschap, al-Muhasibi)",
+    "bronnen_apa": [
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/",
+      "Picken, G. (2011). Spiritual purification in Islam: The life and works of al-Muhasibi. Routledge.",
+      "Seneca, L. A. (2010). Anger, mercy, revenge (R. A. Kaster & M. C. Nussbaum, Vert.). University of Chicago Press."
+    ],
+    "licentie": "CC BY-NC-SA 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW73-HRM-NL_studentenversie.docx",
+      "docent_nl": "WB-MW73-HRM-NL_docentenversie.docx",
+      "student_en": null,
+      "docent_en": null
+    },
+    "sfeerbeeld": null,
+    "thema_ids": [
+      "zelfkennis-reflectie",
+      "koers-houden"
+    ]
+  },
+  {
+    "id": "MV_104",
+    "werkblad_code": "WB-MW74-HRM-NL",
+    "titel": {
+      "nl": "De lovende referentie",
+      "en": "The glowing reference"
+    },
+    "omschrijving": {
+      "nl": "Een leidinggevende moet een referentie schrijven over een vertrekkende medewerker. Studenten onderzoeken hun eigen bedoeling en de verborgen motieven die meespelen, met het begrip niyya uit de Arabisch-islamitische denktraditie.",
+      "en": "A manager has to write a reference for a departing employee. Students examine their own intention and the hidden motives at play, using the concept of niyya from the Arabic-Islamic tradition."
+    },
+    "themas": {
+      "nl": [
+        "Intentie",
+        "Verborgen motieven",
+        "Eerlijkheid"
+      ],
+      "en": [
+        "Intention",
+        "Hidden motives",
+        "Honesty"
+      ]
+    },
+    "fasen": [
+      "zien",
+      "voelen"
+    ],
+    "opleidingsniveau": "HBO",
+    "vakgebied": "HRM",
+    "complexiteit": "micro",
+    "duur": "20 min",
+    "groep": "Individueel of duo",
+    "oorspronkelijke_werkvorm": "Niyya (intentiecheck)",
+    "bronnen_apa": [
+      "An-Nawawi. (1976). An-Nawawi's forty hadith (E. Ibrahim & D. Johnson-Davies, Vert.). Holy Koran Publishing House.",
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
+    ],
+    "licentie": "CC BY-NC-SA 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW74-HRM-NL_studentenversie.docx",
+      "docent_nl": "WB-MW74-HRM-NL_docentenversie.docx",
+      "student_en": null,
+      "docent_en": null
+    },
+    "sfeerbeeld": null,
+    "thema_ids": [
+      "zelfkennis-reflectie",
+      "waarden-integriteit"
+    ]
+  },
+  {
+    "id": "MV_105",
+    "werkblad_code": "WB-MW85-HRM-NL",
+    "titel": {
+      "nl": "Het team dat alles won",
+      "en": "The team that won it all"
+    },
+    "omschrijving": {
+      "nl": "Een nieuwe medewerker komt in een hecht succesvol team en ziet loyaliteit omslaan in medeplichtigheid. Met de asabiyya-cyclus van Ibn Khaldun spiegelen studenten hun eigen team en maken afspraken om morele scherpte te houden.",
+      "en": "A new employee joins a close, successful team and sees loyalty turn into complicity. Using Ibn Khaldun's asabiyya cycle, students mirror their own team and agree on how to keep their moral sharpness."
+    },
+    "themas": {
+      "nl": [
+        "Loyaliteit",
+        "Teamcultuur",
+        "Integriteit"
+      ],
+      "en": [
+        "Loyalty",
+        "Team culture",
+        "Integrity"
+      ]
+    },
+    "fasen": [
+      "zien",
+      "volhouden"
+    ],
+    "opleidingsniveau": "HBO",
+    "vakgebied": "HRM",
+    "complexiteit": "meso",
+    "duur": "45 min",
+    "groep": "4–8 deelnemers",
+    "oorspronkelijke_werkvorm": "Asabiyya-spiegel (Ibn Khaldun)",
+    "bronnen_apa": [
+      "Ibn Khaldun. (1958). The Muqaddimah: An introduction to history (F. Rosenthal, Vert.; Vols. 1–3). Pantheon Books.",
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
+    ],
+    "licentie": "CC BY-NC-SA 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW85-HRM-NL_studentenversie.docx",
+      "docent_nl": "WB-MW85-HRM-NL_docentenversie.docx",
+      "student_en": null,
+      "docent_en": null
+    },
+    "sfeerbeeld": null,
+    "thema_ids": [
+      "leiderschap-organisatiecultuur",
+      "waarden-integriteit"
+    ]
   }
 ]

@@ -15,6 +15,7 @@ import { WORK_FORMS_DOWNLOADS } from '../data/gesprekskaarten/constants'
 import { getCardContentLang, getLocalizedPageContent, usesEnglishRoutes } from '../data/vertalingen'
 import { useTaal } from '../context/TaalContext'
 import DriedelingBronvermelding from '../components/DriedelingBronvermelding'
+import Zoekvenster from '../components/Zoekvenster'
 import praktijkschokHrmMeta from '../data/gesprekskaarten/praktijkschok-hrm-meta.json'
 import burgerschapMeta from '../data/gesprekskaarten/burgerschap-meta.json'
 import bestuurskundeMeta from '../data/gesprekskaarten/bestuurskunde-meta.json'
@@ -22,6 +23,11 @@ import onderwijsMeta from '../data/gesprekskaarten/onderwijs-meta.json'
 import hboDocentenMeta from '../data/gesprekskaarten/hbo-docenten-meta.json'
 import werkMeta from '../data/gesprekskaarten/werk-meta.json'
 import socialMediaMeta from '../data/gesprekskaarten/social-media-meta.json'
+import neurodivergentieMeta from '../data/gesprekskaarten/neurodivergentie-meta.json'
+import mensenMetEenBeperkingMeta from '../data/gesprekskaarten/mensen-met-een-beperking-meta.json'
+import toegepastePsychologieMeta from '../data/gesprekskaarten/toegepaste-psychologie-meta.json'
+import managementMeta from '../data/gesprekskaarten/management-meta.json'
+import genderEnSeksualiteitMeta from '../data/gesprekskaarten/gender-en-seksualiteit-meta.json'
 import etzPassendeZorgMeta from '../data/gesprekskaarten/etz-passende-zorg-meta.json'
 import { ATTRIBUTION_COLOR, resolveCardSetId, resolveCategorieSlug } from '../data/gesprekskaarten/constants'
 
@@ -221,6 +227,11 @@ export default function GespreksKaartenPagina() {
     { set: 'hoger-onderwijs-v3', meta: hboDocentenMeta },
     { set: 'werk-v3', meta: werkMeta },
     { set: 'social-media-v3', meta: socialMediaMeta },
+    { set: 'neurodivergentie-v3', meta: neurodivergentieMeta },
+    { set: 'mensen-met-een-beperking-v3', meta: mensenMetEenBeperkingMeta },
+    { set: 'toegepaste-psychologie-v3', meta: toegepastePsychologieMeta },
+    { set: 'management-v3', meta: managementMeta },
+    { set: 'gender-en-seksualiteit-v3', meta: genderEnSeksualiteitMeta },
   ].filter((block) => displayCards.some((card) => card.set === block.set))
   const passendeZorgLabel =
     t.gesprekskaart.filters?.categorieLabels?.['passende-zorg'] ?? 'Passende zorg'
@@ -235,6 +246,8 @@ export default function GespreksKaartenPagina() {
 
   return (
     <main style={{ backgroundColor: 'var(--achtergrond, #fafaf8)', color: 'var(--tekst-primair, #1a2744)', paddingTop: '80px' }}>
+
+      <Zoekvenster compact />
 
       {/* ── HERO ── */}
       <section style={{ padding: '3.5rem 1.5rem 2.5rem', maxWidth: '760px', margin: '0 auto', textAlign: 'center' }}>

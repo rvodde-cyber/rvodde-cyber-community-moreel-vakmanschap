@@ -18,6 +18,7 @@ import AanmeldenPagina from "./pages/AanmeldenPagina";
 import About from "./pages/About";
 
 import BiblioteekOverzicht from "./pages/BiblioteekOverzicht";
+const ZoekPagina = lazy(() => import("./pages/ZoekPagina.jsx"));
 import StapPagina from "./pages/StapPagina";
 const WerkbladenOverzicht = lazy(() => import("./pages/WerkbladenOverzicht.jsx"));
 
@@ -333,6 +334,28 @@ function AppRoutes() {
           <Route path="/bibliotheek" element={<PageRoute><BiblioteekOverzicht /></PageRoute>} />
 
           <Route path="/library" element={<PageRoute><BiblioteekOverzicht /></PageRoute>} />
+
+          <Route
+            path="/zoeken"
+            element={
+              <PageRoute>
+                <Suspense fallback={null}>
+                  <ZoekPagina />
+                </Suspense>
+              </PageRoute>
+            }
+          />
+
+          <Route
+            path="/search"
+            element={
+              <PageRoute>
+                <Suspense fallback={null}>
+                  <ZoekPagina />
+                </Suspense>
+              </PageRoute>
+            }
+          />
 
           <Route
             path="/bibliotheek/werkbladen"
