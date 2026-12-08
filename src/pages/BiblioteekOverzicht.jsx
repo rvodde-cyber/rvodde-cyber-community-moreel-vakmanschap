@@ -18,6 +18,7 @@ import {
 } from "../lib/bibliotheekZoek";
 import { themaLabel, THEMA_IDS } from "../lib/themas";
 import ZelftestsSectie from "../components/ZelftestsSectie";
+import Zoekvenster from "../components/Zoekvenster";
 
 const uiTekst = {
   nl: {
@@ -332,6 +333,8 @@ export default function BiblioteekOverzicht() {
           </motion.div>
         )}
       </section>
+
+      <Zoekvenster compact />
 
       <section style={{ padding: "0 1.5rem 2rem", maxWidth: "760px", margin: "0 auto" }}>
         <div

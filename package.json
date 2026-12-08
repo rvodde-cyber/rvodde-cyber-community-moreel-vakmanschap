@@ -3,7 +3,8 @@
   "scripts": {
     "dev": "vite",
     "prebuild": "npm run build:kaartenatelier",
-    "build": "node scripts/validate-werkbladen.mjs && node scripts/validate-werkvormen.mjs && node scripts/generate-gesprekskaarten-catalog.mjs && node scripts/sync-workshop-hub.mjs && vite build && npm run build:wisselwerking && npm run build:frisse-organisatie",
+    "build": "node scripts/validate-werkbladen.mjs && node scripts/validate-werkvormen.mjs && node scripts/generate-gesprekskaarten-catalog.mjs && node scripts/build-zoekindex.mjs && node scripts/sync-workshop-hub.mjs && vite build && npm run build:wisselwerking && npm run build:frisse-organisatie",
+    "zoekindex": "node scripts/build-zoekindex.mjs",
     "build:kaartenatelier": "npm --prefix tools/kaartenatelier ci && npm --prefix tools/kaartenatelier run build",
     "dev:kaartenatelier": "npm --prefix tools/kaartenatelier run dev",
     "test": "node --test src/lib/**/*.test.js",

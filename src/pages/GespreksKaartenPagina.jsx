@@ -15,6 +15,7 @@ import { WORK_FORMS_DOWNLOADS } from '../data/gesprekskaarten/constants'
 import { getCardContentLang, getLocalizedPageContent, usesEnglishRoutes } from '../data/vertalingen'
 import { useTaal } from '../context/TaalContext'
 import DriedelingBronvermelding from '../components/DriedelingBronvermelding'
+import Zoekvenster from '../components/Zoekvenster'
 import praktijkschokHrmMeta from '../data/gesprekskaarten/praktijkschok-hrm-meta.json'
 import burgerschapMeta from '../data/gesprekskaarten/burgerschap-meta.json'
 import bestuurskundeMeta from '../data/gesprekskaarten/bestuurskunde-meta.json'
@@ -245,6 +246,8 @@ export default function GespreksKaartenPagina() {
 
   return (
     <main style={{ backgroundColor: 'var(--achtergrond, #fafaf8)', color: 'var(--tekst-primair, #1a2744)', paddingTop: '80px' }}>
+
+      <Zoekvenster compact />
 
       {/* ── HERO ── */}
       <section style={{ padding: '3.5rem 1.5rem 2.5rem', maxWidth: '760px', margin: '0 auto', textAlign: 'center' }}>

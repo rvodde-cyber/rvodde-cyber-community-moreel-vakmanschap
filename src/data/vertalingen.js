@@ -14,6 +14,7 @@ export const vertalingen = {
       bieden: 'Wat bieden we',
       gesprekskaarten: 'Gesprekskaarten',
       bibliotheek: 'Bibliotheek',
+      zoeken: 'Zoeken',
       over: 'Over ons',
       aanmelden: 'Aanmelden'
     },
@@ -291,6 +292,7 @@ export const vertalingen = {
       bieden: 'What we offer',
       gesprekskaarten: 'Conversation Cards',
       bibliotheek: 'Library',
+      zoeken: 'Search',
       over: 'About',
       aanmelden: 'Join us'
     },
@@ -660,6 +662,7 @@ const navItems = {
     { label: "Gesprekskaarten", href: "/gesprekskaarten" },
     { label: "Woordenboek", href: "/woordenboek" },
     { label: "Bibliotheek", href: "/bibliotheek" },
+    { label: "Zoeken", href: "/zoeken" },
     { label: "Aanmelden", href: "/aanmelden", knop: true },
   ],
   en: [
@@ -670,6 +673,7 @@ const navItems = {
     { label: "Conversation Cards", href: "/conversation-cards" },
     { label: "Dictionary", href: "/dictionary" },
     { label: "Library", href: "/library" },
+    { label: "Search", href: "/search" },
     { label: "Join us", href: "/join", knop: true },
   ],
 };
