@@ -124,8 +124,7 @@ function BibliotheekDisclaimer({ dataLang }) {
           worksheet and in the document itself.
         </p>
         <p style={disclaimerParaStyle}>
-          Each worksheet states the Creative Commons licence under which you may use it (CC BY-SA 4.0 or CC BY-NC-SA
-          4.0). Use is always free, with attribution and under the same licence.
+          Each worksheet states the Creative Commons licence under which you may use it (CC BY-NC-SA 4.0; a few adaptations of CC BY-SA sources remain under CC BY-SA 4.0). Use is free for non-commercial education, with attribution and under the same licence.
         </p>
         <p style={{ ...disclaimerParaStyle, marginBottom: 0 }}>
           Rights to the original methods, models and texts remain with their respective authors. When reusing, please
@@ -143,8 +142,7 @@ function BibliotheekDisclaimer({ dataLang }) {
         het werkblad en in het document zelf.
       </p>
       <p style={disclaimerParaStyle}>
-        Bij elk werkblad staat onder welke Creative Commons-licentie je het mag gebruiken (CC BY-SA 4.0 of CC
-        BY-NC-SA 4.0). Het gebruik is altijd gratis, met naamsvermelding en onder dezelfde licentie.
+        Bij elk werkblad staat onder welke Creative Commons-licentie je het mag gebruiken (CC BY-NC-SA 4.0; enkele bewerkingen van CC BY-SA-bronnen blijven onder CC BY-SA 4.0). Het gebruik is gratis voor niet-commercieel onderwijs, met naamsvermelding en onder dezelfde licentie.
       </p>
       <p style={{ ...disclaimerParaStyle, marginBottom: 0 }}>
         De rechten op de oorspronkelijke werkvormen, modellen en teksten blijven bij de betreffende auteurs. Vermeld bij
