@@ -744,7 +744,9 @@
       "docent_en": "WB-MW16-HRM-EN_teacher-version.docx"
     },
     "sfeerbeeld": "WB-MW16-HRM-NL.jpg",
-    "zieOok": ["MV_61"]
+    "zieOok": [
+      "MV_61"
+    ]
   },
   {
     "id": "MV_39",
@@ -3082,5 +3084,735 @@
       "docent_en": "WB-MW93-BESTUURSKUNDE-EN_teacher-version.docx"
     },
     "sfeerbeeld": "WB-MW93-BESTUURSKUNDE-NL.jpg"
+  },
+  {
+    "id": "MV_87",
+    "werkblad_code": "WB-MW67-ZORG-NL",
+    "titel": {
+      "nl": "Eerst raadplegen",
+      "en": "Consult first"
+    },
+    "omschrijving": {
+      "nl": "Een afdelingshoofd in een verpleeghuis vraagt haar team om advies over het afschaffen van de vaste nachtploeg, maar het besluit lijkt al genomen. De casus laat zien wanneer raadplegen echt is en wanneer schijn, met het principe van raadplegen vóór een besluit.",
+      "en": "A unit manager in a nursing home asks her team for advice on abolishing the permanent night team, but the decision seems to have been made already. The case shows when consultation is genuine and when it is a pretence, using the principle of consulting before deciding."
+    },
+    "themas": {
+      "nl": [
+        "Raadpleging",
+        "Eerlijkheid",
+        "Besluitvorming"
+      ],
+      "en": [
+        "Consultation",
+        "Honesty",
+        "Decision-making"
+      ]
+    },
+    "fasen": [
+      "wegen",
+      "handelen"
+    ],
+    "opleidingsniveau": "MBO, HBO, WO",
+    "vakgebied": "Zorg",
+    "complexiteit": "meso",
+    "duur": "45–60 min",
+    "groep": "4–12 deelnemers",
+    "oorspronkelijke_werkvorm": "Shura-beraad (raadplegen vóór besluiten)",
+    "bronnen_apa": [
+      "Al-Raysuni, A. (2011). Al-shura: The Qur’anic principle of consultation. International Institute of Islamic Thought.",
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
+    ],
+    "licentie": "CC BY 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW67-ZORG-NL_studentenversie.docx",
+      "docent_nl": "WB-MW67-ZORG-NL_docentenversie.docx",
+      "student_en": "WB-MW67-ZORG-EN_student-version.docx",
+      "docent_en": "WB-MW67-ZORG-EN_teacher-version.docx"
+    },
+    "sfeerbeeld": null
+  },
+  {
+    "id": "MV_88",
+    "werkblad_code": "WB-MW68-STUDENTENLEVEN-NL",
+    "titel": {
+      "nl": "Het huis herstellen",
+      "en": "Mending the house"
+    },
+    "omschrijving": {
+      "nl": "Na een ruzie in een studentenhuis vraagt de ene huisgenoot een oud-bewoner te bemiddelen, terwijl de ander dat afhoudt. De casus laat de stappen van afkoelen tot verzoening zien, naar de Arabische verzoeningspraktijk sulha.",
+      "en": "After a quarrel in a student house, one housemate asks a former resident to mediate while the other holds back. The case walks through the steps from cooling off to reconciliation, after the Arab reconciliation practice of sulha."
+    },
+    "themas": {
+      "nl": [
+        "Verzoening",
+        "Vriendschap",
+        "Bemiddeling"
+      ],
+      "en": [
+        "Reconciliation",
+        "Friendship",
+        "Mediation"
+      ]
+    },
+    "fasen": [
+      "voelen",
+      "handelen"
+    ],
+    "opleidingsniveau": "HBO, WO",
+    "vakgebied": "Studentenleven",
+    "complexiteit": "micro",
+    "duur": "60–90 min",
+    "groep": "5–15 deelnemers",
+    "oorspronkelijke_werkvorm": "Sulha – bemiddeling en verzoening",
+    "bronnen_apa": [
+      "Irani, G. E., & Funk, N. C. (1998). Rituals of reconciliation: Arab-Islamic perspectives. Arab Studies Quarterly, 20(4), 53–73.",
+      "Pely, D. (2016). Muslim/Arab mediation and conflict resolution: Understanding sulha. Routledge.",
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
+    ],
+    "licentie": "CC BY 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW68-STUDENTENLEVEN-NL_studentenversie.docx",
+      "docent_nl": "WB-MW68-STUDENTENLEVEN-NL_docentenversie.docx",
+      "student_en": "WB-MW68-STUDENTENLEVEN-EN_student-version.docx",
+      "docent_en": "WB-MW68-STUDENTENLEVEN-EN_teacher-version.docx"
+    },
+    "sfeerbeeld": null
+  },
+  {
+    "id": "MV_89",
+    "werkblad_code": "WB-MW69-SOCIALMEDIA-NL",
+    "titel": {
+      "nl": "Eerst begrijpen, dan bevragen",
+      "en": "Understand first, then question"
+    },
+    "omschrijving": {
+      "nl": "Twee studenten voeren een fel online debat over een bericht van hun docent. De casus oefent met debatetiquette: eerst de bewering precies herhalen, dan bewijs vragen of een tegenvoorbeeld geven, naar de klassieke munazara.",
+      "en": "Two students conduct a heated online debate about a post by their lecturer. The case practises debate etiquette: first repeat the claim precisely, then ask for evidence or give a counterexample, after the classical munazara."
+    },
+    "themas": {
+      "nl": [
+        "Debat",
+        "Respect",
+        "Sociale media"
+      ],
+      "en": [
+        "Debate",
+        "Respect",
+        "Social media"
+      ]
+    },
+    "fasen": [
+      "wegen"
+    ],
+    "opleidingsniveau": "MBO, HBO, WO",
+    "vakgebied": "Social Media",
+    "complexiteit": "micro",
+    "duur": "60–90 min",
+    "groep": "6–30 deelnemers",
+    "oorspronkelijke_werkvorm": "Munazara – debat met etiquette",
+    "bronnen_apa": [
+      "Miller, L. B. (2020). Islamic disputation theory: The uses & rules of argument in medieval Islam. Springer.",
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
+    ],
+    "licentie": "CC BY 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW69-SOCIALMEDIA-NL_studentenversie.docx",
+      "docent_nl": "WB-MW69-SOCIALMEDIA-NL_docentenversie.docx",
+      "student_en": "WB-MW69-SOCIALMEDIA-EN_student-version.docx",
+      "docent_en": "WB-MW69-SOCIALMEDIA-EN_teacher-version.docx"
+    },
+    "sfeerbeeld": null
+  },
+  {
+    "id": "MV_90",
+    "werkblad_code": "WB-MW70-OVERHEID-NL",
+    "titel": {
+      "nl": "Wat beschermen we eerst?",
+      "en": "What do we protect first?"
+    },
+    "omschrijving": {
+      "nl": "Een beleidsmedewerker weegt tijdens een hittegolf welke groep de gemeente eerst beschermt. De casus gebruikt een matrix van te beschermen goederen, naar de klassieke maqasid-gedachte.",
+      "en": "During a heatwave a policy officer weighs which group the municipality protects first. The case uses a matrix of goods to be protected, after the classical maqasid idea."
+    },
+    "themas": {
+      "nl": [
+        "Rechtvaardigheid",
+        "Beleid",
+        "Bescherming"
+      ],
+      "en": [
+        "Justice",
+        "Policy",
+        "Protection"
+      ]
+    },
+    "fasen": [
+      "zien",
+      "wegen"
+    ],
+    "opleidingsniveau": "HBO, WO",
+    "vakgebied": "Overheid (gemeente)",
+    "complexiteit": "macro",
+    "duur": "45–60 min",
+    "groep": "3–6 deelnemers",
+    "oorspronkelijke_werkvorm": "Maqasid-afweging (te beschermen goederen)",
+    "bronnen_apa": [
+      "Auda, J. (2008). Maqasid al-shariah as philosophy of Islamic law: A systems approach. International Institute of Islamic Thought.",
+      "Kamali, M. H. (2008). Maqasid al-shariah made simple. International Institute of Islamic Thought.",
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
+    ],
+    "licentie": "CC BY 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW70-OVERHEID-NL_studentenversie.docx",
+      "docent_nl": "WB-MW70-OVERHEID-NL_docentenversie.docx",
+      "student_en": "WB-MW70-OVERHEID-EN_student-version.docx",
+      "docent_en": "WB-MW70-OVERHEID-EN_teacher-version.docx"
+    },
+    "sfeerbeeld": null
+  },
+  {
+    "id": "MV_91",
+    "werkblad_code": "WB-MW71-JURIDISCHEZAKEN-NL",
+    "titel": {
+      "nl": "Zekerheid of twijfel?",
+      "en": "Certainty or doubt?"
+    },
+    "omschrijving": {
+      "nl": "Een juridisch medewerker van een woningcorporatie beoordeelt een ontruiming terwijl de huurachterstand onzeker is. De casus toetst het dossier aan vijf klassieke rechtsmaximes.",
+      "en": "A legal officer at a housing association assesses an eviction while the rent arrear is uncertain. The case tests the file against five classical legal maxims."
+    },
+    "themas": {
+      "nl": [
+        "Rechtvaardigheid",
+        "Zekerheid",
+        "Wonen"
+      ],
+      "en": [
+        "Justice",
+        "Certainty",
+        "Housing"
+      ]
+    },
+    "fasen": [
+      "wegen"
+    ],
+    "opleidingsniveau": "HBO, WO",
+    "vakgebied": "Juridische zaken",
+    "complexiteit": "meso",
+    "duur": "30–45 min",
+    "groep": "2–6 deelnemers",
+    "oorspronkelijke_werkvorm": "Rechtsmaximes-toets",
+    "bronnen_apa": [
+      "Kamali, M. H. (2006). Legal maxims and other genres of literature in Islamic jurisprudence. Arab Law Quarterly, 20(1), 77–101.",
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
+    ],
+    "licentie": "CC BY 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW71-JURIDISCHEZAKEN-NL_studentenversie.docx",
+      "docent_nl": "WB-MW71-JURIDISCHEZAKEN-NL_docentenversie.docx",
+      "student_en": "WB-MW71-JURIDISCHEZAKEN-EN_student-version.docx",
+      "docent_en": "WB-MW71-JURIDISCHEZAKEN-EN_teacher-version.docx"
+    },
+    "sfeerbeeld": null
+  },
+  {
+    "id": "MV_92",
+    "werkblad_code": "WB-MW129-SOCIAALWERK-NL",
+    "titel": {
+      "nl": "Stereotypenronde: het buurthuis aan de Kanaalweg",
+      "en": "Stereotype Round: the community centre on Kanaalweg"
+    },
+    "omschrijving": {
+      "nl": "Een begeleider in een buurthuis wil neutraal blijven, maar merkt dat ze zelf een kant kiest. Studenten spelen twee groepen bewoners die elkaars stereotypen horen en daarin een kern van waarheid zoeken.",
+      "en": "A community worker wants to stay neutral but notices she is taking sides. Students play two resident groups who hear each other's stereotypes and look for the grain of truth in them."
+    },
+    "themas": {
+      "nl": [
+        "Stereotypen",
+        "Neutraliteit",
+        "Gemeenschap"
+      ],
+      "en": [
+        "Stereotypes",
+        "Neutrality",
+        "Community"
+      ]
+    },
+    "fasen": [
+      "zien",
+      "voelen"
+    ],
+    "opleidingsniveau": "MBO, HBO, WO",
+    "vakgebied": "Sociaal werk",
+    "complexiteit": "meso",
+    "duur": "60 min",
+    "groep": "8–24 deelnemers, in twee groepen",
+    "oorspronkelijke_werkvorm": "Stereotypenronde (Braver Angels)",
+    "bronnen_apa": [
+      "Braver Angels. (z.d.). Red/Blue workshops. https://braverangels.org",
+      "Brown University. (2021, 1 juli). Political 'couples therapy' could heal a divided America, study finds. https://www.brown.edu/news/2021-07-01/blair",
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
+    ],
+    "licentie": "CC BY 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW129-SOCIAALWERK-NL_studentenversie.docx",
+      "docent_nl": "WB-MW129-SOCIAALWERK-NL_docentenversie.docx",
+      "student_en": "WB-MW129-SOCIAALWERK-EN_student-version.docx",
+      "docent_en": "WB-MW129-SOCIAALWERK-EN_teacher-version.docx"
+    },
+    "sfeerbeeld": "WB-MW129-SOCIAALWERK-NL.jpg"
+  },
+  {
+    "id": "MV_93",
+    "werkblad_code": "WB-MW129-BESTUURSKUNDE-NL",
+    "titel": {
+      "nl": "Stereotypenronde: windmolens op land",
+      "en": "Stereotype Round: onshore wind turbines"
+    },
+    "omschrijving": {
+      "nl": "Beleid voor windenergie op land botst met leefomgeving en gemeenschapsgevoel, en beide kampen houden elkaar vast in beelden. In een binnen- en buitenkring horen groepen hoe de ander hen ziet.",
+      "en": "Onshore wind policy clashes with living environment and community feeling, and both camps are stuck in images of each other. In an inner and outer circle, groups hear how the other sees them."
+    },
+    "themas": {
+      "nl": [
+        "Stereotypen",
+        "Windenergie",
+        "Leefomgeving"
+      ],
+      "en": [
+        "Stereotypes",
+        "Wind energy",
+        "Living environment"
+      ]
+    },
+    "fasen": [
+      "zien",
+      "voelen"
+    ],
+    "opleidingsniveau": "MBO, HBO, WO",
+    "vakgebied": "Bestuurskunde",
+    "complexiteit": "macro",
+    "duur": "60 min",
+    "groep": "8–24 deelnemers, in twee groepen",
+    "oorspronkelijke_werkvorm": "Stereotypenronde (Braver Angels)",
+    "bronnen_apa": [
+      "Braver Angels. (z.d.). Red/Blue workshops. https://braverangels.org",
+      "Brown University. (2021, 1 juli). Political 'couples therapy' could heal a divided America, study finds. https://www.brown.edu/news/2021-07-01/blair",
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
+    ],
+    "licentie": "CC BY 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW129-BESTUURSKUNDE-NL_studentenversie.docx",
+      "docent_nl": "WB-MW129-BESTUURSKUNDE-NL_docentenversie.docx",
+      "student_en": "WB-MW129-BESTUURSKUNDE-EN_student-version.docx",
+      "docent_en": "WB-MW129-BESTUURSKUNDE-EN_teacher-version.docx"
+    },
+    "sfeerbeeld": "WB-MW129-BESTUURSKUNDE-NL.jpg"
+  },
+  {
+    "id": "MV_94",
+    "werkblad_code": "WB-MW130-HRM-NL",
+    "titel": {
+      "nl": "Ideologische Turingtest: de verplichte kantoordag",
+      "en": "Ideological Turing Test: the mandatory office day"
+    },
+    "omschrijving": {
+      "nl": "Een HR-medewerker moet één boodschap schrijven over de verplichte kantoordag, terwijl twee kampen elkaar niet begrijpen. Studenten verwoorden de tegenpartij zo sterk dat die zich erin herkent.",
+      "en": "An HR officer has to write one message about the mandatory office day while two camps do not understand each other. Students put the other side so well that its holders recognise themselves."
+    },
+    "themas": {
+      "nl": [
+        "Perspectief nemen",
+        "Polarisatie",
+        "Hybride werken"
+      ],
+      "en": [
+        "Perspective-taking",
+        "Polarisation",
+        "Hybrid working"
+      ]
+    },
+    "fasen": [
+      "zien",
+      "wegen"
+    ],
+    "opleidingsniveau": "MBO, HBO, WO",
+    "vakgebied": "HRM",
+    "complexiteit": "meso",
+    "duur": "75 min",
+    "groep": "8–24 deelnemers, twee kanten",
+    "oorspronkelijke_werkvorm": "Ideologische Turingtest (Caplan)",
+    "bronnen_apa": [
+      "Caplan, B. (2011, 20 juni). The ideological Turing test. EconLog. https://www.econlib.org/archives/2011/06/the_ideological.html",
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
+    ],
+    "licentie": "CC BY 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW130-HRM-NL_studentenversie.docx",
+      "docent_nl": "WB-MW130-HRM-NL_docentenversie.docx",
+      "student_en": "WB-MW130-HRM-EN_student-version.docx",
+      "docent_en": "WB-MW130-HRM-EN_teacher-version.docx"
+    },
+    "sfeerbeeld": "WB-MW130-HRM-NL.jpg"
+  },
+  {
+    "id": "MV_95",
+    "werkblad_code": "WB-MW130-TECHNIEK-NL",
+    "titel": {
+      "nl": "Ideologische Turingtest: kernenergie",
+      "en": "Ideological Turing Test: nuclear energy"
+    },
+    "omschrijving": {
+      "nl": "Energiebeleid vraagt keuzes over veiligheid, kosten en afval, en voor- en tegenstanders begrijpen elkaars kernwaarden niet. Studenten verwoorden de standpunten van de ander tot die zich herkent.",
+      "en": "Energy policy demands choices on safety, cost and waste, and supporters and opponents do not understand each other's core values. Students voice the other side's position until it recognises itself."
+    },
+    "themas": {
+      "nl": [
+        "Perspectief nemen",
+        "Kernenergie",
+        "Beleidskeuzes"
+      ],
+      "en": [
+        "Perspective-taking",
+        "Nuclear energy",
+        "Policy choices"
+      ]
+    },
+    "fasen": [
+      "zien",
+      "wegen"
+    ],
+    "opleidingsniveau": "MBO, HBO, WO",
+    "vakgebied": "Techniek",
+    "complexiteit": "macro",
+    "duur": "75 min",
+    "groep": "8–24 deelnemers, twee kanten",
+    "oorspronkelijke_werkvorm": "Ideologische Turingtest (Caplan)",
+    "bronnen_apa": [
+      "Caplan, B. (2011, 20 juni). The ideological Turing test. EconLog. https://www.econlib.org/archives/2011/06/the_ideological.html",
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
+    ],
+    "licentie": "CC BY 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW130-TECHNIEK-NL_studentenversie.docx",
+      "docent_nl": "WB-MW130-TECHNIEK-NL_docentenversie.docx",
+      "student_en": "WB-MW130-TECHNIEK-EN_student-version.docx",
+      "docent_en": "WB-MW130-TECHNIEK-EN_teacher-version.docx"
+    },
+    "sfeerbeeld": "WB-MW130-TECHNIEK-NL.jpg"
+  },
+  {
+    "id": "MV_96",
+    "werkblad_code": "WB-MW131-ZORG-NL",
+    "titel": {
+      "nl": "Luistercirkel: zeggen of zwijgen op afdeling B2",
+      "en": "Listening Circle: speak or stay silent on ward B2"
+    },
+    "omschrijving": {
+      "nl": "Twee collega's op een zorgafdeling hebben tegengestelde opvattingen over eerlijkheid en zorgvuldigheid, en Noor moet kiezen hoe ze het gesprek opent. In drietallen oefenen studenten luisteren en teruggeven.",
+      "en": "Two colleagues on a care ward hold opposing views on honesty and carefulness, and Noor has to choose how to open the conversation. In groups of three, students practise listening and reflecting back."
+    },
+    "themas": {
+      "nl": [
+        "Luisteren",
+        "Eerlijkheid",
+        "Zorgvuldigheid"
+      ],
+      "en": [
+        "Listening",
+        "Honesty",
+        "Carefulness"
+      ]
+    },
+    "fasen": [
+      "zien",
+      "voelen"
+    ],
+    "opleidingsniveau": "MBO, HBO, WO",
+    "vakgebied": "Zorg",
+    "complexiteit": "micro",
+    "duur": "60 min",
+    "groep": "6–30 deelnemers, in groepjes van 3",
+    "oorspronkelijke_werkvorm": "Luistercirkel met teruggeven (Rogers & Farson)",
+    "bronnen_apa": [
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/",
+      "Rogers, C. R., & Farson, R. E. (1957). Active listening. Industrial Relations Center, University of Chicago.",
+      "Rosenberg, M. B. (2003). Nonviolent communication: A language of life (2e ed.). PuddleDancer Press."
+    ],
+    "licentie": "CC BY 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW131-ZORG-NL_studentenversie.docx",
+      "docent_nl": "WB-MW131-ZORG-NL_docentenversie.docx",
+      "student_en": "WB-MW131-ZORG-EN_student-version.docx",
+      "docent_en": "WB-MW131-ZORG-EN_teacher-version.docx"
+    },
+    "sfeerbeeld": "WB-MW131-ZORG-NL.jpg"
+  },
+  {
+    "id": "MV_97",
+    "werkblad_code": "WB-MW131-GEMEENTE-NL",
+    "titel": {
+      "nl": "Luistercirkel: opvang van asielzoekers in de gemeente",
+      "en": "Listening Circle: reception of asylum seekers in the municipality"
+    },
+    "omschrijving": {
+      "nl": "Opvangbeleid botst met zorgen over veiligheid en voorzieningen en met de plicht tot hulp, en gesprekken blijven steken in overtuigen. In drietallen oefenen studenten luisteren en teruggeven voordat ze reageren.",
+      "en": "Reception policy clashes with concerns about safety and services and with the duty to help, and conversations get stuck in persuading. In groups of three, students practise listening and reflecting back before responding."
+    },
+    "themas": {
+      "nl": [
+        "Luisteren",
+        "Opvang",
+        "Polarisatie"
+      ],
+      "en": [
+        "Listening",
+        "Reception policy",
+        "Polarisation"
+      ]
+    },
+    "fasen": [
+      "zien",
+      "voelen"
+    ],
+    "opleidingsniveau": "MBO, HBO, WO",
+    "vakgebied": "Gemeente",
+    "complexiteit": "macro",
+    "duur": "60 min",
+    "groep": "6–30 deelnemers, in groepjes van 3",
+    "oorspronkelijke_werkvorm": "Luistercirkel met teruggeven (Rogers & Farson)",
+    "bronnen_apa": [
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/",
+      "Rogers, C. R., & Farson, R. E. (1957). Active listening. Industrial Relations Center, University of Chicago.",
+      "Rosenberg, M. B. (2003). Nonviolent communication: A language of life (2e ed.). PuddleDancer Press."
+    ],
+    "licentie": "CC BY 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW131-GEMEENTE-NL_studentenversie.docx",
+      "docent_nl": "WB-MW131-GEMEENTE-NL_docentenversie.docx",
+      "student_en": "WB-MW131-GEMEENTE-EN_student-version.docx",
+      "docent_en": "WB-MW131-GEMEENTE-EN_teacher-version.docx"
+    },
+    "sfeerbeeld": "WB-MW131-GEMEENTE-NL.jpg"
+  },
+  {
+    "id": "MV_98",
+    "werkblad_code": "WB-MW132-STUDENTLIFE-NL",
+    "titel": {
+      "nl": "Van belediging naar behoefte: de groepsapp",
+      "en": "From Insult to Need: the group chat"
+    },
+    "omschrijving": {
+      "nl": "Twee studenten beledigen elkaar in een groepsapp terwijl er onder de woorden een onuitgesproken behoefte zit. Studenten vertalen de belediging naar de behoefte erachter.",
+      "en": "Two students insult each other in a group chat while an unspoken need lies beneath the words. Students translate the insult into the need behind it."
+    },
+    "themas": {
+      "nl": [
+        "Behoeften",
+        "Conflict",
+        "Online communicatie"
+      ],
+      "en": [
+        "Needs",
+        "Conflict",
+        "Online communication"
+      ]
+    },
+    "fasen": [
+      "voelen",
+      "wegen",
+      "handelen"
+    ],
+    "opleidingsniveau": "MBO, HBO, WO",
+    "vakgebied": "Studentenleven",
+    "complexiteit": "micro",
+    "duur": "60 min",
+    "groep": "8–24 deelnemers, in groepjes van 4–6",
+    "oorspronkelijke_werkvorm": "IFIT-oefeningen: Pat on the back en Transform your insult",
+    "bronnen_apa": [
+      "Institute for Integrated Transitions. (z.d.). Website. https://ifit-transitions.org",
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/",
+      "Rosenberg, M. B. (2003). Nonviolent communication: A language of life (2e ed.). PuddleDancer Press."
+    ],
+    "licentie": "CC BY 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW132-STUDENTLIFE-NL_studentenversie.docx",
+      "docent_nl": "WB-MW132-STUDENTLIFE-NL_docentenversie.docx",
+      "student_en": "WB-MW132-STUDENTLIFE-EN_student-version.docx",
+      "docent_en": "WB-MW132-STUDENTLIFE-EN_teacher-version.docx"
+    },
+    "sfeerbeeld": "WB-MW132-STUDENTLIFE-NL.jpg"
+  },
+  {
+    "id": "MV_99",
+    "werkblad_code": "WB-MW132-DAILYLIFE-NL",
+    "titel": {
+      "nl": "Van belediging naar behoefte: het vuurwerkverbod",
+      "en": "From Insult to Need: the fireworks ban"
+    },
+    "omschrijving": {
+      "nl": "Het vuurwerkverbod botst met traditie en vrijheid, en de discussie wordt gevoerd met scherpe woorden die behoeften verbergen. Studenten vertalen de belediging naar de behoefte erachter.",
+      "en": "The fireworks ban clashes with tradition and freedom, and the debate is conducted in sharp words that hide needs. Students translate the insult into the need behind it."
+    },
+    "themas": {
+      "nl": [
+        "Behoeften",
+        "Traditie",
+        "Vrijheid"
+      ],
+      "en": [
+        "Needs",
+        "Tradition",
+        "Freedom"
+      ]
+    },
+    "fasen": [
+      "voelen",
+      "wegen",
+      "handelen"
+    ],
+    "opleidingsniveau": "MBO, HBO, WO",
+    "vakgebied": "Dagelijks leven",
+    "complexiteit": "macro",
+    "duur": "60 min",
+    "groep": "8–24 deelnemers, in groepjes van 4–6",
+    "oorspronkelijke_werkvorm": "IFIT-oefeningen: Pat on the back en Transform your insult",
+    "bronnen_apa": [
+      "Institute for Integrated Transitions. (z.d.). Website. https://ifit-transitions.org",
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/",
+      "Rosenberg, M. B. (2003). Nonviolent communication: A language of life (2e ed.). PuddleDancer Press."
+    ],
+    "licentie": "CC BY 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW132-DAILYLIFE-NL_studentenversie.docx",
+      "docent_nl": "WB-MW132-DAILYLIFE-NL_docentenversie.docx",
+      "student_en": "WB-MW132-DAILYLIFE-EN_student-version.docx",
+      "docent_en": "WB-MW132-DAILYLIFE-EN_teacher-version.docx"
+    },
+    "sfeerbeeld": "WB-MW132-DAILYLIFE-NL.jpg"
+  },
+  {
+    "id": "MV_100",
+    "werkblad_code": "WB-MW133-GEMEENTE-NL",
+    "titel": {
+      "nl": "Dialoogtafels: weekmarkt of woonwijk?",
+      "en": "Dialogue Tables: weekly market or residential area?"
+    },
+    "omschrijving": {
+      "nl": "Een beleidsmedewerker moet kiezen tussen een eerlijk gesprek met open uitkomst en de wens van haar bestuurder om draagvlak. Aan dialoogtafels onderzoeken studenten wat dat gesprek vraagt.",
+      "en": "A policy officer has to choose between an honest conversation with an open outcome and her alderman's wish for public support. At dialogue tables, students explore what that conversation requires."
+    },
+    "themas": {
+      "nl": [
+        "Dialoog",
+        "Draagvlak",
+        "Open uitkomst"
+      ],
+      "en": [
+        "Dialogue",
+        "Public support",
+        "Open outcome"
+      ]
+    },
+    "fasen": [
+      "zien",
+      "wegen",
+      "handelen"
+    ],
+    "opleidingsniveau": "MBO, HBO, WO",
+    "vakgebied": "Gemeente",
+    "complexiteit": "meso",
+    "duur": "95 min",
+    "groep": "12–60 deelnemers, tafels van 4–10",
+    "oorspronkelijke_werkvorm": "Dialoogtafels (PAX)",
+    "bronnen_apa": [
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/",
+      "PAX. (z.d.). Dialoogtafels. https://paxforpeace.nl"
+    ],
+    "licentie": "CC BY 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW133-GEMEENTE-NL_studentenversie.docx",
+      "docent_nl": "WB-MW133-GEMEENTE-NL_docentenversie.docx",
+      "student_en": "WB-MW133-GEMEENTE-EN_student-version.docx",
+      "docent_en": "WB-MW133-GEMEENTE-EN_teacher-version.docx"
+    },
+    "sfeerbeeld": "WB-MW133-GEMEENTE-NL.jpg"
+  },
+  {
+    "id": "MV_101",
+    "werkblad_code": "WB-MW133-ONDERNEMEN-NL",
+    "titel": {
+      "nl": "Dialoogtafels: stikstof en landbouw",
+      "en": "Dialogue Tables: nitrogen and farming"
+    },
+    "omschrijving": {
+      "nl": "Stikstofbeleid botst met het voortbestaan van boerenbedrijven, natuurbescherming en bouwopgaven, en alle partijen voelen zich niet gehoord. Aan dialoogtafels oefenen studenten luisteren naar elk belang.",
+      "en": "Nitrogen policy clashes with the survival of farms, nature protection and housing needs, and all parties feel unheard. At dialogue tables, students practise listening to each interest."
+    },
+    "themas": {
+      "nl": [
+        "Dialoog",
+        "Stikstof",
+        "Landbouw"
+      ],
+      "en": [
+        "Dialogue",
+        "Nitrogen",
+        "Farming"
+      ]
+    },
+    "fasen": [
+      "zien",
+      "wegen",
+      "handelen"
+    ],
+    "opleidingsniveau": "MBO, HBO, WO",
+    "vakgebied": "Ondernemen",
+    "complexiteit": "macro",
+    "duur": "95 min",
+    "groep": "12–60 deelnemers, tafels van 4–10",
+    "oorspronkelijke_werkvorm": "Dialoogtafels (PAX)",
+    "bronnen_apa": [
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/",
+      "PAX. (z.d.). Dialoogtafels. https://paxforpeace.nl"
+    ],
+    "licentie": "CC BY 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW133-ONDERNEMEN-NL_studentenversie.docx",
+      "docent_nl": "WB-MW133-ONDERNEMEN-NL_docentenversie.docx",
+      "student_en": "WB-MW133-ONDERNEMEN-EN_student-version.docx",
+      "docent_en": "WB-MW133-ONDERNEMEN-EN_teacher-version.docx"
+    },
+    "sfeerbeeld": "WB-MW133-ONDERNEMEN-NL.jpg"
   }
 ]
