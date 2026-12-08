@@ -28,6 +28,8 @@ import ModelPagina from "./pages/ModelPagina";
 import Over from "./pages/Over";
 
 import WelkomPagina from "./pages/WelkomPagina";
+import AppsPagina from "./pages/AppsPagina";
+import TillywoodHandleiding from "./pages/TillywoodHandleiding";
 import WoordenboekPagina from "./pages/WoordenboekPagina";
 import WorkshopLogin from "./pages/workshop/WorkshopLogin";
 import WorkshopHub from "./pages/workshop/WorkshopHub";
@@ -307,6 +309,10 @@ function AppRoutes() {
           <Route path="/welcome" element={<PageRoute><WelkomPagina /></PageRoute>} />
 
           <Route path="/model" element={<PageRoute><ModelPagina /></PageRoute>} />
+
+          <Route path="/apps" element={<PageRoute><AppsPagina /></PageRoute>} />
+
+          <Route path="/apps/tillywood-handleiding" element={<PageRoute><TillywoodHandleiding /></PageRoute>} />
 
           <Route path="/over" element={<PageRoute><Over /></PageRoute>} />
 

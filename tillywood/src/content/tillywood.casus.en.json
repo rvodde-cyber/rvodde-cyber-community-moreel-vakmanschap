@@ -1,0 +1,344 @@
+{
+  "id": "tillywood",
+  "titel": "Tillywood",
+  "ondertitel": "A story about choices that matter, and the craftsmanship to stand by them.",
+  "taal": "en",
+  "organisatie": {
+    "naam": "Tillywood",
+    "kernwaarde": "We are not the fastest. We are the most careful.",
+    "beschrijving": "Tillywood is a family business in herringbone and parquet flooring, with five sites and well over five hundred employees. Herman Tilly founded it; today his daughter Margot runs it as managing director."
+  },
+  "ankerpersonages": [
+    {
+      "naam": "Herman Tilly",
+      "rol": "Founder",
+      "type": "kompas"
+    },
+    {
+      "naam": "Margot Tilly",
+      "rol": "Managing director",
+      "type": "kompas"
+    },
+    {
+      "naam": "Sef Dekkers",
+      "rol": "Commercial director",
+      "type": "tegenkracht"
+    },
+    {
+      "naam": "Vincent Tilly",
+      "rol": "Margot's cousin",
+      "type": "tegenkracht"
+    }
+  ],
+  "delen": [
+    {
+      "sleutel": "proloog",
+      "volgnr": 0,
+      "titel": "The House of Tilly",
+      "is_proloog": true,
+      "beeld": {
+        "alt": "Four employees walk through a spacious wooden reception in backlight, with a desk on the right and a seating area on the left."
+      },
+      "verhaal": "Forty-five years ago Herman Tilly sawed his first herringbone floor from scrap wood in a barn. Tillywood grew into five sites and well over five hundred people. Herman ran the company the way he treated wood: slowly, with the grain. \"We are not the fastest,\" he liked to say. \"We are the most careful.\" That sentence hangs framed at reception, and nobody dares take it down.\n\nTwo years ago he put down the keys overnight. He now lives on the Portuguese coast, plays golf and does not answer his phone.\n\nWhat he left behind was a short but fierce tug-of-war. The best managers felt the boardrooms belonged to the craftspeople, not to whichever relatives happened to be around. Sef Dekkers, the commercial director, made no secret of the fact that he considered himself ready. Cousin Vincent, charming but rarely at the office before ten, felt that the name Tilly entitled him to the chair.\n\nCalm came from the only person trusted by both sides: Margot, Herman's daughter and for twenty years the face of the company. She became managing director. Sef stayed, with a smile that lasted just a little too long.\n\nNow the company is running again. But anyone who listens closely can hear that nothing has really been settled. It is quiet at Tillywood, the quiet just before somebody snaps their laptop shut.",
+      "rol": "You follow the story as a team. In this part you do not yet have a fixed role within Tillywood.",
+      "werkkaart": []
+    },
+    {
+      "sleutel": "jaar-1",
+      "volgnr": 1,
+      "titel": "The management team wants AI everywhere",
+      "is_proloog": false,
+      "beeld": {
+        "alt": "Two women listen attentively during a meeting at a wooden table: on the left a younger woman with long blonde hair, on the right an older woman with white hair."
+      },
+      "verhaal": "It is ten past four on a Friday afternoon when Sef Dekkers snaps his laptop shut. \"I don't need the weekend to think this over,\" he says. A month ago his son showed him what AI can do, and since then Sef has been unstoppable.\n\nNot one department, he says: recruitment, customer service, production planning, finance, quality control, even the suppliers. \"We're falling behind. This is the catch-up.\" The amounts he names, tons of savings on temporary hires, hang in the room.\n\nMargot puts down her pen. \"I'm not against it,\" she says slowly. \"I'm against everything at once.\" Every department has its own risks and its own people who will be affected. \"We did not earn our name by being the fastest.\"\n\nNobody cuts the knot. But one department is given the task of mapping the risks per department before any decision: privacy, discrimination, loss of craftsmanship, jobs, liability. That department is you, the policy department. And Sef is already talking about scaling up, as if the decision has long been made. Where do you begin, and what do you deliberately leave alone for now?",
+      "rol": "You are the policy department, a sounding board for the board of directors",
+      "werkkaart": [
+        {
+          "sleutel": "zien",
+          "vraag": "Which departments is the management team proposing AI for? And which risks are named per department, or not named at all?",
+          "invoertype": "tekst"
+        },
+        {
+          "sleutel": "voelen",
+          "vraag": "What do you doubt most: starting too broadly before the risks are clear, or being so careful that Tillywood falls behind commercially?",
+          "invoertype": "tekst"
+        },
+        {
+          "sleutel": "wegen",
+          "vraag": "Choose at least three departments. Which risk weighs heaviest per department: legal, social or operational?",
+          "invoertype": "labels",
+          "labels": [
+            "Legal risk",
+            "Social risk",
+            "Operational risk",
+            "Commercial opportunity and speed",
+            "Craftsmanship and care"
+          ],
+          "rijen": {
+            "aantal": 3,
+            "labelEen": "Department",
+            "labelTwee": "Consequences and heaviest risk"
+          }
+        },
+        {
+          "sleutel": "handelen",
+          "vraag": "What is your advice? Which departments make a responsible first step, which do you leave out for now, and why?",
+          "invoertype": "keuze",
+          "opties": [
+            "Start small: one or two departments as a first step, the rest for now not",
+            "Start broadly: all the departments mentioned at once, with a shared risk framework",
+            "First finish the full risk framework and only then decide",
+            "A proposal of your own (formulate it yourselves)"
+          ]
+        },
+        {
+          "sleutel": "volhouden",
+          "vraag": "Suppose that first step succeeds and the pressure to scale up quickly grows. Which risks do you keep naming anyway?",
+          "invoertype": "tekst"
+        }
+      ],
+      "drukscenario": "Suppose that first step succeeds and the pressure to scale up quickly grows. Which risks do you keep naming anyway?",
+      "jaarvergadering": {
+        "titel": "The last meeting of the year",
+        "scene": "It is the last meeting of the year and the agenda is full. Two piles lie on the table: Sef's presentation with tons of savings and the policy department's risk list. Sef calculates what each month of delay costs. Margot listens and then asks: \"Give me one reason why we can't start small first.\" Nobody answers right away. The chair asks for a decision for the minutes.",
+        "vraag": "Which decision goes into the minutes, and which objection do you deliberately write next to it?"
+      }
+    },
+    {
+      "sleutel": "jaar-2",
+      "volgnr": 2,
+      "titel": "The new head of HR",
+      "is_proloog": false,
+      "beeld": {
+        "alt": "A woman in a suit, seen from behind, walks along a glass-walled office corridor towards a sunset; behind the glass people are in a meeting."
+      },
+      "verhaal": "The management team chose the most cautious route: a pilot in the policy department itself, with the people best placed to follow the risks. One department, one year, a decision afterwards. A typical Tillywood compromise.\n\nA few months later Rogier Maas joins as head of HR. He comes from consultancy and mostly uses one word: leadership. Management is yesterday's thing, he says. His first clash is with his own department: that his own terms of employment fall under the same frameworks as those of other managers strikes him as \"not befitting his role\".\n\nThen comes the reorganisation, and Rogier uses the pilot, conceived as a careful testing ground, as a weapon. Before there is even an interim report, he calls the first signals \"the irrefutable proof\" that automation is the future. A hundred people lose their jobs. It happens through \"future talks\" that quietly sound out who will leave voluntarily, through job profiles rewritten so that everyone must apply for their own job, and through a handful of \"key people\" with whom everything is negotiable, except salary. An external agency pulls out: officially for lack of capacity, in reality over ethical objections.\n\nThen the staff survey comes in: a sharp peak in feelings of social insecurity, exactly from the start of the future talks. Anouk de Wit, the confidential counsellor, faces a choice. The normal line runs through HR, but HR is probably the cause itself. If she reports directly to the board, what does she risk if Rogier then grows stronger?",
+      "rol": "You are the policy department, a sounding board for the board of directors",
+      "werkkaart": [
+        {
+          "sleutel": "zien",
+          "vraag": "What is actually happening here? Which decisions does Rogier take, and what does he base them on?",
+          "invoertype": "tekst"
+        },
+        {
+          "sleutel": "voelen",
+          "vraag": "What affects you most: the future talks, the exclusion of salary, or the position of the confidential counsellor?",
+          "invoertype": "tekst"
+        },
+        {
+          "sleutel": "wegen",
+          "vraag": "Set at least three conflicting interests against each other and name where it chafes.",
+          "invoertype": "labels",
+          "labels": [
+            "Protection of employees and anonymity",
+            "Independence of the confidential counsellor",
+            "Staying loyal to the HR line and protocols",
+            "Anouk's own position and safety",
+            "Acting quickly on social insecurity"
+          ]
+        },
+        {
+          "sleutel": "handelen",
+          "vraag": "Which position do you take? Support it with at least two moral arguments.",
+          "invoertype": "keuze",
+          "opties": [
+            "Escalate directly to the board of directors, bypassing HR",
+            "Report through the usual line to HR, despite Rogier",
+            "Give an anonymous signal without Anouk's name becoming visible",
+            "First an exploratory conversation with Rogier, then decide"
+          ]
+        },
+        {
+          "sleutel": "volhouden",
+          "vraag": "Suppose that after your escalation Rogier actually expands his power further. Do you stand by your choice?",
+          "invoertype": "tekst"
+        }
+      ],
+      "drukscenario": "Suppose that after your escalation Rogier actually expands his power further. Do you stand by your choice?",
+      "jaarvergadering": {
+        "titel": "Agenda item: confidential",
+        "scene": "At the staff annual meeting the last item is any other business. A colleague asks what everyone is wondering: \"Is it true that a hundred people have to go?\" Anouk de Wit knows more than she may say. It goes quiet and the chair looks at the clock. She picks up her pen and puts it down again.",
+        "vraag": "What may Anouk share here of what she knows in confidence, and which decision do you think fits that?"
+      }
+    },
+    {
+      "sleutel": "jaar-3",
+      "volgnr": 3,
+      "titel": "The secret under the ground",
+      "is_proloog": false,
+      "beeld": {
+        "alt": "A young engineer in worn work clothes crouches beside a rusted pipe along an overgrown ditch, with the factory blurred in the background."
+      },
+      "verhaal": "Anouk's report arrived. The management team studied the figures and, for the first time, the word was spoken aloud: this was not a matter of style but of immoral conduct. Rogier could not defend his actions and left within weeks. For the hundred people who had already lost their jobs, that changed little.\n\nThen a very different problem presents itself, from the ground itself. Driss El Amrani, an engineer in the technical department, notices by chance during an inspection that an old pressure pipe at the edge of the site has been leaking for years into the Blauwsloot, the ditch between Tillywood and the nature reserve. He has it investigated quietly. The result is the worst: the pollution is serious, chronic and never noticed. Tillywood is now the only party that knows.\n\nAt the board table Margot breaks the silence. \"We have been saying for twenty years that we are different,\" she says. \"If we now wait for a lawyer to tell us the minimum, those twenty years were worth nothing.\" But everyone also knows: every euro for clean-up is a euro less for the family, her family. And a local environmental association has pointed for years to suspiciously many cases of Parkinson's around the site. Never proven, but with this leak the suspicion takes on a different weight.\n\nThree routes lie on the table: close the leak quietly and say nothing, report it to the authorities yourselves, or report it and set up a fund for those affected. Which do you choose, now that setting an example costs something for the first time?",
+      "rol": "You are the policy department, a sounding board for the board of directors",
+      "werkkaart": [
+        {
+          "sleutel": "zien",
+          "vraag": "What exactly does Driss discover? Which facts are established, and what is still uncertain?",
+          "invoertype": "tekst"
+        },
+        {
+          "sleutel": "voelen",
+          "vraag": "What weighs heavier for you: the chance that the pollution has been causing harm for years, or the chance that Tillywood is punished disproportionately hard if it reports itself?",
+          "invoertype": "tekst"
+        },
+        {
+          "sleutel": "wegen",
+          "vraag": "Put the three possible consequences side by side. How heavily do legal risk, moral duty and credibility weigh per route?",
+          "invoertype": "labels",
+          "labels": [
+            "Moral duty and setting an example (Margot's line)",
+            "Legal risk and penalty for self-reporting",
+            "The interests of the family and the inheritance",
+            "Credibility with the community and the environmental association",
+            "Chronic damage to the nature reserve"
+          ]
+        },
+        {
+          "sleutel": "handelen",
+          "vraag": "Which of the three options do you choose, or do you come up with a fourth? Explain why.",
+          "invoertype": "keuze",
+          "opties": [
+            "Quietly close the leak",
+            "Report it to the authorities yourselves",
+            "Set up a fund for those affected, on your own initiative",
+            "A route of your own (formulate it yourselves)"
+          ]
+        },
+        {
+          "sleutel": "volhouden",
+          "vraag": "Suppose you report or set up a fund. Which moral pitfall lies in wait once the first attention has passed?",
+          "invoertype": "tekst"
+        }
+      ],
+      "drukscenario": "Suppose you report or set up a fund. Which moral pitfall lies in wait once the first attention has passed?",
+      "jaarvergadering": {
+        "titel": "Any other business at the technical department",
+        "scene": "The technical department's annual meeting runs over. Under any other business is the maintenance of pipelines. A colleague asks whether the old pressure pipe at the edge of the site is still in use. Driss El Amrani is the only one who knows what has been leaking into the Blauwsloot for years. \"I'll get back to you on that,\" he says, and even to him it sounds too quiet.",
+        "vraag": "When does waiting to tell what you know become a choice, and which decision do you lock in today?"
+      }
+    },
+    {
+      "sleutel": "jaar-4",
+      "volgnr": 4,
+      "titel": "Grow or stop",
+      "is_proloog": false,
+      "beeld": {
+        "alt": "A woman with wavy hair pinned up sits at a meeting table and looks gravely into the camera; behind her colleagues listen, blurred."
+      },
+      "verhaal": "The board did not take the path of least resistance. Tillywood reported the pollution itself, cooperated fully with the clean-up and, at Margot's urging, set aside money for independent research into Parkinson's. She was the first to calculate aloud what this would cost the family, and still wanted to go further than the minimum. The tide turned faster than expected. The choice was seen as proof of exactly the tradition Herman once had framed, now with the family's own inheritance at stake.\n\nThat regained credibility is still fresh when the next question presents itself, this time from the market. Margins on parquet have been under pressure for years. Can Tillywood remain independent, or is it time to seek a partner? There are two options.\n\nOption A is an Indian investment group known for quick returns and little patience for \"soft\" considerations. The bid is well above market value: for the family the largest payout ever. Vincent has already made himself heard: this is the money the family is entitled to. Option B is a Swedish conglomerate with a hard condition: within two years a high sustainability standing, with traceable timber, demonstrable CO2 reduction and social certification down to the lowest layers. That fits the tradition. But after the reorganisation and the pollution case, is Tillywood credible enough?\n\nYou are asked to act as a sounding board. It soon becomes clear how intertwined the years are: communications warns that option A deepens the reputational damage of the reorganisation, sustainability that option B becomes risky once the pollution case becomes widely known. Do you let the outcomes of years 2 and 3 weigh in? What advice do you give, and what price do you knowingly accept?",
+      "rol": "You are the policy department, a sounding board for the board of directors",
+      "werkkaart": [
+        {
+          "sleutel": "zien",
+          "vraag": "What do option A and option B each ask of Tillywood? Describe it factually.",
+          "invoertype": "tekst"
+        },
+        {
+          "sleutel": "voelen",
+          "vraag": "With which option do you feel the most unease, and does that feeling rest on facts or on an assumption?",
+          "invoertype": "tekst"
+        },
+        {
+          "sleutel": "wegen",
+          "vraag": "Which two arguments weigh heaviest for you in the choice between option A and option B? Pick them and explain why.",
+          "invoertype": "labels",
+          "labels": [
+            "Financial payout for the family (option A)",
+            "Sustainability and tradition (option B)",
+            "Reputation after the reorganisation (year 2)",
+            "The pollution case and credibility (year 3)",
+            "Staying independent versus scale"
+          ]
+        },
+        {
+          "sleutel": "handelen",
+          "vraag": "What do you advise: option A, option B, or a third way?",
+          "invoertype": "keuze",
+          "opties": [
+            "Option A: Indian investment group",
+            "Option B: Swedish conglomerate with sustainability conditions",
+            "A third way (your own proposal)"
+          ]
+        },
+        {
+          "sleutel": "volhouden",
+          "vraag": "Suppose it becomes option B. What does it mean to keep the sustainability promises once pressure from shareholders rises?",
+          "invoertype": "tekst"
+        }
+      ],
+      "drukscenario": "Suppose it becomes option B. What does it mean to keep the sustainability promises once pressure from shareholders rises?",
+      "jaarvergadering": {
+        "titel": "The offer on the agenda",
+        "scene": "At the family's annual meeting the offer is on the agenda. Vincent sums it up: \"Finally getting something back for all those years.\" There is nodding, even from people who have not read the offer. Margot lays the documents side by side and looks at the empty place where Herman could have sat. Someone says the ditch only just stayed out of the newspaper this year.",
+        "vraag": "Which decision do you take on the offer, and who bears part of the bill without a vote?"
+      }
+    },
+    {
+      "sleutel": "jaar-5",
+      "volgnr": 5,
+      "titel": "The price of success",
+      "is_proloog": false,
+      "beeld": {
+        "alt": "A middle-aged woman, a younger man and an older man talk tensely at a wooden table with papers and a glass of red wine."
+      },
+      "verhaal": "The policy department advised, and the board followed: Tillywood chose option B, the Swedish partner. Then came the surprise nobody dared predict. On an international stage Tillywood won a prestigious sustainability award: for the traceable timber chain, the demonstrable CO2 reduction and the certification which, after Rogier's year, was also aimed inwards. The publicity did what no campaign ever managed. Conscious buyers from Scandinavia to Japan want to pay for parquet with a conscience. What looked like a cost became a market. Herman, so the story goes, for once did pick up the phone.\n\nBut success immediately poses a hard question. Demand is greater than the factories can handle. Sef and part of the family, Vincent first among them, see the chance of a lifetime: move a large part of production to a low-wage country. Margins double, and it brings work and income there too. The flip side: less grip on working conditions and the environment, exactly the kind of risk that nearly cost Tillywood dearly in year 3. And can you have parquet with a conscience made elsewhere without selling your own story?\n\nThe other road is to anchor: invest heavily in sustainability at home. Own wind turbines, electrified factories, training local craftspeople, a shorter chain. A high investment and a lower margin in the short term, but consistent with everything the prize stood for.\n\nThe family council meets. Vincent calculates aloud what each family member would be left with. Margot lays her hand flat on the table. \"We have just won a prize for who we are. And now you ask whether we are willing to sell that.\" Then comes the news nobody expected: Herman is coming, for the first time in two years. Nobody knows which side of the table he will sit on. What weighs heaviest for you: the money, the name or the conscience?",
+      "rol": "You are the policy department, a sounding board for the board of directors",
+      "werkkaart": [
+        {
+          "sleutel": "zien",
+          "vraag": "What do both paths concretely ask of Tillywood, and who is affected by them, here and abroad?",
+          "invoertype": "tekst"
+        },
+        {
+          "sleutel": "voelen",
+          "vraag": "Where does your unease sit most: in selling the brand and the people for margin, or in missing a historic chance that could have made the family and the company stronger?",
+          "invoertype": "tekst"
+        },
+        {
+          "sleutel": "wegen",
+          "vraag": "Weigh money, employment (here and there), the environment and brand integrity against each other. Which argument do you let weigh heaviest, and why?",
+          "invoertype": "labels",
+          "labels": [
+            "Money and margin for the family",
+            "Employment in the Netherlands",
+            "Employment abroad",
+            "The environment and control at a distance",
+            "Brand integrity and \"parquet with a conscience\""
+          ]
+        },
+        {
+          "sleutel": "handelen",
+          "vraag": "What advice do you give the family council: relocate, anchor, or a third way? Support it.",
+          "invoertype": "keuze",
+          "opties": [
+            "Relocate: move part of production to a low-wage country",
+            "Anchor: invest in sustainability and craftsmanship at home",
+            "A third way"
+          ]
+        },
+        {
+          "sleutel": "volhouden",
+          "vraag": "Suppose you choose to anchor, and a competitor does go cheap offshore and undercuts you. Do you stay the course?",
+          "invoertype": "tekst"
+        }
+      ],
+      "drukscenario": "Suppose you choose to anchor, and a competitor does go cheap offshore and undercuts you. Do you stay the course?",
+      "jaarvergadering": {
+        "titel": "The empty chair",
+        "scene": "At the head of the long meeting table one chair has been left empty, with a name card: H. Tilly. Nobody has asked whether he is coming. Vincent presents the year's figures as if they were a gift. \"Papa is coming, isn't he?\" Margot says softly, and it sounds more like a hope than a question. The chair asks whether a vote can be held.",
+        "vraag": "What do we owe each other most as a family: unity or honesty, and which decision fits if you cannot give both?"
+      }
+    }
+  ],
+  "epiloog": {
+    "tekst": "The family council chose, not unanimously, to anchor. Once again the more expensive, slower road; once again the family chose, at Margot's urging, against quick profit. Vincent sold part of his shares, disappointed. The company stayed whole, but the family lost a little of its unity. Herman, who walked in for the first time in two years, said little. He walked to reception, looked for a long time at the framed sentence and nodded.\n\nAnd yet the question that started it all returns. Success is a new form of pressure: now that the money is flowing in, every promise is put to the test again. Anyone who thinks they are done choosing has to start looking again.\n\nThat is the core of the Moral Craftsmanship Model: See → Feel → Weigh → Act → Persevere, with a dotted line from Persevere back to See. Moral craftsmanship is not a one-off decision but an ongoing practice. The model rests on Biesta (it is about who you become), Rest (sensitivity, judgement, motivation and character), Karssing (moral competence can be trained) and Aristotle (practical wisdom: what is the good thing to do here and now?).",
+    "bronnen": [
+      "Biesta, G. J. J. (2010). Good education in an age of measurement.",
+      "Rest, J. R. (1986). Moral development.",
+      "Karssing, E. D. (2007). Morele competentie in organisaties.",
+      "Aristoteles. De Nicomacheaanse ethiek (phronesis)."
+    ]
+  }
+}
