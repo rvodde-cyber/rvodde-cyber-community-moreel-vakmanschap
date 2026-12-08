@@ -3962,7 +3962,11 @@
       "student_en": "WB-MW133-ONDERNEMEN-EN_student-version.docx",
       "docent_en": "WB-MW133-ONDERNEMEN-EN_teacher-version.docx"
     },
-    "sfeerbeeld": "WB-MW133-ONDERNEMEN-NL.jpg"
+    "sfeerbeeld": "WB-MW133-ONDERNEMEN-NL.jpg",
+    "thema_ids": [
+      "dialoog",
+      "leiderschap-organisatiecultuur"
+    ]
   },
   {
     "id": "MV_102",
@@ -4010,7 +4014,11 @@
       "student_en": null,
       "docent_en": null
     },
-    "sfeerbeeld": null
+    "sfeerbeeld": null,
+    "thema_ids": [
+      "waarden-integriteit",
+      "afweging-besluitvorming"
+    ]
   },
   {
     "id": "MV_103",
@@ -4059,7 +4067,11 @@
       "student_en": null,
       "docent_en": null
     },
-    "sfeerbeeld": null
+    "sfeerbeeld": null,
+    "thema_ids": [
+      "zelfkennis-reflectie",
+      "koers-houden"
+    ]
   },
   {
     "id": "MV_104",
@@ -4107,7 +4119,11 @@
       "student_en": null,
       "docent_en": null
     },
-    "sfeerbeeld": null
+    "sfeerbeeld": null,
+    "thema_ids": [
+      "zelfkennis-reflectie",
+      "waarden-integriteit"
+    ]
   },
   {
     "id": "MV_105",
@@ -4155,6 +4171,10 @@
       "student_en": null,
       "docent_en": null
     },
-    "sfeerbeeld": null
+    "sfeerbeeld": null,
+    "thema_ids": [
+      "leiderschap-organisatiecultuur",
+      "waarden-integriteit"
+    ]
   }
 ]
