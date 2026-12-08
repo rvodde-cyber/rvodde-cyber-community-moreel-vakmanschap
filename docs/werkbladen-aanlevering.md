@@ -129,7 +129,7 @@ Geen spaties of accenten in bestandsnamen. Maximaal 20 MB per bestand (waarschuw
 ## Checklist
 
 - [ ] `id` uniek, niet MV_22, niet in `bibliotheekData.js`; nieuwe items vanaf **MV_62**
-- [ ] Alle verplichte velden ingevuld; `licentie`: **CC BY-SA 4.0**; **CC BY-NC-SA 4.0** alleen bij bewerking van NC-materiaal
+- [ ] Alle verplichte velden ingevuld; `licentie`: **CC BY-NC-SA 4.0** (hele site); alleen bij een bewerking van een CC BY-SA-bron blijft het CC BY-SA 4.0
 - [ ] `fasen`, `complexiteit` en `niveau` geldig
 - [ ] NL-bestanden aanwezig op schijf als niet `null`
 - [ ] Bestandsnamen zonder spaties/accenten (productieconventie hierboven)

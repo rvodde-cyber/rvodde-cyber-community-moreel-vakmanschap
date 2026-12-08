@@ -48,7 +48,9 @@
  "werkvormen": [
   {
    "id": "MW01",
-   "thema_ids": ["dialoog"],
+   "thema_ids": [
+    "dialoog"
+   ],
    "titel": {
     "nl": "Socratisch gesprek",
     "en": "Socratic dialogue"
@@ -92,13 +94,16 @@
     "Heckmann, G. (1981). Das sokratische Gespräch: Erfahrungen in philosophischen Hochschulseminaren. Schroedel.",
     "Kessels, J., Boers, E., & Mostert, P. (2002). Vrije ruimte: Filosoferen in organisaties. Boom."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW02",
-   "thema_ids": ["waarden-integriteit","dialoog"],
+   "thema_ids": [
+    "waarden-integriteit",
+    "dialoog"
+   ],
    "titel": {
     "nl": "Moreel beraad – dilemmamethode",
     "en": "Moral case deliberation – dilemma method"
@@ -141,13 +146,17 @@
    "bronnen_apa": [
     "Stolper, M., Molewijk, B., & Widdershoven, G. (2016). Bioethics education in clinical settings: Theory and practice of the dilemma method of moral case deliberation. BMC Medical Ethics, 17, Article 45. https://doi.org/10.1186/s12910-016-0125-1"
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "Methode gebaseerd op Stolper, M., Molewijk, B., & Widdershoven, G. (2016), BMC Medical Ethics, CC BY 4.0.",
    "status_bron": "verzameld"
   },
   {
    "id": "MW03",
-   "thema_ids": ["waarden-integriteit","afweging-besluitvorming","dialoog"],
+   "thema_ids": [
+    "waarden-integriteit",
+    "afweging-besluitvorming",
+    "dialoog"
+   ],
    "titel": {
     "nl": "Nijmeegse methode voor moreel beraad",
     "en": "Nijmegen method of ethical case deliberation"
@@ -189,13 +198,15 @@
    "bronnen_apa": [
     "Steinkamp, N., & Gordijn, B. (2003). Ethical case deliberation on the ward: A comparison of four methods. Medicine, Health Care and Philosophy, 6(3), 235–246. https://doi.org/10.1023/A:1025928617468"
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW04",
-   "thema_ids": ["dialoog"],
+   "thema_ids": [
+    "dialoog"
+   ],
    "titel": {
     "nl": "Filosoferen met studenten (onderzoeksgemeenschap)",
     "en": "Community of Inquiry (Philosophy for Children)"
@@ -236,13 +247,16 @@
    "bronnen_apa": [
     "Lipman, M. (2003). Thinking in education (2nd ed.). Cambridge University Press."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW05",
-   "thema_ids": ["identiteit-achtergrond","dialoog"],
+   "thema_ids": [
+    "identiteit-achtergrond",
+    "dialoog"
+   ],
    "titel": {
     "nl": "Cultuurcirkel",
     "en": "Culture circle (círculo de cultura)"
@@ -283,13 +297,16 @@
    "bronnen_apa": [
     "Freire, P. (1970). Pedagogy of the oppressed. Herder and Herder."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW06",
-   "thema_ids": ["waarden-integriteit","dialoog"],
+   "thema_ids": [
+    "waarden-integriteit",
+    "dialoog"
+   ],
    "titel": {
     "nl": "Gesprekscirkel",
     "en": "Talking circle / peacemaking circle"
@@ -332,13 +349,15 @@
    "bronnen_apa": [
     "Pranis, K. (2005). The little book of circle processes: A new/old approach to peacemaking. Good Books."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW07",
-   "thema_ids": ["dialoog"],
+   "thema_ids": [
+    "dialoog"
+   ],
    "titel": {
     "nl": "Ubuntu-/indabagesprek",
     "en": "Ubuntu dialogue / indaba"
@@ -379,13 +398,16 @@
    "bronnen_apa": [
     "Metz, T. (2011). Ubuntu as a moral theory and human rights in South Africa. African Human Rights Law Journal, 11(2), 532–559."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW08",
-   "thema_ids": ["zelfkennis-reflectie","waarden-integriteit"],
+   "thema_ids": [
+    "zelfkennis-reflectie",
+    "waarden-integriteit"
+   ],
    "titel": {
     "nl": "Ethische cyclus",
     "en": "Ethical cycle"
@@ -428,13 +450,16 @@
    "bronnen_apa": [
     "Van de Poel, I., & Royakkers, L. (2011). Ethics, technology, and engineering: An introduction. Wiley-Blackwell."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW09",
-   "thema_ids": ["identiteit-achtergrond","leiderschap-organisatiecultuur"],
+   "thema_ids": [
+    "identiteit-achtergrond",
+    "leiderschap-organisatiecultuur"
+   ],
    "titel": {
     "nl": "Vier-kwadrantenmethode",
     "en": "Four Box Method"
@@ -476,13 +501,15 @@
    "bronnen_apa": [
     "Jonsen, A. R., Siegler, M., & Winslade, W. J. (2022). Clinical ethics: A practical approach to ethical decisions in clinical medicine (9th ed.). McGraw Hill."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW10",
-   "thema_ids": ["leiderschap-organisatiecultuur"],
+   "thema_ids": [
+    "leiderschap-organisatiecultuur"
+   ],
    "titel": {
     "nl": "Ethische matrix",
     "en": "Ethical matrix"
@@ -524,7 +551,7 @@
    "bronnen_apa": [
     "Mepham, B. (2000). A framework for the ethical analysis of novel foods: The ethical matrix. Journal of Agricultural and Environmental Ethics, 12(2), 165–176. https://doi.org/10.1023/A:1009542714497"
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
@@ -572,7 +599,7 @@
    "bronnen_apa": [
     "Velasquez, M., Moberg, D., Meyer, M. J., Shanks, T., McLean, M. R., DeCosse, D., André, C., Hanson, K. O., Raicu, I., & Kwan, J. (2021). A framework for ethical decision making. Markkula Center for Applied Ethics, Santa Clara University. https://www.scu.edu/ethics/ethics-resources/a-framework-for-ethical-decision-making/"
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
@@ -621,13 +648,15 @@
    "bronnen_apa": [
     "Kidder, R. M. (1995). How good people make tough choices: Resolving the dilemmas of ethical living. William Morrow."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW13",
-   "thema_ids": ["leiderschap-organisatiecultuur"],
+   "thema_ids": [
+    "leiderschap-organisatiecultuur"
+   ],
    "titel": {
     "nl": "Sluier van onwetendheid",
     "en": "Veil of ignorance exercise"
@@ -669,7 +698,7 @@
    "bronnen_apa": [
     "Rawls, J. (1971). A theory of justice. Harvard University Press."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
@@ -717,13 +746,16 @@
    "bronnen_apa": [
     "Freeman, R. E. (1984). Strategic management: A stakeholder approach. Pitman."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW15",
-   "thema_ids": ["waarden-integriteit","dialoog"],
+   "thema_ids": [
+    "waarden-integriteit",
+    "dialoog"
+   ],
    "titel": {
     "nl": "Begeleidingsethiek",
     "en": "Guidance ethics approach"
@@ -766,13 +798,15 @@
    "bronnen_apa": [
     "Verbeek, P.-P., & Tijink, D. (2019). Aanpak begeleidingsethiek: Een methode om ethisch te kijken naar technologie in de praktijk. ECP | Platform voor de InformatieSamenleving. https://ecp.nl/project/aanpak-begeleidingsethiek/"
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW16",
-   "thema_ids": ["waarden-integriteit"],
+   "thema_ids": [
+    "waarden-integriteit"
+   ],
    "titel": {
     "nl": "Stem geven aan waarden",
     "en": "Giving Voice to Values (approach)"
@@ -815,7 +849,7 @@
    "bronnen_apa": [
     "Gentile, M. C. (2010). Giving voice to values: How to speak your mind when you know what's right. Yale University Press."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
@@ -864,7 +898,7 @@
    "bronnen_apa": [
     "Boal, A. (1979). Theatre of the oppressed. Urizen Books."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
@@ -912,13 +946,15 @@
    "bronnen_apa": [
     "Klein, G. (2007). Performing a project premortem. Harvard Business Review, 85(9), 18–19."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW19",
-   "thema_ids": ["moed-handelen"],
+   "thema_ids": [
+    "moed-handelen"
+   ],
    "titel": {
     "nl": "Talisman van Gandhi",
     "en": "Gandhi's talisman"
@@ -961,13 +997,16 @@
    "bronnen_apa": [
     "Pyarelal. (1958). Mahatma Gandhi: The last phase (Vol. 2). Navajivan."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW20",
-   "thema_ids": ["afweging-besluitvorming","dialoog"],
+   "thema_ids": [
+    "afweging-besluitvorming",
+    "dialoog"
+   ],
    "titel": {
     "nl": "Ethics Bowl",
     "en": "Ethics Bowl"
@@ -1008,13 +1047,15 @@
    "bronnen_apa": [
     "Ladenson, R. F. (2001). The educational significance of the Ethics Bowl. Teaching Ethics, 1(1), 63–78."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW21",
-   "thema_ids": ["dialoog"],
+   "thema_ids": [
+    "dialoog"
+   ],
    "titel": {
     "nl": "Gestructureerde academische controverse",
     "en": "Structured Academic Controversy"
@@ -1056,13 +1097,16 @@
    "bronnen_apa": [
     "Johnson, D. W., & Johnson, R. T. (1993). Creative and critical thinking through academic controversy. American Behavioral Scientist, 37(1), 40–53. https://doi.org/10.1177/0002764293037001005"
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW22",
-   "thema_ids": ["waarden-integriteit","dialoog"],
+   "thema_ids": [
+    "waarden-integriteit",
+    "dialoog"
+   ],
    "titel": {
     "nl": "Dilemmadiscussie",
     "en": "Moral dilemma discussion"
@@ -1104,13 +1148,16 @@
    "bronnen_apa": [
     "Blatt, M. M., & Kohlberg, L. (1975). The effects of classroom moral discussion upon children's level of moral judgment. Journal of Moral Education, 4(2), 129–161. https://doi.org/10.1080/0305724750040207"
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW23",
-   "thema_ids": ["waarden-integriteit","dialoog"],
+   "thema_ids": [
+    "waarden-integriteit",
+    "dialoog"
+   ],
    "titel": {
     "nl": "Waardenlijn",
     "en": "Values continuum / values line"
@@ -1148,13 +1195,16 @@
    "let_op": "Druk om in de middengroep te blijven.",
    "bron_kort": "—",
    "bronnen_apa": [],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW24",
-   "thema_ids": ["waarden-integriteit","dialoog"],
+   "thema_ids": [
+    "waarden-integriteit",
+    "dialoog"
+   ],
    "titel": {
     "nl": "Vier hoeken",
     "en": "Four corners"
@@ -1191,13 +1241,16 @@
    "let_op": "—",
    "bron_kort": "—",
    "bronnen_apa": [],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW25",
-   "thema_ids": ["dialoog","waarden-integriteit"],
+   "thema_ids": [
+    "dialoog",
+    "waarden-integriteit"
+   ],
    "titel": {
     "nl": "Vissenkom",
     "en": "Fishbowl discussion"
@@ -1234,13 +1287,15 @@
    "let_op": "—",
    "bron_kort": "—",
    "bronnen_apa": [],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW26",
-   "thema_ids": ["dialoog"],
+   "thema_ids": [
+    "dialoog"
+   ],
    "titel": {
     "nl": "Advocaat van de duivel",
     "en": "Devil's advocate"
@@ -1280,13 +1335,16 @@
    "let_op": "Rol expliciet benoemen en afsluiten.",
    "bron_kort": "—",
    "bronnen_apa": [],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW27",
-   "thema_ids": ["zelfkennis-reflectie","waarden-integriteit"],
+   "thema_ids": [
+    "zelfkennis-reflectie",
+    "waarden-integriteit"
+   ],
    "titel": {
     "nl": "Waardenverheldering",
     "en": "Values clarification"
@@ -1328,13 +1386,15 @@
    "bronnen_apa": [
     "Raths, L. E., Harmin, M., & Simon, S. B. (1966). Values and teaching: Working with values in the classroom. Charles E. Merrill."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW28",
-   "thema_ids": ["zelfkennis-reflectie"],
+   "thema_ids": [
+    "zelfkennis-reflectie"
+   ],
    "titel": {
     "nl": "Kritisch-incidentbeschrijving",
     "en": "Critical incident analysis"
@@ -1378,13 +1438,15 @@
    "bronnen_apa": [
     "Flanagan, J. C. (1954). The critical incident technique. Psychological Bulletin, 51(4), 327–358. https://doi.org/10.1037/h0061470"
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW29",
-   "thema_ids": ["moed-handelen"],
+   "thema_ids": [
+    "moed-handelen"
+   ],
    "titel": {
     "nl": "Ethiekcanvas",
     "en": "Ethics Canvas"
@@ -1526,7 +1588,9 @@
   },
   {
    "id": "MW32",
-   "thema_ids": ["waarden-integriteit"],
+   "thema_ids": [
+    "waarden-integriteit"
+   ],
    "titel": {
     "nl": "Gevolgenscan",
     "en": "Consequence Scanning"
@@ -1569,13 +1633,16 @@
    "bronnen_apa": [
     "Doteveryone. (2019). Consequence scanning: An agile practice for responsible innovators. https://doteveryone.org.uk/project/consequence-scanning/"
    ],
-   "licentie_werkblad": "CC BY-NC-SA 4.0 (of methode in eigen woorden → CC BY-SA 4.0)",
+   "licentie_werkblad": "CC BY-SA 4.0",
    "naamsvermelding_bron": "Gebaseerd op Consequence Scanning – Doteveryone – CC BY-NC-SA 4.0 – https://doteveryone.org.uk/project/consequence-scanning/",
    "status_bron": "verzameld"
   },
   {
    "id": "MW33",
-   "thema_ids": ["denkfouten-valkuilen","leiderschap-organisatiecultuur"],
+   "thema_ids": [
+    "denkfouten-valkuilen",
+    "leiderschap-organisatiecultuur"
+   ],
    "titel": {
     "nl": "Risicozones van technologie",
     "en": "Ethical OS risk zones"
@@ -1616,7 +1683,7 @@
    "bronnen_apa": [
     "Institute for the Future & Omidyar Network. (2018). Ethical OS toolkit: A guide to anticipating the future impact of today's technology. https://ethicalos.org/"
    ],
-   "licentie_werkblad": "CC BY-NC-SA 4.0 (of methode in eigen woorden → CC BY-SA 4.0)",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "Gebaseerd op Ethical OS Toolkit – Institute for the Future & Omidyar Network – CC BY-NC-SA 4.0 – https://ethicalos.org/",
    "status_bron": "verzameld"
   },
@@ -1665,7 +1732,7 @@
    "bronnen_apa": [
     "Urquhart, L. D., & Craigon, P. J. (2021). The Moral-IT Deck: A tool for ethics by design. Journal of Responsible Innovation, 8(1), 94–126. https://doi.org/10.1080/23299460.2021.1880112"
    ],
-   "licentie_werkblad": "CC BY-NC-SA 4.0 (of methode in eigen woorden → CC BY-SA 4.0)",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "Gebaseerd op The Moral-IT Deck – Urquhart & Craigon, University of Nottingham – CC BY-NC-SA 4.0",
    "status_bron": "verzameld"
   },
@@ -1713,13 +1780,15 @@
    "bronnen_apa": [
     "Embedded EthiCS @ Harvard. (z.d.). Instructor guides and modules. Harvard University. https://embeddedethics.seas.harvard.edu/modules/"
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "Gebaseerd op Embedded EthiCS @ Harvard – Harvard University – CC BY 4.0 – https://embeddedethics.seas.harvard.edu/",
    "status_bron": "verzameld"
   },
   {
    "id": "MW36",
-   "thema_ids": ["identiteit-achtergrond"],
+   "thema_ids": [
+    "identiteit-achtergrond"
+   ],
    "titel": {
     "nl": "Open leerboek: Introduction to Philosophy: Ethics",
     "en": "Open textbook: Introduction to Philosophy: Ethics"
@@ -1760,7 +1829,7 @@
    "bronnen_apa": [
     "Matthews, G. (Red.). (2019). Introduction to philosophy: Ethics. Rebus Community. https://press.rebus.community/intro-to-phil-ethics/"
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "Gebaseerd op Introduction to Philosophy: Ethics – G. Matthews (Red.), Rebus Community – CC BY 4.0",
    "status_bron": "verzameld"
   },
@@ -1804,13 +1873,15 @@
    "bronnen_apa": [
     "Shea, B. (2023). Ethical explorations: Moral dilemmas in a universe of possibilities. Thoughtful Noodle Books. https://mlpp.pressbooks.pub/ethicalexplorations/"
    ],
-   "licentie_werkblad": "CC BY-NC-SA 4.0 (of methode in eigen woorden → CC BY-SA 4.0)",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "Gebaseerd op Ethical Explorations – Brendan Shea – CC BY-NC 4.0",
    "status_bron": "verzameld"
   },
   {
    "id": "MW38",
-   "thema_ids": ["waarden-integriteit"],
+   "thema_ids": [
+    "waarden-integriteit"
+   ],
    "titel": {
     "nl": "Envisioning Cards (Value Sensitive Design)",
     "en": "Envisioning Cards"
@@ -1851,7 +1922,7 @@
    "bronnen_apa": [
     "Friedman, B., Nathan, L. P., Kane, S., & Lin, J. (2011). Envisioning Cards: A value sensitive design toolkit. University of Washington. https://vsdesign.org/toolkits/envisioningcards/"
    ],
-   "licentie_werkblad": "n.v.t. – alleen verwijzen",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
@@ -1899,13 +1970,15 @@
    "bronnen_apa": [
     "Utrecht Data School. (z.d.). De Ethische Data Assistent (DEDA). Universiteit Utrecht. https://dataschool.nl/en/tools/data-ethics-decision-aid-deda/"
    ],
-   "licentie_werkblad": "n.v.t. – alleen verwijzen",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW40",
-   "thema_ids": ["waarden-integriteit"],
+   "thema_ids": [
+    "waarden-integriteit"
+   ],
    "titel": {
     "nl": "Tarot Cards of Tech",
     "en": "Tarot Cards of Tech"
@@ -1946,13 +2019,15 @@
    "bronnen_apa": [
     "Artefact. (2018). The tarot cards of tech. https://tarotcardsoftech.artefactgroup.com/"
    ],
-   "licentie_werkblad": "n.v.t. – alleen verwijzen",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW41",
-   "thema_ids": ["dialoog"],
+   "thema_ids": [
+    "dialoog"
+   ],
    "titel": {
     "nl": "Konstanz-methode voor dilemmadiscussie (KMDD®)",
     "en": "Konstanz Method of Dilemma Discussion"
@@ -1994,13 +2069,16 @@
    "bronnen_apa": [
     "Lind, G. (2016). How to teach morality: Promoting deliberation and discussion, reducing violence and deceit. Logos."
    ],
-   "licentie_werkblad": "n.v.t. – alleen verwijzen",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW42",
-   "thema_ids": ["afweging-besluitvorming","dialoog"],
+   "thema_ids": [
+    "afweging-besluitvorming",
+    "dialoog"
+   ],
    "titel": {
     "nl": "Deep Democracy (Lewis-methode)",
     "en": "Deep Democracy – The Lewis Method"
@@ -2042,13 +2120,15 @@
    "bronnen_apa": [
     "Lewis, M. (2008). Inside the no: Five steps to decisions that last. Myrna Lewis."
    ],
-   "licentie_werkblad": "n.v.t. – alleen verwijzen",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW43",
-   "thema_ids": ["dialoog"],
+   "thema_ids": [
+    "dialoog"
+   ],
    "titel": {
     "nl": "Zes denkhoeden",
     "en": "Six Thinking Hats"
@@ -2090,13 +2170,17 @@
    "bronnen_apa": [
     "De Bono, E. (1985). Six thinking hats. Little, Brown."
    ],
-   "licentie_werkblad": "n.v.t. – alleen verwijzen",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW44",
-   "thema_ids": ["zelfkennis-reflectie","denkfouten-valkuilen","moed-handelen"],
+   "thema_ids": [
+    "zelfkennis-reflectie",
+    "denkfouten-valkuilen",
+    "moed-handelen"
+   ],
    "titel": {
     "nl": "Ethics Unwrapped (video's)",
     "en": "Ethics Unwrapped"
@@ -2138,13 +2222,15 @@
    "bronnen_apa": [
     "Ethics Unwrapped. (z.d.). About. McCombs School of Business, The University of Texas at Austin. https://ethicsunwrapped.utexas.edu/about"
    ],
-   "licentie_werkblad": "n.v.t. – alleen verwijzen",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW45",
-   "thema_ids": ["empathie-perspectief"],
+   "thema_ids": [
+    "empathie-perspectief"
+   ],
    "titel": {
     "nl": "Dilemmaverhaal",
     "en": "African dilemma tale"
@@ -2183,13 +2269,15 @@
    "bronnen_apa": [
     "Bascom, W. R. (1975). African dilemma tales. Mouton."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW46",
-   "thema_ids": ["dialoog"],
+   "thema_ids": [
+    "dialoog"
+   ],
    "titel": {
     "nl": "Palavergesprek",
     "en": "Palaver (arbre à palabres)"
@@ -2229,13 +2317,16 @@
    "bronnen_apa": [
     "Bidima, J.-G. (1997). La palabre: Une juridiction de la parole. Michalon."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW47",
-   "thema_ids": ["leiderschap-organisatiecultuur","dialoog"],
+   "thema_ids": [
+    "leiderschap-organisatiecultuur",
+    "dialoog"
+   ],
    "titel": {
     "nl": "Kgotla-beraad (leider spreekt als laatste)",
     "en": "Kgotla deliberation"
@@ -2278,13 +2369,15 @@
    "bronnen_apa": [
     "Moumakwa, P. C. (2011). The Botswana kgotla system: A mechanism for traditional conflict resolution in modern Botswana [Masterscriptie, Universitetet i Tromsø]. https://munin.uit.no/handle/10037/3211"
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW48",
-   "thema_ids": ["dialoog"],
+   "thema_ids": [
+    "dialoog"
+   ],
    "titel": {
     "nl": "Consensusberaad (naar Wiredu)",
     "en": "Consensus deliberation (Wiredu)"
@@ -2326,13 +2419,15 @@
    "bronnen_apa": [
     "Wiredu, K. (1996). Cultural universals and particulars: An African perspective. Indiana University Press."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW49",
-   "thema_ids": ["zelfkennis-reflectie"],
+   "thema_ids": [
+    "zelfkennis-reflectie"
+   ],
    "titel": {
     "nl": "Wijzeninterview (sagefilosofie)",
     "en": "Sage philosophy interview"
@@ -2376,13 +2471,15 @@
     "Oruka, H. O. (Red.). (1990). Sage philosophy: Indigenous thinkers and modern debate on African philosophy. E. J. Brill.",
     "Presbey, G. M. (z.d.). African sage philosophy. Internet Encyclopedia of Philosophy. https://iep.utm.edu/african-sage/"
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW50",
-   "thema_ids": ["dialoog"],
+   "thema_ids": [
+    "dialoog"
+   ],
    "titel": {
     "nl": "Spreekwoordengesprek",
     "en": "Proverb dialogue"
@@ -2422,13 +2519,16 @@
    "bronnen_apa": [
     "Gyekye, K. (1995). An essay on African philosophical thought: The Akan conceptual scheme (Rev. ed.). Temple University Press."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW51",
-   "thema_ids": ["waarden-integriteit","empathie-perspectief"],
+   "thema_ids": [
+    "waarden-integriteit",
+    "empathie-perspectief"
+   ],
    "titel": {
     "nl": "Anansi-verhaal: slim of fout?",
     "en": "Anansi story discussion"
@@ -2470,13 +2570,16 @@
    "bronnen_apa": [
     "Rattray, R. S. (1930). Akan-Ashanti folk-tales. Clarendon Press."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "Verhaal naar Rattray, R. S. (1930), Akan-Ashanti folk-tales – publiek domein.",
    "status_bron": "verzameld"
   },
   {
    "id": "MW52",
-   "thema_ids": ["waarden-integriteit","zelfkennis-reflectie"],
+   "thema_ids": [
+    "waarden-integriteit",
+    "zelfkennis-reflectie"
+   ],
    "titel": {
     "nl": "Ma'at-weging: eigen verklaringen",
     "en": "Weighing of the heart (Ma'at)"
@@ -2520,13 +2623,16 @@
     "Budge, E. A. W. (1895). The Book of the Dead: The Papyrus of Ani in the British Museum. British Museum.",
     "Karenga, M. (2004). Maat, the moral ideal in ancient Egypt: A study in classical African ethics. Routledge."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "Gebaseerd op Budge, E. A. W. (1895), The Book of the Dead – publiek domein.",
    "status_bron": "verzameld"
   },
   {
    "id": "MW53",
-   "thema_ids": ["koers-houden","dialoog"],
+   "thema_ids": [
+    "koers-houden",
+    "dialoog"
+   ],
    "titel": {
     "nl": "De welsprekende boer: pleidooi voor recht",
     "en": "The Eloquent Peasant"
@@ -2569,13 +2675,15 @@
    "bronnen_apa": [
     "Lichtheim, M. (1973). Ancient Egyptian literature: Vol. 1. The Old and Middle Kingdoms. University of California Press."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW54",
-   "thema_ids": ["zelfkennis-reflectie"],
+   "thema_ids": [
+    "zelfkennis-reflectie"
+   ],
    "titel": {
     "nl": "Sankofa-reflectie",
     "en": "Sankofa reflection"
@@ -2618,13 +2726,17 @@
    "bronnen_apa": [
     "Temple, C. N. (2010). The emergence of Sankofa practice in the United States: A modern history. Journal of Black Studies, 41(1), 127–150. https://doi.org/10.1177/0021934709332464"
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW55",
-   "thema_ids": ["waarden-integriteit","leiderschap-organisatiecultuur","zelfkennis-reflectie"],
+   "thema_ids": [
+    "waarden-integriteit",
+    "leiderschap-organisatiecultuur",
+    "zelfkennis-reflectie"
+   ],
    "titel": {
     "nl": "Adinkra-waardensymbolen",
     "en": "Adinkra values symbols"
@@ -2666,13 +2778,16 @@
    "bronnen_apa": [
     "Willis, W. B. (1998). The Adinkra dictionary: A visual primer on the language of Adinkra. Pyramid Complex."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW56",
-   "thema_ids": ["waarden-integriteit","zelfkennis-reflectie"],
+   "thema_ids": [
+    "waarden-integriteit",
+    "zelfkennis-reflectie"
+   ],
    "titel": {
     "nl": "Karakterkaart van de omoluabi",
     "en": "Omoluabi character map"
@@ -2715,13 +2830,17 @@
    "bronnen_apa": [
     "Gbadegesin, S. (1991). African philosophy: Traditional Yoruba philosophy and contemporary African realities. Peter Lang."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW57",
-   "thema_ids": ["identiteit-achtergrond","zelfkennis-reflectie","waarden-integriteit"],
+   "thema_ids": [
+    "identiteit-achtergrond",
+    "zelfkennis-reflectie",
+    "waarden-integriteit"
+   ],
    "titel": {
     "nl": "Levensboom",
     "en": "Tree of Life (narrative approach)"
@@ -2765,13 +2884,16 @@
     "Ncube, N. (2006). The Tree of Life Project: Using narrative ideas in work with vulnerable children in Southern Africa. International Journal of Narrative Therapy and Community Work, 2006(1), 3–16.",
     "Denborough, D. (2008). Collective narrative practice: Responding to individuals, groups, and communities who have experienced trauma. Dulwich Centre Publications."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW58",
-   "thema_ids": ["zelfkennis-reflectie","moed-handelen"],
+   "thema_ids": [
+    "zelfkennis-reflectie",
+    "moed-handelen"
+   ],
    "titel": {
     "nl": "Heldenboek",
     "en": "Hero Book"
@@ -2812,13 +2934,16 @@
    "bronnen_apa": [
     "Morgan, J. (2006). Making a hero book: A guide for facilitators. REPSSI."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW59",
-   "thema_ids": ["zelfkennis-reflectie","vertrouwen-relaties"],
+   "thema_ids": [
+    "zelfkennis-reflectie",
+    "vertrouwen-relaties"
+   ],
    "titel": {
     "nl": "Mmogo-methode",
     "en": "Mmogo-method"
@@ -2859,13 +2984,15 @@
    "bronnen_apa": [
     "Roos, V. (2008). The Mmogo-method: Discovering symbolic community interactions. Journal of Psychology in Africa, 18(4), 659–668."
    ],
-   "licentie_werkblad": "n.v.t. – alleen verwijzen",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW60",
-   "thema_ids": ["dialoog"],
+   "thema_ids": [
+    "dialoog"
+   ],
    "titel": {
     "nl": "Ontwikkelingstheater",
     "en": "Theatre for Development"
@@ -2905,13 +3032,16 @@
    "bronnen_apa": [
     "Mda, Z. (1993). When people play people: Development communication through theatre. Witwatersrand University Press."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW61",
-   "thema_ids": ["zelfkennis-reflectie","dialoog"],
+   "thema_ids": [
+    "zelfkennis-reflectie",
+    "dialoog"
+   ],
    "titel": {
     "nl": "Getuigen – erkennen – herstellen",
     "en": "Testimony – acknowledgement – repair (TRC)"
@@ -2954,13 +3084,15 @@
     "Tutu, D. (1999). No future without forgiveness. Doubleday.",
     "Gobodo-Madikizela, P. (2003). A human being died that night: A South African story of forgiveness. Houghton Mifflin."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW62",
-   "thema_ids": ["dialoog"],
+   "thema_ids": [
+    "dialoog"
+   ],
    "titel": {
     "nl": "Kampvuurgesprek (naar Fambul Tok)",
     "en": "Bonfire dialogue (after Fambul Tok)"
@@ -3003,13 +3135,15 @@
    "bronnen_apa": [
     "Catalyst for Peace & Fambul Tok Sierra Leone. (z.d.). The nuts and bolts of the Fambul Tok process. https://www.fambultok.org/programs/reconciliation"
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW63",
-   "thema_ids": ["waarden-integriteit"],
+   "thema_ids": [
+    "waarden-integriteit"
+   ],
    "titel": {
     "nl": "Integriteitsraad (naar de bashingantahe)",
     "en": "Integrity council (bashingantahe)"
@@ -3051,13 +3185,15 @@
    "bronnen_apa": [
     "Huyse, L., & Salter, M. (Red.). (2008). Traditional justice and reconciliation after violent conflict: Learning from African experiences. International IDEA."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW64",
-   "thema_ids": ["zelfkennis-reflectie"],
+   "thema_ids": [
+    "zelfkennis-reflectie"
+   ],
    "titel": {
     "nl": "Harambee-actieplan",
     "en": "Harambee action plan"
@@ -3099,7 +3235,7 @@
    "bronnen_apa": [
     "Ngau, P. M. (1987). Tensions in empowerment: The experience of the Harambee (self-help) movement in Kenya. Economic Development and Cultural Change, 35(3), 523–538."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
@@ -3146,7 +3282,7 @@
    "bronnen_apa": [
     "African Storybook. (z.d.). African Storybook [Open digitale bibliotheek]. Saide. https://www.africanstorybook.org/"
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "Verhaal: [titel] – [auteur], illustraties [illustrator] – African Storybook (Saide) – CC BY 4.0 – https://www.africanstorybook.org/",
    "status_bron": "verzameld"
   },
@@ -3191,13 +3327,15 @@
    "bronnen_apa": [
     "Huyse, L., & Salter, M. (Red.). (2008). Traditional justice and reconciliation after violent conflict: Learning from African experiences. International IDEA."
    ],
-   "licentie_werkblad": "n.v.t. – alleen verwijzen",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW67",
-   "thema_ids": ["dialoog"],
+   "thema_ids": [
+    "dialoog"
+   ],
    "titel": {
     "nl": "Shura-beraad (raadplegen vóór besluiten)",
     "en": "Shura (consultation)"
@@ -3237,13 +3375,15 @@
    "bronnen_apa": [
     "Al-Raysuni, A. (2011). Al-shura: The Qur'anic principle of consultation. International Institute of Islamic Thought."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW68",
-   "thema_ids": ["dialoog"],
+   "thema_ids": [
+    "dialoog"
+   ],
    "titel": {
     "nl": "Sulha – bemiddeling en verzoening",
     "en": "Sulha (reconciliation)"
@@ -3283,13 +3423,15 @@
     "Irani, G. E., & Funk, N. C. (1998). Rituals of reconciliation: Arab-Islamic perspectives. Arab Studies Quarterly, 20(4), 53–73.",
     "Pely, D. (2016). Muslim/Arab mediation and conflict resolution: Understanding sulha. Routledge."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW69",
-   "thema_ids": ["dialoog"],
+   "thema_ids": [
+    "dialoog"
+   ],
    "titel": {
     "nl": "Munazara – debat met etiquette",
     "en": "Munazara (rules of disputation)"
@@ -3328,13 +3470,15 @@
    "bronnen_apa": [
     "Miller, L. B. (2020). Islamic disputation theory: The uses & rules of argument in medieval Islam. Springer."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW70",
-   "thema_ids": ["identiteit-achtergrond"],
+   "thema_ids": [
+    "identiteit-achtergrond"
+   ],
    "titel": {
     "nl": "Maqasid-afweging (te beschermen goederen)",
     "en": "Maqasid analysis"
@@ -3374,13 +3518,15 @@
     "Auda, J. (2008). Maqasid al-shariah as philosophy of Islamic law: A systems approach. International Institute of Islamic Thought.",
     "Kamali, M. H. (2008). Maqasid al-shariah made simple. International Institute of Islamic Thought."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW71",
-   "thema_ids": ["moed-handelen"],
+   "thema_ids": [
+    "moed-handelen"
+   ],
    "titel": {
     "nl": "Rechtsmaximes-toets",
     "en": "Legal maxims test"
@@ -3418,7 +3564,7 @@
    "bronnen_apa": [
     "Kamali, M. H. (2006). Legal maxims and other genres of literature in Islamic jurisprudence. Arab Law Quarterly, 20(1), 77–101."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
@@ -3464,13 +3610,15 @@
    "bronnen_apa": [
     "Cook, M. (2000). Commanding right and forbidding wrong in Islamic thought. Cambridge University Press."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW73",
-   "thema_ids": ["zelfkennis-reflectie"],
+   "thema_ids": [
+    "zelfkennis-reflectie"
+   ],
    "titel": {
     "nl": "Muhasaba – avondbalans",
     "en": "Muhasaba (self-accounting)"
@@ -3513,13 +3661,15 @@
    "bronnen_apa": [
     "Picken, G. (2011). Spiritual purification in Islam: The life and works of al-Muhasibi. Routledge."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW74",
-   "thema_ids": ["zelfkennis-reflectie"],
+   "thema_ids": [
+    "zelfkennis-reflectie"
+   ],
    "titel": {
     "nl": "Intentiecheck (niyya)",
     "en": "Intention check (niyya)"
@@ -3559,13 +3709,17 @@
    "bronnen_apa": [
     "An-Nawawi. (1976). An-Nawawi's forty hadith (E. Ibrahim & D. Johnson-Davies, Vert.). Holy Koran Publishing House."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW75",
-   "thema_ids": ["zelfkennis-reflectie","waarden-integriteit","moed-handelen"],
+   "thema_ids": [
+    "zelfkennis-reflectie",
+    "waarden-integriteit",
+    "moed-handelen"
+   ],
    "titel": {
     "nl": "Karakter oefenen (naar Miskawayh)",
     "en": "Refinement of character (Miskawayh)"
@@ -3607,13 +3761,15 @@
    "bronnen_apa": [
     "Miskawayh, A. (1968). The refinement of character (C. K. Zurayk, Vert.). American University of Beirut."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW76",
-   "thema_ids": ["zelfkennis-reflectie"],
+   "thema_ids": [
+    "zelfkennis-reflectie"
+   ],
    "titel": {
     "nl": "Verdriet verdrijven (naar al-Kindi)",
     "en": "Dispelling sorrows (al-Kindi)"
@@ -3656,13 +3812,15 @@
    "bronnen_apa": [
     "Adamson, P., & Pormann, P. E. (Vert.). (2012). The philosophical works of al-Kindī. Oxford University Press."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW77",
-   "thema_ids": ["zelfkennis-reflectie"],
+   "thema_ids": [
+    "zelfkennis-reflectie"
+   ],
    "titel": {
     "nl": "Geestelijke geneeskunde (naar al-Razi)",
     "en": "Spiritual physick (al-Razi)"
@@ -3703,13 +3861,16 @@
    "bronnen_apa": [
     "Al-Razi, A. B. (1950). The spiritual physick of Rhazes (A. J. Arberry, Vert.). John Murray."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW78",
-   "thema_ids": ["zelfkennis-reflectie","koers-houden"],
+   "thema_ids": [
+    "zelfkennis-reflectie",
+    "koers-houden"
+   ],
    "titel": {
     "nl": "Geduld en dankbaarheid (sabr en shukr)",
     "en": "Patience and gratitude"
@@ -3751,13 +3912,16 @@
    "bronnen_apa": [
     "Ibn Qayyim al-Jawziyya. (1997). Patience and gratitude (N. al-Khattab, Vert.). Ta-Ha Publishers."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW79",
-   "thema_ids": ["zelfkennis-reflectie","waarden-integriteit"],
+   "thema_ids": [
+    "zelfkennis-reflectie",
+    "waarden-integriteit"
+   ],
    "titel": {
     "nl": "Futuwwa – deugden van ridderlijkheid",
     "en": "Futuwwa (chivalry)"
@@ -3799,7 +3963,7 @@
    "bronnen_apa": [
     "As-Sulami, I. H. (1983). The book of Sufi chivalry: Lessons to a son of the moment (futuwwah) (T. Bayrak, Vert.). Inner Traditions."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
@@ -3848,13 +4012,16 @@
    "bronnen_apa": [
     "Levey, M. (1967). Medical ethics of medieval Islam with special reference to al-Ruhāwī's \"Practical ethics of the physician\". Transactions of the American Philosophical Society, 57(3), 1–100."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW81",
-   "thema_ids": ["dialoog","empathie-perspectief"],
+   "thema_ids": [
+    "dialoog",
+    "empathie-perspectief"
+   ],
    "titel": {
     "nl": "Fabelgesprek: Kalila en Dimna",
     "en": "Kalila and Dimna fables"
@@ -3898,13 +4065,16 @@
     "Keith-Falconer, I. G. N. (1885). Kalīlah and Dimnah, or The fables of Bidpai. Cambridge University Press. https://archive.org/details/kalilahdimnahorf00bdpkuoft",
     "Ibn al-Muqaffaʿ. (2023). Kalīlah and Dimnah: Fables of virtue and vice (M. Fishbein & J. E. Montgomery, Vert.). New York University Press."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "Fabel naar Keith-Falconer, I. G. N. (1885), Kalīlah and Dimnah – publiek domein.",
    "status_bron": "verzameld"
   },
   {
    "id": "MW82",
-   "thema_ids": ["dialoog","empathie-perspectief"],
+   "thema_ids": [
+    "dialoog",
+    "empathie-perspectief"
+   ],
    "titel": {
     "nl": "Juha-verhalen: perspectief wisselen",
     "en": "Juha tales"
@@ -3942,7 +4112,7 @@
    "bronnen_apa": [
     "Jayyusi, S. K. (Red.). (2007). Tales of Juha: Classic Arab folk humor. Interlink Books."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
@@ -3991,13 +4161,16 @@
     "Ibn Tufayl. (1708). The improvement of human reason, exhibited in the life of Hai Ebn Yokdhan (S. Ockley, Vert.). Edmund Powell.",
     "Ibn Tufayl. (2009). Hayy ibn Yaqzan: A philosophical tale (L. E. Goodman, Vert.). University of Chicago Press."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "Naar Ibn Tufayl, vertaling S. Ockley (1708) – publiek domein.",
    "status_bron": "verzameld"
   },
   {
    "id": "MW84",
-   "thema_ids": ["waarden-integriteit","leiderschap-organisatiecultuur"],
+   "thema_ids": [
+    "waarden-integriteit",
+    "leiderschap-organisatiecultuur"
+   ],
    "titel": {
     "nl": "De deugdzame organisatie (naar al-Farabi)",
     "en": "The virtuous city (al-Farabi)"
@@ -4039,13 +4212,16 @@
    "bronnen_apa": [
     "Al-Farabi. (1985). Al-Farabi on the perfect state: Abū Naṣr al-Fārābī's Mabādiʾ ārāʾ ahl al-madīna al-fāḍila (R. Walzer, Vert.). Clarendon Press."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW85",
-   "thema_ids": ["zelfkennis-reflectie","waarden-integriteit"],
+   "thema_ids": [
+    "zelfkennis-reflectie",
+    "waarden-integriteit"
+   ],
    "titel": {
     "nl": "Asabiyya-spiegel (loyaliteit in teams)",
     "en": "Asabiyya mirror (group loyalty)"
@@ -4087,13 +4263,15 @@
    "bronnen_apa": [
     "Ibn Khaldun. (1958). The Muqaddimah: An introduction to history (F. Rosenthal, Vert.; Vols. 1–3). Pantheon Books."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW86",
-   "thema_ids": ["waarden-integriteit"],
+   "thema_ids": [
+    "waarden-integriteit"
+   ],
    "titel": {
     "nl": "Pact van de deugdzamen (naar Hilf al-Fudul)",
     "en": "Pact of the virtuous (Hilf al-Fudul)"
@@ -4136,13 +4314,15 @@
    "bronnen_apa": [
     "Watt, W. M. (1953). Muhammad at Mecca. Clarendon Press."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW87",
-   "thema_ids": ["dialoog"],
+   "thema_ids": [
+    "dialoog"
+   ],
    "titel": {
     "nl": "De zaak van de dieren tegen de mens",
     "en": "The case of the animals versus man"
@@ -4185,13 +4365,16 @@
    "bronnen_apa": [
     "Ikhwan al-Safa'. (2009). The case of the animals versus man before the King of the Jinn (L. E. Goodman & R. McGregor, Vert.). Oxford University Press."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW88",
-   "thema_ids": ["dialoog","leiderschap-organisatiecultuur"],
+   "thema_ids": [
+    "dialoog",
+    "leiderschap-organisatiecultuur"
+   ],
    "titel": {
     "nl": "Nationale dialoog (naar het Tunesische Kwartet)",
     "en": "National dialogue (Tunisian Quartet)"
@@ -4234,7 +4417,7 @@
    "bronnen_apa": [
     "Tunisian National Dialogue Quartet. (2015). Nobel lecture [Toespraak]. Nobel Foundation. https://www.nobelprize.org/uploads/2018/06/tndq-lecture.pdf"
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
@@ -4283,13 +4466,15 @@
    "bronnen_apa": [
     "Legge, J. (Trans.). (1861). The Chinese classics: Vol. 1. Confucian analects, the great learning, and the doctrine of the mean. Trübner."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "Tekst naar Legge, J. (1861), The Chinese classics, Vol. 1 – publiek domein.",
    "status_bron": "verzameld"
   },
   {
    "id": "MW90",
-   "thema_ids": ["zelfkennis-reflectie"],
+   "thema_ids": [
+    "zelfkennis-reflectie"
+   ],
    "titel": {
     "nl": "Kind bij de put (vier kiemen)",
     "en": "Child at the well (four sprouts)"
@@ -4332,13 +4517,15 @@
    "bronnen_apa": [
     "Legge, J. (Trans.). (1861). The Chinese classics: Vol. 2. The works of Mencius. Trübner."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "Tekst naar Legge, J. (1861), The Chinese classics, Vol. 2 – publiek domein.",
    "status_bron": "verzameld"
   },
   {
    "id": "MW91",
-   "thema_ids": ["empathie-perspectief"],
+   "thema_ids": [
+    "empathie-perspectief"
+   ],
    "titel": {
     "nl": "De nutteloze boom",
     "en": "The useless tree"
@@ -4381,7 +4568,7 @@
    "bronnen_apa": [
     "Giles, H. A. (Trans.). (1889). Chuang Tzŭ: Mystic, moralist, and social reformer. Bernard Quaritch."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "Verhaal naar Giles, H. A. (1889), Chuang Tzŭ – publiek domein.",
    "status_bron": "verzameld"
   },
@@ -4430,13 +4617,16 @@
    "bronnen_apa": [
     "Ivanhoe, P. J. (Trans.). (2009). Readings from the Lu-Wang school of Neo-Confucianism. Hackett."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW93",
-   "thema_ids": ["dialoog","leiderschap-organisatiecultuur"],
+   "thema_ids": [
+    "dialoog",
+    "leiderschap-organisatiecultuur"
+   ],
    "titel": {
     "nl": "Debat over zout en ijzer",
     "en": "Debate on salt and iron"
@@ -4478,13 +4668,16 @@
     "Gale, E. M. (Trans.). (1931). Discourses on salt and iron: A debate on state control of commerce and industry in ancient China. Brill.",
     "Loewe, M. (2006). The government of the Qin and Han empires, 221 BCE–220 CE. Hackett."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW94",
-   "thema_ids": ["dialoog","vertrouwen-relaties"],
+   "thema_ids": [
+    "dialoog",
+    "vertrouwen-relaties"
+   ],
    "titel": {
     "nl": "Mens van nature goed of slecht? (Mencius–Xunzi)",
     "en": "Human nature: good or bad? (Mencius–Xunzi)"
@@ -4527,13 +4720,15 @@
     "Hutton, E. L. (Trans.). (2014). Xunzi: The complete text. Princeton University Press.",
     "Legge, J. (Trans.). (1861). The Chinese classics: Vol. 2. The works of Mencius. Trübner."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW95",
-   "thema_ids": ["empathie-perspectief"],
+   "thema_ids": [
+    "empathie-perspectief"
+   ],
    "titel": {
     "nl": "Vikram en de vetala: raadseldilemma",
     "en": "Vikram and the vetala: riddle dilemma"
@@ -4575,13 +4770,17 @@
    "bronnen_apa": [
     "Burton, R. F. (1870). Vikram and the vampire: Or tales of Hindu devilry. Longmans, Green."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "Verhaal naar Burton, R. F. (1870), Vikram and the vampire – publiek domein.",
    "status_bron": "verzameld"
   },
   {
    "id": "MW96",
-   "thema_ids": ["waarden-integriteit","dialoog","empathie-perspectief"],
+   "thema_ids": [
+    "waarden-integriteit",
+    "dialoog",
+    "empathie-perspectief"
+   ],
    "titel": {
     "nl": "Jataka-gesprek: wat zou de wijze doen?",
     "en": "Jataka dialogue"
@@ -4621,13 +4820,16 @@
    "bronnen_apa": [
     "Cowell, E. B. (Ed.). (1895–1907). The Jātaka, or stories of the Buddha's former births (Vols. 1–6). Cambridge University Press."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "Verhaal naar Cowell, E. B. (Ed.) (1895–1907), The Jātaka – publiek domein.",
    "status_bron": "verzameld"
   },
   {
    "id": "MW97",
-   "thema_ids": ["waarden-integriteit","moed-handelen"],
+   "thema_ids": [
+    "waarden-integriteit",
+    "moed-handelen"
+   ],
    "titel": {
     "nl": "Arjuna's dilemma: plicht en gevolgen",
     "en": "Arjuna's dilemma: duty and consequences"
@@ -4669,13 +4871,15 @@
    "bronnen_apa": [
     "Arnold, E. (Trans.). (1885). The song celestial, or Bhagavad-gîtâ. Trübner."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "Tekst naar Arnold, E. (1885), The song celestial – publiek domein.",
    "status_bron": "verzameld"
   },
   {
    "id": "MW98",
-   "thema_ids": ["dialoog"],
+   "thema_ids": [
+    "dialoog"
+   ],
    "titel": {
     "nl": "Yaksha-vragen: wijsheid onder druk",
     "en": "Yaksha's questions"
@@ -4715,13 +4919,15 @@
    "bronnen_apa": [
     "Ganguli, K. M. (Trans.). (1883–1896). The Mahabharata of Krishna-Dwaipayana Vyasa. Bharata Press."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "Tekst naar Ganguli, K. M. (1883–1896), The Mahabharata – publiek domein.",
    "status_bron": "verzameld"
   },
   {
    "id": "MW99",
-   "thema_ids": ["dialoog"],
+   "thema_ids": [
+    "dialoog"
+   ],
    "titel": {
     "nl": "Eerlijk debat (vada) of winnen (jalpa)?",
     "en": "Honest debate (vada) or winning (jalpa)?"
@@ -4762,7 +4968,7 @@
    "bronnen_apa": [
     "Matilal, B. K. (1998). The character of logic in India (J. Ganeri & H. Tiwari, Eds.). State University of New York Press."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
@@ -4807,13 +5013,15 @@
    "bronnen_apa": [
     "Bodhi, B. (Trans.). (2012). The numerical discourses of the Buddha: A translation of the Aṅguttara Nikāya. Wisdom Publications."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW101",
-   "thema_ids": ["dialoog"],
+   "thema_ids": [
+    "dialoog"
+   ],
    "titel": {
     "nl": "Panchayat: raad van vijf",
     "en": "Panchayat: council of five"
@@ -4857,13 +5065,15 @@
     "Premchand. (1916). Panch Parmeshwar [Kort verhaal]. Sarasvati.",
     "Baviskar, B. S., & Mathew, G. (Eds.). (2009). Inclusion and exclusion in local governance: Field studies from rural India. Sage."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW102",
-   "thema_ids": ["zelfkennis-reflectie"],
+   "thema_ids": [
+    "zelfkennis-reflectie"
+   ],
    "titel": {
     "nl": "Naikan-reflectie: ontvangen, gegeven, last bezorgd",
     "en": "Naikan reflection"
@@ -4907,7 +5117,7 @@
     "Krech, G. (2002). Naikan: Gratitude, grace, and the Japanese art of self-reflection. Stone Bridge Press.",
     "Reynolds, D. K. (1983). Naikan psychotherapy: Meditation for self-development. University of Chicago Press."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
@@ -4955,13 +5165,15 @@
    "bronnen_apa": [
     "Suenaga, K. (2020). The story of Japan's Ohmi merchants: The precept of sanpo-yoshi (L. Greenberg, Trans.). Japan Publishing Industry Foundation for Culture."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW104",
-   "thema_ids": ["dialoog"],
+   "thema_ids": [
+    "dialoog"
+   ],
    "titel": {
     "nl": "Wortels losmaken (nemawashi): eerlijk draagvlak",
     "en": "Root-binding (nemawashi): fair consensus building"
@@ -5000,13 +5212,15 @@
    "bronnen_apa": [
     "Fetters, M. D. (1995). Nemawashi essential for conducting research in Japan. Social Science & Medicine, 41(3), 375–381. https://doi.org/10.1016/0277-9536(94)00347-T"
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW105",
-   "thema_ids": ["dialoog"],
+   "thema_ids": [
+    "dialoog"
+   ],
    "titel": {
     "nl": "Musyawarah-mufakat: beraad tot overeenstemming",
     "en": "Musyawarah-mufakat: deliberation to consensus"
@@ -5046,13 +5260,15 @@
    "bronnen_apa": [
     "Kawamura, K. (2011). Consensus and democracy in Indonesia: Musyawarah-mufakat revisited (IDE Discussion Paper No. 308). Institute of Developing Economies, JETRO."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW106",
-   "thema_ids": ["zelfkennis-reflectie"],
+   "thema_ids": [
+    "zelfkennis-reflectie"
+   ],
    "titel": {
     "nl": "Kapwa: het gedeelde zelf",
     "en": "Kapwa: the shared self"
@@ -5096,7 +5312,7 @@
     "Enriquez, V. G. (1992). From colonial to liberation psychology: The Philippine experience. University of the Philippines Press.",
     "Pe-Pua, R., & Protacio-Marcelino, E. A. (2000). Sikolohiyang Pilipino (Filipino psychology): A legacy of Virgilio G. Enriquez. Asian Journal of Social Psychology, 3(1), 49–71. https://doi.org/10.1111/1467-839X.00054"
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
@@ -5145,13 +5361,16 @@
    "bronnen_apa": [
     "Kim, J. M. (2015). The emotions of justice: Gender, status, and legal performance in Chosŏn Korea. University of Washington Press."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW108",
-   "thema_ids": ["afweging-besluitvorming","dialoog"],
+   "thema_ids": [
+    "afweging-besluitvorming",
+    "dialoog"
+   ],
    "titel": {
     "nl": "Staand debat (naar het Tibetaanse kloosterdebat)",
     "en": "Standing debate (after Tibetan monastic debate)"
@@ -5194,7 +5413,7 @@
     "Dreyfus, G. B. J. (2003). The sound of two hands clapping: The education of a Tibetan Buddhist monk. University of California Press.",
     "Perdue, D. E. (1992). Debate in Tibetan Buddhism. Snow Lion."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
@@ -5244,13 +5463,15 @@
     "Acosta, A. (2013). El buen vivir: Sumak kawsay, una oportunidad para imaginar otros mundos. Icaria.",
     "Gudynas, E. (2011). Buen vivir: Today's tomorrow. Development, 54(4), 441–447. https://doi.org/10.1057/dev.2011.86"
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW110",
-   "thema_ids": ["zelfkennis-reflectie"],
+   "thema_ids": [
+    "zelfkennis-reflectie"
+   ],
    "titel": {
     "nl": "Ayni-balans: wederkerigheid",
     "en": "Ayni balance: reciprocity"
@@ -5293,7 +5514,7 @@
    "bronnen_apa": [
     "Mayer, E. (2002). The articulated peasant: Household economies in the Andes. Westview Press."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
@@ -5342,13 +5563,15 @@
    "bronnen_apa": [
     "Estado Plurinacional de Bolivia. (2009). Constitución Política del Estado."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW112",
-   "thema_ids": ["zelfkennis-reflectie"],
+   "thema_ids": [
+    "zelfkennis-reflectie"
+   ],
    "titel": {
     "nl": "Gezicht en hart (in ixtli in yollotl)",
     "en": "Face and heart (in ixtli in yollotl)"
@@ -5391,13 +5614,15 @@
    "bronnen_apa": [
     "León-Portilla, M. (1963). Aztec thought and culture: A study of the ancient Nahuatl mind (J. E. Davis, Trans.). University of Oklahoma Press."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW113",
-   "thema_ids": ["dialoog"],
+   "thema_ids": [
+    "dialoog"
+   ],
    "titel": {
     "nl": "Woorden van de ouderen (huehuetlatolli)",
     "en": "Words of the elders (huehuetlatolli)"
@@ -5441,13 +5666,15 @@
     "León-Portilla, M., & Silva Galeana, L. (1991). Huehuehtlahtolli: Testimonios de la antigua palabra. Secretaría de Educación Pública / Fondo de Cultura Económica.",
     "Sahagún, B. de. (1950–1982). Florentine codex: General history of the things of New Spain (A. J. O. Anderson & C. E. Dibble, Trans.; Vols. 1–13). School of American Research / University of Utah Press."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW114",
-   "thema_ids": ["empathie-perspectief"],
+   "thema_ids": [
+    "empathie-perspectief"
+   ],
    "titel": {
     "nl": "Mensen van hout (naar de Popol Vuh)",
     "en": "People of wood (after the Popol Vuh)"
@@ -5491,13 +5718,15 @@
     "Christenson, A. J. (Trans.). (2007). Popol Vuh: The sacred book of the Maya. University of Oklahoma Press.",
     "Tedlock, D. (Trans.). (1996). Popol Vuh: The definitive edition of the Mayan book of the dawn of life and the glories of gods and kings (Rev. ed.). Simon & Schuster."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW115",
-   "thema_ids": ["dialoog"],
+   "thema_ids": [
+    "dialoog"
+   ],
    "titel": {
     "nl": "Het Valladolid-debat: wie telt als mens?",
     "en": "The Valladolid debate"
@@ -5535,13 +5764,16 @@
    "bronnen_apa": [
     "Hanke, L. (1974). All mankind is one: A study of the disputation between Bartolomé de Las Casas and Juan Ginés de Sepúlveda in 1550 on the intellectual and religious capacity of the American Indians. Northern Illinois University Press."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW116",
-   "thema_ids": ["moed-handelen","leiderschap-organisatiecultuur"],
+   "thema_ids": [
+    "moed-handelen",
+    "leiderschap-organisatiecultuur"
+   ],
    "titel": {
     "nl": "'Zijn dit geen mensen?' (naar de preek van Montesinos)",
     "en": "'Are these not human beings?' (after Montesinos)"
@@ -5585,7 +5817,7 @@
     "Las Casas, B. de. (1875). Historia de las Indias (Vols. 1–5). Imprenta de Miguel Ginesta. (Oorspronkelijk geschreven ca. 1527–1561)",
     "Hanke, L. (1949). The Spanish struggle for justice in the conquest of America. University of Pennsylvania Press."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
@@ -5635,13 +5867,15 @@
     "Guaman Poma de Ayala, F. (2004). El primer nueva corónica y buen gobierno (R. Adorno, Ed.; digitale facsimile). Det Kongelige Bibliotek. (Oorspronkelijk voltooid 1615) https://poma.kb.dk",
     "Adorno, R. (2000). Guaman Poma: Writing and resistance in colonial Peru (2nd ed.). University of Texas Press."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW118",
-   "thema_ids": ["zelfkennis-reflectie"],
+   "thema_ids": [
+    "zelfkennis-reflectie"
+   ],
    "titel": {
     "nl": "Verweerschrift (naar Sor Juana)",
     "en": "Letter of defence (after Sor Juana)"
@@ -5683,7 +5917,7 @@
    "bronnen_apa": [
     "Juana Inés de la Cruz. (1994). The answer / La respuesta (E. Arenal & A. Powell, Eds. & Trans.). Feminist Press. (Oorspronkelijk geschreven 1691)"
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
@@ -5732,13 +5966,15 @@
    "bronnen_apa": [
     "Rodríguez, S. (1990). Sociedades americanas (O. Rodríguez Ortiz, Ed.). Biblioteca Ayacucho. (Oorspronkelijk gepubliceerd 1828)"
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW120",
-   "thema_ids": ["zelfkennis-reflectie"],
+   "thema_ids": [
+    "zelfkennis-reflectie"
+   ],
    "titel": {
     "nl": "Sentipensar: denken met het hart",
     "en": "Sentipensar: feeling-thinking"
@@ -5781,13 +6017,15 @@
    "bronnen_apa": [
     "Fals Borda, O. (2009). Una sociología sentipensante para América Latina (V. M. Moncayo, Ed.). CLACSO / Siglo del Hombre."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW121",
-   "thema_ids": ["zelfkennis-reflectie"],
+   "thema_ids": [
+    "zelfkennis-reflectie"
+   ],
    "titel": {
     "nl": "Ervaringen systematiseren (naar Jara)",
     "en": "Systematising experiences (after Jara)"
@@ -5829,13 +6067,15 @@
    "bronnen_apa": [
     "Jara Holliday, O. (2018). La sistematización de experiencias: Práctica y teoría para otros mundos posibles. CINDE."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW122",
-   "thema_ids": ["zelfkennis-reflectie"],
+   "thema_ids": [
+    "zelfkennis-reflectie"
+   ],
    "titel": {
     "nl": "Pedagogie van de tederheid",
     "en": "Pedagogy of tenderness"
@@ -5878,7 +6118,7 @@
    "bronnen_apa": [
     "Cussiánovich, A. (2007). Aprender la condición humana: Ensayo sobre pedagogía de la ternura. Ifejant."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
@@ -5927,13 +6167,16 @@
    "bronnen_apa": [
     "Colbert, V., & Arboleda, J. (2016). Bringing a student-centered participatory pedagogy to scale in Colombia. Journal of Educational Change, 17(4), 385–410. https://doi.org/10.1007/s10833-016-9283-7"
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW124",
-   "thema_ids": ["dialoog","leiderschap-organisatiecultuur"],
+   "thema_ids": [
+    "dialoog",
+    "leiderschap-organisatiecultuur"
+   ],
    "titel": {
     "nl": "Leiden door te gehoorzamen (mandar obedeciendo)",
     "en": "Leading by obeying"
@@ -5975,7 +6218,7 @@
    "bronnen_apa": [
     "Mora, M. (2017). Kuxlejal politics: Indigenous autonomy, race, and decolonizing research in Zapatista communities. University of Texas Press."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
@@ -6025,13 +6268,15 @@
     "Santos, B. de S. (1998). Participatory budgeting in Porto Alegre: Toward a redistributive democracy. Politics & Society, 26(4), 461–510. https://doi.org/10.1177/0032329298026004003",
     "Baiocchi, G. (2005). Militants and citizens: The politics of participatory democracy in Porto Alegre. Stanford University Press."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW126",
-   "thema_ids": ["zelfkennis-reflectie"],
+   "thema_ids": [
+    "zelfkennis-reflectie"
+   ],
    "titel": {
     "nl": "Ambtsverantwoording (naar de juicio de residencia)",
     "en": "Accountability review (after the juicio de residencia)"
@@ -6071,13 +6316,16 @@
     "Herzog, T. (2004). Upholding justice: Society, state, and the penal system in Quito (1650–1750). University of Michigan Press.",
     "Mariluz Urquijo, J. M. (1952). Ensayo sobre los juicios de residencia indianos. Escuela de Estudios Hispano-Americanos."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW127",
-   "thema_ids": ["empathie-perspectief","moed-handelen"],
+   "thema_ids": [
+    "empathie-perspectief",
+    "moed-handelen"
+   ],
    "titel": {
     "nl": "Arpillera-verhaal: onrecht in textiel",
     "en": "Arpillera story: injustice in textile"
@@ -6120,13 +6368,15 @@
    "bronnen_apa": [
     "Agosín, M. (2008). Tapestries of hope, threads of love: The arpillera movement in Chile (2nd ed.). Rowman & Littlefield."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   },
   {
    "id": "MW128",
-   "thema_ids": ["empathie-perspectief"],
+   "thema_ids": [
+    "empathie-perspectief"
+   ],
    "titel": {
     "nl": "Cordel-dilemma: een moraal op rijm",
     "en": "Cordel dilemma: a moral in rhyme"
@@ -6169,7 +6419,7 @@
    "bronnen_apa": [
     "Slater, C. (1982). Stories on a string: The Brazilian literatura de cordel. University of California Press."
    ],
-   "licentie_werkblad": "CC BY-SA 4.0",
+   "licentie_werkblad": "CC BY-NC-SA 4.0",
    "naamsvermelding_bron": "",
    "status_bron": "verzameld"
   }
