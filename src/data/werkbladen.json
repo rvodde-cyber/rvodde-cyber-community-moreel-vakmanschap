@@ -3814,5 +3814,198 @@
       "docent_en": "WB-MW133-ONDERNEMEN-EN_teacher-version.docx"
     },
     "sfeerbeeld": "WB-MW133-ONDERNEMEN-NL.jpg"
+  },
+  {
+    "id": "MV_102",
+    "werkblad_code": "WB-MW38-HRM-NL",
+    "titel": {
+      "nl": "Nul tolerantie",
+      "en": "Zero tolerance"
+    },
+    "omschrijving": {
+      "nl": "Een heftruckchauffeur in een transportbedrijf reed bijna een collega aan en blijkt gedronken te hebben. Het beleid zegt ontslag, maar hij vraagt om hulp. Studenten wegen waarden, plichten en gevolgen per optie af en komen tot een beargumenteerd besluit.",
+      "en": "A forklift driver at a transport company nearly hit a colleague and turns out to have been drinking. Policy says dismissal, yet he asks for help. Students weigh values, duties and consequences per option and reach a reasoned decision."
+    },
+    "themas": {
+      "nl": [
+        "Alcohol op het werk",
+        "Rechtvaardigheid",
+        "Zorgplicht"
+      ],
+      "en": [
+        "Alcohol at work",
+        "Justice",
+        "Duty of care"
+      ]
+    },
+    "fasen": [
+      "wegen",
+      "handelen"
+    ],
+    "opleidingsniveau": "HBO",
+    "vakgebied": "HRM",
+    "complexiteit": "meso",
+    "duur": "60 min",
+    "groep": "4–5 deelnemers",
+    "oorspronkelijke_werkvorm": "Dilemmamethode (moreel beraad)",
+    "bronnen_apa": [
+      "Stolper, M., Molewijk, B., & Widdershoven, G. (2016). Bioethics education in clinical settings: Theory and practice of the dilemma method of moral case deliberation. BMC Medical Ethics, 17, Article 45. https://doi.org/10.1186/s12910-016-0125-1",
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
+    ],
+    "licentie": "CC BY 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW38-HRM-NL_studentenversie.docx",
+      "docent_nl": "WB-MW38-HRM-NL_docentenversie.docx",
+      "student_en": null,
+      "docent_en": null
+    },
+    "sfeerbeeld": null
+  },
+  {
+    "id": "MV_103",
+    "werkblad_code": "WB-MW73-HRM-NL",
+    "titel": {
+      "nl": "Een week lang terugkijken",
+      "en": "Looking back for a week"
+    },
+    "omschrijving": {
+      "nl": "Een medewerker overweegt dagelijks tien minuten terug te kijken op zijn eigen motieven en daden. Een week lang oefenen studenten met een voornemen, aandacht en een terugblik, geïnspireerd op de muhasaba van al-Muhasibi.",
+      "en": "An employee considers taking ten minutes each day to look back on his own motives and actions. For a week, students practise with an intention, attention and a review, inspired by al-Muhasibi's muhasaba."
+    },
+    "themas": {
+      "nl": [
+        "Zelfreflectie",
+        "Gewoontevorming",
+        "Zelfrekenschap"
+      ],
+      "en": [
+        "Self-reflection",
+        "Habit formation",
+        "Self-accounting"
+      ]
+    },
+    "fasen": [
+      "voelen",
+      "volhouden"
+    ],
+    "opleidingsniveau": "HBO",
+    "vakgebied": "HRM",
+    "complexiteit": "micro",
+    "duur": "10 min per dag",
+    "groep": "Individueel",
+    "oorspronkelijke_werkvorm": "Muhasaba (zelfrekenschap, al-Muhasibi)",
+    "bronnen_apa": [
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/",
+      "Picken, G. (2011). Spiritual purification in Islam: The life and works of al-Muhasibi. Routledge.",
+      "Seneca, L. A. (2010). Anger, mercy, revenge (R. A. Kaster & M. C. Nussbaum, Vert.). University of Chicago Press."
+    ],
+    "licentie": "CC BY-SA 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW73-HRM-NL_studentenversie.docx",
+      "docent_nl": "WB-MW73-HRM-NL_docentenversie.docx",
+      "student_en": null,
+      "docent_en": null
+    },
+    "sfeerbeeld": null
+  },
+  {
+    "id": "MV_104",
+    "werkblad_code": "WB-MW74-HRM-NL",
+    "titel": {
+      "nl": "De lovende referentie",
+      "en": "The glowing reference"
+    },
+    "omschrijving": {
+      "nl": "Een leidinggevende moet een referentie schrijven over een vertrekkende medewerker. Studenten onderzoeken hun eigen bedoeling en de verborgen motieven die meespelen, met het begrip niyya uit de Arabisch-islamitische denktraditie.",
+      "en": "A manager has to write a reference for a departing employee. Students examine their own intention and the hidden motives at play, using the concept of niyya from the Arabic-Islamic tradition."
+    },
+    "themas": {
+      "nl": [
+        "Intentie",
+        "Verborgen motieven",
+        "Eerlijkheid"
+      ],
+      "en": [
+        "Intention",
+        "Hidden motives",
+        "Honesty"
+      ]
+    },
+    "fasen": [
+      "zien",
+      "voelen"
+    ],
+    "opleidingsniveau": "HBO",
+    "vakgebied": "HRM",
+    "complexiteit": "micro",
+    "duur": "20 min",
+    "groep": "Individueel of duo",
+    "oorspronkelijke_werkvorm": "Niyya (intentiecheck)",
+    "bronnen_apa": [
+      "An-Nawawi. (1976). An-Nawawi's forty hadith (E. Ibrahim & D. Johnson-Davies, Vert.). Holy Koran Publishing House.",
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
+    ],
+    "licentie": "CC BY-SA 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW74-HRM-NL_studentenversie.docx",
+      "docent_nl": "WB-MW74-HRM-NL_docentenversie.docx",
+      "student_en": null,
+      "docent_en": null
+    },
+    "sfeerbeeld": null
+  },
+  {
+    "id": "MV_105",
+    "werkblad_code": "WB-MW85-HRM-NL",
+    "titel": {
+      "nl": "Het team dat alles won",
+      "en": "The team that won it all"
+    },
+    "omschrijving": {
+      "nl": "Een nieuwe medewerker komt in een hecht succesvol team en ziet loyaliteit omslaan in medeplichtigheid. Met de asabiyya-cyclus van Ibn Khaldun spiegelen studenten hun eigen team en maken afspraken om morele scherpte te houden.",
+      "en": "A new employee joins a close, successful team and sees loyalty turn into complicity. Using Ibn Khaldun's asabiyya cycle, students mirror their own team and agree on how to keep their moral sharpness."
+    },
+    "themas": {
+      "nl": [
+        "Loyaliteit",
+        "Teamcultuur",
+        "Integriteit"
+      ],
+      "en": [
+        "Loyalty",
+        "Team culture",
+        "Integrity"
+      ]
+    },
+    "fasen": [
+      "zien",
+      "volhouden"
+    ],
+    "opleidingsniveau": "HBO",
+    "vakgebied": "HRM",
+    "complexiteit": "meso",
+    "duur": "45 min",
+    "groep": "4–8 deelnemers",
+    "oorspronkelijke_werkvorm": "Asabiyya-spiegel (Ibn Khaldun)",
+    "bronnen_apa": [
+      "Ibn Khaldun. (1958). The Muqaddimah: An introduction to history (F. Rosenthal, Vert.; Vols. 1–3). Pantheon Books.",
+      "Meijer, K. M. T. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/"
+    ],
+    "licentie": "CC BY-SA 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "WB-MW85-HRM-NL_studentenversie.docx",
+      "docent_nl": "WB-MW85-HRM-NL_docentenversie.docx",
+      "student_en": null,
+      "docent_en": null
+    },
+    "sfeerbeeld": null
   }
 ]
