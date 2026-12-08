@@ -3,7 +3,7 @@
   "scripts": {
     "dev": "vite",
     "prebuild": "npm run build:kaartenatelier",
-    "build": "node scripts/validate-werkbladen.mjs && node scripts/validate-werkvormen.mjs && node scripts/generate-gesprekskaarten-catalog.mjs && node scripts/build-zoekindex.mjs && node scripts/sync-workshop-hub.mjs && vite build && npm run build:wisselwerking && npm run build:frisse-organisatie",
+    "build": "node scripts/validate-werkbladen.mjs && node scripts/validate-werkvormen.mjs && node scripts/generate-gesprekskaarten-catalog.mjs && node scripts/build-zoekindex.mjs && node scripts/sync-workshop-hub.mjs && vite build && npm run build:wisselwerking && npm run build:frisse-organisatie && npm run build:tillywood",
     "zoekindex": "node scripts/build-zoekindex.mjs",
     "build:kaartenatelier": "npm --prefix tools/kaartenatelier ci && npm --prefix tools/kaartenatelier run build",
     "dev:kaartenatelier": "npm --prefix tools/kaartenatelier run dev",
@@ -11,6 +11,7 @@
     "workshop:sync": "node scripts/sync-workshop-hub.mjs",
     "build:wisselwerking": "cd teamkompas && npm install && npx cross-env VITE_BASE_PATH=/wisselwerking/ npm run build && npx shx rm -rf ../dist/wisselwerking && npx shx cp -r dist ../dist/wisselwerking",
     "build:frisse-organisatie": "cd frisse-organisatie && npm install && npx cross-env VITE_BASE_PATH=/frisse-organisatie/ npm run build && npx shx rm -rf ../dist/frisse-organisatie && npx shx cp -r dist ../dist/frisse-organisatie",
+    "build:tillywood": "cd tillywood && npm install && npx cross-env VITE_BASE_PATH=/tillywood/ npm run build && npx shx rm -rf ../dist/tillywood && npx shx cp -r dist ../dist/tillywood",
     "preview": "vite preview",
     "cards:migrate": "node scripts/migrate-gesprekskaarten.mjs",
     "cards:catalog": "node scripts/generate-gesprekskaarten-catalog.mjs",

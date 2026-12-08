@@ -1,0 +1,88 @@
+{
+  "casus_id": "tillywood",
+  "variant": "eindejaar",
+  "versie": "0.1",
+  "delen": [
+    {
+      "sleutel": "proloog",
+      "titel": "The House of Tilly",
+      "eindejaar": {
+        "beeld": {
+          "alt": "Five employees walk through a wooden reception in warm backlight; a string of lights hangs above them and cards stand on the desk."
+        }
+      }
+    },
+    {
+      "sleutel": "jaar-1",
+      "titel": "The management team wants AI everywhere",
+      "eindejaar": {
+        "scene_titel": "Boxing Day at Margot's",
+        "scene": "It is Boxing Day and Margot's table is too full for the chairs. Vincent has his glass refilled for the second time and tells, half joking, what Sef has calculated for him: tons per year in savings on temporary hires. \"And you want to map everything first?\" Margot cuts the bread in silence. From the speaker of a phone, all the way from Portugal, Herman says something nobody expects: \"But who will still have a feel for wood? Who will still be able to read the grain?\" It goes quiet for a moment. Vincent laughs, but no longer looks at his glass.",
+        "tafelvraag": "What do you say to someone you love who dismisses your caution as cold feet, and which part of their point would you, honestly, be willing to concede?",
+        "beeld": {
+          "alt": "A woman with wavy hair looks into the camera from a wooden meeting table; on the left a sprig of spruce, on the right lights glimmer and behind her sit colleagues."
+        }
+      }
+    },
+    {
+      "sleutel": "jaar-2",
+      "titel": "The new head of HR",
+      "eindejaar": {
+        "scene_titel": "At Anouk's kitchen table",
+        "scene": "Anouk de Wit puts down the last dish when her sister asks the question she has been expecting for weeks: \"Is it true a hundred people have to go at your place? My neighbour works there.\" Anouk knows more than she may say. On the counter burns a candle nobody lit. She puts the dish down and says: \"I have to choose something now that I'd rather not choose.\"",
+        "tafelvraag": "What may you tell at your own table of what you know at work, and what do you owe the people you are talking about?",
+        "beeld": {
+          "alt": "A woman with long hair, seen from behind, looks along a glass-walled office corridor; in the foreground stands a red poinsettia."
+        }
+      }
+    },
+    {
+      "sleutel": "jaar-3",
+      "titel": "The secret under the ground",
+      "eindejaar": {
+        "scene_titel": "The frost and the Blauwsloot",
+        "scene": "It has been freezing for four days. At Driss El Amrani's table the talk is of skating: whether the Blauwsloot, the ditch behind the factory site where half the village stood as children, will be strong enough on Sunday. \"Dad, can we go?\" his son asks. Driss is the only one who knows what has been leaking into that ditch for years. \"We'll see on Sunday,\" he says, and even to him it sounds too quiet.",
+        "tafelvraag": "When does keeping quiet with people you love stop being a lack of words and become a choice, and what does that choice cost, for you and for them?",
+        "beeld": {
+          "alt": "A young engineer crouches beside a rusted pipe along a frozen ditch; there is frost on the grass and lights glimmer in the distance."
+        }
+      }
+    },
+    {
+      "sleutel": "jaar-4",
+      "titel": "Grow or stop",
+      "eindejaar": {
+        "scene_titel": "The toast",
+        "scene": "At the family drinks at the end of the year Vincent taps his glass. \"To the offer,\" he says, \"and to finally getting something back for all those years.\" There is laughing and clinking, even from people who have not read the offer. Margot holds her glass half raised and looks at the empty place where Herman could have sat. Someone whispers that the ditch only just stayed out of the newspaper this year.",
+        "tafelvraag": "What is a toast worth if you know part of the bill lands with others, and what would you do with your glass at that moment?",
+        "beeld": {
+          "alt": "A woman with grey hair listens at the head of a meeting table, with a candle and a sprig of spruce in front and a mixed board blurred behind her."
+        }
+      }
+    },
+    {
+      "sleutel": "jaar-5",
+      "titel": "The price of success",
+      "eindejaar": {
+        "scene_titel": "The empty chair",
+        "scene": "At the head of the long table a chair has been left empty, with a folded napkin on the plate. Nobody asks for whom. Vincent talks about the year's figures as if they were a gift. \"Papa is coming, isn't he?\" Margot says softly, and it sounds more like a hope than a question. Outside the first snow of the year falls, and does not settle on the grounds around the new warehouse.",
+        "tafelvraag": "What do we owe each other most as a family: unity or honesty, and what happens if you cannot give both?",
+        "beeld": {
+          "alt": "A younger man, an older man and an older woman talk at a wooden table by candlelight, with a sprig of spruce, wine glasses and papers; strings of lights hang behind them."
+        }
+      }
+    },
+    {
+      "sleutel": "epiloog",
+      "titel": "Back to See",
+      "eindejaar": {
+        "scene_titel": "The framed sentence",
+        "scene": "On the last working day of the year reception is empty and quiet. Between the cards sent by customers and the small Christmas light someone hung in the window, the framed sentence still hangs in its place. A new employee stops in front of it and reads it slowly. \"We are not the fastest,\" he says softly, to nobody in particular. Behind him Margot stops for a moment, and says nothing.",
+        "tafelvraag": "Which sentence would hang in your own list, and what would have to happen before you take it off the wall yourselves?",
+        "beeld": {
+          "alt": "An older man with white hair and a beard stands next to his adult daughter; behind them hangs a string of lights and cards stand on the desk."
+        }
+      }
+    }
+  ]
+}

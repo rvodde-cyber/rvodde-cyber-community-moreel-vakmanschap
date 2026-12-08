@@ -1,0 +1,192 @@
+:root {
+  color-scheme: light dark;
+  --font-heading: 'Fraunces Variable', Georgia, serif;
+  --font-sans: 'Source Sans 3 Variable', system-ui, sans-serif;
+
+  --color-bg: #f3ece2;
+  --color-surface: #fffaf3;
+  --color-text: #231710;
+  --color-text-muted: #4a3a2e;
+  --color-border: #dccdb8;
+  --color-walnoot: #2b1d14;
+  --color-accent: #8a5a14;
+  --color-accent-hover: #6e4710;
+  --color-focus: #a06a1a;
+  --color-progress: #8a5a14;
+  --color-beeld-bg: #ebe3d6;
+  --color-error: #7c2d12;
+  --color-header-text: #f3ece2;
+  --color-header-muted: #d2c2ae;
+  --color-header-link: #f0d9b8;
+
+  --stap-zien: #2c5282;
+  --stap-voelen: #b7791f;
+  --stap-wegen: #b83280;
+  --stap-handelen: #2c7a7b;
+  --stap-volhouden: #c05621;
+
+  --stap-zien-bg: #dfe8f2;
+  --stap-voelen-bg: #f3e6cf;
+  --stap-wegen-bg: #f5dfe9;
+  --stap-handelen-bg: #d9eded;
+  --stap-volhouden-bg: #f5e3d6;
+
+  --texture-paper: linear-gradient(
+      135deg,
+      rgba(43, 29, 20, 0.025) 25%,
+      transparent 25%,
+      transparent 50%,
+      rgba(43, 29, 20, 0.025) 50%,
+      rgba(43, 29, 20, 0.025) 75%,
+      transparent 75%,
+      transparent
+    ),
+    linear-gradient(
+      45deg,
+      rgba(43, 29, 20, 0.02) 25%,
+      transparent 25%,
+      transparent 50%,
+      rgba(43, 29, 20, 0.02) 50%,
+      rgba(43, 29, 20, 0.02) 75%,
+      transparent 75%,
+      transparent
+    );
+  --texture-size: 12px 12px;
+
+  --shadow-sm: 0 1px 3px rgba(43, 29, 20, 0.08);
+  --shadow-card: 0 8px 30px rgba(43, 29, 20, 0.1);
+  --radius: 12px;
+  --radius-input: 10px;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --max-width: 42rem;
+  --max-line: 68ch;
+  --header-height: 3.75rem;
+  --touch-min: 44px;
+}
+
+/* Eindejaar: warm kaarslicht — alleen met data-variant="eindejaar" op .app-shell */
+[data-variant='eindejaar'] {
+  --color-bg: #f6e9d6;
+  --color-surface: #fffaf0;
+  --color-text: #231710;
+  --color-text-muted: #4a3a2e;
+  --color-accent: #9a3412;
+  --color-accent-hover: #7c2d12;
+  --color-focus: #c05621;
+  --color-progress: #9a3412;
+  --color-beeld-bg: #efe4d4;
+  --color-border: #e0d4c4;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #17100b;
+    --color-surface: #221913;
+    --color-text: #f3e9dc;
+    --color-text-muted: #d2c2ae;
+    --color-border: #3a2d22;
+    --color-walnoot: #1a110c;
+    --color-accent: #e0a95a;
+    --color-accent-hover: #f0c078;
+    --color-focus: #e0a95a;
+    --color-progress: #e0a95a;
+    --color-beeld-bg: #2e241a;
+    --color-error: #f0a86b;
+    --color-header-text: #f3e9dc;
+    --color-header-muted: #d2c2ae;
+    --color-header-link: #f0d9b8;
+
+    --stap-zien-bg: #1e3550;
+    --stap-voelen-bg: #3d2e14;
+    --stap-wegen-bg: #3d1f30;
+    --stap-handelen-bg: #1a3a3a;
+    --stap-volhouden-bg: #3d2818;
+
+    --texture-paper: none;
+  }
+
+  [data-variant='eindejaar'] {
+    --color-bg: #1c1410;
+    --color-surface: #261c15;
+    --color-text: #f5ebe0;
+    --color-text-muted: #d4c4b0;
+    --color-accent: #f0a86b;
+    --color-accent-hover: #fbd38d;
+    --color-focus: #f6ad55;
+    --color-progress: #dd8a3c;
+    --color-beeld-bg: #2e241a;
+    --color-border: #3d3228;
+  }
+}
+
+/* Geforceerd donker in tests (axe-contrast) */
+.app-shell.theme-dark,
+.landing-page.theme-dark {
+  --color-bg: #17100b;
+  --color-surface: #221913;
+  --color-text: #f3e9dc;
+  --color-text-muted: #d2c2ae;
+  --color-border: #3a2d22;
+  --color-walnoot: #1a110c;
+  --color-accent: #e0a95a;
+  --color-accent-hover: #f0c078;
+  --color-focus: #e0a95a;
+  --color-beeld-bg: #2e241a;
+  --color-header-text: #f3e9dc;
+  --color-header-muted: #d2c2ae;
+  --color-header-link: #f0d9b8;
+  --stap-zien-bg: #1e3550;
+  --stap-voelen-bg: #3d2e14;
+  --stap-wegen-bg: #3d1f30;
+  --stap-handelen-bg: #1a3a3a;
+  --stap-volhouden-bg: #3d2818;
+  --texture-paper: none;
+}
+
+.app-shell.theme-dark[data-variant='eindejaar'] {
+  --color-bg: #1c1410;
+  --color-surface: #261c15;
+  --color-accent: #f0a86b;
+  --color-accent-hover: #fbd38d;
+  --color-focus: #f6ad55;
+  --color-beeld-bg: #2e241a;
+  --color-border: #3d3228;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  .app-header,
+  .public-header,
+  .skip-link,
+  .btn-row,
+  .btn-link,
+  .landing-hero__beeld,
+  .landing-footer {
+    display: none !important;
+  }
+
+  body {
+    background: #fff !important;
+    background-image: none !important;
+    color: #000;
+  }
+
+  .page-card,
+  .landing-card {
+    box-shadow: none !important;
+  }
+}

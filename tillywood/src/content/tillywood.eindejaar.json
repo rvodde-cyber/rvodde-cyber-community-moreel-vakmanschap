@@ -1,0 +1,88 @@
+{
+  "casus_id": "tillywood",
+  "variant": "eindejaar",
+  "versie": "0.1",
+  "delen": [
+    {
+      "sleutel": "proloog",
+      "titel": "Het huis Tilly",
+      "eindejaar": {
+        "beeld": {
+          "alt": "Vijf medewerkers lopen in warm tegenlicht door een houten receptie; boven hen hangt een lichtsnoer en op de balie staan kaarten."
+        }
+      }
+    },
+    {
+      "sleutel": "jaar-1",
+      "titel": "Het MT wil AI breed uitrollen",
+      "eindejaar": {
+        "scene_titel": "Tweede kerstdag bij Margot",
+        "scene": "Het is tweede kerstdag en de tafel bij Margot is te vol voor de stoelen. Vincent laat zijn glas al voor de tweede keer bijvullen en vertelt, half grappend, wat Sef hem heeft voorgerekend: tonnen per jaar aan bespaarde inhuur. \"En jij wilt eerst álles in kaart brengen?\" Margot snijdt zwijgend het brood aan. Uit de luidspreker van een telefoon, helemaal uit Portugal, zegt Herman iets wat niemand verwacht: \"Maar wie heeft er straks nog gevoel voor hout? Wie kan er straks nog de nerf lezen?\" Het blijft even stil. Vincent lacht, maar kijkt niet meer naar zijn glas.",
+        "tafelvraag": "Wat zeg je tegen iemand van wie je houdt en die jouw voorzichtigheid afdoet als koudwatervrees, en welk deel van zijn punt zou je, eerlijk gezegd, wél willen toegeven?",
+        "beeld": {
+          "alt": "Een vrouw met golvend haar kijkt vanaf een houten vergadertafel de camera in; links staat een takje spar, rechts schemeren lichtjes en achter haar zitten collega's."
+        }
+      }
+    },
+    {
+      "sleutel": "jaar-2",
+      "titel": "Het nieuwe hoofd HR",
+      "eindejaar": {
+        "scene_titel": "Aan Anouks keukentafel",
+        "scene": "Anouk de Wit zet de laatste schaal op tafel als haar zus de vraag stelt die ze al weken verwacht: \"Is het waar dat er bij jullie honderd mensen weg moeten? Mijn buurman werkt daar.\" Anouk weet meer dan ze mag zeggen. Op het aanrecht brandt een kaars die niemand heeft aangestoken. Ze zet de schaal neer en zegt: \"Ik moet nu iets kiezen wat ik liever niet kies.\"",
+        "tafelvraag": "Wat mag je aan je eigen tafel vertellen van wat je op het werk weet, en wat ben je de mensen over wie je het hebt verschuldigd?",
+        "beeld": {
+          "alt": "Een vrouw met lang haar, van achteren gezien, kijkt door een glazen kantoorgang; vooraan staat een rode kerstster."
+        }
+      }
+    },
+    {
+      "sleutel": "jaar-3",
+      "titel": "Het geheim onder de grond",
+      "eindejaar": {
+        "scene_titel": "De vorst en de Blauwsloot",
+        "scene": "Het vriest al vier dagen. Bij Driss El Amrani aan tafel gaat het over schaatsen: of de Blauwsloot, de sloot achter het fabrieksterrein waar half het dorp als kind op heeft gestaan, zondag sterk genoeg is. \"Papa, kunnen we dan?\" vraagt zijn zoon. Driss is de enige die weet wat er al jaren in die sloot lekt. \"We zien zondag wel,\" zegt hij, en het klinkt zelfs voor hemzelf te zacht.",
+        "tafelvraag": "Wanneer is je mond houden tegenover mensen van wie je houdt geen gebrek aan woorden meer, maar een keuze, en wat kost die keuze, voor jou en voor hen?",
+        "beeld": {
+          "alt": "Een jonge ingenieur hurkt bij een verroeste leiding langs een bevroren sloot; er ligt rijp op het gras en in de verte schemeren lichtjes."
+        }
+      }
+    },
+    {
+      "sleutel": "jaar-4",
+      "titel": "Groeien of stoppen",
+      "eindejaar": {
+        "scene_titel": "De toost",
+        "scene": "Op de familieborrel aan het einde van het jaar tikt Vincent tegen zijn glas. \"Op het bod,\" zegt hij, \"en op eindelijk eens iets terugkrijgen voor al die jaren.\" Er wordt gelachen en geklonken, ook door mensen die het bod niet hebben gelezen. Margot houdt haar glas halfhoog en kijkt naar de lege plek waar Herman had kunnen zitten. Iemand fluistert dat de sloot dit jaar nog net niet in de krant stond.",
+        "tafelvraag": "Wat is een toost waard als je weet dat een deel van de rekening bij anderen terechtkomt, en wat zou jij op dat moment doen met je glas?",
+        "beeld": {
+          "alt": "Een vrouw met grijs haar luistert aan het hoofd van een vergadertafel, met een kaars en een takje spar vooraan en een gemengde directie wazig achter haar."
+        }
+      }
+    },
+    {
+      "sleutel": "jaar-5",
+      "titel": "De prijs van succes",
+      "eindejaar": {
+        "scene_titel": "De lege stoel",
+        "scene": "Aan het hoofd van de lange tafel is een stoel leeg gelaten, met een gevouwen servet op het bord. Niemand vraagt voor wie. Vincent praat over de cijfers van het jaar alsof het een cadeau is. \"Papa komt toch gewoon?\" zegt Margot zacht, en het klinkt meer als een hoop dan als een vraag. Buiten valt de eerste sneeuw van het jaar, die op het terrein rond de nieuwe loods niet blijft liggen.",
+        "tafelvraag": "Wat zijn we elkaar als familie het meest verschuldigd: eendracht of eerlijkheid, en wat gebeurt er als je allebei niet kunt geven?",
+        "beeld": {
+          "alt": "Een jongere man, een oudere man en een oudere vrouw praten aan een houten tafel bij kaarslicht, met een tak spar, wijnglazen en papieren; achter hen hangen lichtslingers."
+        }
+      }
+    },
+    {
+      "sleutel": "epiloog",
+      "titel": "Terug naar Zien",
+      "eindejaar": {
+        "scene_titel": "De ingelijste zin",
+        "scene": "Op de laatste werkdag van het jaar is de receptie leeg en rustig. Tussen de kaarten van klanten en het kleine kerstlicht in het raam hangt de ingelijste zin nog op zijn plek. Een nieuwe medewerker blijft ervoor staan en leest hem langzaam. \"Wij zijn niet de snelste,\" zegt hij zacht, tegen niemand in het bijzonder. Achter hem blijft Margot even staan, en zegt niets.",
+        "tafelvraag": "Welke zin zou er in jullie eigen lijst hangen, en wat zou er moeten gebeuren voordat jullie hem zelf van de muur halen?",
+        "beeld": {
+          "alt": "Een oudere man met wit haar en baard staat naast zijn volwassen dochter; achter hen hangt een lichtsnoer en op de balie staan kaarten."
+        }
+      }
+    }
+  ]
+}

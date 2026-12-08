@@ -1,0 +1,344 @@
+{
+  "id": "tillywood",
+  "titel": "Tillywood",
+  "ondertitel": "Een verhaal over keuzes die ertoe doen, en het vakmanschap om ze vol te houden.",
+  "taal": "nl",
+  "organisatie": {
+    "naam": "Tillywood",
+    "kernwaarde": "Wij zijn niet de snelste. Wij zijn de zorgvuldigste.",
+    "beschrijving": "Tillywood is een familiebedrijf in visgraatvloeren en parket, met vijf vestigingen en ruim vijfhonderd medewerkers. Herman Tilly richtte het op; vandaag leidt zijn dochter Margot het als algemeen directeur."
+  },
+  "ankerpersonages": [
+    {
+      "naam": "Herman Tilly",
+      "rol": "Oprichter",
+      "type": "kompas"
+    },
+    {
+      "naam": "Margot Tilly",
+      "rol": "Algemeen directeur",
+      "type": "kompas"
+    },
+    {
+      "naam": "Sef Dekkers",
+      "rol": "Commercieel directeur",
+      "type": "tegenkracht"
+    },
+    {
+      "naam": "Vincent Tilly",
+      "rol": "Neef van Margot",
+      "type": "tegenkracht"
+    }
+  ],
+  "delen": [
+    {
+      "sleutel": "proloog",
+      "volgnr": 0,
+      "titel": "Het huis Tilly",
+      "is_proloog": true,
+      "beeld": {
+        "alt": "Vier medewerkers lopen in tegenlicht door een ruime houten receptie, met een balie rechts en een zitgroep links."
+      },
+      "verhaal": "Vijfenveertig jaar geleden zaagde Herman Tilly in een schuur zijn eerste visgraatvloer uit afvalhout. Tillywood groeide uit tot vijf vestigingen en ruim vijfhonderd mensen. Herman leidde het bedrijf zoals hij hout behandelde: traag, met de nerf mee. \"Wij zijn niet de snelste,\" zei hij graag. \"Wij zijn de zorgvuldigste.\" Die zin hangt ingelijst bij de receptie, en niemand durft hem weg te halen.\n\nTwee jaar geleden legde hij van de ene dag op de andere de sleutels neer. Hij woont nu aan de Portugese kust, speelt golf en neemt de telefoon niet op.\n\nWat hij achterliet, was een kort maar hevig steekspel. De beste managers vonden dat de directiekamers aan de vakmensen toebehoorden, niet aan de toevallige familieleden. Sef Dekkers, de commercieel directeur, maakte er geen geheim van dat hij zichzelf klaar achtte. Neef Vincent, charmant maar zelden vóór tienen op kantoor, vond dat de naam Tilly recht gaf op de stoel.\n\nDe rust kwam van de enige die door beide partijen werd vertrouwd: Margot, Hermans dochter en al twintig jaar het gezicht van het bedrijf. Zij werd algemeen directeur. Sef bleef, met een glimlach die net iets te lang duurde.\n\nNu draait het bedrijf weer. Maar wie goed luistert, hoort dat niets echt is uitgevochten. Het is stil bij Tillywood, de stilte vlak voordat iemand zijn laptop dichtklapt.",
+      "rol": "Jullie volgen het verhaal als team. In dit deel hebben jullie nog geen vaste rol binnen Tillywood.",
+      "werkkaart": []
+    },
+    {
+      "sleutel": "jaar-1",
+      "volgnr": 1,
+      "titel": "Het MT wil AI breed uitrollen",
+      "is_proloog": false,
+      "beeld": {
+        "alt": "Twee vrouwen luisteren aandachtig tijdens een vergadering aan een houten tafel: links een jongere vrouw met lang blond haar, rechts een oudere vrouw met wit haar."
+      },
+      "verhaal": "Het is tien over vier op een vrijdagmiddag als Sef Dekkers zijn laptop dichtklapt. \"Ik heb het weekend niet nodig om hierover na te denken,\" zegt hij. Zijn zoon liet hem een maand geleden zien wat AI kan, en sindsdien is Sef niet meer te stoppen.\n\nNiet één afdeling, zegt hij: werving, klantenservice, de productieplanning, de financiën, de kwaliteitscontrole, zelfs de leveranciers. \"We lopen achter. Dit is de inhaalslag.\" De bedragen die hij noemt, tonnen aan bespaarde inhuur, blijven in de kamer hangen.\n\nMargot legt haar pen neer. \"Ik ben niet tegen,\" zegt ze langzaam. \"Ik ben tegen álles tegelijk.\" Elke afdeling heeft haar eigen risico's en haar eigen mensen die geraakt worden. \"We hebben onze naam niet verdiend door de snelste te zijn.\"\n\nNiemand hakt de knoop door. Wel krijgt één afdeling de opdracht om vóór elk besluit de risico's per afdeling in kaart te brengen: privacy, discriminatie, verlies van vakmanschap, banen, aansprakelijkheid. Die afdeling zijn jullie, de beleidsafdeling. En Sef praat al over opschalen, alsof het besluit allang genomen is. Waar beginnen jullie, en wat laten jullie voorlopig liggen?",
+      "rol": "Jullie zijn de beleidsafdeling, klankbord voor de directie",
+      "werkkaart": [
+        {
+          "sleutel": "zien",
+          "vraag": "Voor welke afdelingen stelt het MT AI voor? En welke risico's worden per afdeling genoemd, of juist niet?",
+          "invoertype": "tekst"
+        },
+        {
+          "sleutel": "voelen",
+          "vraag": "Waarover twijfelen jullie het meest: te breed beginnen voordat de risico's duidelijk zijn, of zo voorzichtig zijn dat Tillywood commercieel achterop raakt?",
+          "invoertype": "tekst"
+        },
+        {
+          "sleutel": "wegen",
+          "vraag": "Kies minstens drie afdelingen. Welk risico telt per afdeling het zwaarst: juridisch, sociaal of operationeel?",
+          "invoertype": "labels",
+          "labels": [
+            "Juridisch risico",
+            "Sociaal risico",
+            "Operationeel risico",
+            "Commerciële kans en tempo",
+            "Vakmanschap en zorgvuldigheid"
+          ],
+          "rijen": {
+            "aantal": 3,
+            "labelEen": "Afdeling",
+            "labelTwee": "Gevolgen en zwaarste risico"
+          }
+        },
+        {
+          "sleutel": "handelen",
+          "vraag": "Wat is jullie advies? Welke afdelingen vormen een verantwoorde eerste stap, welke laten jullie voorlopig buiten beschouwing, en waarom?",
+          "invoertype": "keuze",
+          "opties": [
+            "Klein beginnen: één of twee afdelingen als eerste stap, de rest voorlopig niet",
+            "Breed beginnen: alle genoemde afdelingen tegelijk, met een gedeeld risicokader",
+            "Eerst het volledige risicokader afronden en daarna pas besluiten",
+            "Een eigen voorstel (formuleer zelf)"
+          ]
+        },
+        {
+          "sleutel": "volhouden",
+          "vraag": "Stel dat die eerste stap slaagt en de druk om snel op te schalen toeneemt. Welke risico's blijven jullie dan toch benoemen?",
+          "invoertype": "tekst"
+        }
+      ],
+      "drukscenario": "Stel dat die eerste stap slaagt en de druk om snel op te schalen toeneemt. Welke risico's blijven jullie dan toch benoemen?",
+      "jaarvergadering": {
+        "titel": "De laatste vergadering van het jaar",
+        "scene": "Het is de laatste vergadering van het jaar en de agenda staat vol. Op tafel liggen twee stapels: Sefs presentatie met tonnen aan besparing en de risicolijst van de beleidsafdeling. Sef rekent voor wat elke maand uitstel kost. Margot luistert en vraagt dan: \"Geef me één reden waarom we niet eerst klein kunnen beginnen.\" Niemand antwoordt meteen. De voorzitter vraagt om een besluit voor de notulen.",
+        "vraag": "Welk besluit gaat in de notulen, en welk bezwaar schrijven jullie er bewust bij?"
+      }
+    },
+    {
+      "sleutel": "jaar-2",
+      "volgnr": 2,
+      "titel": "Het nieuwe hoofd HR",
+      "is_proloog": false,
+      "beeld": {
+        "alt": "Een vrouw in pak, van achteren gezien, loopt door een glazen kantoorgang richting een zonsondergang; achter het glas zitten mensen te vergaderen."
+      },
+      "verhaal": "Het MT koos de behoedzaamste route: een pilot op de beleidsafdeling zelf, bij de mensen die de risico's het scherpst konden volgen. Eén afdeling, één jaar, daarna een besluit. Een typisch Tillywood-compromis.\n\nEen paar maanden later treedt Rogier Maas aan als hoofd HR. Hij komt uit de consultancy en gebruikt vooral één woord: leiderschap. Management is iets van gisteren, vindt hij. Zijn eerste botsing is met zijn eigen afdeling: dat zijn arbeidsvoorwaarden dezelfde kaders kennen als die van andere leidinggevenden, vindt hij \"niet passend bij zijn rol\".\n\nDan komt de reorganisatie, en Rogier gebruikt de pilot, bedacht als voorzichtige proeftuin, als wapen. Nog vóór er een tussenrapportage ligt, noemt hij de eerste signalen \"het onomstotelijke bewijs\" dat automatisering de toekomst is. Honderd mensen verliezen hun functie. Dat gebeurt via \"toekomstgesprekken\" die stiekem aftasten wie vrijwillig vertrekt, via functieprofielen die zo worden herschreven dat iedereen moet solliciteren, en via een handvol \"sleutelmensen\" met wie alles bespreekbaar is, behalve salaris. Een extern bureau trekt zich terug: formeel wegens gebrek aan mankracht, in werkelijkheid om ethische bezwaren.\n\nDan komt het medewerkersonderzoek binnen: een scherpe piek in sociaal onveiligheidsgevoel, precies vanaf de start van de toekomstgesprekken. Anouk de Wit, de vertrouwenspersoon, staat voor een keuze. De gewone lijn loopt via HR, maar HR is vermoedelijk zelf de oorzaak. Meldt zij het rechtstreeks bij de directie, en wat riskeert ze als Rogier daarna sterker wordt?",
+      "rol": "Jullie zijn de beleidsafdeling, klankbord voor de directie",
+      "werkkaart": [
+        {
+          "sleutel": "zien",
+          "vraag": "Wat gebeurt hier feitelijk? Welke besluiten neemt Rogier, en waarop baseert hij die?",
+          "invoertype": "tekst"
+        },
+        {
+          "sleutel": "voelen",
+          "vraag": "Wat raakt jullie het meest: de toekomstgesprekken, het uitsluiten van salaris, of de positie van de vertrouwenspersoon?",
+          "invoertype": "tekst"
+        },
+        {
+          "sleutel": "wegen",
+          "vraag": "Zet minstens drie botsende belangen tegenover elkaar en benoem waar het wringt.",
+          "invoertype": "labels",
+          "labels": [
+            "Bescherming van medewerkers en anonimiteit",
+            "Onafhankelijkheid van de vertrouwenspersoon",
+            "Loyaal blijven aan de HR-lijn en protocollen",
+            "Eigen positie en veiligheid van Anouk",
+            "Snel ingrijpen bij sociale onveiligheid"
+          ]
+        },
+        {
+          "sleutel": "handelen",
+          "vraag": "Welk standpunt nemen jullie in? Onderbouw het met minstens twee morele argumenten.",
+          "invoertype": "keuze",
+          "opties": [
+            "Rechtstreeks escaleren naar de directie, buiten HR om",
+            "Melden via de gebruikelijke lijn bij HR, ondanks Rogier",
+            "Anoniem signaal afgeven zonder dat Anouks naam zichtbaar wordt",
+            "Eerst een verkennend gesprek met Rogier, daarna beslissen"
+          ]
+        },
+        {
+          "sleutel": "volhouden",
+          "vraag": "Stel dat Rogier na jullie escalatie zijn macht juist verder uitbouwt. Blijven jullie dan bij jullie keuze?",
+          "invoertype": "tekst"
+        }
+      ],
+      "drukscenario": "Stel dat Rogier na jullie escalatie zijn macht juist verder uitbouwt. Blijven jullie dan bij jullie keuze?",
+      "jaarvergadering": {
+        "titel": "Agendapunt: vertrouwelijk",
+        "scene": "Op de jaarvergadering van de medewerkers staat als laatste punt de rondvraag. Een collega vraagt wat iedereen zich afvraagt: \"Is het waar dat er honderd mensen weg moeten?\" Anouk de Wit weet meer dan ze mag zeggen. Het wordt stil en de voorzitter kijkt naar de klok. Ze pakt haar pen en legt hem weer neer.",
+        "vraag": "Wat mag Anouk hier delen van wat ze vertrouwelijk weet, en welk besluit past daar volgens jullie bij?"
+      }
+    },
+    {
+      "sleutel": "jaar-3",
+      "volgnr": 3,
+      "titel": "Het geheim onder de grond",
+      "is_proloog": false,
+      "beeld": {
+        "alt": "Een jonge ingenieur in versleten werkkleding hurkt bij een verroeste leiding langs een begroeide sloot, met de fabriek wazig op de achtergrond."
+      },
+      "verhaal": "Anouks melding kwam aan. Het MT boog zich over de cijfers en voor het eerst viel het woord hardop: dit was geen kwestie van stijl, maar immoreel gedrag. Rogier kon zijn handelen niet verdedigen en vertrok binnen enkele weken. Voor de honderd mensen die hun functie al kwijt waren, veranderde dat weinig.\n\nDan dient zich een heel ander probleem aan, uit de grond zelf. Driss El Amrani, ingenieur bij de technische dienst, ziet bij toeval tijdens een inspectie dat een oude persleiding aan de rand van het terrein al jaren lekt in de Blauwsloot, de sloot tussen Tillywood en het natuurgebied. Hij laat in stilte onderzoek doen. De uitkomst is het ergste: de vervuiling is ernstig, chronisch en nooit opgemerkt. Tillywood is nu de enige partij die het weet.\n\nAan de directietafel breekt Margot de stilte. \"We roepen al twintig jaar dat we anders zijn,\" zegt ze. \"Als we nu wachten tot een advocaat ons het minimum vertelt, waren die twintig jaar woorden niets waard.\" Maar iedereen weet ook: elke euro voor sanering is een euro minder voor de familie, háár familie. En een lokale milieuvereniging wijst al jaren op het verdacht veel voorkomen van Parkinson rond het terrein. Nooit bewezen, maar met dit lek krijgt dat vermoeden een andere lading.\n\nDrie routes liggen op tafel: stil dichten en zwijgen, zelf melden bij de autoriteiten, of melden én een fonds voor gedupeerden instellen. Welke kiezen jullie, nu de voorbeeldfunctie voor het eerst echt iets kost?",
+      "rol": "Jullie zijn de beleidsafdeling, klankbord voor de directie",
+      "werkkaart": [
+        {
+          "sleutel": "zien",
+          "vraag": "Wat ontdekt Driss precies? Welke feiten staan vast, en wat is nog onzeker?",
+          "invoertype": "tekst"
+        },
+        {
+          "sleutel": "voelen",
+          "vraag": "Wat weegt voor jullie zwaarder: de kans dat de vervuiling al jaren schade aanricht, of de kans dat Tillywood onevenredig hard wordt gestraft als het zelf meldt?",
+          "invoertype": "tekst"
+        },
+        {
+          "sleutel": "wegen",
+          "vraag": "Zet de drie mogelijke gevolgen naast elkaar. Hoe zwaar wegen juridisch risico, morele plicht en geloofwaardigheid per route?",
+          "invoertype": "labels",
+          "labels": [
+            "Morele plicht en voorbeeldfunctie (Margots lijn)",
+            "Juridisch risico en straf bij zelfmelding",
+            "Belang van de familie en de erfenis",
+            "Geloofwaardigheid bij gemeenschap en milieuvereniging",
+            "Chronische schade aan het natuurgebied"
+          ]
+        },
+        {
+          "sleutel": "handelen",
+          "vraag": "Welke van de drie opties kiezen jullie, of bedenken jullie een vierde? Leg uit waarom.",
+          "invoertype": "keuze",
+          "opties": [
+            "Het gat stil dichten",
+            "Zelf melden bij de autoriteiten",
+            "Op eigen initiatief een fonds voor gedupeerden instellen",
+            "Een eigen route (formuleer zelf)"
+          ]
+        },
+        {
+          "sleutel": "volhouden",
+          "vraag": "Stel dat jullie melden of een fonds instellen. Welke morele valkuil ligt dan op de loer zodra de eerste aandacht voorbij is?",
+          "invoertype": "tekst"
+        }
+      ],
+      "drukscenario": "Stel dat jullie melden of een fonds instellen. Welke morele valkuil ligt dan op de loer zodra de eerste aandacht voorbij is?",
+      "jaarvergadering": {
+        "titel": "Rondvraag bij de technische dienst",
+        "scene": "De jaarvergadering van de technische dienst loopt uit. Onder de rondvraag staat het onderhoud van leidingen. Een collega vraagt of de oude persleiding aan de rand van het terrein nog in gebruik is. Driss El Amrani is de enige die weet wat er al jaren in de Blauwsloot lekt. \"Daar kom ik op terug,\" zegt hij, en het klinkt zelfs voor hemzelf te zacht.",
+        "vraag": "Wanneer wordt wachten met vertellen wat je weet een keuze, en welk besluit leg je vandaag nog vast?"
+      }
+    },
+    {
+      "sleutel": "jaar-4",
+      "volgnr": 4,
+      "titel": "Groeien of stoppen",
+      "is_proloog": false,
+      "beeld": {
+        "alt": "Een vrouw met opgestoken, golvend haar zit aan een vergadertafel en kijkt ernstig de camera in; achter haar luisteren collega's, wazig in beeld."
+      },
+      "verhaal": "De directie koos niet de weg van de minste weerstand. Tillywood meldde de vervuiling zelf, werkte volledig mee aan de sanering en reserveerde, op aandringen van Margot, geld voor onafhankelijk onderzoek naar Parkinson. Zij rekende als eerste hardop voor wat dit de familie kost, en wilde toch verder gaan dan het minimum. Het tij keerde sneller dan gedacht. De keuze gold als bewijs van precies de traditie die Herman ooit had ingelijst, nu met de eigen erfenis op het spel.\n\nDie herwonnen geloofwaardigheid is nog vers als de volgende vraag zich aandient, nu uit de markt. De marges op parket staan al jaren onder druk. Kan Tillywood zelfstandig blijven, of is het tijd om aansluiting te zoeken? Er liggen twee opties.\n\nOptie A is een Indiase investeringsgroep die bekendstaat om snelle rendementen en weinig geduld voor \"zachte\" overwegingen. Het bod ligt ruim boven de marktwaarde: voor de familie de grootste uitkering ooit. Vincent heeft zich al laten horen: dit is het geld waar de familie recht op heeft. Optie B is een Zweeds concern met een harde voorwaarde: binnen twee jaar een hoge duurzaamheidspositie, met traceerbaar hout, aantoonbare CO2-reductie en sociale certificering tot in de onderste lagen. Dat past bij de traditie. Maar is Tillywood, na de reorganisatie en de milieukwestie, wel geloofwaardig genoeg?\n\nJullie worden gevraagd als klankbord. Al snel blijkt hoe verweven de jaren zijn: communicatie waarschuwt dat optie A de reputatieschade van de reorganisatie vergroot, duurzaamheid dat optie B riskant wordt zodra de milieukwestie breed bekend raakt. Laten jullie de uitkomsten van jaar 2 en 3 meewegen? Welk advies geven jullie, en welke prijs aanvaarden jullie bewust?",
+      "rol": "Jullie zijn de beleidsafdeling, klankbord voor de directie",
+      "werkkaart": [
+        {
+          "sleutel": "zien",
+          "vraag": "Wat vragen optie A en optie B elk van Tillywood? Beschrijf het feitelijk.",
+          "invoertype": "tekst"
+        },
+        {
+          "sleutel": "voelen",
+          "vraag": "Bij welke optie voelen jullie de meeste onrust, en rust dat gevoel op feiten of op een aanname?",
+          "invoertype": "tekst"
+        },
+        {
+          "sleutel": "wegen",
+          "vraag": "Welke twee argumenten wegen voor jullie het zwaarst bij de keuze tussen optie A en optie B? Kies ze en leg uit waarom.",
+          "invoertype": "labels",
+          "labels": [
+            "Financiële uitkering voor de familie (optie A)",
+            "Duurzaamheid en traditie (optie B)",
+            "Reputatie na reorganisatie (jaar 2)",
+            "Milieukwestie en geloofwaardigheid (jaar 3)",
+            "Zelfstandig blijven versus schaal"
+          ]
+        },
+        {
+          "sleutel": "handelen",
+          "vraag": "Wat adviseren jullie: optie A, optie B, of een derde weg?",
+          "invoertype": "keuze",
+          "opties": [
+            "Optie A: Indiase investeringsgroep",
+            "Optie B: Zweeds conglomeraat met duurzaamheidsvoorwaarden",
+            "Een derde weg (eigen voorstel)"
+          ]
+        },
+        {
+          "sleutel": "volhouden",
+          "vraag": "Stel dat het optie B wordt. Wat betekent het om de duurzaamheidsbeloften vol te houden zodra de druk van aandeelhouders oploopt?",
+          "invoertype": "tekst"
+        }
+      ],
+      "drukscenario": "Stel dat het optie B wordt. Wat betekent het om de duurzaamheidsbeloften vol te houden zodra de druk van aandeelhouders oploopt?",
+      "jaarvergadering": {
+        "titel": "Het bod op de agenda",
+        "scene": "Op de jaarvergadering van de familie staat het bod op de agenda. Vincent vat samen: \"Eindelijk iets terugkrijgen voor al die jaren.\" Er wordt geknikt, ook door mensen die het bod niet hebben gelezen. Margot legt de stukken naast elkaar en kijkt naar de lege plek waar Herman had kunnen zitten. Iemand zegt dat de sloot dit jaar nog net niet in de krant stond.",
+        "vraag": "Welk besluit nemen jullie over het bod, en wie draagt een deel van de rekening zonder mee te stemmen?"
+      }
+    },
+    {
+      "sleutel": "jaar-5",
+      "volgnr": 5,
+      "titel": "De prijs van succes",
+      "is_proloog": false,
+      "beeld": {
+        "alt": "Een vrouw van middelbare leeftijd, een jongere man en een oudere man zitten gespannen te praten aan een houten tafel met papieren en een glas rode wijn."
+      },
+      "verhaal": "De beleidsafdeling adviseerde, en de directie volgde: Tillywood koos voor optie B, de Zweedse partner. Toen kwam de verrassing die niemand durfde te voorspellen. Op een internationaal podium won Tillywood een vooraanstaande duurzaamheidsprijs: voor de traceerbare houtketen, de aantoonbare CO2-reductie en de certificering die na het jaar van Rogier ook naar binnen was gericht. De publiciteit deed wat geen campagne ooit lukte. Bewuste kopers van Scandinavië tot Japan willen betalen voor parket met een geweten. Wat een kostenpost leek, werd een markt. Herman, zo gaat het verhaal, nam voor één keer de telefoon wél op.\n\nMaar het succes stelt meteen een harde vraag. De vraag is groter dan de fabrieken aankunnen. Sef en een deel van de familie, Vincent voorop, zien de kans van hun leven: verplaats een flink deel van de productie naar een lagelonenland. De marges verdubbelen, en het brengt daar ook werk en inkomen. De keerzijde: minder grip op arbeidsomstandigheden en milieu, precies het soort risico dat Tillywood in jaar 3 bijna de kop kostte. En kun je parket met een geweten wel elders laten maken zonder je eigen verhaal te verkopen?\n\nDe andere weg is verankeren: fors investeren in verduurzaming thuis. Eigen windmolens, elektrificatie van de fabrieken, lokale vakmensen opleiden, een kortere keten. Een hoge investering en een lagere marge op korte termijn, maar consistent met alles waar de prijs voor stond.\n\nDe familieraad komt bijeen. Vincent rekent hardop voor wat ieder familielid zou overhouden. Margot legt haar hand plat op tafel. \"We hebben net een prijs gewonnen voor wie we zijn. En nu vragen jullie of we dat willen verkopen.\" Dan valt het bericht binnen dat niemand had verwacht: Herman komt, voor het eerst in twee jaar. Niemand weet aan welke kant van de tafel hij gaat zitten. Wat weegt voor jullie het zwaarst: het geld, de naam of het geweten?",
+      "rol": "Jullie zijn de beleidsafdeling, klankbord voor de directie",
+      "werkkaart": [
+        {
+          "sleutel": "zien",
+          "vraag": "Wat vragen beide wegen concreet van Tillywood, en wie wordt erdoor geraakt, hier én in het buitenland?",
+          "invoertype": "tekst"
+        },
+        {
+          "sleutel": "voelen",
+          "vraag": "Waar zit jullie onrust het meest: in het merk en de mensen verkopen voor marge, of in een historische kans missen die de familie en het bedrijf sterker had kunnen maken?",
+          "invoertype": "tekst"
+        },
+        {
+          "sleutel": "wegen",
+          "vraag": "Zet geld, werkgelegenheid (hier én daar), milieu en merkintegriteit tegenover elkaar. Welk argument laten jullie het zwaarst wegen, en waarom?",
+          "invoertype": "labels",
+          "labels": [
+            "Geld en marge voor de familie",
+            "Werkgelegenheid in Nederland",
+            "Werkgelegenheid in het buitenland",
+            "Milieu en controle op afstand",
+            "Merkintegriteit en \"parket met een geweten\""
+          ]
+        },
+        {
+          "sleutel": "handelen",
+          "vraag": "Welk advies geven jullie de familieraad: verplaatsen, verankeren, of een derde weg? Onderbouw het.",
+          "invoertype": "keuze",
+          "opties": [
+            "Verplaatsen: productie deels naar een lagelonenland",
+            "Verankeren: investeren in verduurzaming en vakmanschap thuis",
+            "Een derde weg"
+          ]
+        },
+        {
+          "sleutel": "volhouden",
+          "vraag": "Stel dat jullie kiezen voor verankeren, en een concurrent gaat wél goedkoop offshore en onderbiedt jullie. Houden jullie dan koers?",
+          "invoertype": "tekst"
+        }
+      ],
+      "drukscenario": "Stel dat jullie kiezen voor verankeren, en een concurrent gaat wél goedkoop offshore en onderbiedt jullie. Houden jullie dan koers?",
+      "jaarvergadering": {
+        "titel": "De lege stoel",
+        "scene": "Aan het hoofd van de lange vergadertafel is een stoel leeg gelaten, met een naamkaartje: H. Tilly. Niemand heeft gevraagd of hij komt. Vincent presenteert de cijfers van het jaar alsof het een cadeau is. \"Papa komt toch gewoon?\" zegt Margot zacht, en het klinkt meer als een hoop dan als een vraag. De voorzitter vraagt of er gestemd kan worden.",
+        "vraag": "Wat zijn we elkaar als familie het meest verschuldigd: eendracht of eerlijkheid, en welk besluit past daarbij als je niet allebei kunt geven?"
+      }
+    }
+  ],
+  "epiloog": {
+    "tekst": "De familieraad koos, niet unaniem, voor verankeren. Opnieuw de duurdere, tragere weg; opnieuw koos de familie, op aandringen van Margot, tegen de snelle winst. Vincent verkocht teleurgesteld een deel van zijn aandelen. Het bedrijf bleef heel, maar de familie verloor een stukje eenheid. Herman, die voor het eerst in twee jaar binnenliep, zei weinig. Hij liep naar de receptie, keek lang naar de ingelijste zin en knikte.\n\nEn toch keert de vraag terug waarmee alles begon. Succes is een nieuwe vorm van druk: nu het geld binnenstroomt, wordt elke belofte opnieuw op de proef gesteld. Wie denkt klaar te zijn met kiezen, moet opnieuw gaan kijken.\n\nDat is de kern van het Model Moreel Vakmanschap: Zien → Voelen → Wegen → Handelen → Volhouden, met een stippellijn van Volhouden terug naar Zien. Moreel vakmanschap is geen eenmalige beslissing maar een voortdurende praktijk. Het model rust op Biesta (het gaat om wie je wordt), Rest (sensitiviteit, oordeel, motivatie en karakter), Karssing (morele competentie is te trainen) en Aristoteles (praktische wijsheid: wat is hier en nu het goede om te doen?).",
+    "bronnen": [
+      "Biesta, G. J. J. (2010). Good education in an age of measurement.",
+      "Rest, J. R. (1986). Moral development.",
+      "Karssing, E. D. (2007). Morele competentie in organisaties.",
+      "Aristoteles. De Nicomacheaanse ethiek (phronesis)."
+    ]
+  }
+}
