@@ -15,7 +15,7 @@ const NIVEAUS = ["concept", "getest", "aanbevolen"];
 const DOCX_KEYS = ["student_nl", "docent_nl", "student_en", "docent_en"];
 const PDF_KEYS = ["student_nl_pdf", "docent_nl_pdf", "student_en_pdf", "docent_en_pdf"];
 const BESTAND_KEYS = [...DOCX_KEYS, ...PDF_KEYS];
-const ID_PATTERN = /^MV_\d{2}$/;
+const ID_PATTERN = /^MV_\d{2,3}$/;
 const WERKBLAD_CODE_PATTERNS = [
   /^WB-MW\d{2,3}-[A-Z]+-(NL|EN)$/,
   /^WB-(EX|GK)\d{2}(-[A-Z]+)?-(NL|EN)$/,
