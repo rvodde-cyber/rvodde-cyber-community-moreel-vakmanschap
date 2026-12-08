@@ -145,7 +145,7 @@ export function LandingPage() {
             <article className="landing-card landing-animate-in landing-animate-in--delay">
               <h2>{tx("Samen in een groep", "Together as a group")}</h2>
               <p>
-                {tx("Neem per jaar ongeveer negentig minuten. Er bestaat geen goed of fout antwoord: de app bewaart wat jullie bespraken, zodat jullie er later op kunnen terugkijken.", "Allow about ninety minutes per year. There is no right or wrong answer: the app keeps what you discussed so you can look back on it later.")}
+                {tx("Alle vijf de jaren kunnen in negentig minuten, of neem per jaar een eigen les. Er bestaat geen goed of fout antwoord: de app bewaart wat jullie bespraken, zodat jullie er later op kunnen terugkijken.", "All five years fit in ninety minutes, or take a session per year. There is no right or wrong answer: the app keeps what you discussed so you can look back on it later.")}
               </p>
             </article>
           </div>
