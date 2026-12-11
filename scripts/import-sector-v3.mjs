@@ -168,10 +168,25 @@ const PACK_CONFIG = {
     bron: "Social media — v3 website (15 kaarten)",
     cleanupIds: (id) => id === "GK_MM_13" || id === "GK_MM_14",
   },
+  lobbyisten: {
+    packDir: "Cursor_lobbyisten en deelstaten",
+    jsonFile: "cards_lb.json",
+    categorie: "lobbyisten-en-deelstaten",
+    set: "lobbyisten-v3",
+    stap: 1,
+    status: "getest",
+    categorieEn: "LOBBYISTS AND MEMBER STATES",
+    useTitleAlt: true,
+    altSceneNl: "Lobbyisten-situatie",
+    altSceneEn: "Lobbyists scene",
+    metaPath: path.join(root, "src/data/gesprekskaarten/lobbyisten-en-deelstaten-meta.json"),
+    bron: "Lobbyisten en deelstaten — v3 website (20 kaarten)",
+    cleanupIds: () => false,
+  },
 };
 
 const SECTOR_HELP =
-  "burgerschap|bestuurskunde|onderwijs|hbo-docenten|werk|social-media|neurodivergentie|mensen-met-een-beperking|toegepaste-psychologie|management|gender-en-seksualiteit";
+  "burgerschap|bestuurskunde|onderwijs|hbo-docenten|werk|social-media|neurodivergentie|mensen-met-een-beperking|toegepaste-psychologie|management|gender-en-seksualiteit|lobbyisten";
 
 function splitReflection(text) {
   const t = (text || "").trim();

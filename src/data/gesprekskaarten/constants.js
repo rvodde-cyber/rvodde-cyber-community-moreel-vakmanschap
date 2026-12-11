@@ -15,6 +15,7 @@ export const CARD_SET_ORDER = [
   "toegepaste-psychologie-v3",
   "management-v3",
   "gender-en-seksualiteit-v3",
+  "lobbyisten-v3",
   "passende-zorg",
   "nucleaire-geneeskunde",
   "onderzoeksintegriteit",
@@ -66,6 +67,7 @@ export const CATEGORIE_SLUGS = [
   "toegepaste-psychologie",
   "management",
   "gender-en-seksualiteit",
+  "lobbyisten-en-deelstaten",
   "overheid",
   "hrm",
   "burgerschap",
@@ -109,6 +111,7 @@ export const CATEGORIE_KLEUREN = {
   hrm: "#3949AB",
   burgerschap: "#B5651D",
   bestuurskunde: "#1F3F66",
+  "lobbyisten-en-deelstaten": "#00838F",
 };
 
 export function getCategorieKleur(slug) {
@@ -178,6 +181,9 @@ export const CATEGORY_FROM_LEGACY = {
   "Gender en seksualiteit": "gender-en-seksualiteit",
   "Gender and sexuality": "gender-en-seksualiteit",
   "GENDER AND SEXUALITY": "gender-en-seksualiteit",
+  "Lobbyisten en deelstaten": "lobbyisten-en-deelstaten",
+  "Lobbyists and member states": "lobbyisten-en-deelstaten",
+  "LOBBYISTS AND MEMBER STATES": "lobbyisten-en-deelstaten",
 };
 
 export const TEASER_SET = {
