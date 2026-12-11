@@ -168,10 +168,25 @@ const PACK_CONFIG = {
     bron: "Social media — v3 website (15 kaarten)",
     cleanupIds: (id) => id === "GK_MM_13" || id === "GK_MM_14",
   },
+  "diversiteit-in-de-zorg": {
+    packDir: "Cursor_Diversiteit in de zorg",
+    jsonFile: "cards_dv.json",
+    categorie: "diversiteit-in-de-zorg",
+    set: "diversiteit-in-de-zorg-v3",
+    stap: 1,
+    status: "getest",
+    categorieEn: "DIVERSITY IN HEALTHCARE",
+    useTitleAlt: true,
+    altSceneNl: "Zorgsituatie diversiteit",
+    altSceneEn: "Healthcare diversity scene",
+    metaPath: path.join(root, "src/data/gesprekskaarten/diversiteit-in-de-zorg-meta.json"),
+    bron: "Diversiteit in de zorg — v3 website (15 kaarten)",
+    cleanupIds: () => false,
+  },
 };
 
 const SECTOR_HELP =
-  "burgerschap|bestuurskunde|onderwijs|hbo-docenten|werk|social-media|neurodivergentie|mensen-met-een-beperking|toegepaste-psychologie|management|gender-en-seksualiteit";
+  "burgerschap|bestuurskunde|onderwijs|hbo-docenten|werk|social-media|neurodivergentie|mensen-met-een-beperking|toegepaste-psychologie|management|gender-en-seksualiteit|diversiteit-in-de-zorg";
 
 function splitReflection(text) {
   const t = (text || "").trim();

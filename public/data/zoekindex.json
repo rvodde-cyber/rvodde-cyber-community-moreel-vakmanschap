@@ -1,7 +1,7 @@
 {
   "versie": 1,
-  "gegenereerd": "2026-12-08T10:23:56.231Z",
-  "aantal": 366,
+  "gegenereerd": "2026-12-11T12:23:07.154Z",
+  "aantal": 381,
   "items": [
     {
       "id": "werkblad:MV_23",
@@ -11406,6 +11406,426 @@
       },
       "licentie": null,
       "zoektekst": "wat joep weet what joep knows eva vertrouwde joep, haar collega en vriend, toe dat ze transgender is. op het werk weet nog niemand het; ze is bezig met haar transitie en wil het zelf vertellen wanneer het zover is. nu merkt joep dat er op de afdeling wordt gefluisterd over haar vele afspraken en vrije middagen. teamleider… eva confided in joep, her colleague and friend, that she is transgender. nobody at work knows yet; she is in the middle of her transition and wants to tell people herself when the time comes. now joep notices whispering in the department about her many appointments and free afternoons. team leader… gender-en-seksualiteit gender-en-seksualiteit-v3"
+    },
+    {
+      "id": "kaart:dv-01",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "De schaduwzijde van succes",
+        "en": "The Downside of Success"
+      },
+      "tekst": {
+        "nl": "Thomas is de beste leidinggevende die de afdeling ooit had. Zijn cijfers zijn uitstekend, de afdeling draait als een geoliede machine en de directie noemt hem een voorbeeld. Hij kent iedereen bij naam. Maar op de werkvloer maakt hij regelmatig opmerkingen over afkomst en geaardheid, verpakt als…",
+        "en": "Thomas is the best manager the department has ever had. His figures are excellent, the department runs like a well-oiled machine, and management calls him an example. He knows everyone by name. But on the ward he regularly makes remarks about origin and sexual orientation, packaged as jokes. The…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "meso",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=diversiteit-in-de-zorg-v3&zoek=De%20schaduwzijde%20van%20succes",
+        "en": "/conversation-cards?set=diversiteit-in-de-zorg-v3&zoek=The%20Downside%20of%20Success"
+      },
+      "licentie": null,
+      "zoektekst": "de schaduwzijde van succes the downside of success thomas is de beste leidinggevende die de afdeling ooit had. zijn cijfers zijn uitstekend, de afdeling draait als een geoliede machine en de directie noemt hem een voorbeeld. hij kent iedereen bij naam. maar op de werkvloer maakt hij regelmatig opmerkingen over afkomst en geaardheid, verpakt als… thomas is the best manager the department has ever had. his figures are excellent, the department runs like a well-oiled machine, and management calls him an example. he knows everyone by name. but on the ward he regularly makes remarks about origin and sexual orientation, packaged as jokes. the… diversiteit-in-de-zorg diversiteit-in-de-zorg-v3"
+    },
+    {
+      "id": "kaart:dv-02",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "Een ruimte voor gebed",
+        "en": "A Space for Prayer"
+      },
+      "tekst": {
+        "nl": "Een gewaardeerde collega met een islamitische achtergrond vraagt of er tijdens haar dienst ruimte en tijd kan komen om te bidden. Ze zegt dat het essentieel is voor haar welzijn en functioneren. Haar collega’s vinden haar betrouwbaar, en ze vraagt zelden iets. Leidinggevende Marieke wil inclusie…",
+        "en": "A valued colleague with an Islamic background asks whether there can be room and time for prayer during her shift. She says it is essential for her wellbeing and functioning. Her colleagues find her reliable, and she rarely asks for anything. Manager Marieke wants to take inclusion seriously, but…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "meso",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=diversiteit-in-de-zorg-v3&zoek=Een%20ruimte%20voor%20gebed",
+        "en": "/conversation-cards?set=diversiteit-in-de-zorg-v3&zoek=A%20Space%20for%20Prayer"
+      },
+      "licentie": null,
+      "zoektekst": "een ruimte voor gebed a space for prayer een gewaardeerde collega met een islamitische achtergrond vraagt of er tijdens haar dienst ruimte en tijd kan komen om te bidden. ze zegt dat het essentieel is voor haar welzijn en functioneren. haar collega’s vinden haar betrouwbaar, en ze vraagt zelden iets. leidinggevende marieke wil inclusie… a valued colleague with an islamic background asks whether there can be room and time for prayer during her shift. she says it is essential for her wellbeing and functioning. her colleagues find her reliable, and she rarely asks for anything. manager marieke wants to take inclusion seriously, but… diversiteit-in-de-zorg diversiteit-in-de-zorg-v3"
+    },
+    {
+      "id": "kaart:dv-03",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "De prijs van culture fit",
+        "en": "The Price of Culture Fit"
+      },
+      "tekst": {
+        "nl": "Bij elke sollicitatie kijkt leidinggevende Sanne vooral naar ‘culture fit’: past iemand bij onze mentaliteit? Ze weet dat het team juist daardoor zo goed functioneert, en de patiëntenzorg is van hoge kwaliteit. Niemand klaagt, en de wachtlijst voor een plek op haar afdeling is lang. Verpleegkundige…",
+        "en": "At every job application, manager Sanne mainly looks at “culture fit”: does someone match our mentality? She knows this is exactly why the team functions so well, and patient care is of high quality. Nobody complains, and the waiting list for a place on her ward is long. Nurse Ahmed thinks the team…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "meso",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=diversiteit-in-de-zorg-v3&zoek=De%20prijs%20van%20culture%20fit",
+        "en": "/conversation-cards?set=diversiteit-in-de-zorg-v3&zoek=The%20Price%20of%20Culture%20Fit"
+      },
+      "licentie": null,
+      "zoektekst": "de prijs van culture fit the price of culture fit bij elke sollicitatie kijkt leidinggevende sanne vooral naar ‘culture fit’: past iemand bij onze mentaliteit? ze weet dat het team juist daardoor zo goed functioneert, en de patientenzorg is van hoge kwaliteit. niemand klaagt, en de wachtlijst voor een plek op haar afdeling is lang. verpleegkundige… at every job application, manager sanne mainly looks at “culture fit”: does someone match our mentality? she knows this is exactly why the team functions so well, and patient care is of high quality. nobody complains, and the waiting list for a place on her ward is long. nurse ahmed thinks the team… diversiteit-in-de-zorg diversiteit-in-de-zorg-v3"
+    },
+    {
+      "id": "kaart:dv-04",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "Geloof en de grens van behandelen",
+        "en": "Faith and the Limit of Treatment"
+      },
+      "tekst": {
+        "nl": "Op de afdeling ligt een man wiens lichaam langzaam opgeeft. Medisch gezien is stoppen met behandelen de enige weg om onnodig lijden te voorkomen. Maar zijn familie houdt vast aan hun islamitisch geloof: zolang er leven is, wordt er gestreden. De familie slaapt al drie nachten op stoelen naast zijn…",
+        "en": "On the ward lies a man whose body is slowly giving up. Medically, stopping treatment is the only way to prevent unnecessary suffering. But his family holds on to their Islamic faith: as long as there is life, they fight. The family has been sleeping on chairs beside his bed for three nights. Every…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "meso",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=diversiteit-in-de-zorg-v3&zoek=Geloof%20en%20de%20grens%20van%20behandelen",
+        "en": "/conversation-cards?set=diversiteit-in-de-zorg-v3&zoek=Faith%20and%20the%20Limit%20of%20Treatment"
+      },
+      "licentie": null,
+      "zoektekst": "geloof en de grens van behandelen faith and the limit of treatment op de afdeling ligt een man wiens lichaam langzaam opgeeft. medisch gezien is stoppen met behandelen de enige weg om onnodig lijden te voorkomen. maar zijn familie houdt vast aan hun islamitisch geloof: zolang er leven is, wordt er gestreden. de familie slaapt al drie nachten op stoelen naast zijn… on the ward lies a man whose body is slowly giving up. medically, stopping treatment is the only way to prevent unnecessary suffering. but his family holds on to their islamic faith: as long as there is life, they fight. the family has been sleeping on chairs beside his bed for three nights. every… diversiteit-in-de-zorg diversiteit-in-de-zorg-v3"
+    },
+    {
+      "id": "kaart:dv-05",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "De weigering aan het bed",
+        "en": "The Refusal at the Bedside"
+      },
+      "tekst": {
+        "nl": "Verpleegkundige Naomi komt de kamer in om bloed af te nemen. De patiënt kijkt haar aan en zegt rustig dat hij liever door een andere verpleegkundige wordt geholpen, een witte. Hij is vriendelijk, bijna verontschuldigend. Collega Jorinde staat in de deuropening en ziet Naomi’s gezicht dichtgaan.…",
+        "en": "Nurse Naomi enters the room to take blood. The patient looks at her and calmly says he would rather be helped by another nurse, a white one. He is friendly, almost apologetic. Colleague Jorinde stands in the doorway and sees Naomi’s face close up. Naomi says nothing and walks away, as she has done…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "micro",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=diversiteit-in-de-zorg-v3&zoek=De%20weigering%20aan%20het%20bed",
+        "en": "/conversation-cards?set=diversiteit-in-de-zorg-v3&zoek=The%20Refusal%20at%20the%20Bedside"
+      },
+      "licentie": null,
+      "zoektekst": "de weigering aan het bed the refusal at the bedside verpleegkundige naomi komt de kamer in om bloed af te nemen. de patient kijkt haar aan en zegt rustig dat hij liever door een andere verpleegkundige wordt geholpen, een witte. hij is vriendelijk, bijna verontschuldigend. collega jorinde staat in de deuropening en ziet naomi’s gezicht dichtgaan.… nurse naomi enters the room to take blood. the patient looks at her and calmly says he would rather be helped by another nurse, a white one. he is friendly, almost apologetic. colleague jorinde stands in the doorway and sees naomi’s face close up. naomi says nothing and walks away, as she has done… diversiteit-in-de-zorg diversiteit-in-de-zorg-v3"
+    },
+    {
+      "id": "kaart:dv-06",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "Het rooster in de ramadan",
+        "en": "The Roster During Ramadan"
+      },
+      "tekst": {
+        "nl": "Tijdens de ramadan vraagt verpleegkundige Hakim of hij vroeger kan stoppen en zijn diensten korter kan houden. Hij is een van de beste collega’s van de afdeling, en hij vraagt het zelden. Planner Marieke heeft het rooster al krap gepland. Als ze Hakim tegemoetkomt, moeten anderen langer blijven.…",
+        "en": "During Ramadan, nurse Hakim asks whether he can finish earlier and have shorter shifts. He is one of the best colleagues on the ward, and he rarely asks for anything. Scheduler Marieke has already planned the roster tightly. If she accommodates Hakim, others have to stay longer. A colleague mutters…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "meso",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=diversiteit-in-de-zorg-v3&zoek=Het%20rooster%20in%20de%20ramadan",
+        "en": "/conversation-cards?set=diversiteit-in-de-zorg-v3&zoek=The%20Roster%20During%20Ramadan"
+      },
+      "licentie": null,
+      "zoektekst": "het rooster in de ramadan the roster during ramadan tijdens de ramadan vraagt verpleegkundige hakim of hij vroeger kan stoppen en zijn diensten korter kan houden. hij is een van de beste collega’s van de afdeling, en hij vraagt het zelden. planner marieke heeft het rooster al krap gepland. als ze hakim tegemoetkomt, moeten anderen langer blijven.… during ramadan, nurse hakim asks whether he can finish earlier and have shorter shifts. he is one of the best colleagues on the ward, and he rarely asks for anything. scheduler marieke has already planned the roster tightly. if she accommodates hakim, others have to stay longer. a colleague mutters… diversiteit-in-de-zorg diversiteit-in-de-zorg-v3"
+    },
+    {
+      "id": "kaart:dv-07",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "Het voornaamwoord",
+        "en": "The Pronoun"
+      },
+      "tekst": {
+        "nl": "Lotte verzorgt een patiënt die zich sinds kort als man presenteert en vraagt met ‘hij’ te worden aangesproken. Op het bordje staat nog zijn oude voornaam, in het dossier de oude aanhef. In de kamer ernaast ligt een oudere man die zoiets onzin vindt en dat hardop zegt. Collega’s zuchten, Lotte vindt…",
+        "en": "Lotte cares for a patient who has recently begun presenting as a man and asks to be addressed as “he”. The name sign still shows his old first name, and the file the old form of address. In the room next door lies an older man who thinks all this is nonsense and says so out loud. Colleagues sigh,…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "micro",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=diversiteit-in-de-zorg-v3&zoek=Het%20voornaamwoord",
+        "en": "/conversation-cards?set=diversiteit-in-de-zorg-v3&zoek=The%20Pronoun"
+      },
+      "licentie": null,
+      "zoektekst": "het voornaamwoord the pronoun lotte verzorgt een patient die zich sinds kort als man presenteert en vraagt met ‘hij’ te worden aangesproken. op het bordje staat nog zijn oude voornaam, in het dossier de oude aanhef. in de kamer ernaast ligt een oudere man die zoiets onzin vindt en dat hardop zegt. collega’s zuchten, lotte vindt… lotte cares for a patient who has recently begun presenting as a man and asks to be addressed as “he”. the name sign still shows his old first name, and the file the old form of address. in the room next door lies an older man who thinks all this is nonsense and says so out loud. colleagues sigh,… diversiteit-in-de-zorg diversiteit-in-de-zorg-v3"
+    },
+    {
+      "id": "kaart:dv-08",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "De tolk die niet komt",
+        "en": "The Interpreter Who Does Not Come"
+      },
+      "tekst": {
+        "nl": "Arts-assistent Aylin heeft een vrouw op de spoedeisende hulp die geen Nederlands spreekt. De tolkentelefoon is bezet en de professionele tolk kan pas over een uur komen. Haar dochter van twaalf staat naast het bed. Het ziekenhuis heeft de tolkenbudgetten verkleind omdat vergoeding en regelgeving…",
+        "en": "Junior doctor Aylin has a woman in the emergency department who does not speak Dutch. The interpreter line is busy and the professional interpreter can only come in an hour. Her twelve-year-old daughter stands beside the bed. The hospital has cut its interpreter budgets because reimbursement and…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "macro",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=diversiteit-in-de-zorg-v3&zoek=De%20tolk%20die%20niet%20komt",
+        "en": "/conversation-cards?set=diversiteit-in-de-zorg-v3&zoek=The%20Interpreter%20Who%20Does%20Not%20Come"
+      },
+      "licentie": null,
+      "zoektekst": "de tolk die niet komt the interpreter who does not come arts-assistent aylin heeft een vrouw op de spoedeisende hulp die geen nederlands spreekt. de tolkentelefoon is bezet en de professionele tolk kan pas over een uur komen. haar dochter van twaalf staat naast het bed. het ziekenhuis heeft de tolkenbudgetten verkleind omdat vergoeding en regelgeving… junior doctor aylin has a woman in the emergency department who does not speak dutch. the interpreter line is busy and the professional interpreter can only come in an hour. her twelve-year-old daughter stands beside the bed. the hospital has cut its interpreter budgets because reimbursement and… diversiteit-in-de-zorg diversiteit-in-de-zorg-v3"
+    },
+    {
+      "id": "kaart:dv-09",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "De stagiair met dyslexie",
+        "en": "The Intern with Dyslexia"
+      },
+      "tekst": {
+        "nl": "Stagiair Daan is slim, warm en goed met patiënten. Maar hij heeft dyslexie en doet er langer over om rapportages uit te schrijven. Zijn begeleider vindt dat zorgvuldigheid nu eenmaal bij het vak hoort. Teamleider Ineke weet dat de opleiding aanpassingen toestaat, zoals extra tijd of…",
+        "en": "Intern Daan is clever, warm and good with patients. But he has dyslexia and takes longer to write out reports. His supervisor thinks carefulness simply comes with the profession. Team leader Ineke knows the programme allows adjustments, such as extra time or text-to-speech software. But the ward is…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "meso",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=diversiteit-in-de-zorg-v3&zoek=De%20stagiair%20met%20dyslexie",
+        "en": "/conversation-cards?set=diversiteit-in-de-zorg-v3&zoek=The%20Intern%20with%20Dyslexia"
+      },
+      "licentie": null,
+      "zoektekst": "de stagiair met dyslexie the intern with dyslexia stagiair daan is slim, warm en goed met patienten. maar hij heeft dyslexie en doet er langer over om rapportages uit te schrijven. zijn begeleider vindt dat zorgvuldigheid nu eenmaal bij het vak hoort. teamleider ineke weet dat de opleiding aanpassingen toestaat, zoals extra tijd of… intern daan is clever, warm and good with patients. but he has dyslexia and takes longer to write out reports. his supervisor thinks carefulness simply comes with the profession. team leader ineke knows the programme allows adjustments, such as extra time or text-to-speech software. but the ward is… diversiteit-in-de-zorg diversiteit-in-de-zorg-v3"
+    },
+    {
+      "id": "kaart:dv-10",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "Wie mag er bij het bed",
+        "en": "Who May Sit at the Bedside"
+      },
+      "tekst": {
+        "nl": "Bas verpleegt een oudere man die na een val is opgenomen. Zijn partner, een andere man, zit al uren bij hem en houdt zijn hand vast. Ze hebben veertig jaar samengeleefd, maar op de bezoeklijst staat alleen een zoon. De zoon komt aan en zegt dat zijn vader ‘vroeger gewoon getrouwd was’. Hij wil dat…",
+        "en": "Bas is nursing an older man admitted after a fall. His partner, another man, has been sitting with him for hours, holding his hand. They have lived together for forty years, but the visitor list names only a son. The son arrives and says his father “was just married back then”. He wants the friend…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "micro",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=diversiteit-in-de-zorg-v3&zoek=Wie%20mag%20er%20bij%20het%20bed",
+        "en": "/conversation-cards?set=diversiteit-in-de-zorg-v3&zoek=Who%20May%20Sit%20at%20the%20Bedside"
+      },
+      "licentie": null,
+      "zoektekst": "wie mag er bij het bed who may sit at the bedside bas verpleegt een oudere man die na een val is opgenomen. zijn partner, een andere man, zit al uren bij hem en houdt zijn hand vast. ze hebben veertig jaar samengeleefd, maar op de bezoeklijst staat alleen een zoon. de zoon komt aan en zegt dat zijn vader ‘vroeger gewoon getrouwd was’. hij wil dat… bas is nursing an older man admitted after a fall. his partner, another man, has been sitting with him for hours, holding his hand. they have lived together for forty years, but the visitor list names only a son. the son arrives and says his father “was just married back then”. he wants the friend… diversiteit-in-de-zorg diversiteit-in-de-zorg-v3"
+    },
+    {
+      "id": "kaart:dv-11",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "Zonder verblijfsstatus",
+        "en": "Without Residence Status"
+      },
+      "tekst": {
+        "nl": "Verpleegkundige Eva verzorgt een man die zonder papieren in het land is en met buikpijn werd binnengebracht. Hij blijkt acuut een operatie nodig te hebben. Hij smeekt haar zijn gegevens niet door te geven. Het ziekenhuis is vooral gebonden aan de zorgplicht, maar de administratie vraagt een…",
+        "en": "Nurse Eva cares for a man who is in the country without papers and was brought in with abdominal pain. He turns out to need emergency surgery. He begs her not to pass on his details. The hospital is first and foremost bound by its duty of care, but the administration asks for a registration, the…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "macro",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=diversiteit-in-de-zorg-v3&zoek=Zonder%20verblijfsstatus",
+        "en": "/conversation-cards?set=diversiteit-in-de-zorg-v3&zoek=Without%20Residence%20Status"
+      },
+      "licentie": null,
+      "zoektekst": "zonder verblijfsstatus without residence status verpleegkundige eva verzorgt een man die zonder papieren in het land is en met buikpijn werd binnengebracht. hij blijkt acuut een operatie nodig te hebben. hij smeekt haar zijn gegevens niet door te geven. het ziekenhuis is vooral gebonden aan de zorgplicht, maar de administratie vraagt een… nurse eva cares for a man who is in the country without papers and was brought in with abdominal pain. he turns out to need emergency surgery. he begs her not to pass on his details. the hospital is first and foremost bound by its duty of care, but the administration asks for a registration, the… diversiteit-in-de-zorg diversiteit-in-de-zorg-v3"
+    },
+    {
+      "id": "kaart:dv-12",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "De taaleis",
+        "en": "The Language Requirement"
+      },
+      "tekst": {
+        "nl": "Het ziekenhuis kampt met een personeelstekort. Manager Wim heeft een sollicitant uit Spanje: ervaren, gemotiveerd, bereid per direct te beginnen. Zijn Nederlands is nog niet op het gevraagde niveau. De afdeling heeft een duidelijke taaleis vanwege veiligheid: een misverstand bij een overdracht kan…",
+        "en": "The hospital is struggling with a staff shortage. Manager Wim has an applicant from Spain: experienced, motivated, willing to start immediately. His Dutch is not yet at the required level. The ward has a clear language requirement for safety reasons: a misunderstanding during a handover can cost…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "meso",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=diversiteit-in-de-zorg-v3&zoek=De%20taaleis",
+        "en": "/conversation-cards?set=diversiteit-in-de-zorg-v3&zoek=The%20Language%20Requirement"
+      },
+      "licentie": null,
+      "zoektekst": "de taaleis the language requirement het ziekenhuis kampt met een personeelstekort. manager wim heeft een sollicitant uit spanje: ervaren, gemotiveerd, bereid per direct te beginnen. zijn nederlands is nog niet op het gevraagde niveau. de afdeling heeft een duidelijke taaleis vanwege veiligheid: een misverstand bij een overdracht kan… the hospital is struggling with a staff shortage. manager wim has an applicant from spain: experienced, motivated, willing to start immediately. his dutch is not yet at the required level. the ward has a clear language requirement for safety reasons: a misunderstanding during a handover can cost… diversiteit-in-de-zorg diversiteit-in-de-zorg-v3"
+    },
+    {
+      "id": "kaart:dv-13",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "De opmerking van meneer De Wit",
+        "en": "Mr De Wit’s Remark"
+      },
+      "tekst": {
+        "nl": "Meneer De Wit, tweeëntachtig, heeft dementie. Tegen verpleegkundige Samira zegt hij dat ze ‘terug moet naar waar ze vandaan komt’. Hij zegt het niet voor het eerst en niet fluisterend, in het bijzijn van andere patiënten. Collega’s zeggen dat ze het niet persoonlijk moet nemen: hij is dement, hij…",
+        "en": "Mr De Wit, eighty-two, has dementia. He tells nurse Samira that she should “go back to where she came from”. It is not the first time he says it, and not in a whisper, in front of other patients. Colleagues say she should not take it personally: he has dementia, he does not know what he is saying.…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "micro",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=diversiteit-in-de-zorg-v3&zoek=De%20opmerking%20van%20meneer%20De%20Wit",
+        "en": "/conversation-cards?set=diversiteit-in-de-zorg-v3&zoek=Mr%20De%20Wit%E2%80%99s%20Remark"
+      },
+      "licentie": null,
+      "zoektekst": "de opmerking van meneer de wit mr de wit’s remark meneer de wit, tweeentachtig, heeft dementie. tegen verpleegkundige samira zegt hij dat ze ‘terug moet naar waar ze vandaan komt’. hij zegt het niet voor het eerst en niet fluisterend, in het bijzijn van andere patienten. collega’s zeggen dat ze het niet persoonlijk moet nemen: hij is dement, hij… mr de wit, eighty-two, has dementia. he tells nurse samira that she should “go back to where she came from”. it is not the first time he says it, and not in a whisper, in front of other patients. colleagues say she should not take it personally: he has dementia, he does not know what he is saying.… diversiteit-in-de-zorg diversiteit-in-de-zorg-v3"
+    },
+    {
+      "id": "kaart:dv-14",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "Het vakje etniciteit",
+        "en": "The Ethnicity Box"
+      },
+      "tekst": {
+        "nl": "De arts Joëlle ziet dat een bepaalde aandoening bij patiënten met een Surinaamse of Afrikaanse achtergrond vaker te laat wordt herkend. Als het dossier de herkomst zou registreren, kan het ziekenhuis gerichter screenen. Maar etniciteit registreren staat haaks op de privacywetgeving, en collega’s…",
+        "en": "Doctor Joëlle sees that a certain condition is more often recognised too late in patients with a Surinamese or African background. If the file recorded origin, the hospital could screen more precisely. But recording ethnicity runs counter to privacy legislation, and colleagues warn of…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "macro",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=diversiteit-in-de-zorg-v3&zoek=Het%20vakje%20etniciteit",
+        "en": "/conversation-cards?set=diversiteit-in-de-zorg-v3&zoek=The%20Ethnicity%20Box"
+      },
+      "licentie": null,
+      "zoektekst": "het vakje etniciteit the ethnicity box de arts joelle ziet dat een bepaalde aandoening bij patienten met een surinaamse of afrikaanse achtergrond vaker te laat wordt herkend. als het dossier de herkomst zou registreren, kan het ziekenhuis gerichter screenen. maar etniciteit registreren staat haaks op de privacywetgeving, en collega’s… doctor joelle sees that a certain condition is more often recognised too late in patients with a surinamese or african background. if the file recorded origin, the hospital could screen more precisely. but recording ethnicity runs counter to privacy legislation, and colleagues warn of… diversiteit-in-de-zorg diversiteit-in-de-zorg-v3"
+    },
+    {
+      "id": "kaart:dv-15",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "De huid in het leerboek",
+        "en": "Skin in the Textbook"
+      },
+      "tekst": {
+        "nl": "Opleider Fenna geeft les over het herkennen van huidveranderingen. In het leerboek en in alle presentaties zijn de foto’s van witte huid. Een leerling met een donkere huid zegt dat ze zo niet leert wat ze bij haar eigen familie moet zien. Fenna weet dat het klopt: bij een donkere huid zien roodheid…",
+        "en": "Trainer Fenna teaches how to recognise skin changes. In the textbook and in all the presentations, the photos show white skin. A student with dark skin says that this way she does not learn what to look for in her own family. Fenna knows it is true: on dark skin, redness and rashes look different…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "meso",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=diversiteit-in-de-zorg-v3&zoek=De%20huid%20in%20het%20leerboek",
+        "en": "/conversation-cards?set=diversiteit-in-de-zorg-v3&zoek=Skin%20in%20the%20Textbook"
+      },
+      "licentie": null,
+      "zoektekst": "de huid in het leerboek skin in the textbook opleider fenna geeft les over het herkennen van huidveranderingen. in het leerboek en in alle presentaties zijn de foto’s van witte huid. een leerling met een donkere huid zegt dat ze zo niet leert wat ze bij haar eigen familie moet zien. fenna weet dat het klopt: bij een donkere huid zien roodheid… trainer fenna teaches how to recognise skin changes. in the textbook and in all the presentations, the photos show white skin. a student with dark skin says that this way she does not learn what to look for in her own family. fenna knows it is true: on dark skin, redness and rashes look different… diversiteit-in-de-zorg diversiteit-in-de-zorg-v3"
     }
   ]
 }

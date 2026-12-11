@@ -15,6 +15,7 @@ export const CARD_SET_ORDER = [
   "toegepaste-psychologie-v3",
   "management-v3",
   "gender-en-seksualiteit-v3",
+  "diversiteit-in-de-zorg-v3",
   "passende-zorg",
   "nucleaire-geneeskunde",
   "onderzoeksintegriteit",
@@ -66,6 +67,7 @@ export const CATEGORIE_SLUGS = [
   "toegepaste-psychologie",
   "management",
   "gender-en-seksualiteit",
+  "diversiteit-in-de-zorg",
   "overheid",
   "hrm",
   "burgerschap",
@@ -100,6 +102,7 @@ export const CATEGORIE_KLEUREN = {
   "dagelijks-leven": "#e0a01a",
   duurzaamheid: "#c0392b",
   "diversiteit-inclusie": "#27ae60",
+  "diversiteit-in-de-zorg": "#27ae60",
   "social-media": "#e8820a",
   studentenleven: "#8e44ad",
   zorg: "#0f6e56",
@@ -178,6 +181,9 @@ export const CATEGORY_FROM_LEGACY = {
   "Gender en seksualiteit": "gender-en-seksualiteit",
   "Gender and sexuality": "gender-en-seksualiteit",
   "GENDER AND SEXUALITY": "gender-en-seksualiteit",
+  "Diversiteit in de zorg": "diversiteit-in-de-zorg",
+  "Diversity in healthcare": "diversiteit-in-de-zorg",
+  "DIVERSITY IN HEALTHCARE": "diversiteit-in-de-zorg",
 };
 
 export const TEASER_SET = {
