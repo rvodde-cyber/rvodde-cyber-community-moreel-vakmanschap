@@ -17,6 +17,7 @@ export const CARD_SET_ORDER = [
   "gender-en-seksualiteit-v3",
   "afkomst-v3",
   "studentenleven-v3",
+  "diversiteit-in-de-zorg-v3",
   "passende-zorg",
   "nucleaire-geneeskunde",
   "onderzoeksintegriteit",
@@ -69,6 +70,7 @@ export const CATEGORIE_SLUGS = [
   "management",
   "gender-en-seksualiteit",
   "afkomst",
+  "diversiteit-in-de-zorg",
   "overheid",
   "hrm",
   "burgerschap",
@@ -104,6 +106,7 @@ export const CATEGORIE_KLEUREN = {
   "dagelijks-leven": "#e0a01a",
   duurzaamheid: "#c0392b",
   "diversiteit-inclusie": "#27ae60",
+  "diversiteit-in-de-zorg": "#27ae60",
   "social-media": "#e8820a",
   studentenleven: "#8e44ad",
   zorg: "#0f6e56",
@@ -185,6 +188,9 @@ export const CATEGORY_FROM_LEGACY = {
   Afkomst: "afkomst",
   Origin: "afkomst",
   ORIGIN: "afkomst",
+  "Diversiteit in de zorg": "diversiteit-in-de-zorg",
+  "Diversity in healthcare": "diversiteit-in-de-zorg",
+  "DIVERSITY IN HEALTHCARE": "diversiteit-in-de-zorg",
 };
 
 export const TEASER_SET = {
