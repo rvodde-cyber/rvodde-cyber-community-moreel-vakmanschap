@@ -398,14 +398,14 @@
     "taalniveau": "B2",
     "status": "getest",
     "nl": {
-      "titel": "De gevonden portemonnee",
+      "titel": "Eerlijkheid of eigen gewin",
       "verhaal": "Op het verlaten bankje in het park ligt een zware leren portemonnee, half open. Er piept een stapel briefjes van twintig onderuit, naast een identiteitskaart van een jonge vrouw die serieus de camera inkijkt. Niemand in de buurt, alleen het geritsel van bladeren.\n\nVoor Jasper voelt het alsof de portemonnee precies op tijd is gevallen. De huur van deze maand is nog niet rond, de nieuwe schoenen staan al weken op zijn verlanglijst. Op de kaart staat een adres, niet ver hiervandaan. Hij kan het geld houden en de portemonnee laten liggen, alsof hij hem nooit vond.\n\nZijn duim glijdt over de briefjes. Steekt hij de portemonnee in zijn zak, of zoekt hij de eigenaar op?",
       "vraag1": "Wat zou jij doen en waarom?",
       "vraag2": "Welke waarden zijn hier in het spel?",
       "rechtvaardiging": "Jasper beslist helemaal zelf, ongezien, tussen eigen gewin en eerlijkheid tegenover een onbekende; er speelt geen organisatie of regelgeving mee."
     },
     "en": {
-      "titel": "The found wallet",
+      "titel": "Honesty or personal gain",
       "verhaal": "On the deserted bench in the park lies a heavy leather wallet, half open. A stack of twenty-euro notes peeks out from underneath, next to an ID card with a photo of a young woman looking seriously into the camera. Nobody is around: no cyclists, no walkers, only the rustle of leaves.\n\nTo Jasper it feels as if the wallet has fallen at exactly the right moment. This month's rent is not covered yet, and the new shoes have been on his wish list for weeks. He picks it up and feels its weight in his hand. The ID card shows an address, not far from here. He could keep the money and leave the wallet somewhere, as if he never found it.\n\nHis thumb slides over the notes. Does he slip the wallet into his pocket, or look for its owner?",
       "vraag1": "What would you do, and why?",
       "vraag2": "What values are at stake here?",
@@ -2713,7 +2713,7 @@
     "taalniveau": "B2",
     "status": "aanbevolen",
     "nl": {
-      "titel": "De koffieautomaat",
+      "titel": "Geen klusjesman",
       "verhaal": "Henk onderhoudt al tweeëntwintig jaar de verpakkingslijnen. Als de koffieautomaat in de kantine lekt, vraagt de teamleider hem even te kijken. Henk weigert. ‘Ik ben monteur van hightech machines, geen klusjesman.’\n\nEen uur later staat de directeur bij Ilse, HR-adviseur, aan het bureau. ‘Werkweigering. Op staande voet eruit. Ik wil dat dit vandaag geregeld is.’ Hij wil een voorbeeld stellen; de laatste tijd ‘mopperen er te veel mensen’.\n\nIlse weet dat ontslag op staande voet hier waarschijnlijk geen stand houdt. Ze weet ook dat de directeur haar heeft aangenomen en haar loyaliteit verwacht. Henk is koppig, maar onmisbaar. Kiest Ilse voor de directeur die haar steunt, of voor de man die geen klusjesman wil zijn?",
       "vraag1": "Wat zou jij doen en waarom?",
       "vraag2": "Welke waarden zijn hier in het spel?",
@@ -2721,7 +2721,7 @@
       "rechtvaardiging": "Ilse zit tussen directeur, arbeidsrecht en een onmisbare monteur; de organisatie en haar machtsverhoudingen spelen wezenlijk mee, niet alleen haar eigen keuze."
     },
     "en": {
-      "titel": "The Coffee Machine",
+      "titel": "Not a handyman",
       "verhaal": "Henk has maintained the packaging lines for twenty-two years. When the coffee machine in the canteen starts leaking, the team leader asks him to take a look. Henk refuses. ‘I'm a mechanic for high-tech machines, not a handyman.’\n\nAn hour later the director is standing at the desk of Ilse, an HR advisor. ‘Refusal to work. Dismissal on the spot. I want this settled today.’ He wants to set an example; lately ‘too many people are grumbling’.\n\nIlse knows that dismissal on the spot probably won't hold up here. She also knows the director hired her and expects her loyalty. Henk is stubborn, but indispensable. Does Ilse side with the director who supports her, or with the man who doesn't want to be a handyman?",
       "vraag1": "What would you do and why?",
       "vraag2": "Which values are at stake here?",
@@ -5188,7 +5188,7 @@
     "taalniveau": "B2",
     "status": "aanbevolen",
     "nl": {
-      "titel": "De gevonden portemonnee",
+      "titel": "Onvindbare eigenaar",
       "verhaal": "Tussen de fietsenstalling en de supermarkt ziet Daan iets bruins liggen. Een portemonnee. Hij raapt hem op: twee briefjes van honderd, wat kleingeld, en een pasje zonder naam of foto — alleen een klantnummer van een sportschool. Geen telefoonnummer, geen adres, niets waarmee hij de eigenaar kan bereiken.\n\nDaan staat er alleen bij, niemand kijkt mee. Hij heeft deze maand zelf krap gezeten na een onverwachte rekening. Het zou zo makkelijk zijn om het geld te houden en de portemonnee ergens neer te leggen alsof hij hem nooit vond.\n\nMaar ergens loopt iemand rond die net zijn geld kwijt is, misschien wel voor de huur. Daan kijkt om zich heen naar een politiebureau, een winkel, een brievenbus. Wat doet hij met de portemonnee, en waarom?",
       "vraag1": "Wat zou jij doen en waarom?",
       "vraag2": "Welke waarden zijn hier in het spel?",
@@ -5196,7 +5196,7 @@
       "rechtvaardiging": "Een directe, persoonlijke keuze tussen eigen financieel gewin en eerlijkheid tegenover een onbekende ander."
     },
     "en": {
-      "titel": "The Found Wallet",
+      "titel": "No way to reach the owner",
       "verhaal": "Between the bike shed and the supermarket, Daan sees something brown lying on the ground. A wallet. He picks it up: two hundred-euro notes, some loose change, and a card without a name or photo — only a customer number from a gym. No phone number, no address, nothing to reach the owner with.\n\nDaan stands there alone, nobody is watching. He has been short of money himself this month after an unexpected bill. It would be so easy to keep the cash and leave the wallet somewhere as if he had never found it.\n\nBut somewhere out there is someone who has just lost their money, perhaps meant for the rent. Daan looks around for a police station, a shop, a postbox. What does he do with the wallet, and why?",
       "vraag1": "What would you do and why?",
       "vraag2": "Which values are at stake here?",
@@ -11398,7 +11398,7 @@
     "taalniveau": "B2",
     "status": "getest",
     "nl": {
-      "titel": "De koffieautomaat",
+      "titel": "Vriend of teamleider",
       "verhaal": "Milan en Guus zijn sinds de middelbare school beste vrienden en werken nu vier jaar samen, Milan als teamleider, Guus als medewerker. De laatste maanden levert Guus werk in dat anderen stilletjes moeten corrigeren. Twee keer ving iemand een fout net op tijd op, voordat een klant het zag.\n\nBij de koffieautomaat zei Guus laatst dat het thuis ‘even niet lekker loopt’. Milan weet dat een functioneringsgesprek via HR nu het logische vervolg is, precies wat hij bij ieder ander allang had gedaan. Maar zijn oudste vriend op papier aanspreken voelt als verraad van iets groters dan werk.\n\nMilan pakt zijn agenda om het gesprek in te plannen. Als teamleider, of eerst als vriend?",
       "vraag1": "Wat zou jij doen en waarom?",
       "vraag2": "Welke waarden zijn hier in het spel?",
@@ -11406,7 +11406,7 @@
       "rechtvaardiging": "Milan beslist zelf, in de relatie tussen twee mensen, tussen vriendschap en professionele verantwoordelijkheid."
     },
     "en": {
-      "titel": "The Coffee Machine",
+      "titel": "Friend or team leader",
       "verhaal": "Milan and Guus have been best friends since secondary school and have now worked together for four years, Milan as team leader, Guus as employee. In recent months Guus has been handing in work that others quietly have to correct. Twice someone caught a mistake just in time, before a client saw it.\n\nAt the coffee machine Guus recently said that things at home are ‘not going great at the moment’. Milan knows that a performance review through HR is now the logical next step, exactly what he would have done long ago with anyone else. But putting his oldest friend on record feels like a betrayal of something bigger than work.\n\nMilan picks up his calendar to schedule the conversation. As team leader, or first as a friend?",
       "vraag1": "What would you do and why?",
       "vraag2": "Which values are at stake here?",
