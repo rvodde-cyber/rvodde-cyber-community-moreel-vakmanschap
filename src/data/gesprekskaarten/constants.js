@@ -15,6 +15,7 @@ export const CARD_SET_ORDER = [
   "toegepaste-psychologie-v3",
   "management-v3",
   "gender-en-seksualiteit-v3",
+  "learning-lab-v3",
   "passende-zorg",
   "nucleaire-geneeskunde",
   "onderzoeksintegriteit",
@@ -66,6 +67,7 @@ export const CATEGORIE_SLUGS = [
   "toegepaste-psychologie",
   "management",
   "gender-en-seksualiteit",
+  "learning-lab",
   "overheid",
   "hrm",
   "burgerschap",
@@ -109,6 +111,7 @@ export const CATEGORIE_KLEUREN = {
   hrm: "#3949AB",
   burgerschap: "#B5651D",
   bestuurskunde: "#1F3F66",
+  "learning-lab": "#A84448",
 };
 
 export function getCategorieKleur(slug) {
@@ -178,6 +181,8 @@ export const CATEGORY_FROM_LEGACY = {
   "Gender en seksualiteit": "gender-en-seksualiteit",
   "Gender and sexuality": "gender-en-seksualiteit",
   "GENDER AND SEXUALITY": "gender-en-seksualiteit",
+  "Learning Lab": "learning-lab",
+  "LEARNING LAB": "learning-lab",
 };
 
 export const TEASER_SET = {

@@ -1,7 +1,7 @@
 {
   "versie": 1,
-  "gegenereerd": "2026-12-08T10:23:56.231Z",
-  "aantal": 366,
+  "gegenereerd": "2026-12-11T12:23:59.942Z",
+  "aantal": 386,
   "items": [
     {
       "id": "werkblad:MV_23",
@@ -11406,6 +11406,566 @@
       },
       "licentie": null,
       "zoektekst": "wat joep weet what joep knows eva vertrouwde joep, haar collega en vriend, toe dat ze transgender is. op het werk weet nog niemand het; ze is bezig met haar transitie en wil het zelf vertellen wanneer het zover is. nu merkt joep dat er op de afdeling wordt gefluisterd over haar vele afspraken en vrije middagen. teamleider… eva confided in joep, her colleague and friend, that she is transgender. nobody at work knows yet; she is in the middle of her transition and wants to tell people herself when the time comes. now joep notices whispering in the department about her many appointments and free afternoons. team leader… gender-en-seksualiteit gender-en-seksualiteit-v3"
+    },
+    {
+      "id": "kaart:ll-01",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "Drie namen, één cursor",
+        "en": "Three Names, One Cursor"
+      },
+      "tekst": {
+        "nl": "Lotte, recruiter bij een installatiebedrijf in Oss, loopt met teamleider Frank de laatste cv’s door voor de vacature werkvoorbereider. Vier kandidaten, drie uitnodigingen. Het cv van Youssef el Amrani is sterk: hbo-diploma, stage bij een grote aannemer, lovende referenties. Frank tikt er met zijn…",
+        "en": "Lotte, a recruiter at an installation company in Oss, goes through the last CVs with team leader Frank for the work planner vacancy. Four candidates, three invitations. Youssef el Amrani’s CV is strong: a bachelor’s degree, an internship at a large contractor, glowing references. Frank taps it with…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "meso",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=learning-lab-v3&zoek=Drie%20namen%2C%20%C3%A9%C3%A9n%20cursor",
+        "en": "/conversation-cards?set=learning-lab-v3&zoek=Three%20Names%2C%20One%20Cursor"
+      },
+      "licentie": null,
+      "zoektekst": "drie namen, een cursor three names, one cursor lotte, recruiter bij een installatiebedrijf in oss, loopt met teamleider frank de laatste cv’s door voor de vacature werkvoorbereider. vier kandidaten, drie uitnodigingen. het cv van youssef el amrani is sterk: hbo-diploma, stage bij een grote aannemer, lovende referenties. frank tikt er met zijn… lotte, a recruiter at an installation company in oss, goes through the last cvs with team leader frank for the work planner vacancy. four candidates, three invitations. youssef el amrani’s cv is strong: a bachelor’s degree, an internship at a large contractor, glowing references. frank taps it with… learning-lab learning-lab-v3"
+    },
+    {
+      "id": "kaart:ll-02",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "Om je te beschermen",
+        "en": "To Protect You"
+      },
+      "tekst": {
+        "nl": "Adwoa is beleidsadviseur bij een woningcorporatie in Eindhoven, geboren in Ghana, en schrijft de scherpste notities van het team. Volgende week presenteert de afdeling het nieuwe huurbeleid aan de gemeenteraadscommissie. Het voorstel is grotendeels haar werk. Tijdens het online teamoverleg zegt…",
+        "en": "Adwoa is a policy adviser at a housing corporation in Eindhoven, born in Ghana, and writes the sharpest memos in the team. Next week the department presents the new rental policy to the municipal council committee. The proposal is largely her work. During the online team meeting, team leader Jeroen…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "micro",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=learning-lab-v3&zoek=Om%20je%20te%20beschermen",
+        "en": "/conversation-cards?set=learning-lab-v3&zoek=To%20Protect%20You"
+      },
+      "licentie": null,
+      "zoektekst": "om je te beschermen to protect you adwoa is beleidsadviseur bij een woningcorporatie in eindhoven, geboren in ghana, en schrijft de scherpste notities van het team. volgende week presenteert de afdeling het nieuwe huurbeleid aan de gemeenteraadscommissie. het voorstel is grotendeels haar werk. tijdens het online teamoverleg zegt… adwoa is a policy adviser at a housing corporation in eindhoven, born in ghana, and writes the sharpest memos in the team. next week the department presents the new rental policy to the municipal council committee. the proposal is largely her work. during the online team meeting, team leader jeroen… learning-lab learning-lab-v3"
+    },
+    {
+      "id": "kaart:ll-03",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "Het vrijdagse koffierondje",
+        "en": "The Friday Coffee Round"
+      },
+      "tekst": {
+        "nl": "Op de afdeling financiën van een logistiek bedrijf in Venlo lopen elke vrijdag na de lunch vier collega’s naar de koffiebar. Afdelingshoofd Marco gaat altijd mee. Daar wordt besproken wie klaar is voor meer verantwoordelijkheid. Mehmet werkt er vijf jaar, haalt al zijn deadlines en vond twee keer…",
+        "en": "In the finance department of a logistics company in Venlo, four colleagues walk to the coffee bar every Friday after lunch. Department head Marco always joins. That is where they discuss who is ready for more responsibility. Mehmet has worked there for five years, meets all his deadlines and twice…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "meso",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=learning-lab-v3&zoek=Het%20vrijdagse%20koffierondje",
+        "en": "/conversation-cards?set=learning-lab-v3&zoek=The%20Friday%20Coffee%20Round"
+      },
+      "licentie": null,
+      "zoektekst": "het vrijdagse koffierondje the friday coffee round op de afdeling financien van een logistiek bedrijf in venlo lopen elke vrijdag na de lunch vier collega’s naar de koffiebar. afdelingshoofd marco gaat altijd mee. daar wordt besproken wie klaar is voor meer verantwoordelijkheid. mehmet werkt er vijf jaar, haalt al zijn deadlines en vond twee keer… in the finance department of a logistics company in venlo, four colleagues walk to the coffee bar every friday after lunch. department head marco always joins. that is where they discuss who is ready for more responsibility. mehmet has worked there for five years, meets all his deadlines and twice… learning-lab learning-lab-v3"
+    },
+    {
+      "id": "kaart:ll-04",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "Suikerfeest in de piekweek",
+        "en": "Eid in the Peak Week"
+      },
+      "tekst": {
+        "nl": "Het is april in een distributiecentrum in Tilburg en de voorjaarspiek is begonnen. Het rooster van ploegleider Wendy zit muurvast. Dan komen er drie verlofaanvragen voor dezelfde dag: het Suikerfeest. Samira, Bilal en Hanan werken al jaren in haar ploeg, vragen nooit iets extra en springen in bij…",
+        "en": "It is April at a distribution centre in Tilburg and the spring peak has begun. Shift leader Wendy’s schedule is tightly locked. Then three leave requests arrive for the same day: Eid al-Fitr. Samira, Bilal and Hanan have worked in her shift for years, never ask for anything extra and step in when…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "meso",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=learning-lab-v3&zoek=Suikerfeest%20in%20de%20piekweek",
+        "en": "/conversation-cards?set=learning-lab-v3&zoek=Eid%20in%20the%20Peak%20Week"
+      },
+      "licentie": null,
+      "zoektekst": "suikerfeest in de piekweek eid in the peak week het is april in een distributiecentrum in tilburg en de voorjaarspiek is begonnen. het rooster van ploegleider wendy zit muurvast. dan komen er drie verlofaanvragen voor dezelfde dag: het suikerfeest. samira, bilal en hanan werken al jaren in haar ploeg, vragen nooit iets extra en springen in bij… it is april at a distribution centre in tilburg and the spring peak has begun. shift leader wendy’s schedule is tightly locked. then three leave requests arrive for the same day: eid al-fitr. samira, bilal and hanan have worked in her shift for years, never ask for anything extra and step in when… learning-lab learning-lab-v3"
+    },
+    {
+      "id": "kaart:ll-05",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "Waar kom je écht vandaan?",
+        "en": "Where Are You Really From?"
+      },
+      "tekst": {
+        "nl": "Lin werkt drie weken als data-analist bij een verzekeraar in Den Bosch. Ze is geboren in Rotterdam; haar ouders kwamen uit China. Bij de lunch schuift Peter van de buurafdeling aan, hartelijk en nieuwsgierig. ‘Waar kom je vandaan?’ ‘Rotterdam.’ Hij lacht. ‘Nee, ik bedoel écht.’ Lin glimlacht zoals…",
+        "en": "Lin has worked for three weeks as a data analyst at an insurer in Den Bosch. She was born in Rotterdam; her parents came from China. At lunch Peter from the neighbouring department joins them, warm and curious. “Where are you from?” “Rotterdam.” He laughs. “No, I mean really.” Lin smiles the way…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "micro",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=learning-lab-v3&zoek=Waar%20kom%20je%20%C3%A9cht%20vandaan%3F",
+        "en": "/conversation-cards?set=learning-lab-v3&zoek=Where%20Are%20You%20Really%20From%3F"
+      },
+      "licentie": null,
+      "zoektekst": "waar kom je echt vandaan? where are you really from? lin werkt drie weken als data-analist bij een verzekeraar in den bosch. ze is geboren in rotterdam; haar ouders kwamen uit china. bij de lunch schuift peter van de buurafdeling aan, hartelijk en nieuwsgierig. ‘waar kom je vandaan?’ ‘rotterdam.’ hij lacht. ‘nee, ik bedoel echt.’ lin glimlacht zoals… lin has worked for three weeks as a data analyst at an insurer in den bosch. she was born in rotterdam; her parents came from china. at lunch peter from the neighbouring department joins them, warm and curious. “where are you from?” “rotterdam.” he laughs. “no, i mean really.” lin smiles the way… learning-lab learning-lab-v3"
+    },
+    {
+      "id": "kaart:ll-06",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "Kwaliteit rapportages",
+        "en": "Quality of Reports"
+      },
+      "tekst": {
+        "nl": "Dennis is twaalf jaar monteur bij een installatiebedrijf in Helmond; klanten vragen specifiek naar hem. Sinds de komst van een nieuwe app moet elke monteur na iedere klus een uitgebreid digitaal werkverslag schrijven. Dennis heeft dyslexie. Zijn verslagen zijn kort, vol typfouten en komen steeds…",
+        "en": "Dennis has been a fitter at an installation company in Helmond for twelve years; customers ask for him by name. Since a new app arrived, every fitter has to write an extensive digital work report after each job. Dennis has dyslexia. His reports are short, full of typos and come in later and later.…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "meso",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=learning-lab-v3&zoek=Kwaliteit%20rapportages",
+        "en": "/conversation-cards?set=learning-lab-v3&zoek=Quality%20of%20Reports"
+      },
+      "licentie": null,
+      "zoektekst": "kwaliteit rapportages quality of reports dennis is twaalf jaar monteur bij een installatiebedrijf in helmond; klanten vragen specifiek naar hem. sinds de komst van een nieuwe app moet elke monteur na iedere klus een uitgebreid digitaal werkverslag schrijven. dennis heeft dyslexie. zijn verslagen zijn kort, vol typfouten en komen steeds… dennis has been a fitter at an installation company in helmond for twelve years; customers ask for him by name. since a new app arrived, every fitter has to write an extensive digital work report after each job. dennis has dyslexia. his reports are short, full of typos and come in later and later.… learning-lab learning-lab-v3"
+    },
+    {
+      "id": "kaart:ll-07",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "De stille ruimte",
+        "en": "The Quiet Room"
+      },
+      "tekst": {
+        "nl": "Een ingenieursbureau in Eindhoven verhuist naar een open kantoor met flexplekken. De directie is trots: ‘Ontmoeting stimuleert innovatie.’ Jasper, een van de beste constructeurs, is autistisch. Zes jaar werkte hij op dezelfde plek in een hoekkamer, koptelefoon op, vaste routine. In de eerste week…",
+        "en": "An engineering firm in Eindhoven moves to an open office with flexible desks. Management is proud: “Meeting stimulates innovation.” Jasper, one of the best structural engineers, is autistic. For six years he worked in the same place in a corner room, headphones on, fixed routine. In the first week…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "meso",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=learning-lab-v3&zoek=De%20stille%20ruimte",
+        "en": "/conversation-cards?set=learning-lab-v3&zoek=The%20Quiet%20Room"
+      },
+      "licentie": null,
+      "zoektekst": "de stille ruimte the quiet room een ingenieursbureau in eindhoven verhuist naar een open kantoor met flexplekken. de directie is trots: ‘ontmoeting stimuleert innovatie.’ jasper, een van de beste constructeurs, is autistisch. zes jaar werkte hij op dezelfde plek in een hoekkamer, koptelefoon op, vaste routine. in de eerste week… an engineering firm in eindhoven moves to an open office with flexible desks. management is proud: “meeting stimulates innovation.” jasper, one of the best structural engineers, is autistic. for six years he worked in the same place in a corner room, headphones on, fixed routine. in the first week… learning-lab learning-lab-v3"
+    },
+    {
+      "id": "kaart:ll-08",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "Half elf ’s avonds",
+        "en": "Half Past Ten at Night"
+      },
+      "tekst": {
+        "nl": "Fatma, communicatieadviseur bij een gemeente, heeft ADHD en is het scherpst vroeg in de ochtend. Tussen zeven en tien schrijft ze in drie uur wat anderen in een dag doen; in de kantoortuin lukt dat na de middag nauwelijks. Haar vorige leidinggevende vond het prima als ze om drie uur naar huis ging.…",
+        "en": "Fatma, a communications adviser at a municipality, has ADHD and is sharpest early in the morning. Between seven and ten she writes in three hours what others do in a day; in the open-plan office that barely works after lunch. Her previous manager was fine with her going home at three. New…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "micro",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=learning-lab-v3&zoek=Half%20elf%20%E2%80%99s%20avonds",
+        "en": "/conversation-cards?set=learning-lab-v3&zoek=Half%20Past%20Ten%20at%20Night"
+      },
+      "licentie": null,
+      "zoektekst": "half elf ’s avonds half past ten at night fatma, communicatieadviseur bij een gemeente, heeft adhd en is het scherpst vroeg in de ochtend. tussen zeven en tien schrijft ze in drie uur wat anderen in een dag doen; in de kantoortuin lukt dat na de middag nauwelijks. haar vorige leidinggevende vond het prima als ze om drie uur naar huis ging.… fatma, a communications adviser at a municipality, has adhd and is sharpest early in the morning. between seven and ten she writes in three hours what others do in a day; in the open-plan office that barely works after lunch. her previous manager was fine with her going home at three. new… learning-lab learning-lab-v3"
+    },
+    {
+      "id": "kaart:ll-09",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "Het gat in het cv",
+        "en": "The Gap in the CV"
+      },
+      "tekst": {
+        "nl": "De selectiecommissie van een zorgorganisatie in Breda kiest tussen twee kandidaten voor de functie van planner. De eerste komt uit een vergelijkbare baan. De tweede, Marcel (54), was vier jaar werkloos na het faillissement van zijn werkgever. In het gesprek was hij de beste: rustig, precies, met…",
+        "en": "The selection committee of a care organisation in Breda chooses between two candidates for the planner position. The first comes from a comparable job. The second, Marcel (54), was unemployed for four years after his employer went bankrupt. In the interview he was the best: calm, precise, with a…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "meso",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=learning-lab-v3&zoek=Het%20gat%20in%20het%20cv",
+        "en": "/conversation-cards?set=learning-lab-v3&zoek=The%20Gap%20in%20the%20CV"
+      },
+      "licentie": null,
+      "zoektekst": "het gat in het cv the gap in the cv de selectiecommissie van een zorgorganisatie in breda kiest tussen twee kandidaten voor de functie van planner. de eerste komt uit een vergelijkbare baan. de tweede, marcel (54), was vier jaar werkloos na het faillissement van zijn werkgever. in het gesprek was hij de beste: rustig, precies, met… the selection committee of a care organisation in breda chooses between two candidates for the planner position. the first comes from a comparable job. the second, marcel (54), was unemployed for four years after his employer went bankrupt. in the interview he was the best: calm, precise, with a… learning-lab learning-lab-v3"
+    },
+    {
+      "id": "kaart:ll-10",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "Na twee jaar",
+        "en": "After Two Years"
+      },
+      "tekst": {
+        "nl": "Sanne is negen jaar teamleider klantenservice bij een energiebedrijf. Twee jaar geleden kreeg ze de diagnose MS; sindsdien werkt ze in goede weken volledig en in slechte weken nauwelijks. Haar team is haar trouw en vangt veel op. Over zes weken loopt de wettelijke periode van twee jaar ziekte af.…",
+        "en": "Sanne has been team leader of customer service at an energy company for nine years. Two years ago she was diagnosed with MS; since then she works fully in good weeks and barely at all in bad weeks. Her team is loyal to her and absorbs a lot. In six weeks the statutory two-year sickness period ends.…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "macro",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=learning-lab-v3&zoek=Na%20twee%20jaar",
+        "en": "/conversation-cards?set=learning-lab-v3&zoek=After%20Two%20Years"
+      },
+      "licentie": null,
+      "zoektekst": "na twee jaar after two years sanne is negen jaar teamleider klantenservice bij een energiebedrijf. twee jaar geleden kreeg ze de diagnose ms; sindsdien werkt ze in goede weken volledig en in slechte weken nauwelijks. haar team is haar trouw en vangt veel op. over zes weken loopt de wettelijke periode van twee jaar ziekte af.… sanne has been team leader of customer service at an energy company for nine years. two years ago she was diagnosed with ms; since then she works fully in good weeks and barely at all in bad weeks. her team is loyal to her and absorbs a lot. in six weeks the statutory two-year sickness period ends.… learning-lab learning-lab-v3"
+    },
+    {
+      "id": "kaart:ll-11",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "Vierhonderdtachtig euro",
+        "en": "Four Hundred and Eighty Euros"
+      },
+      "tekst": {
+        "nl": "Esther, HR-adviseur bij een softwarebedrijf in Eindhoven, bereidt de salarisronde voor en zet voor het eerst alle ontwikkelaars naast elkaar. Laura en Stefan begonnen tegelijk, hebben dezelfde functie en scoren al drie jaar gelijk. Stefan verdient 480 euro per maand meer. Het verschil ontstond bij…",
+        "en": "Esther, an HR adviser at a software company in Eindhoven, is preparing the salary round and for the first time puts all developers side by side. Laura and Stefan started at the same time, have the same role and have scored equally for three years. Stefan earns 480 euros a month more. The difference…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "macro",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=learning-lab-v3&zoek=Vierhonderdtachtig%20euro",
+        "en": "/conversation-cards?set=learning-lab-v3&zoek=Four%20Hundred%20and%20Eighty%20Euros"
+      },
+      "licentie": null,
+      "zoektekst": "vierhonderdtachtig euro four hundred and eighty euros esther, hr-adviseur bij een softwarebedrijf in eindhoven, bereidt de salarisronde voor en zet voor het eerst alle ontwikkelaars naast elkaar. laura en stefan begonnen tegelijk, hebben dezelfde functie en scoren al drie jaar gelijk. stefan verdient 480 euro per maand meer. het verschil ontstond bij… esther, an hr adviser at a software company in eindhoven, is preparing the salary round and for the first time puts all developers side by side. laura and stefan started at the same time, have the same role and have scored equally for three years. stefan earns 480 euros a month more. the difference… learning-lab learning-lab-v3"
+    },
+    {
+      "id": "kaart:ll-12",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "Continuïteit",
+        "en": "Continuity"
+      },
+      "tekst": {
+        "nl": "De partners van een accountantskantoor in Tilburg bespreken wie de nieuwe partner wordt. Twee kandidaten, Rik en Mirjam, allebei tien jaar in dienst; de klantenportefeuille van Mirjam is iets groter. Ze is 33 en net getrouwd. Managing partner Hans zegt: ‘We moeten ook naar continuïteit kijken.’ Een…",
+        "en": "The partners of an accountancy firm in Tilburg discuss who will become the new partner. Two candidates, Rik and Mirjam, both ten years with the firm; Mirjam’s client portfolio is slightly larger. She is 33 and recently married. Managing partner Hans says: “We also have to look at continuity.”…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "meso",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=learning-lab-v3&zoek=Continu%C3%AFteit",
+        "en": "/conversation-cards?set=learning-lab-v3&zoek=Continuity"
+      },
+      "licentie": null,
+      "zoektekst": "continuiteit continuity de partners van een accountantskantoor in tilburg bespreken wie de nieuwe partner wordt. twee kandidaten, rik en mirjam, allebei tien jaar in dienst; de klantenportefeuille van mirjam is iets groter. ze is 33 en net getrouwd. managing partner hans zegt: ‘we moeten ook naar continuiteit kijken.’ een… the partners of an accountancy firm in tilburg discuss who will become the new partner. two candidates, rik and mirjam, both ten years with the firm; mirjam’s client portfolio is slightly larger. she is 33 and recently married. managing partner hans says: “we also have to look at continuity.”… learning-lab learning-lab-v3"
+    },
+    {
+      "id": "kaart:ll-13",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "De tweede groepsapp",
+        "en": "The Second Group Chat"
+      },
+      "tekst": {
+        "nl": "Kim is sinds twee maanden de eerste vrouwelijke onderhoudsmonteur in ploeg B van een chemische fabriek in Geleen. De mannen nemen haar mee naar de kantine. In de groepsapp gaat het vaak over vrouwen, ‘gewoon ouwehoeren’. Kim reageert met een duimpje. Ze wil geen spelbreker zijn; over vier maanden…",
+        "en": "Kim has been the first female maintenance fitter in shift B at a chemical plant in Geleen for two months. The men take her to the canteen. The group chat is often about women, “just banter”. Kim responds with a thumbs-up. She does not want to be a spoilsport; in four months her permanent contract…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "meso",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=learning-lab-v3&zoek=De%20tweede%20groepsapp",
+        "en": "/conversation-cards?set=learning-lab-v3&zoek=The%20Second%20Group%20Chat"
+      },
+      "licentie": null,
+      "zoektekst": "de tweede groepsapp the second group chat kim is sinds twee maanden de eerste vrouwelijke onderhoudsmonteur in ploeg b van een chemische fabriek in geleen. de mannen nemen haar mee naar de kantine. in de groepsapp gaat het vaak over vrouwen, ‘gewoon ouwehoeren’. kim reageert met een duimpje. ze wil geen spelbreker zijn; over vier maanden… kim has been the first female maintenance fitter in shift b at a chemical plant in geleen for two months. the men take her to the canteen. the group chat is often about women, “just banter”. kim responds with a thumbs-up. she does not want to be a spoilsport; in four months her permanent contract… learning-lab learning-lab-v3"
+    },
+    {
+      "id": "kaart:ll-14",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "Negen weken",
+        "en": "Nine Weeks"
+      },
+      "tekst": {
+        "nl": "Thomas is projectleider bij een bouwbedrijf in Den Bosch. Over zes weken wordt zijn zoon geboren en hij wil zijn negen weken gedeeltelijk betaald ouderschapsverlof opnemen. Zijn partner rekent erop: zij begint in het voorjaar aan een nieuwe baan. Bij de koffie vertelt hij het voorzichtig. Het…",
+        "en": "Thomas is a project manager at a construction company in Den Bosch. In six weeks his son will be born and he wants to take his nine weeks of partially paid parental leave. His partner is counting on it: she starts a new job in the spring. Over coffee he tells them carefully. It goes quiet for a…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "micro",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=learning-lab-v3&zoek=Negen%20weken",
+        "en": "/conversation-cards?set=learning-lab-v3&zoek=Nine%20Weeks"
+      },
+      "licentie": null,
+      "zoektekst": "negen weken nine weeks thomas is projectleider bij een bouwbedrijf in den bosch. over zes weken wordt zijn zoon geboren en hij wil zijn negen weken gedeeltelijk betaald ouderschapsverlof opnemen. zijn partner rekent erop: zij begint in het voorjaar aan een nieuwe baan. bij de koffie vertelt hij het voorzichtig. het… thomas is a project manager at a construction company in den bosch. in six weeks his son will be born and he wants to take his nine weeks of partially paid parental leave. his partner is counting on it: she starts a new job in the spring. over coffee he tells them carefully. it goes quiet for a… learning-lab learning-lab-v3"
+    },
+    {
+      "id": "kaart:ll-15",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "Wie notuleert?",
+        "en": "Who Takes the Minutes?"
+      },
+      "tekst": {
+        "nl": "In het managementteam van een onderwijsinstelling zitten vijf mannen en twee vrouwen. Elke week hetzelfde ritueel: voorzitter Paul vraagt wie wil notuleren, even stilte, dan pakt Ingrid haar laptop. Zij regelt ook de catering bij de open dag en de planning van de accreditatie, die straks aan het…",
+        "en": "The management team of an educational institution has five men and two women. Every week the same ritual: chair Paul asks who wants to take the minutes, a moment of silence, then Ingrid picks up her laptop. She also arranges the catering for the open day and the planning of the accreditation, which…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "micro",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=learning-lab-v3&zoek=Wie%20notuleert%3F",
+        "en": "/conversation-cards?set=learning-lab-v3&zoek=Who%20Takes%20the%20Minutes%3F"
+      },
+      "licentie": null,
+      "zoektekst": "wie notuleert? who takes the minutes? in het managementteam van een onderwijsinstelling zitten vijf mannen en twee vrouwen. elke week hetzelfde ritueel: voorzitter paul vraagt wie wil notuleren, even stilte, dan pakt ingrid haar laptop. zij regelt ook de catering bij de open dag en de planning van de accreditatie, die straks aan het… the management team of an educational institution has five men and two women. every week the same ritual: chair paul asks who wants to take the minutes, a moment of silence, then ingrid picks up her laptop. she also arranges the catering for the open day and the planning of the accreditation, which… learning-lab learning-lab-v3"
+    },
+    {
+      "id": "kaart:ll-16",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "Na de borrel",
+        "en": "After the Drinks"
+      },
+      "tekst": {
+        "nl": "Na de kwartaalborrel van een adviesbureau in Utrecht deelt stagiaire Eva een taxi met senior partner Harold. Hij legt zijn hand op haar been en laat die daar liggen, ook als ze hem wegschuift. De volgende ochtend doet hij alsof er niets is gebeurd. Eva vertelt het alleen aan stagebegeleider Joris.…",
+        "en": "After the quarterly drinks at a consultancy in Utrecht, intern Eva shares a taxi with senior partner Harold. He puts his hand on her leg and leaves it there, even when she pushes it away. The next morning he acts as if nothing happened. Eva tells only internship supervisor Joris. “Please don’t do…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "meso",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=learning-lab-v3&zoek=Na%20de%20borrel",
+        "en": "/conversation-cards?set=learning-lab-v3&zoek=After%20the%20Drinks"
+      },
+      "licentie": null,
+      "zoektekst": "na de borrel after the drinks na de kwartaalborrel van een adviesbureau in utrecht deelt stagiaire eva een taxi met senior partner harold. hij legt zijn hand op haar been en laat die daar liggen, ook als ze hem wegschuift. de volgende ochtend doet hij alsof er niets is gebeurd. eva vertelt het alleen aan stagebegeleider joris.… after the quarterly drinks at a consultancy in utrecht, intern eva shares a taxi with senior partner harold. he puts his hand on her leg and leaves it there, even when she pushes it away. the next morning he acts as if nothing happened. eva tells only internship supervisor joris. “please don’t do… learning-lab learning-lab-v3"
+    },
+    {
+      "id": "kaart:ll-17",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "De lege stoel",
+        "en": "The Empty Chair"
+      },
+      "tekst": {
+        "nl": "In het jeugdteam van een Brabantse gemeente luncht iedereen aan de lange tafel, behalve Yasmina. Zij eet sinds een paar maanden aan haar bureau. Het begon klein: een grap over haar ‘trage’ dossiers, een appgroep voor een verjaardagsetentje waar zij niet in zat, gesprekken die stilvallen als zij de…",
+        "en": "In the youth team of a Brabant municipality, everyone has lunch at the long table, except Yasmina. For a few months she has been eating at her desk. It began small: a joke about her “slow” files, a chat group for a birthday dinner she was not in, conversations that fall silent when she walks into…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "micro",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=learning-lab-v3&zoek=De%20lege%20stoel",
+        "en": "/conversation-cards?set=learning-lab-v3&zoek=The%20Empty%20Chair"
+      },
+      "licentie": null,
+      "zoektekst": "de lege stoel the empty chair in het jeugdteam van een brabantse gemeente luncht iedereen aan de lange tafel, behalve yasmina. zij eet sinds een paar maanden aan haar bureau. het begon klein: een grap over haar ‘trage’ dossiers, een appgroep voor een verjaardagsetentje waar zij niet in zat, gesprekken die stilvallen als zij de… in the youth team of a brabant municipality, everyone has lunch at the long table, except yasmina. for a few months she has been eating at her desk. it began small: a joke about her “slow” files, a chat group for a birthday dinner she was not in, conversations that fall silent when she walks into… learning-lab learning-lab-v3"
+    },
+    {
+      "id": "kaart:ll-18",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "Goed overleg, toch?",
+        "en": "Good Meeting, Right?"
+      },
+      "tekst": {
+        "nl": "Tijdens het wekelijkse overleg van een ziekenhuisapotheek maakt afdelingshoofd René een opmerking over apothekersassistent Shanti. Ze vergiste zich vorige week in een etiket; de fout werd op tijd onderschept. ‘Misschien moeten we de instructies voortaan in het Hindi geven.’ Er wordt gegrinnikt.…",
+        "en": "During the weekly meeting of a hospital pharmacy, department head René makes a remark about pharmacy assistant Shanti. She made a mistake on a label last week; the error was intercepted in time. “Maybe we should give the instructions in Hindi from now on.” There are chuckles. Shanti looks at the…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "micro",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=learning-lab-v3&zoek=Goed%20overleg%2C%20toch%3F",
+        "en": "/conversation-cards?set=learning-lab-v3&zoek=Good%20Meeting%2C%20Right%3F"
+      },
+      "licentie": null,
+      "zoektekst": "goed overleg, toch? good meeting, right? tijdens het wekelijkse overleg van een ziekenhuisapotheek maakt afdelingshoofd rene een opmerking over apothekersassistent shanti. ze vergiste zich vorige week in een etiket; de fout werd op tijd onderschept. ‘misschien moeten we de instructies voortaan in het hindi geven.’ er wordt gegrinnikt.… during the weekly meeting of a hospital pharmacy, department head rene makes a remark about pharmacy assistant shanti. she made a mistake on a label last week; the error was intercepted in time. “maybe we should give the instructions in hindi from now on.” there are chuckles. shanti looks at the… learning-lab learning-lab-v3"
+    },
+    {
+      "id": "kaart:ll-19",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "Kamer 2.14",
+        "en": "Room 2.14"
+      },
+      "tekst": {
+        "nl": "Bij een groothandel in Venray is Ahmed al vijf jaar vertrouwenspersoon, naast zijn baan als salarisadministrateur. Zijn spreekkamer, kamer 2.14, ligt pal naast het kantoor van de directeur. In vijf jaar kreeg hij drie meldingen. Vorige week hoorde hij in de kantine magazijnmedewerkers praten over…",
+        "en": "At a wholesaler in Venray, Ahmed has been the confidential adviser for five years, alongside his job as a payroll administrator. His consulting room, room 2.14, is right next to the director’s office. In five years he received three reports. Last week in the canteen he heard warehouse staff talking…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "meso",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=learning-lab-v3&zoek=Kamer%202.14",
+        "en": "/conversation-cards?set=learning-lab-v3&zoek=Room%202.14"
+      },
+      "licentie": null,
+      "zoektekst": "kamer 2.14 room 2.14 bij een groothandel in venray is ahmed al vijf jaar vertrouwenspersoon, naast zijn baan als salarisadministrateur. zijn spreekkamer, kamer 2.14, ligt pal naast het kantoor van de directeur. in vijf jaar kreeg hij drie meldingen. vorige week hoorde hij in de kantine magazijnmedewerkers praten over… at a wholesaler in venray, ahmed has been the confidential adviser for five years, alongside his job as a payroll administrator. his consulting room, room 2.14, is right next to the director’s office. in five years he received three reports. last week in the canteen he heard warehouse staff talking… learning-lab learning-lab-v3"
+    },
+    {
+      "id": "kaart:ll-20",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "Bijzonderheden?",
+        "en": "Anything Special?"
+      },
+      "tekst": {
+        "nl": "Nina is junior engineer bij een ICT-bedrijf dat roostersoftware levert aan een grote zorginstelling. Op dinsdagochtend ontdekt ze dat een update van vorige week een fout bevat: sommige nachtdiensten verdwijnen uit het rooster. Nog niemand heeft het gezien. Ze kan het stilletjes herstellen. Of ze…",
+        "en": "Nina is a junior engineer at an ICT company that supplies scheduling software to a large care institution. On Tuesday morning she discovers that an update from last week contains an error: some night shifts disappear from the schedule. Nobody has noticed yet. She can quietly fix it. Or she reports…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "meso",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=learning-lab-v3&zoek=Bijzonderheden%3F",
+        "en": "/conversation-cards?set=learning-lab-v3&zoek=Anything%20Special%3F"
+      },
+      "licentie": null,
+      "zoektekst": "bijzonderheden? anything special? nina is junior engineer bij een ict-bedrijf dat roostersoftware levert aan een grote zorginstelling. op dinsdagochtend ontdekt ze dat een update van vorige week een fout bevat: sommige nachtdiensten verdwijnen uit het rooster. nog niemand heeft het gezien. ze kan het stilletjes herstellen. of ze… nina is a junior engineer at an ict company that supplies scheduling software to a large care institution. on tuesday morning she discovers that an update from last week contains an error: some night shifts disappear from the schedule. nobody has noticed yet. she can quietly fix it. or she reports… learning-lab learning-lab-v3"
     }
   ]
 }
