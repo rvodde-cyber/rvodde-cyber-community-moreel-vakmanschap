@@ -12901,7 +12901,7 @@
     "taalniveau": "B2",
     "status": "getest",
     "nl": {
-      "titel": "De stille ruimte",
+      "titel": "Uitzondering op het flexbeleid",
       "verhaal": "Een ingenieursbureau in Eindhoven verhuist naar een open kantoor met flexplekken. De directie is trots: ‘Ontmoeting stimuleert innovatie.’ Jasper, een van de beste constructeurs, is autistisch. Zes jaar werkte hij op dezelfde plek in een hoekkamer, koptelefoon op, vaste routine. In de eerste week komt hij twee keer te laat, zit hij elke dag ergens anders en vertrekt hij om drie uur zonder iets te zeggen. Een collega grapt dat hij ‘weer in zijn eigen wereldje zit’.\n\nTeamleider Noor ontvangt zijn verzoek om een vaste plek in de stille ruimte, die volgens het facilitaire beleid voor iedereen moet blijven. Twee collega’s vroegen ook al om een vaste plek, ‘vanwege hun rug’.\n\nNoor moet vrijdag antwoorden. Wat besluit ze?",
       "vraag1": "Wat zou jij doen en waarom?",
       "vraag2": "Welke waarden zijn hier in het spel?",
@@ -12909,7 +12909,7 @@
       "rechtvaardiging": "Het facilitaire beleid, gelijke behandeling en een individuele behoefte botsen binnen de organisatie."
     },
     "en": {
-      "titel": "The Quiet Room",
+      "titel": "An Exception to Flex Policy",
       "verhaal": "An engineering firm in Eindhoven moves to an open office with flexible desks. Management is proud: “Meeting stimulates innovation.” Jasper, one of the best structural engineers, is autistic. For six years he worked in the same place in a corner room, headphones on, fixed routine. In the first week he is late twice, sits somewhere different every day and leaves at three without saying anything. A colleague jokes that he is “in his own little world again”.\n\nTeam leader Noor receives his request for a fixed place in the quiet room, which according to facilities policy must remain available to everyone. Two colleagues have also asked for a fixed place, “because of their back”.\n\nNoor has to answer on Friday. What does she decide?",
       "vraag1": "What would you do and why?",
       "vraag2": "Which values are at stake here?",
@@ -12918,8 +12918,8 @@
     },
     "assets": {
       "afbeelding": "/images/gesprekskaarten/ll-07.jpg",
-      "altNl": "Learning Lab-situatie: De stille ruimte",
-      "altEn": "Learning Lab scene: The Quiet Room",
+      "altNl": "Learning Lab-situatie: Uitzondering op het flexbeleid",
+      "altEn": "Learning Lab scene: An Exception to Flex Policy",
       "fireflyPrompt": null,
       "pdfNl": null,
       "pdfEn": null
