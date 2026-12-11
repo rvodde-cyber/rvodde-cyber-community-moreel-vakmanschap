@@ -216,42 +216,6 @@
     }
   },
   {
-    "id": "GK_MM_15",
-    "set": "morele-moed-teaser",
-    "stap": 4,
-    "categorie": "studentenleven",
-    "moeilijkheid": 1,
-    "complexiteit": "micro",
-    "taalniveau": "B2",
-    "status": "getest",
-    "nl": {
-      "titel": "Fijn groepswerk",
-      "verhaal": "Yip staart naar het gedeelde document, waar haar naam en die van Tijn allebei onder staan, terwijl zij de afgelopen twee weken vrijwel alles alleen heeft gedaan. Tijn, de charismatische ster van de opleiding, kwam twee keer niet opdagen voor de afspraak en stuurde zijn stuk uiteindelijk een dag te laat, half af.\n\nBij de eindpresentatie neemt hij moeiteloos het woord, boeit de hele zaal met zijn vlotte babbel, en incasseert de complimenten van de docent alsof het zijn project was. De groep krijgt een 8. Niemand van de docenten heeft enig idee hoe de taken werkelijk verdeeld waren.\n\nNa de les komt Tijn breed lachend naar haar toe: \"Zie je wel, kwam wel goed!\" Yip voelt de ergernis in haar keel opborrelen. Zegt ze nu iets tegen Tijn, meldt ze de werkverdeling bij de docent, of laat ze het gaan omdat het toch een goed cijfer werd?",
-      "vraag1": "Wat zou jij doen en waarom?",
-      "vraag2": "Welke waarden zijn hier in het spel?"
-    },
-    "en": {
-      "titel": "Great group work",
-      "verhaal": "Yip stares at the shared document, where her name and Tijn's both appear at the bottom, even though she has done almost everything alone over the past two weeks. Tijn, the charismatic star of the programme, twice failed to show up for the meeting and finally sent his part a day late, half finished.\n\nAt the final presentation he effortlessly takes the floor, captivates the whole room with his easy charm, and collects the teacher's compliments as if it were his project. The group gets an 8. None of the teachers has any idea how the tasks were really divided.\n\nAfter class Tijn comes over with a broad grin: \"See, it worked out fine!\" Yip feels the irritation rising in her throat. Does she say something to Tijn now, report the division of work to the teacher, or let it go because the grade turned out well?",
-      "vraag1": "What would you do, and why?",
-      "vraag2": "What values are at stake here?"
-    },
-    "assets": {
-      "afbeelding": "/images/gesprekskaarten/GK_MM_15.jpeg",
-      "fireflyPrompt": "A female student standing in a hallway after a presentation, arms crossed, looking at a confident male classmate being congratulated by others nearby, frustrated expression.. Photorealistic, editorial photography style, natural lighting with slight drama, shallow depth of field, real people in authentic settings, no text, no graphics, no illustrations, cinematic composition, suitable for A5 print, portrait orientation 3:4, bottom 20% slightly dark or uncluttered for text overlay.",
-      "pdfNl": null,
-      "pdfEn": null
-    },
-    "meta": {
-      "woordenNl": 148,
-      "woordenEn": 147,
-      "bron": "v3-docx: Studentenleven9 groepswerk.docx",
-      "tekstVersie": "3.0",
-      "afbeeldingStatus": "oud",
-      "sectorColor": "#8E44AD"
-    }
-  },
-  {
     "id": "GK_DL_01",
     "set": "dl-compleet-a5",
     "stap": 1,
@@ -12901,7 +12865,7 @@
     "taalniveau": "B2",
     "status": "getest",
     "nl": {
-      "titel": "De groepsapp",
+      "titel": "De groepsapp op de opleiding",
       "verhaal": "In de groepsapp neemt het gesprek weer die bekende wending: nieuwe screenshots, gemene bijnamen, weer een grap ten koste van Ahmed. Lisa typt nooit zelf iets gemeens, maar leest alles en reageert met een lachende emoji om erbij te horen.\n\nVandaag zit de knoop in haar maag zwaarder: het gaat over iets dat ze zelf zag gebeuren. Haar vriendinnen wachten op haar reactie, duimpjes en lachjes stromen al binnen. Eén vriendin tikt al: ‘Reageer je nog of wat?’\n\nTypt Lisa mee zoals altijd, blijft ze stil, of schrijft ze voor het eerst dat ze het niet grappig vindt?",
       "vraag1": "Wat zou jij doen en waarom?",
       "vraag2": "Welke waarden zijn hier in het spel?",
@@ -12909,7 +12873,7 @@
       "rechtvaardiging": "Lisa beslist als individu of ze meedoet; er is geen organisatie of regel die de keuze voor haar maakt."
     },
     "en": {
-      "titel": "The Group Chat",
+      "titel": "The Group Chat at Uni",
       "verhaal": "In the group chat, the conversation takes that familiar turn again: new screenshots, nasty nicknames, another joke at Ahmed’s expense. Lisa never types anything mean herself, but she reads everything and responds with a laughing emoji to fit in.\n\nToday the knot in her stomach is heavier: it is about something she saw happen herself. Her friends are waiting for her reaction, thumbs-ups and laughs are already pouring in. One friend is already typing: “Are you going to respond or what?”\n\nDoes Lisa join in as usual, stay silent, or write for the first time that she does not find it funny?",
       "vraag1": "What would you do and why?",
       "vraag2": "Which values are at stake here?",
@@ -12918,8 +12882,8 @@
     },
     "assets": {
       "afbeelding": "/images/gesprekskaarten/sl-07.jpg",
-      "altNl": "Studentenleven-situatie: De groepsapp",
-      "altEn": "Student life scene: The Group Chat",
+      "altNl": "Studentenleven-situatie: De groepsapp op de opleiding",
+      "altEn": "Student life scene: The Group Chat at Uni",
       "fireflyPrompt": null,
       "pdfNl": null,
       "pdfEn": null

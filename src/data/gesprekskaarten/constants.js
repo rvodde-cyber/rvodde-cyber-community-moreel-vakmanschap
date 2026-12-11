@@ -219,6 +219,6 @@ export const STANDARD_VRAGEN = {
 };
 
 /** Rough complexity for teaser import — review when editing cards */
-export const TEASER_MOEILIJKHEID = [2, 3, 1, 2, 2, 3, 3, 2, 3, 2, 2, 2, 1, 2, 2];
+export const TEASER_MOEILIJKHEID = [1, 1, 1, 1, 1, 1];
 
 export const TEASER_TAALNIVEAU = "B2";

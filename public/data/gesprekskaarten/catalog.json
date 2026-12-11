@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T12:21:45.632Z",
-  "count": 298,
+  "generatedAt": "2026-12-11T12:49:55.317Z",
+  "count": 297,
   "cards": [
     {
       "id": "GK_MM_07",
@@ -97,22 +97,6 @@
       "woordenEn": 121,
       "heeftAfbeelding": true,
       "fireflyPrompt": "A young woman sitting close with her partner on a sofa, phone in hand showing a missed call from a family member, warm but tense home lighting.. Photorealistic, editorial photography style, natural lighting with slight drama, shallow depth of field, real people in authentic settings, no text, no graphics, no illustrations, cinematic composition, suitable for A5 print, portrait orientation 3:4, bottom 20% slightly dark or uncluttered for text overlay."
-    },
-    {
-      "id": "GK_MM_15",
-      "set": "morele-moed-teaser",
-      "stap": 4,
-      "categorie": "studentenleven",
-      "moeilijkheid": 1,
-      "complexiteit": "micro",
-      "taalniveau": "B2",
-      "status": "getest",
-      "titelNl": "Fijn groepswerk",
-      "titelEn": "Great group work",
-      "woordenNl": 148,
-      "woordenEn": 147,
-      "heeftAfbeelding": true,
-      "fireflyPrompt": "A female student standing in a hallway after a presentation, arms crossed, looking at a confident male classmate being congratulated by others nearby, frustrated expression.. Photorealistic, editorial photography style, natural lighting with slight drama, shallow depth of field, real people in authentic settings, no text, no graphics, no illustrations, cinematic composition, suitable for A5 print, portrait orientation 3:4, bottom 20% slightly dark or uncluttered for text overlay."
     },
     {
       "id": "GK_DL_01",
@@ -4615,8 +4599,8 @@
       "complexiteit": "micro",
       "taalniveau": "B2",
       "status": "getest",
-      "titelNl": "De groepsapp",
-      "titelEn": "The Group Chat",
+      "titelNl": "De groepsapp op de opleiding",
+      "titelEn": "The Group Chat at Uni",
       "woordenNl": 98,
       "woordenEn": 102,
       "heeftAfbeelding": true,
