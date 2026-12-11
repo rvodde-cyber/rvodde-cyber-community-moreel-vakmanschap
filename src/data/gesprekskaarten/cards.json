@@ -5143,7 +5143,7 @@
     "taalniveau": "B2",
     "status": "aanbevolen",
     "nl": {
-      "titel": "De groepsapp",
+      "titel": "De groepsapp in de klas",
       "verhaal": "Om 23:40 uur licht Femkes telefoon op. In de klassengroepsapp verschijnen steeds meer berichten over Julian — screenshots van zijn slechte proefwerkcijfer, een bewerkte foto met een belachelijk onderschrift, tientallen lachende emoji’s. Femke leest mee, typt niets.\n\nZe kent Julian nauwelijks, maar ziet hoe drie klasgenoten, onder wie haar beste vriendin, actief meedoen. Als ze iets zegt, richt de aandacht zich misschien op haar. Als ze zwijgt, blijft het bericht staan tot morgenochtend, wanneer de hele klas het gezien heeft.\n\nZe scrolt terug naar het eerste bericht en ziet dat niemand — geen leerkracht, geen ouder — dit gesprek kan zien. Grijpt Femke in, ook al kan ze daarmee zelf doelwit worden, of legt ze haar telefoon weg?",
       "vraag1": "Wat zou jij doen en waarom?",
       "vraag2": "Welke waarden zijn hier in het spel?",
@@ -5151,7 +5151,7 @@
       "rechtvaardiging": "Een persoonlijke keuze om al dan niet in te grijpen bij online pesten binnen een besloten groep."
     },
     "en": {
-      "titel": "The Group Chat",
+      "titel": "The Group Chat in Class",
       "verhaal": "At 11:40 p.m. Femke's phone lights up. In the class group chat, more and more messages about Julian appear — screenshots of his bad test grade, an edited photo with a ridiculous caption, dozens of laughing emojis. Femke reads along and types nothing.\n\nShe barely knows Julian, but sees how three classmates, her best friend among them, are actively joining in. If she says something, the attention may turn to her. If she stays silent, the messages will remain until tomorrow morning, when the whole class has seen them.\n\nShe scrolls back to the first message and sees that nobody — no teacher, no parent — can see this conversation. Does Femke step in, even though she may become the target herself, or does she put her phone away?",
       "vraag1": "What would you do and why?",
       "vraag2": "Which values are at stake here?",
@@ -8698,7 +8698,7 @@
     "taalniveau": "B2",
     "status": "getest",
     "nl": {
-      "titel": "De stille ruimte",
+      "titel": "Voorrang of gelijke behandeling",
       "verhaal": "Charlotte, autistisch en software-ontwikkelaar, werkt het best in stilte. Haar team zit in een open kantoortuin waar overleg en muziek door elkaar lopen. Ze vroeg teamleider Willem al twee keer of ze in de kleine, stille vergaderruimte mag werken.\n\nWillem ziet dat haar concentratie eronder lijdt. Maar twee collega’s zonder diagnose, met een vergelijkbare behoefte aan rust, vroegen dezelfde ruimte eerder en kregen nee, omdat hij voor vergaderingen is bedoeld.\n\nMorgen staat ‘werkplekverdeling’ als laatste punt op zijn agenda. Geeft Willem Charlotte voorrang, wijst hij haar verzoek ook af, of zoekt hij een oplossing voor het hele team?",
       "vraag1": "Wat zou jij doen en waarom?",
       "vraag2": "Welke waarden zijn hier in het spel?",
@@ -8706,7 +8706,7 @@
       "rechtvaardiging": "De beslissing raakt de werkplekverdeling van het hele team en het risico op ongelijke behandeling."
     },
     "en": {
-      "titel": "The Quiet Room",
+      "titel": "Priority or Equal Treatment",
       "verhaal": "Charlotte, autistic and a software developer, works best in silence. Her team sits in an open-plan office where meetings and music run together. She has already asked team leader Willem twice whether she may work in the small, quiet meeting room.\n\nWillem sees that her concentration is suffering. But two colleagues without a diagnosis, with a similar need for quiet, asked for the same room earlier and were refused, because it is meant for meetings.\n\nTomorrow ‘workspace allocation’ is the last item on his agenda. Does Willem give Charlotte priority, turn down her request too, or look for a solution for the whole team?",
       "vraag1": "What would you do and why?",
       "vraag2": "Which values are at stake here?",
@@ -8715,8 +8715,8 @@
     },
     "assets": {
       "afbeelding": "/images/gesprekskaarten/nd-01.jpg",
-      "altNl": "Situatie neurodivergentie: De stille ruimte",
-      "altEn": "Neurodivergence scene: The Quiet Room",
+      "altNl": "Situatie neurodivergentie: Voorrang of gelijke behandeling",
+      "altEn": "Neurodivergence scene: Priority or Equal Treatment",
       "fireflyPrompt": null,
       "pdfNl": null,
       "pdfEn": null
@@ -14533,6 +14533,906 @@
       "kaartNummer": "DV15",
       "sectorColor": "#27AE60",
       "categorieEn": "DIVERSITY IN HEALTHCARE",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "ll-01",
+    "set": "learning-lab-v3",
+    "stap": 1,
+    "categorie": "learning-lab",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Drie namen, één cursor",
+      "verhaal": "Lotte, recruiter bij een installatiebedrijf in Oss, loopt met teamleider Frank de laatste cv’s door voor de vacature werkvoorbereider. Vier kandidaten, drie uitnodigingen. Het cv van Youssef el Amrani is sterk: hbo-diploma, stage bij een grote aannemer, lovende referenties. Frank tikt er met zijn pen op. ‘Vast een prima jongen, maar mijn ploeg is nogal ouderwets. Ik wil hem geen plek geven waar hij na drie maanden weer vertrekt.’ Hij zegt het vriendelijk, bijna beschermend.\n\nBas, Thijs en Martijn hebben iets minder ervaring, verder vergelijkbaar. Vorige maand hing de directeur nog trots het Charter Diversiteit in de kantine.\n\nFrank legt Youssefs cv op de stapel ‘reserve’. ‘Stuur jij ze vanmiddag?’ Mailt Lotte de drie namen, of zegt ze iets?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "Het selectiebeleid en de cultuur van het bedrijf bepalen de uitkomst, niet alleen Lottes eigen keuze."
+    },
+    "en": {
+      "titel": "Three Names, One Cursor",
+      "verhaal": "Lotte, a recruiter at an installation company in Oss, goes through the last CVs with team leader Frank for the work planner vacancy. Four candidates, three invitations. Youssef el Amrani’s CV is strong: a bachelor’s degree, an internship at a large contractor, glowing references. Frank taps it with his pen. “Probably a fine guy, but my crew is rather old-fashioned. I don’t want to give him a place he’ll leave again after three months.” He says it kindly, almost protectively.\n\nBas, Thijs and Martijn have slightly less experience, otherwise comparable. Last month the director proudly hung the Diversity Charter in the canteen.\n\nFrank puts Youssef’s CV on the “reserve” pile. “Will you send them this afternoon?” Does Lotte email the three names, or does she say something?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "The company’s selection policy and culture determine the outcome, not just Lotte’s own choice."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ll-01.jpg",
+      "altNl": "Learning Lab-situatie: Drie namen, één cursor",
+      "altEn": "Learning Lab scene: Three Names, One Cursor",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 119,
+      "woordenEn": 127,
+      "bron": "Learning Lab jaarcongres — v3 website (20 kaarten)",
+      "kaartNummer": "LL1",
+      "sectorColor": "#A84448",
+      "categorieEn": "LEARNING LAB",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "ll-02",
+    "set": "learning-lab-v3",
+    "stap": 1,
+    "categorie": "learning-lab",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Om je te beschermen",
+      "verhaal": "Adwoa is beleidsadviseur bij een woningcorporatie in Eindhoven, geboren in Ghana, en schrijft de scherpste notities van het team. Volgende week presenteert de afdeling het nieuwe huurbeleid aan de gemeenteraadscommissie. Het voorstel is grotendeels haar werk. Tijdens het online teamoverleg zegt teamleider Jeroen: ‘Het is handiger als Koen het presenteert. Raadsleden kunnen kritisch zijn, en met jouw accent… je weet hoe dat soms gaat. Ik wil je gewoon beschermen.’ Koen kent het dossier sinds drie weken.\n\nAdwoa zwijgt. Ze hoort de goede bedoeling, en ook wat eronder zit. Collega Lieke zag haar drie keer moeiteloos de wethouder woord staan.\n\nJeroen vraagt of iedereen akkoord is. Lieke’s microfoon staat nog aan. Wat zegt Lieke?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "Een directe keuze van één collega in één moment, zonder dat een regel het antwoord geeft."
+    },
+    "en": {
+      "titel": "To Protect You",
+      "verhaal": "Adwoa is a policy adviser at a housing corporation in Eindhoven, born in Ghana, and writes the sharpest memos in the team. Next week the department presents the new rental policy to the municipal council committee. The proposal is largely her work. During the online team meeting, team leader Jeroen says: “It’s easier if Koen presents it. Council members can be critical, and with your accent… you know how that sometimes goes. I just want to protect you.” Koen has known the file for three weeks.\n\nAdwoa stays silent. She hears the good intention, and also what lies beneath it. Colleague Lieke saw her stand her ground against the alderman three times with ease.\n\nJeroen asks whether everyone agrees. Lieke’s microphone is still on. What does Lieke say?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "A direct choice by one colleague in one moment, without a rule that gives the answer."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ll-02.jpg",
+      "altNl": "Learning Lab-situatie: Om je te beschermen",
+      "altEn": "Learning Lab scene: To Protect You",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 113,
+      "woordenEn": 128,
+      "bron": "Learning Lab jaarcongres — v3 website (20 kaarten)",
+      "kaartNummer": "LL2",
+      "sectorColor": "#A84448",
+      "categorieEn": "LEARNING LAB",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
+  },
+  {
+    "id": "ll-03",
+    "set": "learning-lab-v3",
+    "stap": 1,
+    "categorie": "learning-lab",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Het vrijdagse koffierondje",
+      "verhaal": "Op de afdeling financiën van een logistiek bedrijf in Venlo lopen elke vrijdag na de lunch vier collega’s naar de koffiebar. Afdelingshoofd Marco gaat altijd mee. Daar wordt besproken wie klaar is voor meer verantwoordelijkheid. Mehmet werkt er vijf jaar, haalt al zijn deadlines en vond twee keer een fout in de jaarafsluiting die anderen misten. Vrijdagmiddag gaat hij naar het gebed. Hij is er dus nooit bij. Niemand sloot hem ooit buiten.\n\nNu komt er een functie als teamleider vrij. ‘Ruben lijkt me logisch,’ zegt Marco tegen senior controller Anouk. ‘Die zit er echt bovenop, dat merk ik elke week.’\n\nAnouk weet waar Marco dat van weet, en wie de fouten vond. Zegt ze iets, of laat ze het gaan?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "Informele gewoontes in de afdeling bepalen wie in beeld komt voor doorgroei; dat is een kwestie van cultuur en beleid."
+    },
+    "en": {
+      "titel": "The Friday Coffee Round",
+      "verhaal": "In the finance department of a logistics company in Venlo, four colleagues walk to the coffee bar every Friday after lunch. Department head Marco always joins. That is where they discuss who is ready for more responsibility. Mehmet has worked there for five years, meets all his deadlines and twice found an error in the annual closing that others missed. On Friday afternoons he goes to prayer. So he is never there. Nobody ever excluded him.\n\nNow a team leader position becomes vacant. “Ruben seems logical,” Marco says to senior controller Anouk. “He’s really on top of things, I notice it every week.”\n\nAnouk knows where Marco knows that from, and who found the errors. Does she say something, or let it go?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "Informal habits in the department determine who gets noticed for advancement; that is a matter of culture and policy."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ll-03.jpg",
+      "altNl": "Learning Lab-situatie: Het vrijdagse koffierondje",
+      "altEn": "Learning Lab scene: The Friday Coffee Round",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 121,
+      "woordenEn": 123,
+      "bron": "Learning Lab jaarcongres — v3 website (20 kaarten)",
+      "kaartNummer": "LL3",
+      "sectorColor": "#A84448",
+      "categorieEn": "LEARNING LAB",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "ll-04",
+    "set": "learning-lab-v3",
+    "stap": 1,
+    "categorie": "learning-lab",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Suikerfeest in de piekweek",
+      "verhaal": "Het is april in een distributiecentrum in Tilburg en de voorjaarspiek is begonnen. Het rooster van ploegleider Wendy zit muurvast. Dan komen er drie verlofaanvragen voor dezelfde dag: het Suikerfeest. Samira, Bilal en Hanan werken al jaren in haar ploeg, vragen nooit iets extra en springen in bij ziekte. Rond Kerst kreeg vorig jaar bijna de hele ploeg vrij, ‘omdat het nu eenmaal Kerst is’.\n\nDe planner zegt dat er maximaal één persoon weg kan. ‘Regels zijn regels. Anders wil straks iedereen van alles.’ Wendy weet dat de datum van het Suikerfeest pas kort van tevoren vaststaat, en wat een afwijzing betekent voor drie gezinnen.\n\nDe aanvragen staan open in het systeem. Wat beslist Wendy?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "Roosterregels, collectieve gewoontes en de bedrijfscultuur bepalen de keuze, niet alleen de ploegleider."
+    },
+    "en": {
+      "titel": "Eid in the Peak Week",
+      "verhaal": "It is April at a distribution centre in Tilburg and the spring peak has begun. Shift leader Wendy’s schedule is tightly locked. Then three leave requests arrive for the same day: Eid al-Fitr. Samira, Bilal and Hanan have worked in her shift for years, never ask for anything extra and step in when someone is sick. Around Christmas last year almost the whole shift got time off, “because it’s Christmas after all”.\n\nThe planner says at most one person can be away. “Rules are rules. Otherwise everyone will want all sorts of things.” Wendy knows the date of Eid is only fixed shortly beforehand, and what a refusal means for three families.\n\nThe requests are open in the system. What does Wendy decide?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "Scheduling rules, collective habits and company culture determine the choice, not just the shift leader."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ll-04.jpg",
+      "altNl": "Learning Lab-situatie: Suikerfeest in de piekweek",
+      "altEn": "Learning Lab scene: Eid in the Peak Week",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 115,
+      "woordenEn": 123,
+      "bron": "Learning Lab jaarcongres — v3 website (20 kaarten)",
+      "kaartNummer": "LL4",
+      "sectorColor": "#A84448",
+      "categorieEn": "LEARNING LAB",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "ll-05",
+    "set": "learning-lab-v3",
+    "stap": 1,
+    "categorie": "learning-lab",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Waar kom je écht vandaan?",
+      "verhaal": "Lin werkt drie weken als data-analist bij een verzekeraar in Den Bosch. Ze is geboren in Rotterdam; haar ouders kwamen uit China. Bij de lunch schuift Peter van de buurafdeling aan, hartelijk en nieuwsgierig. ‘Waar kom je vandaan?’ ‘Rotterdam.’ Hij lacht. ‘Nee, ik bedoel écht.’ Lin glimlacht zoals ze dat al haar hele leven doet. Aan tafel lacht iedereen mee. Het is gezellig.\n\nTeamleider Joyce hoort zoiets nu voor de vierde keer deze maand, telkens van iemand anders en telkens goedbedoeld. Lin zegt er nooit iets van en vroeg Joyce ook nooit om hulp. Na de lunch loopt ze snel terug naar haar bureau.\n\nJoyce ziet Peter alleen bij het koffieapparaat staan. Ze heeft twee minuten. Wat zegt ze?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "Een directe keuze van de teamleider in één moment, binnen de eigen verantwoordelijkheid."
+    },
+    "en": {
+      "titel": "Where Are You Really From?",
+      "verhaal": "Lin has worked for three weeks as a data analyst at an insurer in Den Bosch. She was born in Rotterdam; her parents came from China. At lunch Peter from the neighbouring department joins them, warm and curious. “Where are you from?” “Rotterdam.” He laughs. “No, I mean really.” Lin smiles the way she has done her whole life. Everyone at the table laughs along. It is pleasant.\n\nTeam leader Joyce hears something like this for the fourth time this month, each time from someone different and each time well-meant. Lin never says anything about it and never asked Joyce for help. After lunch she walks quickly back to her desk.\n\nJoyce sees Peter standing alone by the coffee machine. She has two minutes. What does she say?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "A direct choice by the team leader in one moment, within her own responsibility."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ll-05.jpg",
+      "altNl": "Learning Lab-situatie: Waar kom je écht vandaan?",
+      "altEn": "Learning Lab scene: Where Are You Really From?",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 119,
+      "woordenEn": 128,
+      "bron": "Learning Lab jaarcongres — v3 website (20 kaarten)",
+      "kaartNummer": "LL5",
+      "sectorColor": "#A84448",
+      "categorieEn": "LEARNING LAB",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
+  },
+  {
+    "id": "ll-06",
+    "set": "learning-lab-v3",
+    "stap": 1,
+    "categorie": "learning-lab",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Kwaliteit rapportages",
+      "verhaal": "Dennis is twaalf jaar monteur bij een installatiebedrijf in Helmond; klanten vragen specifiek naar hem. Sinds de komst van een nieuwe app moet elke monteur na iedere klus een uitgebreid digitaal werkverslag schrijven. Dennis heeft dyslexie. Zijn verslagen zijn kort, vol typfouten en komen steeds later binnen. Vanochtend mailde de kwaliteitsmanager het hele team drie ‘geanonimiseerde’ voorbeelden van onprofessionele rapportages. Iedereen wist van wie ze waren.\n\nDennis eet zijn lunch voortaan in de bus. Leidinggevende Ilse weet dat de app een spraakfunctie heeft die niemand gebruikt. Hij meldde zijn dyslexie nooit en vroeg nooit om een aanpassing.\n\nMorgen is het werkoverleg met als agendapunt ‘kwaliteit rapportages’. Wat doet Ilse?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "Een gelijke standaard voor iedereen botst met de behoefte aan aanpassing; dat vraagt om beleid en cultuur op organisatieniveau."
+    },
+    "en": {
+      "titel": "Quality of Reports",
+      "verhaal": "Dennis has been a fitter at an installation company in Helmond for twelve years; customers ask for him by name. Since a new app arrived, every fitter has to write an extensive digital work report after each job. Dennis has dyslexia. His reports are short, full of typos and come in later and later. This morning the quality manager emailed the whole team three “anonymised” examples of unprofessional reports. Everyone knew whose they were.\n\nFrom now on Dennis eats his lunch in the van. Manager Ilse knows the app has a voice function nobody uses. He never mentioned his dyslexia and never asked for an adjustment.\n\nTomorrow is the work meeting with “quality of reports” on the agenda. What does Ilse do?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "An equal standard for everyone clashes with the need for adjustment; that calls for policy and culture at organisational level."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ll-06.jpg",
+      "altNl": "Learning Lab-situatie: Kwaliteit rapportages",
+      "altEn": "Learning Lab scene: Quality of Reports",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 109,
+      "woordenEn": 122,
+      "bron": "Learning Lab jaarcongres — v3 website (20 kaarten)",
+      "kaartNummer": "LL6",
+      "sectorColor": "#A84448",
+      "categorieEn": "LEARNING LAB",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "ll-07",
+    "set": "learning-lab-v3",
+    "stap": 1,
+    "categorie": "learning-lab",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Uitzondering op het flexbeleid",
+      "verhaal": "Een ingenieursbureau in Eindhoven verhuist naar een open kantoor met flexplekken. De directie is trots: ‘Ontmoeting stimuleert innovatie.’ Jasper, een van de beste constructeurs, is autistisch. Zes jaar werkte hij op dezelfde plek in een hoekkamer, koptelefoon op, vaste routine. In de eerste week komt hij twee keer te laat, zit hij elke dag ergens anders en vertrekt hij om drie uur zonder iets te zeggen. Een collega grapt dat hij ‘weer in zijn eigen wereldje zit’.\n\nTeamleider Noor ontvangt zijn verzoek om een vaste plek in de stille ruimte, die volgens het facilitaire beleid voor iedereen moet blijven. Twee collega’s vroegen ook al om een vaste plek, ‘vanwege hun rug’.\n\nNoor moet vrijdag antwoorden. Wat besluit ze?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "Het facilitaire beleid, gelijke behandeling en een individuele behoefte botsen binnen de organisatie."
+    },
+    "en": {
+      "titel": "An Exception to Flex Policy",
+      "verhaal": "An engineering firm in Eindhoven moves to an open office with flexible desks. Management is proud: “Meeting stimulates innovation.” Jasper, one of the best structural engineers, is autistic. For six years he worked in the same place in a corner room, headphones on, fixed routine. In the first week he is late twice, sits somewhere different every day and leaves at three without saying anything. A colleague jokes that he is “in his own little world again”.\n\nTeam leader Noor receives his request for a fixed place in the quiet room, which according to facilities policy must remain available to everyone. Two colleagues have also asked for a fixed place, “because of their back”.\n\nNoor has to answer on Friday. What does she decide?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "Facilities policy, equal treatment and an individual need clash within the organisation."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ll-07.jpg",
+      "altNl": "Learning Lab-situatie: Uitzondering op het flexbeleid",
+      "altEn": "Learning Lab scene: An Exception to Flex Policy",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 118,
+      "woordenEn": 124,
+      "bron": "Learning Lab jaarcongres — v3 website (20 kaarten)",
+      "kaartNummer": "LL7",
+      "sectorColor": "#A84448",
+      "categorieEn": "LEARNING LAB",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "ll-08",
+    "set": "learning-lab-v3",
+    "stap": 1,
+    "categorie": "learning-lab",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Half elf ’s avonds",
+      "verhaal": "Fatma, communicatieadviseur bij een gemeente, heeft ADHD en is het scherpst vroeg in de ochtend. Tussen zeven en tien schrijft ze in drie uur wat anderen in een dag doen; in de kantoortuin lukt dat na de middag nauwelijks. Haar vorige leidinggevende vond het prima als ze om drie uur naar huis ging. Nieuwe afdelingsmanager Rob voerde kernuren in: iedereen aanwezig van negen tot vijf. ‘Bereikbaarheid is ook collegialiteit.’\n\nHaar diagnose deelde ze nooit; ze wil niet dat haar werk voortaan door die bril wordt bekeken. De afgelopen weken haalde ze ’s avonds in wat overdag niet lukte.\n\nMorgen staat er een gesprek met Rob in haar agenda. Het is half elf. Noemt Fatma haar diagnose?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "Een persoonlijke afweging van Fatma over wat ze deelt, in een directe situatie met haar leidinggevende."
+    },
+    "en": {
+      "titel": "Half Past Ten at Night",
+      "verhaal": "Fatma, a communications adviser at a municipality, has ADHD and is sharpest early in the morning. Between seven and ten she writes in three hours what others do in a day; in the open-plan office that barely works after lunch. Her previous manager was fine with her going home at three. New department manager Rob introduced core hours: everyone present from nine to five. “Being reachable is also collegiality.”\n\nShe never shared her diagnosis; she does not want her work to be seen through that lens from now on. In recent weeks she has been catching up in the evenings on what did not work during the day.\n\nTomorrow there is a conversation with Rob in her diary. It is half past ten. Does Fatma mention her diagnosis?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "A personal weighing by Fatma of what she shares, in a direct situation with her manager."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ll-08.jpg",
+      "altNl": "Learning Lab-situatie: Half elf ’s avonds",
+      "altEn": "Learning Lab scene: Half Past Ten at Night",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 116,
+      "woordenEn": 128,
+      "bron": "Learning Lab jaarcongres — v3 website (20 kaarten)",
+      "kaartNummer": "LL8",
+      "sectorColor": "#A84448",
+      "categorieEn": "LEARNING LAB",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
+  },
+  {
+    "id": "ll-09",
+    "set": "learning-lab-v3",
+    "stap": 1,
+    "categorie": "learning-lab",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Het gat in het cv",
+      "verhaal": "De selectiecommissie van een zorgorganisatie in Breda kiest tussen twee kandidaten voor de functie van planner. De eerste komt uit een vergelijkbare baan. De tweede, Marcel (54), was vier jaar werkloos na het faillissement van zijn werkgever. In het gesprek was hij de beste: rustig, precies, met een helder verhaal over die jaren van mantelzorg en vrijwilligerswerk.\n\nCommissielid Erik schuift zijn aantekeningen weg. ‘Vier jaar eruit, dat haal je niet zomaar in. En hoelang gaat hij nog mee?’ De voorzitter knikt. HR-adviseur Nadia ziet dat Marcel op vier van de vijf criteria het hoogst scoorde.\n\nDe organisatie noemt zich in elke vacature ‘een inclusieve werkgever’. Nadia’s pen hangt boven het formulier. Wat doet ze?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "Selectiecriteria, aannamebeleid en groepsdruk in de commissie bepalen de uitkomst."
+    },
+    "en": {
+      "titel": "The Gap in the CV",
+      "verhaal": "The selection committee of a care organisation in Breda chooses between two candidates for the planner position. The first comes from a comparable job. The second, Marcel (54), was unemployed for four years after his employer went bankrupt. In the interview he was the best: calm, precise, with a clear story about those years of caring for a relative and volunteer work.\n\nCommittee member Erik pushes his notes aside. “Four years out, you don’t just make that up. And how long will he last?” The chair nods. HR adviser Nadia sees that Marcel scored highest on four of the five criteria.\n\nThe organisation calls itself “an inclusive employer” in every vacancy. Nadia’s pen hovers over the form. What does she do?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "Selection criteria, hiring policy and group pressure in the committee determine the outcome."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ll-09.jpg",
+      "altNl": "Learning Lab-situatie: Het gat in het cv",
+      "altEn": "Learning Lab scene: The Gap in the CV",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 114,
+      "woordenEn": 121,
+      "bron": "Learning Lab jaarcongres — v3 website (20 kaarten)",
+      "kaartNummer": "LL9",
+      "sectorColor": "#A84448",
+      "categorieEn": "LEARNING LAB",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "ll-10",
+    "set": "learning-lab-v3",
+    "stap": 1,
+    "categorie": "learning-lab",
+    "complexiteit": "macro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Na twee jaar",
+      "verhaal": "Sanne is negen jaar teamleider klantenservice bij een energiebedrijf. Twee jaar geleden kreeg ze de diagnose MS; sindsdien werkt ze in goede weken volledig en in slechte weken nauwelijks. Haar team is haar trouw en vangt veel op. Over zes weken loopt de wettelijke periode van twee jaar ziekte af. HR-adviseur Tom zit met de bedrijfsarts en de afdelingsmanager aan tafel. Het advies ligt klaar: een ontslagaanvraag bij het UWV wegens blijvende ongeschiktheid. Juridisch sluitend.\n\nTom kent ook het andere scenario: een nieuwe rol als kwaliteitscoach, twintig uur, met ruimte voor slechte weken. Het zou een precedent scheppen voor de veertig andere langdurig zieke medewerkers.\n\nDe afdelingsmanager kijkt op zijn horloge: ‘Kunnen we dit vandaag afronden?’ Welk voorstel steunt Tom?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★★  MACRO — systemisch",
+      "rechtvaardiging": "Wetgeving rond ziekte en ontslag, arbeidsmarktbeleid en budgetten liggen buiten het bereik van één adviseur of organisatie."
+    },
+    "en": {
+      "titel": "After Two Years",
+      "verhaal": "Sanne has been team leader of customer service at an energy company for nine years. Two years ago she was diagnosed with MS; since then she works fully in good weeks and barely at all in bad weeks. Her team is loyal to her and absorbs a lot. In six weeks the statutory two-year sickness period ends. HR adviser Tom sits at the table with the company doctor and the department manager. The advice is ready: a dismissal application to the UWV for permanent incapacity. Legally watertight.\n\nTom also knows the other scenario: a new role as quality coach, twenty hours, with room for bad weeks. It would set a precedent for the forty other long-term sick employees.\n\nThe department manager looks at his watch: “Can we wrap this up today?” Which proposal does Tom support?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★★  MACRO — systemic",
+      "rechtvaardiging": "Legislation on illness and dismissal, labour market policy and budgets are beyond the reach of one adviser or organisation."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ll-10.jpg",
+      "altNl": "Learning Lab-situatie: Na twee jaar",
+      "altEn": "Learning Lab scene: After Two Years",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 120,
+      "woordenEn": 136,
+      "bron": "Learning Lab jaarcongres — v3 website (20 kaarten)",
+      "kaartNummer": "LL10",
+      "sectorColor": "#A84448",
+      "categorieEn": "LEARNING LAB",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 3
+  },
+  {
+    "id": "ll-11",
+    "set": "learning-lab-v3",
+    "stap": 1,
+    "categorie": "learning-lab",
+    "complexiteit": "macro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Vierhonderdtachtig euro",
+      "verhaal": "Esther, HR-adviseur bij een softwarebedrijf in Eindhoven, bereidt de salarisronde voor en zet voor het eerst alle ontwikkelaars naast elkaar. Laura en Stefan begonnen tegelijk, hebben dezelfde functie en scoren al drie jaar gelijk. Stefan verdient 480 euro per maand meer. Het verschil ontstond bij de aanname: hij onderhandelde, zij niet. Sindsdien stegen ze met hetzelfde percentage.\n\nDe CFO reageert nuchter: ‘Dat is marktwerking. We dwingen niemand om te tekenen.’ Het budget ligt vast; wat Laura extra krijgt, gaat van de anderen af. Esther weet dat de Europese regels voor loontransparantie eraan komen. Laura weet van niets.\n\nMorgen spreekt Esther de CFO over de definitieve verdeling. Corrigeert ze het verschil, of laat ze het zitten?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★★  MACRO — systemisch",
+      "rechtvaardiging": "Wetgeving over gelijke beloning en marktwerking spelen mee; dit raakt de arbeidsmarkt breder dan één bedrijf."
+    },
+    "en": {
+      "titel": "Four Hundred and Eighty Euros",
+      "verhaal": "Esther, an HR adviser at a software company in Eindhoven, is preparing the salary round and for the first time puts all developers side by side. Laura and Stefan started at the same time, have the same role and have scored equally for three years. Stefan earns 480 euros a month more. The difference arose at hiring: he negotiated, she did not. Since then they have risen by the same percentage.\n\nThe CFO responds soberly: “That’s market forces. We don’t force anyone to sign.” The budget is fixed; whatever Laura gets extra comes off the others. Esther knows the European pay transparency rules are coming. Laura knows nothing.\n\nTomorrow Esther speaks to the CFO about the final distribution. Does she correct the difference, or leave it?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★★  MACRO — systemic",
+      "rechtvaardiging": "Legislation on equal pay and market forces play a part; this affects the labour market more broadly than one company."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ll-11.jpg",
+      "altNl": "Learning Lab-situatie: Vierhonderdtachtig euro",
+      "altEn": "Learning Lab scene: Four Hundred and Eighty Euros",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 115,
+      "woordenEn": 126,
+      "bron": "Learning Lab jaarcongres — v3 website (20 kaarten)",
+      "kaartNummer": "LL11",
+      "sectorColor": "#A84448",
+      "categorieEn": "LEARNING LAB",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 3
+  },
+  {
+    "id": "ll-12",
+    "set": "learning-lab-v3",
+    "stap": 1,
+    "categorie": "learning-lab",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Continuïteit",
+      "verhaal": "De partners van een accountantskantoor in Tilburg bespreken wie de nieuwe partner wordt. Twee kandidaten, Rik en Mirjam, allebei tien jaar in dienst; de klantenportefeuille van Mirjam is iets groter. Ze is 33 en net getrouwd. Managing partner Hans zegt: ‘We moeten ook naar continuïteit kijken.’ Een andere partner knikt: ‘Rik heeft zijn gezin al compleet. Dat geeft rust.’ Niemand vroeg Mirjam naar haar plannen. Dat mag ook niet.\n\nHR-directeur Ellen notuleert. Het gesprek gaat al twintig minuten over Rik en nauwelijks over Mirjams cijfers. Vorig jaar vertrok een senior manager kort na haar zwangerschapsverlof.\n\nHans vraagt of iemand nog iets wil toevoegen voordat ze stemmen. Wat zegt Ellen?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "De promotiecultuur en het besluitvormingsproces van het kantoor spelen een rol naast Ellens eigen keuze."
+    },
+    "en": {
+      "titel": "Continuity",
+      "verhaal": "The partners of an accountancy firm in Tilburg discuss who will become the new partner. Two candidates, Rik and Mirjam, both ten years with the firm; Mirjam’s client portfolio is slightly larger. She is 33 and recently married. Managing partner Hans says: “We also have to look at continuity.” Another partner nods: “Rik’s family is already complete. That gives peace of mind.” Nobody asked Mirjam about her plans. That is not allowed either.\n\nHR director Ellen takes the minutes. The conversation has been about Rik for twenty minutes and barely about Mirjam’s figures. Last year a senior manager left shortly after her maternity leave.\n\nHans asks whether anyone wants to add anything before they vote. What does Ellen say?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "The firm’s promotion culture and decision-making process play a part alongside Ellen’s own choice."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ll-12.jpg",
+      "altNl": "Learning Lab-situatie: Continuïteit",
+      "altEn": "Learning Lab scene: Continuity",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 109,
+      "woordenEn": 119,
+      "bron": "Learning Lab jaarcongres — v3 website (20 kaarten)",
+      "kaartNummer": "LL12",
+      "sectorColor": "#A84448",
+      "categorieEn": "LEARNING LAB",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "ll-13",
+    "set": "learning-lab-v3",
+    "stap": 1,
+    "categorie": "learning-lab",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De tweede groepsapp",
+      "verhaal": "Kim is sinds twee maanden de eerste vrouwelijke onderhoudsmonteur in ploeg B van een chemische fabriek in Geleen. De mannen nemen haar mee naar de kantine. In de groepsapp gaat het vaak over vrouwen, ‘gewoon ouwehoeren’. Kim reageert met een duimpje. Ze wil geen spelbreker zijn; over vier maanden wordt haar vaste contract besproken.\n\nPloegleider Hakan lachte vroeger mee. Sinds Kim er is leest hij de berichten anders. Vandaag plaatst een collega een foto met een opmerking in een nieuwe app, ‘alleen voor de mannen’. Kim zit er niet in. Twaalf duimpjes.\n\nIn de kleedkamer hoort Hakan Kim om iets lachen. Zijn telefoon trilt opnieuw. Wat doet hij?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "Groepscultuur en machtsverhoudingen op de werkvloer bepalen hoe veilig Kim zich voelt."
+    },
+    "en": {
+      "titel": "The Second Group Chat",
+      "verhaal": "Kim has been the first female maintenance fitter in shift B at a chemical plant in Geleen for two months. The men take her to the canteen. The group chat is often about women, “just banter”. Kim responds with a thumbs-up. She does not want to be a spoilsport; in four months her permanent contract will be discussed.\n\nShift leader Hakan used to laugh along. Since Kim arrived he reads the messages differently. Today a colleague posts a photo with a remark in a new app, “for the men only”. Kim is not in it. Twelve thumbs-ups.\n\nIn the changing room Hakan hears Kim laugh about something. His phone buzzes again. What does he do?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "Group culture and power relations on the shop floor determine how safe Kim feels."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ll-13.jpg",
+      "altNl": "Learning Lab-situatie: De tweede groepsapp",
+      "altEn": "Learning Lab scene: The Second Group Chat",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 108,
+      "woordenEn": 115,
+      "bron": "Learning Lab jaarcongres — v3 website (20 kaarten)",
+      "kaartNummer": "LL13",
+      "sectorColor": "#A84448",
+      "categorieEn": "LEARNING LAB",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "ll-14",
+    "set": "learning-lab-v3",
+    "stap": 1,
+    "categorie": "learning-lab",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Negen weken",
+      "verhaal": "Thomas is projectleider bij een bouwbedrijf in Den Bosch. Over zes weken wordt zijn zoon geboren en hij wil zijn negen weken gedeeltelijk betaald ouderschapsverlof opnemen. Zijn partner rekent erop: zij begint in het voorjaar aan een nieuwe baan. Bij de koffie vertelt hij het voorzichtig. Het blijft even stil. ‘Negen weken? Dan ben je je project wel kwijt, hè,’ zegt Wouter lachend. De directeur glimlacht mee: ‘Wij deden dat vroeger in het weekend.’\n\nNiemand bedoelt het kwaad. Op de hele afdeling nam nog nooit een man langer dan een week verlof. Er is geen regel die het verbiedt. Het is gewoon nog nooit gebeurd.\n\nThomas zit ’s avonds aan de keukentafel met het lege aanvraagformulier. Dient hij de aanvraag in?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "Een persoonlijke keuze van Thomas binnen een gezin en een werkcultuur, zonder dat een regel hem tegenhoudt."
+    },
+    "en": {
+      "titel": "Nine Weeks",
+      "verhaal": "Thomas is a project manager at a construction company in Den Bosch. In six weeks his son will be born and he wants to take his nine weeks of partially paid parental leave. His partner is counting on it: she starts a new job in the spring. Over coffee he tells them carefully. It goes quiet for a moment. “Nine weeks? Then you’ll lose your project, won’t you,” says Wouter, laughing. The director smiles along: “We used to do that at weekends.”\n\nNobody means harm. In the whole department no man has ever taken more than a week of leave. There is no rule that forbids it. It has simply never happened.\n\nIn the evening Thomas sits at the kitchen table with the empty application form. Does he submit the request?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "A personal choice by Thomas within a family and a work culture, without a rule stopping him."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ll-14.jpg",
+      "altNl": "Learning Lab-situatie: Negen weken",
+      "altEn": "Learning Lab scene: Nine Weeks",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 121,
+      "woordenEn": 131,
+      "bron": "Learning Lab jaarcongres — v3 website (20 kaarten)",
+      "kaartNummer": "LL14",
+      "sectorColor": "#A84448",
+      "categorieEn": "LEARNING LAB",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
+  },
+  {
+    "id": "ll-15",
+    "set": "learning-lab-v3",
+    "stap": 1,
+    "categorie": "learning-lab",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Wie notuleert?",
+      "verhaal": "In het managementteam van een onderwijsinstelling zitten vijf mannen en twee vrouwen. Elke week hetzelfde ritueel: voorzitter Paul vraagt wie wil notuleren, even stilte, dan pakt Ingrid haar laptop. Zij regelt ook de catering bij de open dag en de planning van de accreditatie, die straks aan het college van bestuur wordt gepresenteerd. Paul zegt dat Joost dat doet: ‘die staat goed op een podium’. Ingrid werkte er twee maanden aan. Vorige maand hoorde ze dat ze ‘meer zichtbaar strategisch leiderschap’ moet tonen.\n\nFarida, de andere vrouw, ziet het al een jaar gebeuren. Zelf notuleerde ze in het begin twee keer en daarna bewust nooit meer.\n\nVandaag vraagt Paul het weer. Ingrid klapt haar laptop al open. Wat doet Farida?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "Een persoonlijke keuze van Farida op één moment; er is geen regel of beleid dat de uitkomst bepaalt."
+    },
+    "en": {
+      "titel": "Who Takes the Minutes?",
+      "verhaal": "The management team of an educational institution has five men and two women. Every week the same ritual: chair Paul asks who wants to take the minutes, a moment of silence, then Ingrid picks up her laptop. She also arranges the catering for the open day and the planning of the accreditation, which will soon be presented to the executive board. Paul says Joost will do that: “he looks good on a stage”. Ingrid worked on it for two months. Last month she heard she needs to show “more visible strategic leadership”.\n\nFarida, the other woman, has watched it happen for a year. She herself took the minutes twice at the start and deliberately never again afterwards.\n\nToday Paul asks again. Ingrid is already opening her laptop. What does Farida do?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "A personal choice by Farida at one moment; no rule or policy determines the outcome."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ll-15.jpg",
+      "altNl": "Learning Lab-situatie: Wie notuleert?",
+      "altEn": "Learning Lab scene: Who Takes the Minutes?",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 120,
+      "woordenEn": 131,
+      "bron": "Learning Lab jaarcongres — v3 website (20 kaarten)",
+      "kaartNummer": "LL15",
+      "sectorColor": "#A84448",
+      "categorieEn": "LEARNING LAB",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
+  },
+  {
+    "id": "ll-16",
+    "set": "learning-lab-v3",
+    "stap": 1,
+    "categorie": "learning-lab",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Na de borrel",
+      "verhaal": "Na de kwartaalborrel van een adviesbureau in Utrecht deelt stagiaire Eva een taxi met senior partner Harold. Hij legt zijn hand op haar been en laat die daar liggen, ook als ze hem wegschuift. De volgende ochtend doet hij alsof er niets is gebeurd. Eva vertelt het alleen aan stagebegeleider Joris. ‘Doe er alsjeblieft niets mee. Over drie weken heb ik mijn beoordeling, en ik wil hier werken.’\n\nJoris weet dat Harold de grootste klanten binnenhaalt en dat een jonge collega twee jaar geleden plotseling vertrok. Er is een meldprocedure, maar niemand gebruikte hem ooit. Harold zit in Eva’s beoordelingscommissie.\n\nJoris staat voor de deur van de HR-directeur. Klopt hij aan?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "Machtsverhoudingen, meldprocedures en de cultuur van het bureau spelen mee naast Joris’ belofte aan Eva."
+    },
+    "en": {
+      "titel": "After the Drinks",
+      "verhaal": "After the quarterly drinks at a consultancy in Utrecht, intern Eva shares a taxi with senior partner Harold. He puts his hand on her leg and leaves it there, even when she pushes it away. The next morning he acts as if nothing happened. Eva tells only internship supervisor Joris. “Please don’t do anything with it. In three weeks I have my evaluation, and I want to work here.”\n\nJoris knows Harold brings in the biggest clients and that a young colleague suddenly left two years ago. There is a reporting procedure, but nobody ever used it. Harold sits on Eva’s evaluation committee.\n\nJoris stands outside the HR director’s door. Does he knock?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "Power relations, reporting procedures and the firm’s culture play a part alongside Joris’s promise to Eva."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ll-16.jpg",
+      "altNl": "Learning Lab-situatie: Na de borrel",
+      "altEn": "Learning Lab scene: After the Drinks",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 111,
+      "woordenEn": 113,
+      "bron": "Learning Lab jaarcongres — v3 website (20 kaarten)",
+      "kaartNummer": "LL16",
+      "sectorColor": "#A84448",
+      "categorieEn": "LEARNING LAB",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "ll-17",
+    "set": "learning-lab-v3",
+    "stap": 1,
+    "categorie": "learning-lab",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De lege stoel",
+      "verhaal": "In het jeugdteam van een Brabantse gemeente luncht iedereen aan de lange tafel, behalve Yasmina. Zij eet sinds een paar maanden aan haar bureau. Het begon klein: een grap over haar ‘trage’ dossiers, een appgroep voor een verjaardagsetentje waar zij niet in zat, gesprekken die stilvallen als zij de pantry binnenloopt. Vier collega’s vormen de kern; de rest lacht mee of kijkt weg.\n\nMarloes is drie weken in dienst en wordt hartelijk opgenomen in het groepje. Vandaag vraagt een van hen of ze vrijdag meegaat naar de borrel. ‘Yasmina hoeft het niet te weten, hoor. Die vindt dat toch niks.’ Er wordt gelachen.\n\nMarloes kijkt over haar schouder. Yasmina zit alleen, haar boterham naast het toetsenbord. Wat antwoordt Marloes?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "Een persoonlijke keuze van Marloes in één moment, als nieuwkomer in een groep."
+    },
+    "en": {
+      "titel": "The Empty Chair",
+      "verhaal": "In the youth team of a Brabant municipality, everyone has lunch at the long table, except Yasmina. For a few months she has been eating at her desk. It began small: a joke about her “slow” files, a chat group for a birthday dinner she was not in, conversations that fall silent when she walks into the pantry. Four colleagues form the core; the rest laugh along or look away.\n\nMarloes has been there for three weeks and is warmly taken into the little group. Today one of them asks whether she is coming along to the drinks on Friday. “Yasmina doesn’t need to know, you know. She wouldn’t like it anyway.” There is laughter.\n\nMarloes looks over her shoulder. Yasmina sits alone, her sandwich beside the keyboard. What does Marloes answer?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "A personal choice by Marloes in one moment, as a newcomer in a group."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ll-17.jpg",
+      "altNl": "Learning Lab-situatie: De lege stoel",
+      "altEn": "Learning Lab scene: The Empty Chair",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 119,
+      "woordenEn": 132,
+      "bron": "Learning Lab jaarcongres — v3 website (20 kaarten)",
+      "kaartNummer": "LL17",
+      "sectorColor": "#A84448",
+      "categorieEn": "LEARNING LAB",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
+  },
+  {
+    "id": "ll-18",
+    "set": "learning-lab-v3",
+    "stap": 1,
+    "categorie": "learning-lab",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Goed overleg, toch?",
+      "verhaal": "Tijdens het wekelijkse overleg van een ziekenhuisapotheek maakt afdelingshoofd René een opmerking over apothekersassistent Shanti. Ze vergiste zich vorige week in een etiket; de fout werd op tijd onderschept. ‘Misschien moeten we de instructies voortaan in het Hindi geven.’ Er wordt gegrinnikt. Shanti kijkt naar de tafel. Ze is geboren in Den Haag; haar ouders komen uit Suriname.\n\nApotheker Floor werkt elf jaar met René samen, waardeert zijn vakkennis en weet dat hij haar straks voordraagt als plaatsvervangend hoofd. Hij is niet kwaadaardig, denkt ze, hij is van een andere generatie. Na het overleg ordent Shanti haar papieren, langzamer dan nodig.\n\nRené staat bij de deur en vraagt Floor mee voor koffie. ‘Goed overleg, toch?’ Wat antwoordt Floor?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "Een directe persoonlijke keuze van Floor tegenover een collega met wie ze goed samenwerkt."
+    },
+    "en": {
+      "titel": "Good Meeting, Right?",
+      "verhaal": "During the weekly meeting of a hospital pharmacy, department head René makes a remark about pharmacy assistant Shanti. She made a mistake on a label last week; the error was intercepted in time. “Maybe we should give the instructions in Hindi from now on.” There are chuckles. Shanti looks at the table. She was born in The Hague; her parents come from Suriname.\n\nPharmacist Floor has worked with René for eleven years, values his expertise and knows he will soon nominate her as deputy head. He is not malicious, she thinks, he is from a different generation. After the meeting Shanti sorts her papers, more slowly than necessary.\n\nRené stands at the door and asks Floor to join him for coffee. “Good meeting, right?” What does Floor answer?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "A direct personal choice by Floor towards a colleague she works well with."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ll-18.jpg",
+      "altNl": "Learning Lab-situatie: Goed overleg, toch?",
+      "altEn": "Learning Lab scene: Good Meeting, Right?",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 118,
+      "woordenEn": 128,
+      "bron": "Learning Lab jaarcongres — v3 website (20 kaarten)",
+      "kaartNummer": "LL18",
+      "sectorColor": "#A84448",
+      "categorieEn": "LEARNING LAB",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
+  },
+  {
+    "id": "ll-19",
+    "set": "learning-lab-v3",
+    "stap": 1,
+    "categorie": "learning-lab",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Kamer 2.14",
+      "verhaal": "Bij een groothandel in Venray is Ahmed al vijf jaar vertrouwenspersoon, naast zijn baan als salarisadministrateur. Zijn spreekkamer, kamer 2.14, ligt pal naast het kantoor van de directeur. In vijf jaar kreeg hij drie meldingen. Vorige week hoorde hij in de kantine magazijnmedewerkers praten over een ploegleider die dreigt met ‘geen verlenging’. Toen hij erbij kwam staan, viel het gesprek stil. Een uitzendkracht vroeg wie ‘die vertrouwenspersoon’ eigenlijk was.\n\nDe directeur ziet het lage aantal meldingen als bewijs dat het goed gaat. Ahmeds voorstel voor een externe vertrouwenspersoon en voorlichting in meerdere talen kost geld en suggereert ‘dat er iets mis is’.\n\nVanmiddag heeft Ahmed tien minuten met de directeur. Hoe pakt hij het aan?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "De positie van de vertrouwenspersoon en de veiligheidscultuur van het bedrijf zijn een organisatievraagstuk."
+    },
+    "en": {
+      "titel": "Room 2.14",
+      "verhaal": "At a wholesaler in Venray, Ahmed has been the confidential adviser for five years, alongside his job as a payroll administrator. His consulting room, room 2.14, is right next to the director’s office. In five years he received three reports. Last week in the canteen he heard warehouse staff talking about a shift leader who threatens “no extension”. When he came to stand nearby, the conversation fell silent. A temp worker asked who “that confidential adviser” actually was.\n\nThe director sees the low number of reports as proof that things are going well. Ahmed’s proposal for an external confidential adviser and information in several languages costs money and suggests “that something is wrong”.\n\nThis afternoon Ahmed has ten minutes with the director. How does he approach it?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "The position of the confidential adviser and the company’s safety culture are an organisational issue."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ll-19.jpg",
+      "altNl": "Learning Lab-situatie: Kamer 2.14",
+      "altEn": "Learning Lab scene: Room 2.14",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 115,
+      "woordenEn": 127,
+      "bron": "Learning Lab jaarcongres — v3 website (20 kaarten)",
+      "kaartNummer": "LL19",
+      "sectorColor": "#A84448",
+      "categorieEn": "LEARNING LAB",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "ll-20",
+    "set": "learning-lab-v3",
+    "stap": 1,
+    "categorie": "learning-lab",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Bijzonderheden?",
+      "verhaal": "Nina is junior engineer bij een ICT-bedrijf dat roostersoftware levert aan een grote zorginstelling. Op dinsdagochtend ontdekt ze dat een update van vorige week een fout bevat: sommige nachtdiensten verdwijnen uit het rooster. Nog niemand heeft het gezien. Ze kan het stilletjes herstellen. Of ze meldt het, zodat de klant kan nagaan of er al diensten zijn gemist.\n\nTwee maanden geleden zette teamleider Martin een collega voor iedereen te kijk bij een vergelijkbare fout: ‘Dit is amateurwerk.’ Die collega werkt er niet meer. Op de muur van de vergaderruimte staat ‘open foutencultuur’. Nina’s proeftijd loopt over drie weken af.\n\nOm tien uur begint de stand-up. Martin vraagt altijd of er nog bijzonderheden zijn. Wat zegt Nina?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "De foutencultuur en de omgang met meldingen in het bedrijf bepalen hoe veilig het is om te melden."
+    },
+    "en": {
+      "titel": "Anything Special?",
+      "verhaal": "Nina is a junior engineer at an ICT company that supplies scheduling software to a large care institution. On Tuesday morning she discovers that an update from last week contains an error: some night shifts disappear from the schedule. Nobody has noticed yet. She can quietly fix it. Or she reports it, so the client can check whether shifts have already been missed.\n\nTwo months ago, team leader Martin humiliated a colleague in front of everyone over a similar error: “This is amateur work.” That colleague no longer works there. On the wall of the meeting room it says “open error culture”. Nina’s probation period ends in three weeks.\n\nAt ten o’clock the stand-up begins. Martin always asks whether there is anything special. What does Nina say?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "The error culture and the way reports are handled in the company determine how safe it is to report."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ll-20.jpg",
+      "altNl": "Learning Lab-situatie: Bijzonderheden?",
+      "altEn": "Learning Lab scene: Anything Special?",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 116,
+      "woordenEn": 127,
+      "bron": "Learning Lab jaarcongres — v3 website (20 kaarten)",
+      "kaartNummer": "LL20",
+      "sectorColor": "#A84448",
+      "categorieEn": "LEARNING LAB",
       "tekstVersie": "3.0",
       "afbeeldingStatus": "v3",
       "project": "Lectoraat Ethisch Werken"

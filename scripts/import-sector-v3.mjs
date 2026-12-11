@@ -213,10 +213,25 @@ const PACK_CONFIG = {
     bron: "Diversiteit in de zorg — v3 website (15 kaarten)",
     cleanupIds: () => false,
   },
+  "learning-lab": {
+    packDir: "Cursor_learning lab jaarcongres",
+    jsonFile: "cards_ll.json",
+    categorie: "learning-lab",
+    set: "learning-lab-v3",
+    stap: 1,
+    status: "getest",
+    categorieEn: "LEARNING LAB",
+    useTitleAlt: true,
+    altSceneNl: "Learning Lab-situatie",
+    altSceneEn: "Learning Lab scene",
+    metaPath: path.join(root, "src/data/gesprekskaarten/learning-lab-meta.json"),
+    bron: "Learning Lab jaarcongres — v3 website (20 kaarten)",
+    cleanupIds: () => false,
+  },
 };
 
 const SECTOR_HELP =
-  "burgerschap|bestuurskunde|onderwijs|hbo-docenten|werk|social-media|neurodivergentie|mensen-met-een-beperking|toegepaste-psychologie|management|gender-en-seksualiteit|afkomst|studentenleven|diversiteit-in-de-zorg";
+  "burgerschap|bestuurskunde|onderwijs|hbo-docenten|werk|social-media|neurodivergentie|mensen-met-een-beperking|toegepaste-psychologie|management|gender-en-seksualiteit|afkomst|studentenleven|diversiteit-in-de-zorg|learning-lab";
 
 function splitReflection(text) {
   const t = (text || "").trim();

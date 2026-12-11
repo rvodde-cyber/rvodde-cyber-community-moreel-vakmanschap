@@ -18,6 +18,7 @@ export const CARD_SET_ORDER = [
   "afkomst-v3",
   "studentenleven-v3",
   "diversiteit-in-de-zorg-v3",
+  "learning-lab-v3",
   "passende-zorg",
   "nucleaire-geneeskunde",
   "onderzoeksintegriteit",
@@ -71,6 +72,7 @@ export const CATEGORIE_SLUGS = [
   "gender-en-seksualiteit",
   "afkomst",
   "diversiteit-in-de-zorg",
+  "learning-lab",
   "overheid",
   "hrm",
   "burgerschap",
@@ -116,6 +118,7 @@ export const CATEGORIE_KLEUREN = {
   hrm: "#3949AB",
   burgerschap: "#B5651D",
   bestuurskunde: "#1F3F66",
+  "learning-lab": "#A84448",
 };
 
 export function getCategorieKleur(slug) {
@@ -191,6 +194,8 @@ export const CATEGORY_FROM_LEGACY = {
   "Diversiteit in de zorg": "diversiteit-in-de-zorg",
   "Diversity in healthcare": "diversiteit-in-de-zorg",
   "DIVERSITY IN HEALTHCARE": "diversiteit-in-de-zorg",
+  "Learning Lab": "learning-lab",
+  "LEARNING LAB": "learning-lab",
 };
 
 export const TEASER_SET = {
