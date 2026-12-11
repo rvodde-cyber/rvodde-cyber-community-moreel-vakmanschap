@@ -1,11 +1,13 @@
 /**
- * Valideert zichtbare kaarten tegen v3-websitecriteria.
+ * Valideert v3-websitekaarten (tekstVersie 3.0 + afbeeldingStatus v3).
+ * Legacy/zichtbare niet-v3-kaarten worden overgeslagen (geen fail).
  * Run: npm run cards:validate-v3
  */
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
 import { filterVisibleCards } from "../src/data/gesprekskaarten/visibility.js";
+
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.join(__dirname, "..");
 const cardsPath = path.join(root, "src/data/gesprekskaarten/cards.json");
@@ -13,6 +15,10 @@ const pub = path.join(root, "public");
 
 const cards = JSON.parse(fs.readFileSync(cardsPath, "utf8"));
 const visible = filterVisibleCards(cards);
+
+function isV3Card(card) {
+  return card.meta?.tekstVersie === "3.0" && card.meta?.afbeeldingStatus === "v3";
+}
 
 function imageExists(card) {
   const img = card.assets?.afbeelding;
@@ -41,8 +47,20 @@ function checks(card) {
   return fails;
 }
 
-const byCat = new Map();
+const skipped = { legacy: 0, hidden: cards.length - visible.length };
+const skippedBySet = new Map();
+
 for (const card of visible) {
+  if (isV3Card(card)) continue;
+  skipped.legacy += 1;
+  const key = card.set || "(geen set)";
+  skippedBySet.set(key, (skippedBySet.get(key) || 0) + 1);
+}
+
+const v3Visible = visible.filter(isV3Card);
+
+const byCat = new Map();
+for (const card of v3Visible) {
   const cat = card.categorie || "(geen)";
   if (!byCat.has(cat)) {
     byCat.set(cat, { total: 0, ok: 0, fail: [] });
@@ -57,7 +75,20 @@ for (const card of visible) {
   }
 }
 
-console.log("Validatie v3 — alleen zichtbare kaarten\n");
+console.log("Validatie v3 — alleen kaarten met tekstVersie 3.0 en afbeeldingStatus v3\n");
+console.log(
+  `Overgeslagen: ${skipped.legacy} zichtbare niet-v3-kaarten` +
+    (skipped.hidden ? `; ${skipped.hidden} verborgen kaarten niet meegeteld` : "") +
+    "."
+);
+if (skippedBySet.size > 0) {
+  console.log("Overgeslagen per set (niet-v3):");
+  for (const [set, n] of [...skippedBySet.entries()].sort((a, b) => a[0].localeCompare(b[0]))) {
+    console.log(`  - ${set}: ${n}`);
+  }
+  console.log("");
+}
+
 console.log(
   "Categorie".padEnd(28) +
     "Totaal".padStart(7) +
@@ -80,17 +111,23 @@ for (const [cat, row] of [...byCat.entries()].sort((a, b) => a[0].localeCompare(
 
 console.log("-".repeat(49));
 console.log(
-  "TOTAAL".padEnd(28) + String(grandTotal).padStart(7) + String(grandOk).padStart(7) + String(grandTotal - grandOk).padStart(7)
+  "TOTAAL v3".padEnd(28) +
+    String(grandTotal).padStart(7) +
+    String(grandOk).padStart(7) +
+    String(grandTotal - grandOk).padStart(7)
 );
 
-console.log("\nDetails per categorie (alleen afwijkingen):\n");
-for (const [cat, row] of [...byCat.entries()].sort((a, b) => a[0].localeCompare(b[0]))) {
-  if (row.fail.length === 0) continue;
-  console.log(`## ${cat}`);
-  for (const f of row.fail) {
-    console.log(`  - ${f.id} (${f.titel}): ${f.fails.join("; ")}`);
+const grandFail = grandTotal - grandOk;
+if (grandFail > 0) {
+  console.log("\nDetails per categorie (alleen afwijkingen):\n");
+  for (const [cat, row] of [...byCat.entries()].sort((a, b) => a[0].localeCompare(b[0]))) {
+    if (row.fail.length === 0) continue;
+    console.log(`## ${cat}`);
+    for (const f of row.fail) {
+      console.log(`  - ${f.id} (${f.titel}): ${f.fails.join("; ")}`);
+    }
+    console.log("");
   }
-  console.log("");
 }
 
-process.exit(0);
+process.exit(grandFail > 0 ? 1 : 0);

@@ -233,7 +233,7 @@ export default function GespreksKaartenPagina() {
     { set: 'toegepaste-psychologie-v3', meta: toegepastePsychologieMeta },
     { set: 'management-v3', meta: managementMeta },
     { set: 'gender-en-seksualiteit-v3', meta: genderEnSeksualiteitMeta },
-    { set: 'lobbyisten-v3', meta: lobbyistenEnDeelstatenMeta },
+    { set: 'lobbyisten-en-deelstaten-v3', meta: lobbyistenEnDeelstatenMeta },
   ].filter((block) => displayCards.some((card) => card.set === block.set))
   const passendeZorgLabel =
     t.gesprekskaart.filters?.categorieLabels?.['passende-zorg'] ?? 'Passende zorg'

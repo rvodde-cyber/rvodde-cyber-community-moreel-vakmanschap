@@ -15,7 +15,7 @@ export const CARD_SET_ORDER = [
   "toegepaste-psychologie-v3",
   "management-v3",
   "gender-en-seksualiteit-v3",
-  "lobbyisten-v3",
+  "lobbyisten-en-deelstaten-v3",
   "passende-zorg",
   "nucleaire-geneeskunde",
   "onderzoeksintegriteit",

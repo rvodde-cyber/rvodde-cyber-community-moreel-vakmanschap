@@ -172,7 +172,7 @@ const PACK_CONFIG = {
     packDir: "Cursor_lobbyisten en deelstaten",
     jsonFile: "cards_lb.json",
     categorie: "lobbyisten-en-deelstaten",
-    set: "lobbyisten-v3",
+    set: "lobbyisten-en-deelstaten-v3",
     stap: 1,
     status: "getest",
     categorieEn: "LOBBYISTS AND MEMBER STATES",
