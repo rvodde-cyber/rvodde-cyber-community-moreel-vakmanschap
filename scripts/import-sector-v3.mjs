@@ -168,10 +168,25 @@ const PACK_CONFIG = {
     bron: "Social media — v3 website (15 kaarten)",
     cleanupIds: (id) => id === "GK_MM_13" || id === "GK_MM_14",
   },
+  afkomst: {
+    packDir: "Cursor_Afkomst",
+    jsonFile: "cards_af.json",
+    categorie: "afkomst",
+    set: "afkomst-v3",
+    stap: 1,
+    status: "getest",
+    categorieEn: "ORIGIN",
+    useTitleAlt: true,
+    altSceneNl: "Afkomstsituatie",
+    altSceneEn: "Origin scene",
+    metaPath: path.join(root, "src/data/gesprekskaarten/afkomst-meta.json"),
+    bron: "Afkomst — v3 website (15 kaarten)",
+    cleanupIds: () => false,
+  },
 };
 
 const SECTOR_HELP =
-  "burgerschap|bestuurskunde|onderwijs|hbo-docenten|werk|social-media|neurodivergentie|mensen-met-een-beperking|toegepaste-psychologie|management|gender-en-seksualiteit";
+  "burgerschap|bestuurskunde|onderwijs|hbo-docenten|werk|social-media|neurodivergentie|mensen-met-een-beperking|toegepaste-psychologie|management|gender-en-seksualiteit|afkomst";
 
 function splitReflection(text) {
   const t = (text || "").trim();

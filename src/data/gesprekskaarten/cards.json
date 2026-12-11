@@ -12621,5 +12621,680 @@
       "project": "Lectoraat Ethisch Werken"
     },
     "moeilijkheid": 1
+  },
+  {
+    "id": "af-01",
+    "set": "afkomst-v3",
+    "stap": 1,
+    "categorie": "afkomst",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De anonieme sollicitatie",
+      "verhaal": "Marloes, HR-adviseur, heeft de stapel cv’s voor de felbegeerde functie teruggebracht tot twee finalisten: Jan de Vries en Ahmed Khalil. De kwalificaties zijn nagenoeg identiek: zelfde opleiding, vergelijkbare ervaring, twee sterke motivatiebrieven.\n\nJan klinkt vertrouwd, als een goede oud-collega. Ahmeds naam roept iets vaags op dat ze niet kan plaatsen. Marloes weet dat onbewuste vooroordelen bij iedereen meespelen, ook bij haarzelf, en dat ze daar als HR-adviseur alert op hoort te zijn.\n\nDe vacaturehouder wacht ongeduldig op haar advies. Kiest Marloes op onderbuikgevoel, of beoordeelt ze de cv’s eerst blind, zonder namen?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "De manier van beoordelen raakt de eerlijkheid van het wervingsproces van de hele organisatie, niet alleen deze ene vacature."
+    },
+    "en": {
+      "titel": "The Anonymous Application",
+      "verhaal": "Marloes, an HR adviser, has narrowed the pile of CVs for the coveted position down to two finalists: Jan de Vries and Ahmed Khalil. Their qualifications are practically identical: the same education, comparable experience, two strong cover letters.\n\nJan sounds familiar, like a good former colleague. Ahmed’s name stirs something vague she cannot place. Marloes knows that unconscious bias affects everyone, herself included, and that as an HR adviser she is expected to watch for it.\n\nThe hiring manager is waiting impatiently for her advice. Does Marloes go with her gut feeling, or does she first assess the CVs blind, without names?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "The way candidates are assessed affects the fairness of the hiring process across the whole organisation, not just this one vacancy."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/af-01.jpg",
+      "altNl": "Afkomstsituatie: De anonieme sollicitatie",
+      "altEn": "Origin scene: The Anonymous Application",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 92,
+      "woordenEn": 102,
+      "bron": "Afkomst — v3 website (15 kaarten)",
+      "kaartNummer": "AF1",
+      "sectorColor": "#6D3B5E",
+      "categorieEn": "ORIGIN",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "af-02",
+    "set": "afkomst-v3",
+    "stap": 1,
+    "categorie": "afkomst",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De verdachte buurman",
+      "verhaal": "Bram staat nog na te trillen van de sirenes die zojuist voorbijraasden — een inbraak, twee straten verderop, net gemeld in de buurt-app. Als hij naar buiten kijkt, ziet hij een man met een rugzak haastig, maar niet rennend, langs zijn tuinhek lopen.\n\nIs hij gewoon een buurtbewoner op weg naar huis, of de dader die net is gevlucht? Brams hart bonkt. Hij wil zijn buren beschermen, maar wil ook niemand onterecht beschuldigen puur op basis van een onderbuikgevoel dat hij niet kan verklaren.\n\nDe man is nu bijna bij de hoek van de straat. Belt Bram nu de politie met een nauwkeurige beschrijving, spreekt hij de man zelf aan, of laat hij het gaan en doet hij niets?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "Een directe, persoonlijke inschatting in het moment zelf, tussen waakzaamheid en het vermijden van onterechte verdenking."
+    },
+    "en": {
+      "titel": "The Suspicious Neighbour",
+      "verhaal": "Bram is still shaken by the sirens that just raced past: a burglary two streets away, just reported in the neighbourhood app. Looking outside, he sees a man with a backpack walking quickly, but not running, past his garden fence.\n\nIs he simply a neighbour on his way home, or the culprit who just fled? Bram’s heart pounds. He wants to protect his neighbours, but he does not want to accuse anyone wrongly on the basis of a gut feeling he cannot explain.\n\nThe man is almost at the corner of the street. Does Bram call the police now with a precise description, speak to the man himself, or let it go and do nothing?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "A direct, personal judgement in the moment itself, between vigilance and avoiding unjust suspicion."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/af-02.jpg",
+      "altNl": "Afkomstsituatie: De verdachte buurman",
+      "altEn": "Origin scene: The Suspicious Neighbour",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 119,
+      "woordenEn": 115,
+      "bron": "Afkomst — v3 website (15 kaarten)",
+      "kaartNummer": "AF2",
+      "sectorColor": "#6D3B5E",
+      "categorieEn": "ORIGIN",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
+  },
+  {
+    "id": "af-03",
+    "set": "afkomst-v3",
+    "stap": 1,
+    "categorie": "afkomst",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De culturele toe-eigening",
+      "verhaal": "Fleur, een populaire influencer met een half miljoen volgers, bekijkt de foto’s van haar nieuwste shoot: zijzelf, gehuld in de traditionele klederdracht van een inheemse stam, tegen een adembenemend landschap. De foto’s zijn prachtig, en ze is trots op het resultaat.\n\nMaar terwijl ze de publicatieknop bijna indrukt, twijfelt ze. Is dit een eerbetoon aan een cultuur die ze bewondert, of respectloze toe-eigening van iets wat niet van haar is? Ze weet dat het onderwerp gevoelig ligt, en dat kritiek niet zal uitblijven als ze het verkeerd aanpakt.\n\nDe deadline voor haar contentkalender is vandaag. Plaatst Fleur de foto’s zonder verdere stappen, zoekt ze eerst contact met de stam om toestemming te vragen, of ziet ze af van publicatie?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "De publicatie bereikt een groot publiek en raakt de manier waarop een hele cultuur wordt gerepresenteerd, niet alleen een persoonlijke keuze."
+    },
+    "en": {
+      "titel": "Cultural Appropriation",
+      "verhaal": "Fleur, a popular influencer with half a million followers, looks through the photos of her latest shoot: herself, dressed in the traditional costume of an Indigenous tribe against a breathtaking landscape. The photos are beautiful, and she is proud of the result.\n\nBut as she is about to press the publish button, she hesitates. Is this a tribute to a culture she admires, or disrespectful appropriation of something that is not hers? She knows the subject is sensitive, and that criticism will follow if she handles it badly.\n\nThe deadline for her content calendar is today. Does Fleur post the photos without further steps, does she first contact the tribe to ask permission, or does she drop the publication?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "The publication reaches a large audience and affects how an entire culture is represented, not just a personal choice."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/af-03.jpg",
+      "altNl": "Afkomstsituatie: De culturele toe-eigening",
+      "altEn": "Origin scene: Cultural Appropriation",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 119,
+      "woordenEn": 119,
+      "bron": "Afkomst — v3 website (15 kaarten)",
+      "kaartNummer": "AF3",
+      "sectorColor": "#6D3B5E",
+      "categorieEn": "ORIGIN",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "af-04",
+    "set": "afkomst-v3",
+    "stap": 1,
+    "categorie": "afkomst",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De micro-agressie",
+      "verhaal": "Yasmin voelt de tik op haar schouder al voordat ze de grijns ziet. \"Hé, heb je weer je ’exotische’ lunch mee? Ruikt sterk, zeg,\" zegt haar collega Kevin, half lachend. Even later imiteert hij haar accent, \"gewoon voor de grap\", en noemt hij haar familie, die hij ooit ontmoette, \"nogal luidruchtig\".\n\nHet is subtiel, telkens net onder de grens van een echte belediging, maar de steek is diep. Yasmin weet dat het niet klopt, dat het kwetst, maar de woorden blijven steken in haar keel. Kevin is verder een prettige collega, en de sfeer op de afdeling is over het algemeen goed.\n\nVandaag doet hij het weer, deze keer met collega’s erbij die meelachen. Spreekt Yasmin hem nu direct aan, schakelt ze haar leidinggevende in, of slikt ze het weer in?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "Een directe, persoonlijke afweging tussen het aankaarten van kwetsend gedrag en het vermijden van een ongemakkelijke confrontatie."
+    },
+    "en": {
+      "titel": "The Microaggression",
+      "verhaal": "Yasmin feels the tap on her shoulder before she sees the grin. “Hey, got your ‘exotic’ lunch again? Smells strong,” says her colleague Kevin, half laughing. A moment later he imitates her accent, “just for fun”, and calls her family, whom he once met, “quite loud”.\n\nIt is subtle, always just below the line of a real insult, but the sting runs deep. Yasmin knows it is not right, that it hurts, but the words catch in her throat. Kevin is otherwise a pleasant colleague, and the atmosphere in the department is generally good.\n\nToday he does it again, this time with colleagues present who laugh along. Does Yasmin address him directly now, involve her manager, or swallow it again?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "A direct, personal weighing between raising hurtful behaviour and avoiding an uncomfortable confrontation."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/af-04.jpg",
+      "altNl": "Afkomstsituatie: De micro-agressie",
+      "altEn": "Origin scene: The Microaggression",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 131,
+      "woordenEn": 120,
+      "bron": "Afkomst — v3 website (15 kaarten)",
+      "kaartNummer": "AF4",
+      "sectorColor": "#6D3B5E",
+      "categorieEn": "ORIGIN",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
+  },
+  {
+    "id": "af-05",
+    "set": "afkomst-v3",
+    "stap": 1,
+    "categorie": "afkomst",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De positieve discriminatie",
+      "verhaal": "Als docent zit Ruben voor een lastige keuze: de jaarlijkse scriptieprijs, en twee kandidaten die beiden uitblinken, elk op hun eigen manier. De ene scriptie is briljant — vernieuwende inzichten, een messcherpe analyse die zelfs de examencommissie verraste.\n\nDe andere scriptie, van een student met een migratieachtergrond, getuigt van iets anders: enorme toewijding en doorzettingsvermogen, geschreven ondanks obstakels die de andere student nooit heeft hoeven overwinnen. Beide werken verdienen erkenning, maar er is slechts één prijs.\n\nDe uitreiking is morgen, en Ruben moet vandaag nog een naam doorgeven. Beloont hij pure excellentie, benadrukt hij gelijke kansen door de prijs aan de andere student te geven, of stelt hij voor de prijs te delen?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "De toekenning van de scriptieprijs raakt het beoordelingsbeleid en de norm die de opleiding uitdraagt naar alle toekomstige studenten."
+    },
+    "en": {
+      "titel": "Positive Discrimination",
+      "verhaal": "As a lecturer, Ruben faces a difficult choice: the annual thesis prize, and two candidates who both excel, each in their own way. One thesis is brilliant: innovative insights, a razor-sharp analysis that surprised even the examination board.\n\nThe other thesis, by a student with a migration background, shows something different: enormous dedication and perseverance, written despite obstacles the other student never had to overcome. Both works deserve recognition, but there is only one prize.\n\nThe ceremony is tomorrow, and Ruben has to submit a name today. Does he reward pure excellence, stress equal opportunities by giving the prize to the other student, or propose sharing the prize?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "Awarding the thesis prize affects the assessment policy and the standard the programme sets for all future students."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/af-05.jpg",
+      "altNl": "Afkomstsituatie: De positieve discriminatie",
+      "altEn": "Origin scene: Positive Discrimination",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 113,
+      "woordenEn": 108,
+      "bron": "Afkomst — v3 website (15 kaarten)",
+      "kaartNummer": "AF5",
+      "sectorColor": "#6D3B5E",
+      "categorieEn": "ORIGIN",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "af-06",
+    "set": "afkomst-v3",
+    "stap": 1,
+    "categorie": "afkomst",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De taalbarrière",
+      "verhaal": "Dokter Hassan kijkt naar zijn patiënt, een oudere man met een migratieachtergrond die amper Nederlands spreekt. Het gesprek over diens klachten verloopt moeizaam — losse woorden, handgebaren, onzekere knikjes die evengoed \"ja\" als \"ik begrijp het niet\" kunnen betekenen.\n\nHassan weet dat goede communicatie essentieel is voor een juiste diagnose; een misverstand hier kan grote gevolgen hebben. Een professionele tolk inschakelen kost tijd en de wachtkamer zit al vol, met patiënten die om tien uur al ongeduldig op de stoelen zitten.\n\nDe patiënt kijkt hem hoopvol aan, wachtend op uitleg. Schakelt Hassan nu een professionele tolk in en laat hij de wachtkamer wachten, probeert hij het met gebaren en simpele woorden, of vraagt hij de zoon die buiten wacht om te tolken?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "De keuze raakt de kwaliteit en veiligheid van de zorgverlening binnen het protocol van de praktijk, niet alleen dit ene consult."
+    },
+    "en": {
+      "titel": "The Language Barrier",
+      "verhaal": "Dr Hassan looks at his patient, an elderly man with a migration background who barely speaks Dutch. The conversation about his complaints is laboured: single words, gestures, uncertain nods that could mean “yes” just as well as “I don’t understand”.\n\nHassan knows that good communication is essential for a correct diagnosis; a misunderstanding here could have serious consequences. Calling in a professional interpreter takes time and the waiting room is already full, with patients growing impatient since ten o’clock.\n\nThe patient looks at him hopefully, waiting for an explanation. Does Hassan now call in a professional interpreter and let the waiting room wait, try with gestures and simple words, or ask the son waiting outside to interpret?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "The choice affects the quality and safety of care within the practice’s protocol, not just this one consultation."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/af-06.jpg",
+      "altNl": "Afkomstsituatie: De taalbarrière",
+      "altEn": "Origin scene: The Language Barrier",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 122,
+      "woordenEn": 117,
+      "bron": "Afkomst — v3 website (15 kaarten)",
+      "kaartNummer": "AF6",
+      "sectorColor": "#6D3B5E",
+      "categorieEn": "ORIGIN",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "af-07",
+    "set": "afkomst-v3",
+    "stap": 1,
+    "categorie": "afkomst",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De gemengde relatie",
+      "verhaal": "Sannes hart bonkt van een mengeling van opwinding en angst wanneer ze aan Omar denkt, de man op wie ze hopeloos verliefd is geworden — iemand met een heel andere culturele achtergrond dan haar eigen, conservatieve familie.\n\nHaar ouders, gehecht aan tradities die al generaties in de familie leven, hebben de relatie meermaals afgekeurd. Ze zien het als een bedreiging voor waarden die ze koesteren, een afwijking van wat ze voor Sanne hadden gehoopt. Elk familiediner eindigt inmiddels in een ongemakkelijke stilte zodra Omars naam valt.\n\nVanavond staat er weer zo’n diner gepland en Omar vraagt of hij nu eindelijk mee mag. Neemt Sanne hem mee, ondanks het risico op een breuk, of respecteert ze voorlopig de wens van haar ouders?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "Een directe, persoonlijke keuze tussen de eigen liefde en de tradities en verwachtingen van de familie."
+    },
+    "en": {
+      "titel": "The Mixed Relationship",
+      "verhaal": "Sanne’s heart pounds with a mixture of excitement and fear when she thinks of Omar, the man she has fallen hopelessly in love with, someone from a very different cultural background than her own conservative family.\n\nHer parents, attached to traditions that have lived in the family for generations, have disapproved of the relationship several times. They see it as a threat to values they cherish, a departure from what they had hoped for Sanne. Every family dinner now ends in an awkward silence as soon as Omar’s name comes up.\n\nTonight another such dinner is planned, and Omar asks whether he can finally come along. Does Sanne bring him, despite the risk of a break, or does she respect her parents’ wishes for now?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "A direct, personal choice between her own love and the traditions and expectations of the family."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/af-07.jpg",
+      "altNl": "Afkomstsituatie: De gemengde relatie",
+      "altEn": "Origin scene: The Mixed Relationship",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 121,
+      "woordenEn": 125,
+      "bron": "Afkomst — v3 website (15 kaarten)",
+      "kaartNummer": "AF7",
+      "sectorColor": "#6D3B5E",
+      "categorieEn": "ORIGIN",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
+  },
+  {
+    "id": "af-08",
+    "set": "afkomst-v3",
+    "stap": 1,
+    "categorie": "afkomst",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De selectieve verontwaardiging",
+      "verhaal": "Noors vingers zweven boven het toetsenbord. Een bekende Nederlander heeft zojuist een openlijk racistische opmerking gemaakt op sociale media, en de reacties eronder lopen al hoog op. Ze weet dat ze iets zou moeten zeggen — stilte voelt als medeplichtigheid.\n\nMaar de angst knaagt. Ze heeft eerder gezien hoe zulke reacties een online storm kunnen ontketenen: een golf van haatberichten, soms zelfs dreigementen, gericht op wie zich uitspreekt. Haar collega’s volgen haar account, en ze weet niet hoe ze zullen reageren als ze zich mengt in de discussie.\n\nDe opmerking staat er al een uur, met duizenden reacties. Spreekt Noor zich publiekelijk uit, of meldt ze de opmerking stil bij het platform?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "Een directe, persoonlijke keuze om je online uit te spreken, met persoonlijke risico's die daarbij horen."
+    },
+    "en": {
+      "titel": "Selective Outrage",
+      "verhaal": "Noor’s fingers hover above the keyboard. A well-known Dutch public figure has just made an openly racist remark on social media, and the reactions underneath are piling up. She knows she should say something; silence feels like complicity.\n\nBut fear gnaws at her. She has seen before how such reactions can set off an online storm: a wave of hate messages, sometimes even threats, aimed at whoever speaks out. Her colleagues follow her account, and she does not know how they will react if she joins the discussion.\n\nThe remark has been there for an hour, with thousands of reactions. Does Noor speak out publicly, or quietly report the remark to the platform?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "A direct, personal choice to speak out online, with the personal risks that come with it."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/af-08.jpg",
+      "altNl": "Afkomstsituatie: De selectieve verontwaardiging",
+      "altEn": "Origin scene: Selective Outrage",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 112,
+      "woordenEn": 113,
+      "bron": "Afkomst — v3 website (15 kaarten)",
+      "kaartNummer": "AF8",
+      "sectorColor": "#6D3B5E",
+      "categorieEn": "ORIGIN",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
+  },
+  {
+    "id": "af-09",
+    "set": "afkomst-v3",
+    "stap": 1,
+    "categorie": "afkomst",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De stereotypering in de media",
+      "verhaal": "Karim zit in de bioscoopzaal, het scherm flikkert, de film is net begonnen. Al snel merkt hij het patroon: personages met zijn achtergrond worden neergezet als crimineel, dom, karikaturaal — precies de stereotypes waar hij zijn hele leven al tegen vecht.\n\nDe zaal om hem heen lacht bij elke cliché-grap. Karim voelt een knoop in zijn maag groeien. Is dit onschuldige fictie, entertainment dat niemand serieus neemt, of draagt het juist bij aan de vooroordelen waarmee hij dagelijks te maken krijgt? Zijn vrienden naast hem lijken nergens last van te hebben.\n\nNa de film wacht de groep buiten op hem. Spreekt Karim zich uit tegen wat hij zag, of laat hij het rusten om de avond niet te verpesten?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "Een directe, persoonlijke afweging om je in het moment wel of niet uit te spreken tegen wat je ziet."
+    },
+    "en": {
+      "titel": "Stereotyping in the Media",
+      "verhaal": "Karim sits in the cinema, the screen flickering, the film just started. Soon he notices the pattern: characters with his background are portrayed as criminal, stupid, caricatured — exactly the stereotypes he has fought his whole life.\n\nThe audience around him laughs at every cliché joke. Karim feels a knot growing in his stomach. Is this harmless fiction, entertainment nobody takes seriously, or does it contribute to the prejudice he faces every day? His friends next to him do not seem bothered at all.\n\nAfter the film the group waits for him outside. Does Karim speak out against what he saw, or does he let it rest so as not to spoil the evening?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "A direct, personal weighing of whether or not to speak up in the moment against what you see."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/af-09.jpg",
+      "altNl": "Afkomstsituatie: De stereotypering in de media",
+      "altEn": "Origin scene: Stereotyping in the Media",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 119,
+      "woordenEn": 114,
+      "bron": "Afkomst — v3 website (15 kaarten)",
+      "kaartNummer": "AF9",
+      "sectorColor": "#6D3B5E",
+      "categorieEn": "ORIGIN",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
+  },
+  {
+    "id": "af-10",
+    "set": "afkomst-v3",
+    "stap": 1,
+    "categorie": "afkomst",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Het bedrijfsuitje",
+      "verhaal": "Nadia, teamleider, moet het jaarlijkse bedrijfsuitje organiseren voor een team dat cultureel erg divers is. Ze wil dat iedereen het naar zijn zin heeft, maar weet dat een verkeerde keuze mensen onbedoeld kan buitensluiten.\n\nEen borrel met bierproeverij spreekt de meerderheid aan, maar twee collega’s drinken om religieuze redenen geen alcohol. Een kookworkshop klinkt inclusief, tot ze bedenkt dat niet iedereen dezelfde voedingsregels kent of zich in zo’n setting prettig voelt.\n\nDe uitnodiging moet vandaag de deur uit. Kiest Nadia een activiteit die algemeen populair is, peilt ze eerst de voorkeuren van het team, of biedt ze meteen twee activiteiten aan?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "De keuze voor het bedrijfsuitje raakt de betrokkenheid en het welbevinden van het hele diverse team, niet van één persoon."
+    },
+    "en": {
+      "titel": "The Company Outing",
+      "verhaal": "Nadia, a team leader, has to organise the annual company outing for a culturally very diverse team. She wants everyone to enjoy it, but knows a wrong choice can unintentionally exclude people.\n\nA drinks evening with a beer tasting appeals to the majority, but two colleagues do not drink alcohol for religious reasons. A cooking workshop sounds inclusive, until she realises that not everyone follows the same dietary rules or feels comfortable in such a setting.\n\nThe invitation has to go out today. Does Nadia choose an activity that is generally popular, first sound out the team’s preferences, or offer two activities right away?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "The choice of company outing affects the involvement and wellbeing of the whole diverse team, not of one person."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/af-10.jpg",
+      "altNl": "Afkomstsituatie: Het bedrijfsuitje",
+      "altEn": "Origin scene: The Company Outing",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 101,
+      "woordenEn": 104,
+      "bron": "Afkomst — v3 website (15 kaarten)",
+      "kaartNummer": "AF10",
+      "sectorColor": "#6D3B5E",
+      "categorieEn": "ORIGIN",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "af-11",
+    "set": "afkomst-v3",
+    "stap": 1,
+    "categorie": "afkomst",
+    "complexiteit": "macro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De selectiecontrole",
+      "verhaal": "Marechaussee Sander staat bij de uitgang van de aankomsthal en kijkt naar de stroom reizigers. Zijn briefing van vanochtend was helder: let extra op reizigers die passen bij het risicoprofiel, want daar zit volgens de analyses de meeste kans op smokkel.\n\nEen jonge man met een donkere huid loopt rustig langs, koffer in de hand. Niets aan zijn gedrag wekt argwaan. Toch past hij in het profiel, en de cijfers lijken de aanpak te rechtvaardigen, ook al voelt elke onschuldige aanhouding als een onrecht dat zich opstapelt.\n\nDe man is bijna bij de schuifdeuren. Houdt Sander hem aan omdat het beleid dat vraagt, of laat hij hem doorlopen op eigen oordeel?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★★  MACRO — systemisch",
+      "rechtvaardiging": "Het profiel is vastgesteld in beleid en wetgeving rond selectie en gelijke behandeling; Sander kan dat niet veranderen, alleen zijn eigen toepassing ervan."
+    },
+    "en": {
+      "titel": "The Selection Check",
+      "verhaal": "Military police officer Sander stands at the exit of the arrivals hall, watching the stream of travellers. This morning’s briefing was clear: pay extra attention to travellers who fit the risk profile, because the analyses say that is where most smuggling occurs.\n\nA young man with dark skin walks calmly past, suitcase in hand. Nothing in his behaviour arouses suspicion. Yet he fits the profile, and the figures seem to justify the approach, even though every innocent stop feels like an injustice that keeps piling up.\n\nThe man is almost at the sliding doors. Does Sander stop him because the policy requires it, or let him walk on by his own judgement?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★★  MACRO — systemic",
+      "rechtvaardiging": "The profile is set in policy and legislation on selection and equal treatment; Sander cannot change that, only his own application of it."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/af-11.jpg",
+      "altNl": "Afkomstsituatie: De selectiecontrole",
+      "altEn": "Origin scene: The Selection Check",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 111,
+      "woordenEn": 112,
+      "bron": "Afkomst — v3 website (15 kaarten)",
+      "kaartNummer": "AF11",
+      "sectorColor": "#6D3B5E",
+      "categorieEn": "ORIGIN",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 3
+  },
+  {
+    "id": "af-12",
+    "set": "afkomst-v3",
+    "stap": 1,
+    "categorie": "afkomst",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De voorkeurshuurder",
+      "verhaal": "Linda, verhuurmakelaar, heeft voor het appartement aan de Noorderlaan drie sterke kandidaten overgehouden. Alle drie verdienen genoeg en hebben een nette werkgeversverklaring. De beste indruk maakte Mohamed el Amrani: stipt, zorgvuldig, met een warme referentie van zijn vorige verhuurder.\n\nDan belt de eigenaar, een belegger voor wie ze al jaren werkt. Hij wil geen gedoe, zegt hij, en liever iemand met wie je dezelfde taal spreekt. Linda hoort precies wat hij bedoelt. Zijn opdrachten vormen een groot deel van haar omzet.\n\nMorgenochtend moet de voordracht de deur uit. Draagt Linda Mohamed voor als beste kandidaat, of komt ze de eigenaar tegemoet?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "De keuze raakt de verhouding tussen een vaste opdrachtgever en de eerlijke behandeling van huurders binnen het bedrijf, niet alleen een persoonlijke afweging."
+    },
+    "en": {
+      "titel": "The Preferred Tenant",
+      "verhaal": "Linda, a letting agent, has three strong candidates left for the flat on Noorderlaan. All three earn enough and have a proper employer’s statement. The best impression was made by Mohamed el Amrani: punctual, careful, with a warm reference from his previous landlord.\n\nThen the owner calls, an investor she has worked for for years. He wants no trouble, he says, and prefers someone you speak the same language with. Linda hears exactly what he means. His assignments make up a large part of her turnover.\n\nTomorrow morning the shortlist has to go out. Does Linda put Mohamed forward as the best candidate, or does she meet the owner halfway?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "The choice affects the relationship between a regular client and the fair treatment of tenants within the firm, not just a personal consideration."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/af-12.jpg",
+      "altNl": "Afkomstsituatie: De voorkeurshuurder",
+      "altEn": "Origin scene: The Preferred Tenant",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 101,
+      "woordenEn": 110,
+      "bron": "Afkomst — v3 website (15 kaarten)",
+      "kaartNummer": "AF12",
+      "sectorColor": "#6D3B5E",
+      "categorieEn": "ORIGIN",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "af-13",
+    "set": "afkomst-v3",
+    "stap": 1,
+    "categorie": "afkomst",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De eerste van de familie",
+      "verhaal": "Dilara zit aan de keukentafel met de bevestigingsmail van haar masteropleiding in Rotterdam op haar telefoon. Ze is de eerste in haar familie die zo ver komt; haar ouders kwamen zonder diploma naar Nederland en vertellen trots aan iedereen dat hun dochter gaat studeren.\n\nMaar de opleiding betekent verhuizen, en haar vader draait de bakkerij sinds zijn rugoperatie op halve kracht. Hij vraagt nooit om hulp; hij zegt alleen dat de zaterdagen druk worden. Haar moeder houdt de rekeningen bij, in de stilte van iemand die weet hoe krap het is.\n\nVanavond wil haar vader weten wat ze heeft besloten. Kiest Dilara voor haar eigen toekomst, of voor het gezin dat haar zover bracht?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "Een directe, persoonlijke keuze tussen de eigen ambitie en loyaliteit aan de familie, waarbij de hoofdpersoon zelf beslist."
+    },
+    "en": {
+      "titel": "The First in the Family",
+      "verhaal": "Dilara sits at the kitchen table with the confirmation email for her master’s programme in Rotterdam on her phone. She is the first in her family to get this far; her parents came to the Netherlands without a diploma and proudly tell everyone that their daughter is going to study.\n\nBut the programme means moving away, and her father has been running the bakery at half strength since his back surgery. He never asks for help; he only says that Saturdays are getting busy. Her mother keeps the accounts, in the silence of someone who knows how tight things are.\n\nTonight her father wants to know what she has decided. Does Dilara choose her own future, or the family that brought her this far?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "A direct, personal choice between her own ambition and loyalty to her family, where the main character decides for herself."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/af-13.jpg",
+      "altNl": "Afkomstsituatie: De eerste van de familie",
+      "altEn": "Origin scene: The First in the Family",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 114,
+      "woordenEn": 124,
+      "bron": "Afkomst — v3 website (15 kaarten)",
+      "kaartNummer": "AF13",
+      "sectorColor": "#6D3B5E",
+      "categorieEn": "ORIGIN",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
+  },
+  {
+    "id": "af-14",
+    "set": "afkomst-v3",
+    "stap": 1,
+    "categorie": "afkomst",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De bijnaam",
+      "verhaal": "Op zijn derde werkdag hoort Duc het voor het eerst door de gang galmen: ‘Hé, Duck, heb je even?’ Zijn naam wordt al sinds dag één verkeerd uitgesproken. Niemand bedoelt het kwaad; de ene collega grijnst vriendelijk, de ander roept het vanaf zijn bureau.\n\nBij de koffieautomaat is ‘Duck’ inmiddels een bijnaam die iedereen deelt, met af en toe een kwakgeluid. Duc lacht mee, uit beleefdheid en om erbij te horen. Maar zijn grootmoeder gaf hem die naam, en elke ochtend voelt het alsof hij er een stukje van inlevert.\n\nVanochtend roept de teamleider het weer door de vergadering. Corrigeert Duc hem nu, of laat hij de bijnaam voor wat hij is?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "Een directe, persoonlijke keuze in het moment zelf tussen erbij willen horen en de eigen naam recht doen."
+    },
+    "en": {
+      "titel": "The Nickname",
+      "verhaal": "On his third working day Duc hears it for the first time echoing through the corridor: “Hey, Duck, got a minute?” His name has been mispronounced since day one. Nobody means harm; one colleague grins kindly, another shouts it from his desk.\n\nBy the coffee machine, “Duck” has become a nickname everyone shares, with the occasional quack. Duc laughs along, out of politeness and to belong. But his grandmother gave him that name, and every morning it feels like giving up a piece of it.\n\nThis morning the team leader calls it out again across the meeting. Does Duc correct him now, or let the nickname be?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "A direct, personal choice in the moment itself between wanting to belong and doing justice to one’s own name."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/af-14.jpg",
+      "altNl": "Afkomstsituatie: De bijnaam",
+      "altEn": "Origin scene: The Nickname",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 112,
+      "woordenEn": 107,
+      "bron": "Afkomst — v3 website (15 kaarten)",
+      "kaartNummer": "AF14",
+      "sectorColor": "#6D3B5E",
+      "categorieEn": "ORIGIN",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
+  },
+  {
+    "id": "af-15",
+    "set": "afkomst-v3",
+    "stap": 1,
+    "categorie": "afkomst",
+    "complexiteit": "macro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De veiligheidsscreening",
+      "verhaal": "Hans werkt als recruiter bij een bedrijf dat onderdelen levert voor defensiesystemen. Voor de vacature van constructeur is Samira zijn duidelijke favoriet: briljant, gedreven, in Nederland geboren en opgegroeid.\n\nMaar de functie vraagt een veiligheidsonderzoek, en Samira heeft naast de Nederlandse ook de Iraanse nationaliteit van haar ouders. Het beleid van de screeningsdienst weegt zo’n band zwaar, en collega’s waarschuwen Hans dat dit zelden goed afloopt. Het bedrijf kan die regels niet veranderen, en de klant wil snel een bezetting.\n\nSamira wacht op een uitnodiging voor het laatste gesprek. Nodigt Hans haar toch uit, of kiest hij de zekere kandidaat?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★★  MACRO — systemisch",
+      "rechtvaardiging": "De kern ligt bij screeningsbeleid en wetgeving die buiten het bereik van Hans of het bedrijf valt."
+    },
+    "en": {
+      "titel": "The Security Screening",
+      "verhaal": "Hans works as a recruiter at a company that supplies parts for defence systems. For the structural engineer vacancy, Samira is his clear favourite: brilliant, driven, born and raised in the Netherlands.\n\nBut the position requires a security vetting, and besides her Dutch nationality Samira also holds the Iranian nationality of her parents. The vetting service’s policy weighs such a tie heavily, and colleagues warn Hans that this rarely ends well. The company cannot change those rules, and the client wants the post filled quickly.\n\nSamira is waiting for an invitation to the final interview. Does Hans invite her anyway, or does he pick the safe candidate?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★★  MACRO — systemic",
+      "rechtvaardiging": "The core lies in screening policy and legislation that are beyond the reach of Hans or the company."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/af-15.jpg",
+      "altNl": "Afkomstsituatie: De veiligheidsscreening",
+      "altEn": "Origin scene: The Security Screening",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 100,
+      "woordenEn": 107,
+      "bron": "Afkomst — v3 website (15 kaarten)",
+      "kaartNummer": "AF15",
+      "sectorColor": "#6D3B5E",
+      "categorieEn": "ORIGIN",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 3
   }
 ]

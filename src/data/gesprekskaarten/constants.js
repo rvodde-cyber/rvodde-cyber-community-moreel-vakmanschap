@@ -15,6 +15,7 @@ export const CARD_SET_ORDER = [
   "toegepaste-psychologie-v3",
   "management-v3",
   "gender-en-seksualiteit-v3",
+  "afkomst-v3",
   "passende-zorg",
   "nucleaire-geneeskunde",
   "onderzoeksintegriteit",
@@ -66,6 +67,7 @@ export const CATEGORIE_SLUGS = [
   "toegepaste-psychologie",
   "management",
   "gender-en-seksualiteit",
+  "afkomst",
   "overheid",
   "hrm",
   "burgerschap",
@@ -96,6 +98,7 @@ export const CATEGORIE_KLEUREN = {
   "toegepaste-psychologie": "#7A5195",
   management: "#3D5A73",
   "gender-en-seksualiteit": "#D6457A",
+  afkomst: "#6D3B5E",
   werk: "#e05a1a",
   "dagelijks-leven": "#e0a01a",
   duurzaamheid: "#c0392b",
@@ -178,6 +181,9 @@ export const CATEGORY_FROM_LEGACY = {
   "Gender en seksualiteit": "gender-en-seksualiteit",
   "Gender and sexuality": "gender-en-seksualiteit",
   "GENDER AND SEXUALITY": "gender-en-seksualiteit",
+  Afkomst: "afkomst",
+  Origin: "afkomst",
+  ORIGIN: "afkomst",
 };
 
 export const TEASER_SET = {
