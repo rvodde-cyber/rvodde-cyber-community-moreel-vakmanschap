@@ -1,6 +1,6 @@
 {
   "versie": 1,
-  "gegenereerd": "2026-12-11T12:57:33.467Z",
+  "gegenereerd": "2026-12-11T13:23:01.658Z",
   "aantal": 460,
   "items": [
     {
@@ -3767,8 +3767,8 @@
       "id": "kaart:GK_DL_07",
       "type": "gesprekskaart",
       "titel": {
-        "nl": "De gevonden portemonnee",
-        "en": "The found wallet"
+        "nl": "Eerlijkheid of eigen gewin",
+        "en": "Honesty or personal gain"
       },
       "tekst": {
         "nl": "Op het verlaten bankje in het park ligt een zware leren portemonnee, half open. Er piept een stapel briefjes van twintig onderuit, naast een identiteitskaart van een jonge vrouw die serieus de camera inkijkt. Niemand in de buurt, alleen het geritsel van bladeren. Voor Jasper voelt het alsof de…",
@@ -3785,11 +3785,11 @@
       "herkomst": null,
       "doel": null,
       "link": {
-        "nl": "/gesprekskaarten?set=dl-compleet-a5&zoek=De%20gevonden%20portemonnee",
-        "en": "/conversation-cards?set=dl-compleet-a5&zoek=The%20found%20wallet"
+        "nl": "/gesprekskaarten?set=dl-compleet-a5&zoek=Eerlijkheid%20of%20eigen%20gewin",
+        "en": "/conversation-cards?set=dl-compleet-a5&zoek=Honesty%20or%20personal%20gain"
       },
       "licentie": null,
-      "zoektekst": "de gevonden portemonnee the found wallet op het verlaten bankje in het park ligt een zware leren portemonnee, half open. er piept een stapel briefjes van twintig onderuit, naast een identiteitskaart van een jonge vrouw die serieus de camera inkijkt. niemand in de buurt, alleen het geritsel van bladeren. voor jasper voelt het alsof de… on the deserted bench in the park lies a heavy leather wallet, half open. a stack of twenty-euro notes peeks out from underneath, next to an id card with a photo of a young woman looking seriously into the camera. nobody is around: no cyclists, no walkers, only the rustle of leaves. to jasper it… dagelijks-leven dl-compleet-a5"
+      "zoektekst": "eerlijkheid of eigen gewin honesty or personal gain op het verlaten bankje in het park ligt een zware leren portemonnee, half open. er piept een stapel briefjes van twintig onderuit, naast een identiteitskaart van een jonge vrouw die serieus de camera inkijkt. niemand in de buurt, alleen het geritsel van bladeren. voor jasper voelt het alsof de… on the deserted bench in the park lies a heavy leather wallet, half open. a stack of twenty-euro notes peeks out from underneath, next to an id card with a photo of a young woman looking seriously into the camera. nobody is around: no cyclists, no walkers, only the rustle of leaves. to jasper it… dagelijks-leven dl-compleet-a5"
     },
     {
       "id": "kaart:GK_DL_08",
@@ -5223,8 +5223,8 @@
       "id": "kaart:hrm-ps03",
       "type": "gesprekskaart",
       "titel": {
-        "nl": "De koffieautomaat",
-        "en": "The Coffee Machine"
+        "nl": "Geen klusjesman",
+        "en": "Not a handyman"
       },
       "tekst": {
         "nl": "Henk onderhoudt al tweeëntwintig jaar de verpakkingslijnen. Als de koffieautomaat in de kantine lekt, vraagt de teamleider hem even te kijken. Henk weigert. ‘Ik ben monteur van hightech machines, geen klusjesman.’ Een uur later staat de directeur bij Ilse, HR-adviseur, aan het bureau.…",
@@ -5241,11 +5241,11 @@
       "herkomst": null,
       "doel": null,
       "link": {
-        "nl": "/gesprekskaarten?set=praktijkschok-hrm&zoek=De%20koffieautomaat",
-        "en": "/conversation-cards?set=praktijkschok-hrm&zoek=The%20Coffee%20Machine"
+        "nl": "/gesprekskaarten?set=praktijkschok-hrm&zoek=Geen%20klusjesman",
+        "en": "/conversation-cards?set=praktijkschok-hrm&zoek=Not%20a%20handyman"
       },
       "licentie": null,
-      "zoektekst": "de koffieautomaat the coffee machine henk onderhoudt al tweeentwintig jaar de verpakkingslijnen. als de koffieautomaat in de kantine lekt, vraagt de teamleider hem even te kijken. henk weigert. ‘ik ben monteur van hightech machines, geen klusjesman.’ een uur later staat de directeur bij ilse, hr-adviseur, aan het bureau.… henk has maintained the packaging lines for twenty-two years. when the coffee machine in the canteen starts leaking, the team leader asks him to take a look. henk refuses. ‘i'm a mechanic for high-tech machines, not a handyman.’ an hour later the director is standing at the desk of ilse, an hr… hrm praktijkschok-hrm"
+      "zoektekst": "geen klusjesman not a handyman henk onderhoudt al tweeentwintig jaar de verpakkingslijnen. als de koffieautomaat in de kantine lekt, vraagt de teamleider hem even te kijken. henk weigert. ‘ik ben monteur van hightech machines, geen klusjesman.’ een uur later staat de directeur bij ilse, hr-adviseur, aan het bureau.… henk has maintained the packaging lines for twenty-two years. when the coffee machine in the canteen starts leaking, the team leader asks him to take a look. henk refuses. ‘i'm a mechanic for high-tech machines, not a handyman.’ an hour later the director is standing at the desk of ilse, an hr… hrm praktijkschok-hrm"
     },
     {
       "id": "kaart:hrm-ps04",
@@ -6763,8 +6763,8 @@
       "id": "kaart:bg-05",
       "type": "gesprekskaart",
       "titel": {
-        "nl": "De gevonden portemonnee",
-        "en": "The Found Wallet"
+        "nl": "Onvindbare eigenaar",
+        "en": "No way to reach the owner"
       },
       "tekst": {
         "nl": "Tussen de fietsenstalling en de supermarkt ziet Daan iets bruins liggen. Een portemonnee. Hij raapt hem op: twee briefjes van honderd, wat kleingeld, en een pasje zonder naam of foto — alleen een klantnummer van een sportschool. Geen telefoonnummer, geen adres, niets waarmee hij de eigenaar kan…",
@@ -6781,11 +6781,11 @@
       "herkomst": null,
       "doel": null,
       "link": {
-        "nl": "/gesprekskaarten?set=burgerschap&zoek=De%20gevonden%20portemonnee",
-        "en": "/conversation-cards?set=burgerschap&zoek=The%20Found%20Wallet"
+        "nl": "/gesprekskaarten?set=burgerschap&zoek=Onvindbare%20eigenaar",
+        "en": "/conversation-cards?set=burgerschap&zoek=No%20way%20to%20reach%20the%20owner"
       },
       "licentie": null,
-      "zoektekst": "de gevonden portemonnee the found wallet tussen de fietsenstalling en de supermarkt ziet daan iets bruins liggen. een portemonnee. hij raapt hem op: twee briefjes van honderd, wat kleingeld, en een pasje zonder naam of foto — alleen een klantnummer van een sportschool. geen telefoonnummer, geen adres, niets waarmee hij de eigenaar kan… between the bike shed and the supermarket, daan sees something brown lying on the ground. a wallet. he picks it up: two hundred-euro notes, some loose change, and a card without a name or photo — only a customer number from a gym. no phone number, no address, nothing to reach the owner with. daan… burgerschap burgerschap"
+      "zoektekst": "onvindbare eigenaar no way to reach the owner tussen de fietsenstalling en de supermarkt ziet daan iets bruins liggen. een portemonnee. hij raapt hem op: twee briefjes van honderd, wat kleingeld, en een pasje zonder naam of foto — alleen een klantnummer van een sportschool. geen telefoonnummer, geen adres, niets waarmee hij de eigenaar kan… between the bike shed and the supermarket, daan sees something brown lying on the ground. a wallet. he picks it up: two hundred-euro notes, some loose change, and a card without a name or photo — only a customer number from a gym. no phone number, no address, nothing to reach the owner with. daan… burgerschap burgerschap"
     },
     {
       "id": "kaart:bg-06",
@@ -10627,8 +10627,8 @@
       "id": "kaart:mg-11",
       "type": "gesprekskaart",
       "titel": {
-        "nl": "De koffieautomaat",
-        "en": "The Coffee Machine"
+        "nl": "Vriend of teamleider",
+        "en": "Friend or team leader"
       },
       "tekst": {
         "nl": "Milan en Guus zijn sinds de middelbare school beste vrienden en werken nu vier jaar samen, Milan als teamleider, Guus als medewerker. De laatste maanden levert Guus werk in dat anderen stilletjes moeten corrigeren. Twee keer ving iemand een fout net op tijd op, voordat een klant het zag. Bij de…",
@@ -10645,11 +10645,11 @@
       "herkomst": null,
       "doel": null,
       "link": {
-        "nl": "/gesprekskaarten?set=management-v3&zoek=De%20koffieautomaat",
-        "en": "/conversation-cards?set=management-v3&zoek=The%20Coffee%20Machine"
+        "nl": "/gesprekskaarten?set=management-v3&zoek=Vriend%20of%20teamleider",
+        "en": "/conversation-cards?set=management-v3&zoek=Friend%20or%20team%20leader"
       },
       "licentie": null,
-      "zoektekst": "de koffieautomaat the coffee machine milan en guus zijn sinds de middelbare school beste vrienden en werken nu vier jaar samen, milan als teamleider, guus als medewerker. de laatste maanden levert guus werk in dat anderen stilletjes moeten corrigeren. twee keer ving iemand een fout net op tijd op, voordat een klant het zag. bij de… milan and guus have been best friends since secondary school and have now worked together for four years, milan as team leader, guus as employee. in recent months guus has been handing in work that others quietly have to correct. twice someone caught a mistake just in time, before a client saw it.… management management-v3"
+      "zoektekst": "vriend of teamleider friend or team leader milan en guus zijn sinds de middelbare school beste vrienden en werken nu vier jaar samen, milan als teamleider, guus als medewerker. de laatste maanden levert guus werk in dat anderen stilletjes moeten corrigeren. twee keer ving iemand een fout net op tijd op, voordat een klant het zag. bij de… milan and guus have been best friends since secondary school and have now worked together for four years, milan as team leader, guus as employee. in recent months guus has been handing in work that others quietly have to correct. twice someone caught a mistake just in time, before a client saw it.… management management-v3"
     },
     {
       "id": "kaart:mg-12",
