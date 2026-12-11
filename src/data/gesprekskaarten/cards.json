@@ -15438,5 +15438,905 @@
       "project": "Lectoraat Ethisch Werken"
     },
     "moeilijkheid": 2
+  },
+  {
+    "id": "lb-01",
+    "set": "lobbyisten-en-deelstaten-v3",
+    "stap": 1,
+    "categorie": "lobbyisten-en-deelstaten",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De farmaceutische versnelling",
+      "verhaal": "Sanne behartigt bij haar bureau de belangen van Vantix Pharma, dat een nieuw kankermedicijn tien maanden eerder op de vergoedingslijst wil krijgen. ’s Avonds belt Willem, een oude studievriend bij het Zorginstituut: hij kent de uitkomst van het advies dat morgenmiddag pas openbaar wordt en biedt aan die te delen.\n\nMet die voorsprong kan Sanne de communicatie van Vantix bijsturen voordat iemand anders het weet. Maar ze tekende de gedragscode van het lobbyvak: gelijke toegang tot informatie voor alle partijen, ook voor vrienden.\n\nWillem typt al: ‘Zeg het maar, blijft tussen ons.’ Haar opdrachtgever wil morgenvroeg een update. Belt Sanne hem terug?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "Een directe, persoonlijke keuze van Sanne tussen loyaliteit aan een vriend en haar eigen beroepsnorm; zij beslist zelf."
+    },
+    "en": {
+      "titel": "The Pharmaceutical Fast Track",
+      "verhaal": "At her desk, Sanne represents the interests of Vantix Pharma, which wants a new cancer drug on the reimbursement list ten months earlier. In the evening Willem calls, an old university friend at the National Health Care Institute: he knows the outcome of the advice that will only become public tomorrow afternoon and offers to share it.\n\nWith that head start Sanne could adjust Vantix’s communication before anyone else knows. But she signed the lobbying profession’s code of conduct: equal access to information for all parties, friends included.\n\nWillem is already typing: “Just say the word, stays between us.” Her client wants an update first thing tomorrow. Does Sanne call him back?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "A direct, personal choice by Sanne between loyalty to a friend and her own professional norm; she decides for herself."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/lb-01.jpg",
+      "altNl": "Lobbyisten-situatie: De farmaceutische versnelling",
+      "altEn": "Lobbyists scene: The Pharmaceutical Fast Track",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 102,
+      "woordenEn": 112,
+      "bron": "Lobbyisten en deelstaten — v3 website (20 kaarten)",
+      "kaartNummer": "LB1",
+      "sectorColor": "#00838F",
+      "categorieEn": "LOBBYISTS AND MEMBER STATES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
+  },
+  {
+    "id": "lb-02",
+    "set": "lobbyisten-en-deelstaten-v3",
+    "stap": 1,
+    "categorie": "lobbyisten-en-deelstaten",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De data-gedreven beïnvloeding",
+      "verhaal": "Daan coördineert namens Horizon Affairs de EU-lobby van techgigant NovaData tegen strengere toestemmingseisen voor databedrijven. Zijn team lanceert de campagne ‘Bescherm Je Digitale Vrijheid’: duizenden burgers mailen met één klik hun Europarlementariër.\n\nWat zij niet zien: website, teksten en advertentiebudget komen volledig van NovaData, weggesluisd via drie tussenlagen. Binnen een week ontvangen parlementariërs veertigduizend berichten en wordt het voorstel uitgesteld.\n\nEen journalist belt met vragen over de financiering. Zijn opdrachtgever zegt: ‘Het is een burgerinitiatief, punt.’ Het interview is over een uur. Wat vertelt Daan haar?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "Verhulde financiering van een campagne botst met transparantie binnen het lobbybureau, de opdrachtgever en de journalistiek; de keuze ligt bij Daan en zijn organisatie."
+    },
+    "en": {
+      "titel": "Data-Driven Influence",
+      "verhaal": "On behalf of Horizon Affairs, Daan coordinates the EU lobbying of tech giant NovaData against stricter consent requirements for data companies. His team launches the campaign “Protect Your Digital Freedom”: thousands of citizens email their Member of the European Parliament with one click.\n\nWhat they do not see: website, texts and advertising budget all come from NovaData, routed through three intermediate layers. Within a week MEPs receive forty thousand messages and the proposal is postponed.\n\nA journalist calls with questions about the funding. His client says: “It’s a citizens’ initiative, full stop.” The interview is in an hour. What does Daan tell her?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "Concealed funding of a campaign clashes with transparency within the lobbying firm, the client and journalism; the choice lies with Daan and his organisation."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/lb-02.jpg",
+      "altNl": "Lobbyisten-situatie: De data-gedreven beïnvloeding",
+      "altEn": "Lobbyists scene: Data-Driven Influence",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 86,
+      "woordenEn": 103,
+      "bron": "Lobbyisten en deelstaten — v3 website (20 kaarten)",
+      "kaartNummer": "LB2",
+      "sectorColor": "#00838F",
+      "categorieEn": "LOBBYISTS AND MEMBER STATES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "lb-03",
+    "set": "lobbyisten-en-deelstaten-v3",
+    "stap": 1,
+    "categorie": "lobbyisten-en-deelstaten",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De lucratieve overstap",
+      "verhaal": "Gerald, partner bij adviesbureau Mobiliq, verwelkomt oud-minister Van der Berg twee maanden na zijn aftreden als senior adviseur. Zijn eerste week staat vol koffieafspraken met precies de ambtenaren en Kamerleden met wie hij zelf onderhandelde over het spoorwegenbeleid.\n\nDe gedragscode adviseert een afkoelperiode van twee jaar, maar die is niet verplicht, en Mobiliqs grootste klant, een spoorwegaannemer, wil dit kwartaal resultaat. Van der Berg haalt zijn schouders op: ‘Ik ken die mensen, dat is mijn waarde.’\n\nElk gesprek versterkt de indruk dat oude netwerken zwaarder wegen dan open besluitvorming. De eerste afspraak is morgenochtend. Laat Gerald de agenda zoals die is?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "De afkoelperiode is een beroepsnorm; het dilemma ligt bij het beleid van het bureau en de belangen van de klant."
+    },
+    "en": {
+      "titel": "The Lucrative Move",
+      "verhaal": "Gerald, a partner at consultancy Mobiliq, welcomes former minister Van der Berg as a senior adviser two months after his resignation. His first week is full of coffee appointments with exactly the civil servants and MPs he negotiated with himself on railway policy.\n\nThe code of conduct recommends a cooling-off period of two years, but it is not mandatory, and Mobiliq’s biggest client, a railway contractor, wants results this quarter. Van der Berg shrugs: “I know these people, that’s my value.”\n\nEvery conversation strengthens the impression that old networks weigh more than open decision-making. The first appointment is tomorrow morning. Does Gerald leave the agenda as it is?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "The cooling-off period is a professional norm; the dilemma lies in the firm’s policy and the client’s interests."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/lb-03.jpg",
+      "altNl": "Lobbyisten-situatie: De lucratieve overstap",
+      "altEn": "Lobbyists scene: The Lucrative Move",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 101,
+      "woordenEn": 108,
+      "bron": "Lobbyisten en deelstaten — v3 website (20 kaarten)",
+      "kaartNummer": "LB3",
+      "sectorColor": "#00838F",
+      "categorieEn": "LOBBYISTS AND MEMBER STATES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "lb-04",
+    "set": "lobbyisten-en-deelstaten-v3",
+    "stap": 1,
+    "categorie": "lobbyisten-en-deelstaten",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De gesponsorde expert",
+      "verhaal": "Karin werkt voor PetroNoord, dat het warmtenet van Hoogveen, bedoeld om driehonderd woningen van het gas af te halen, liever vertraagd ziet. Ze vraagt hoogleraar Dieleman een rapport te schrijven over de ‘technische risico’s’, gepresenteerd als onafhankelijk onderzoek.\n\nDe twaalfduizend euro loopt via een tussenpartij, zodat PetroNoords naam nergens verschijnt. Het rapport haalt drie weken voor de raadsvergadering de regionale krant en de wethouder stelt het besluit uit.\n\nNu vraagt een lokale journalist Karin rechtstreeks of PetroNoord erbij betrokken is. Het antwoord ligt klaar, terwijl de factuur nog openstaat onder ‘onderzoekskosten’. Zegt ze de waarheid?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "Verhulde financiering van een ‘onafhankelijk’ rapport raakt de integriteit van opdrachtgever, onderzoeker en lokale besluitvorming."
+    },
+    "en": {
+      "titel": "The Sponsored Expert",
+      "verhaal": "Karin works for PetroNoord, which would rather see the heat network in Hoogveen, meant to take three hundred homes off gas, delayed. She asks Professor Dieleman to write a report on the “technical risks”, presented as independent research.\n\nThe twelve thousand euros are routed through an intermediary so that PetroNoord’s name appears nowhere. The report makes the regional newspaper three weeks before the council meeting and the alderman postpones the decision.\n\nNow a local journalist asks Karin directly whether PetroNoord is involved. The answer is ready, while the invoice is still open under “research costs”. Does she tell the truth?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "Concealed funding of an “independent” report touches the integrity of client, researcher and local decision-making."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/lb-04.jpg",
+      "altNl": "Lobbyisten-situatie: De gesponsorde expert",
+      "altEn": "Lobbyists scene: The Sponsored Expert",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 95,
+      "woordenEn": 100,
+      "bron": "Lobbyisten en deelstaten — v3 website (20 kaarten)",
+      "kaartNummer": "LB4",
+      "sectorColor": "#00838F",
+      "categorieEn": "LOBBYISTS AND MEMBER STATES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "lb-05",
+    "set": "lobbyisten-en-deelstaten-v3",
+    "stap": 1,
+    "categorie": "lobbyisten-en-deelstaten",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Het exclusieve diner",
+      "verhaal": "Marloes organiseert namens projectontwikkelaar Van Es een besloten diner voor vijf gemeenteraadsleden die volgende maand stemmen over het Havenkwartier: veertig verdiepingen, fel bekritiseerd door omwonenden. Geen agenda, geen notulen, alleen goede wijn.\n\nTwee eerder kritische raadsleden klinken daarna merkbaar milder. Een inspraakavond zou hetzelfde gesprek vragen, maar met bewoners en pers erbij. Marloes boekt de rekening onder ‘representatiekosten’, zoals altijd.\n\nEen raadslid appt de volgende ochtend: ‘Leuke avond, laten we dat vaker doen voor de stemming.’ Antwoordt Marloes met een nieuwe datum?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "Informele beïnvloeding van één raadsbesluit; klant, bureau, raad en omwonenden zijn betrokken."
+    },
+    "en": {
+      "titel": "The Exclusive Dinner",
+      "verhaal": "On behalf of developer Van Es, Marloes organises a private dinner for five councillors who will vote next month on the Harbour Quarter: forty storeys, fiercely criticised by residents. No agenda, no minutes, only good wine.\n\nTwo previously critical councillors sound noticeably milder afterwards. A public consultation evening would require the same conversation, but with residents and press present. Marloes books the bill under “entertainment costs”, as always.\n\nThe next morning a councillor texts: “Nice evening, let’s do that more often before the vote.” Does Marloes reply with a new date?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "Informal influence on a single council decision; client, firm, council and residents are involved."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/lb-05.jpg",
+      "altNl": "Lobbyisten-situatie: Het exclusieve diner",
+      "altEn": "Lobbyists scene: The Exclusive Dinner",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 82,
+      "woordenEn": 91,
+      "bron": "Lobbyisten en deelstaten — v3 website (20 kaarten)",
+      "kaartNummer": "LB5",
+      "sectorColor": "#00838F",
+      "categorieEn": "LOBBYISTS AND MEMBER STATES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "lb-06",
+    "set": "lobbyisten-en-deelstaten-v3",
+    "stap": 1,
+    "categorie": "lobbyisten-en-deelstaten",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De selectieve openheid",
+      "verhaal": "Petra bereidt een gesprek voor met Kamerlid Hendriks, die morgen stemt over een forse accijnsverhoging op tabak. Namens Cordoba Tabak moet ze de economische schade overtuigend brengen: banenverlies, grenshandel, illegale import.\n\nDe cijfers over volksgezondheid, jaarlijks duizenden vermijdbare sterfgevallen, staan wel in haar briefing, maar ze besluit ze niet te noemen tenzij Hendriks ernaar vraagt. Elke zin is correct, het geheel vertelt een ander verhaal.\n\nOp de gang wacht al iemand van een volksgezondheidsorganisatie. Het rapport blijft achterin haar tas liggen. Neemt Petra het toch mee naar binnen?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "Selectieve informatie tegenover een opdrachtgever en een beroepsnorm; het dilemma ligt bij de werkwijze van het bureau en de klant."
+    },
+    "en": {
+      "titel": "Selective Openness",
+      "verhaal": "Petra is preparing a meeting with MP Hendriks, who votes tomorrow on a steep tobacco excise increase. On behalf of Cordoba Tobacco she has to present the economic damage convincingly: job losses, border trade, illegal imports.\n\nThe public health figures, thousands of avoidable deaths a year, are in her briefing, but she decides not to mention them unless Hendriks asks. Every sentence is correct, the whole tells a different story.\n\nSomeone from a public health organisation is already waiting in the corridor. The report stays at the bottom of her bag. Does Petra take it inside after all?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "Selective information towards a client and a professional norm; the dilemma lies in the firm’s way of working and the client."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/lb-06.jpg",
+      "altNl": "Lobbyisten-situatie: De selectieve openheid",
+      "altEn": "Lobbyists scene: Selective Openness",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 88,
+      "woordenEn": 98,
+      "bron": "Lobbyisten en deelstaten — v3 website (20 kaarten)",
+      "kaartNummer": "LB6",
+      "sectorColor": "#00838F",
+      "categorieEn": "LOBBYISTS AND MEMBER STATES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "lb-07",
+    "set": "lobbyisten-en-deelstaten-v3",
+    "stap": 1,
+    "categorie": "lobbyisten-en-deelstaten",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De crisiscommunicatie-spin",
+      "verhaal": "Deltrion Chemie lekt al maanden verboden stoffen in de Merwe en het Openbaar Ministerie onderzoekt een boete tot honderdvijftig miljoen euro. Ivo, hoofd crisiscommunicatie bij het lobbybureau van Deltrion, bouwt een tegencampagne: niet ontkennen, maar de aandacht verleggen naar ‘oneerlijke concurrentie uit lagelonenlanden’.\n\nHet werkt: het debat in de Kamer gaat over Europese concurrentiepositie en de boete wordt ‘in perspectief’ besproken. De illegale lozing zelf komt nauwelijks nog ter sprake.\n\nZijn opdrachtgever wil volgende week een advertentiecampagne. Ivo moet het voorstel vrijdag goedkeuren; in het memo liggen de echte lozingscijfers naast de framingstrategie. Zet hij zijn handtekening eronder?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "Framing door een bureau in opdracht van een klant botst met de beroepsnorm; het gaat om de afweging binnen organisatie en opdrachtrelatie."
+    },
+    "en": {
+      "titel": "The Crisis Communication Spin",
+      "verhaal": "Deltrion Chemicals has been leaking prohibited substances into the Merwe for months and the Public Prosecution Service is investigating a fine of up to one hundred and fifty million euros. Ivo, head of crisis communications at Deltrion’s lobbying firm, builds a counter-campaign: not denying, but shifting attention to “unfair competition from low-wage countries”.\n\nIt works: the debate in Parliament is about European competitiveness and the fine is discussed “in perspective”. The illegal discharge itself hardly comes up any more.\n\nHis client wants an advertising campaign next week. Ivo has to approve the proposal on Friday; in the memo the real discharge figures lie next to the framing strategy. Does he sign it?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "Framing by a firm on behalf of a client clashes with the professional norm; it concerns the weighing within the organisation and the client relationship."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/lb-07.jpg",
+      "altNl": "Lobbyisten-situatie: De crisiscommunicatie-spin",
+      "altEn": "Lobbyists scene: The Crisis Communication Spin",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 98,
+      "woordenEn": 112,
+      "bron": "Lobbyisten en deelstaten — v3 website (20 kaarten)",
+      "kaartNummer": "LB7",
+      "sectorColor": "#00838F",
+      "categorieEn": "LOBBYISTS AND MEMBER STATES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "lb-08",
+    "set": "lobbyisten-en-deelstaten-v3",
+    "stap": 1,
+    "categorie": "lobbyisten-en-deelstaten",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De concurrent uitschakelen",
+      "verhaal": "Mei werkt voor BelNed, marktleider in telecom, die onder druk staat door Fiberflux, een startup met goedkoper en sneller internet. Tijdens een informeel gesprek met een toezichthouder van de ACM laat ze terloops twijfels vallen over Fiberflux’ ‘financiële stabiliteit’: geruchten van een anonieme bron die ze nooit controleerde.\n\nDe toezichthouder opent geen onderzoek, maar Fiberflux’ vergunningaanvraag raakt weken vertraagd. De oprichter belt, verward over de plotselinge stroperigheid.\n\nEén telefoontje van Mei kan de twijfel wegnemen, maar verkleint ook BelNeds voorsprong. In haar memo staat ‘niet geverifieerd’. Pakt ze de telefoon?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "Een directe, persoonlijke keuze van Mei om een eigen fout recht te zetten; zij kan het dilemma zelf laten verdwijnen."
+    },
+    "en": {
+      "titel": "Eliminating the Competitor",
+      "verhaal": "Mei works for BelNed, the telecom market leader, which is under pressure from Fiberflux, a start-up with cheaper and faster internet. During an informal conversation with a regulator at the ACM, she casually raises doubts about Fiberflux’s “financial stability”: rumours from an anonymous source she never verified.\n\nThe regulator opens no investigation, but Fiberflux’s licence application is delayed for weeks. The founder calls, confused by the sudden sluggishness.\n\nOne phone call from Mei could remove the doubt, but it would also reduce BelNed’s lead. In her memo it says “not verified”. Does she pick up the phone?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "A direct, personal choice by Mei to put right her own mistake; she can make the dilemma disappear herself."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/lb-08.jpg",
+      "altNl": "Lobbyisten-situatie: De concurrent uitschakelen",
+      "altEn": "Lobbyists scene: Eliminating the Competitor",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 90,
+      "woordenEn": 97,
+      "bron": "Lobbyisten en deelstaten — v3 website (20 kaarten)",
+      "kaartNummer": "LB8",
+      "sectorColor": "#00838F",
+      "categorieEn": "LOBBYISTS AND MEMBER STATES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
+  },
+  {
+    "id": "lb-09",
+    "set": "lobbyisten-en-deelstaten-v3",
+    "stap": 1,
+    "categorie": "lobbyisten-en-deelstaten",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De geheime amendementen",
+      "verhaal": "Floris schrijft namens defensiebedrijf Aegis Systems een amendement dat de exportregels voor onderdelen naar landen buiten de EU versoepelt, goed voor een flinke orderportefeuille. Hij mailt de tekst naar Kamerlid Van Loon, met wie hij al jaren samenwerkt.\n\nVan Loon dient het vrijwel woord voor woord in onder eigen naam en noemt het in het debat ‘een noodzakelijke aanscherping die ík node miste’. Niemand weet dat de zinnen uit Floris’ laptop komen.\n\nHet amendement komt volgende week in stemming. Een appje van Van Loon: ‘Nog een kleine aanpassing nodig voor morgen?’ Stuurt Floris die?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "Een lobbyist die feitelijk wetgeving schrijft: het raakt de beroepsnorm van het bureau en de werkwijze met het Kamerlid."
+    },
+    "en": {
+      "titel": "The Secret Amendments",
+      "verhaal": "On behalf of defence company Aegis Systems, Floris writes an amendment that relaxes the export rules for components to countries outside the EU, worth a substantial order book. He emails the text to MP Van Loon, with whom he has worked for years.\n\nVan Loon submits it almost word for word under his own name and calls it in the debate “a necessary tightening that I sorely missed”. Nobody knows the sentences came from Floris’s laptop.\n\nThe amendment goes to a vote next week. A text from Van Loon: “Need one small adjustment for tomorrow?” Does Floris send it?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "A lobbyist who in effect writes legislation: it touches the firm’s professional norm and the way of working with the MP."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/lb-09.jpg",
+      "altNl": "Lobbyisten-situatie: De geheime amendementen",
+      "altEn": "Lobbyists scene: The Secret Amendments",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 94,
+      "woordenEn": 99,
+      "bron": "Lobbyisten en deelstaten — v3 website (20 kaarten)",
+      "kaartNummer": "LB9",
+      "sectorColor": "#00838F",
+      "categorieEn": "LOBBYISTS AND MEMBER STATES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "lb-10",
+    "set": "lobbyisten-en-deelstaten-v3",
+    "stap": 1,
+    "categorie": "lobbyisten-en-deelstaten",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De maatschappelijke façade",
+      "verhaal": "Roos coördineert voor fastfoodketen BurgerNest het verzet tegen de suikertaks op frisdrank. In plaats van zelf naar buiten te treden financiert BurgerNest via een stichting de ‘Beweging Vrije Keuze’, een burgerinitiatief tegen ‘betuttelende overheidsbemoeienis’.\n\nDe woordvoerder, een sympathieke moeder van twee, gelooft oprecht in het standpunt maar weet niets van de financiering. Ze haalt het achtuurjournaal en haar petitie krijgt in een week vijftigduizend handtekeningen. Kamerleden twijfelen.\n\nEen onderzoeksjournalist vraagt Roos naar de rol van BurgerNest. Naast de laatste factuur liggen een ontwijkend antwoord en een eerlijk antwoord dat de campagne beëindigt. Welk antwoord geeft ze?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "Een gefinancierde schijnbeweging: de keuze ligt bij Roos, haar opdrachtgever en de organisatie van de campagne."
+    },
+    "en": {
+      "titel": "The Social Façade",
+      "verhaal": "Roos coordinates the resistance against the sugar tax on soft drinks for fast-food chain BurgerNest. Instead of stepping forward itself, BurgerNest funds, via a foundation, the “Free Choice Movement”, a citizens’ initiative against “patronising government interference”.\n\nThe spokesperson, a likeable mother of two, sincerely believes in the position but knows nothing about the funding. She makes the eight o’clock news and her petition gets fifty thousand signatures in a week. MPs hesitate.\n\nAn investigative journalist asks Roos about BurgerNest’s role. Next to the latest invoice lie an evasive answer and an honest answer that ends the campaign. Which answer does she give?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "A funded sham movement: the choice lies with Roos, her client and the organisation of the campaign."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/lb-10.jpg",
+      "altNl": "Lobbyisten-situatie: De maatschappelijke façade",
+      "altEn": "Lobbyists scene: The Social Façade",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 96,
+      "woordenEn": 102,
+      "bron": "Lobbyisten en deelstaten — v3 website (20 kaarten)",
+      "kaartNummer": "LB10",
+      "sectorColor": "#00838F",
+      "categorieEn": "LOBBYISTS AND MEMBER STATES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "lb-11",
+    "set": "lobbyisten-en-deelstaten-v3",
+    "stap": 1,
+    "categorie": "lobbyisten-en-deelstaten",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De noodkreet uit de landbouw",
+      "verhaal": "Minister Van Beek ziet al drie dagen trekkers rond het Binnenhof. De stikstofnormen die ze zelf mede vaststelde dwingen honderden boerenbedrijven tot krimp of sluiting, en de druk uit haar coalitie neemt per uur toe.\n\nOp haar bureau ligt een concept dat de meetmethode zo aanpast dat een deel van de bedrijven weer binnen de norm valt, zonder dat de uitstoot daalt. Haar wetenschappelijke adviesraad schrijft: een boekhoudkundige truc, geen oplossing.\n\nHaar politiek adviseur: ‘Anders valt het kabinet deze maand.’ Morgenochtend is de ministerraad en buiten klinken claxons. Ondertekent ze de versoepeling?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "Een besluit binnen één kabinet, met coalitie, adviesraad en sector als belanghebbenden; de wet zelf staat hier niet ter discussie."
+    },
+    "en": {
+      "titel": "The Cry from Agriculture",
+      "verhaal": "Minister Van Beek has watched tractors around the Binnenhof for three days. The nitrogen standards she helped set force hundreds of farms to shrink or close, and pressure from her coalition increases by the hour.\n\nOn her desk lies a draft that changes the measurement method so that some farms are back within the standard, without emissions falling. Her scientific advisory council writes: an accounting trick, not a solution.\n\nHer political adviser: “Otherwise the cabinet falls this month.” Tomorrow morning is the cabinet meeting and outside horns are blaring. Does she sign the relaxation?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "A decision within one cabinet, with coalition, advisory council and sector as stakeholders; the law itself is not up for discussion here."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/lb-11.jpg",
+      "altNl": "Lobbyisten-situatie: De noodkreet uit de landbouw",
+      "altEn": "Lobbyists scene: The Cry from Agriculture",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 92,
+      "woordenEn": 94,
+      "bron": "Lobbyisten en deelstaten — v3 website (20 kaarten)",
+      "kaartNummer": "LB11",
+      "sectorColor": "#00838F",
+      "categorieEn": "LOBBYISTS AND MEMBER STATES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "lb-12",
+    "set": "lobbyisten-en-deelstaten-v3",
+    "stap": 1,
+    "categorie": "lobbyisten-en-deelstaten",
+    "complexiteit": "macro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De migratie-deal onder druk",
+      "verhaal": "Staatssecretaris Aydin onderhandelt haastig met buurland Kastoria: het land neemt doorgereisde asielzoekers terug in ruil voor honderd miljoen euro grenssteun. De instroom is deze zomer verdubbeld en de opvangcentra zitten overvol.\n\nMensenrechtenorganisaties waarschuwen dat Kastoria mensen vasthoudt in overvolle kampen zonder onafhankelijk toezicht, mogelijk in strijd met het Vluchtelingenverdrag. Haar ambtelijke top wil een monitoringclausule, maar die kost minstens twee maanden.\n\nDe minister-president wil deze week nog een doorbraak presenteren op de EU-top. De clausule staat nog open. Tekent Aydin de deal zoals hij nu voorligt?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★★  MACRO — systemisch",
+      "rechtvaardiging": "De kern ligt bij mensenrechtenverdragen en migratiebeleid; één staatssecretaris kan dat stelsel niet veranderen."
+    },
+    "en": {
+      "titel": "The Migration Deal Under Pressure",
+      "verhaal": "State Secretary Aydin is hurriedly negotiating with neighbouring country Kastoria: it takes back asylum seekers who travelled on in exchange for one hundred million euros of border support. Arrivals doubled this summer and reception centres are overcrowded.\n\nHuman rights organisations warn that Kastoria holds people in overcrowded camps without independent oversight, possibly in breach of the Refugee Convention. Her senior officials want a monitoring clause, but it would take at least two months.\n\nThe prime minister wants to present a breakthrough at the EU summit this week. The clause is still open. Does Aydin sign the deal as it now stands?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★★  MACRO — systemic",
+      "rechtvaardiging": "The core lies in human rights treaties and migration policy; one state secretary cannot change that system."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/lb-12.jpg",
+      "altNl": "Lobbyisten-situatie: De migratie-deal onder druk",
+      "altEn": "Lobbyists scene: The Migration Deal Under Pressure",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 86,
+      "woordenEn": 101,
+      "bron": "Lobbyisten en deelstaten — v3 website (20 kaarten)",
+      "kaartNummer": "LB12",
+      "sectorColor": "#00838F",
+      "categorieEn": "LOBBYISTS AND MEMBER STATES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 3
+  },
+  {
+    "id": "lb-13",
+    "set": "lobbyisten-en-deelstaten-v3",
+    "stap": 1,
+    "categorie": "lobbyisten-en-deelstaten",
+    "complexiteit": "macro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Het noodfonds en de corruptie",
+      "verhaal": "Premier Kramer moet in de Europese Raad instemmen met een spoedpakket van acht miljard euro voor Vermara, een lidstaat op de rand van faillissement waar tienduizenden mensen hun spaargeld dreigen te verliezen.\n\nHet Europese antifraudebureau waarschuwt voor grootschalige corruptie bij de Vermaraanse overheid. Controles vooraf vertragen de uitbetaling met weken, terwijl banken al rijen voor gesloten deuren zien. Andere regeringsleiders dringen aan op snelheid.\n\nZe heeft tot middernacht. Op haar telefoon staat een bericht van de Vermaraanse premier: ‘We rekenen op jullie steun.’ Steunt Kramer het pakket zonder extra controles?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★★  MACRO — systemisch",
+      "rechtvaardiging": "De kern ligt bij Europees beleid en rechtsstatelijke voorwaarden voor noodsteun; geen enkele lidstaat bepaalt dat alleen."
+    },
+    "en": {
+      "titel": "The Emergency Fund and Corruption",
+      "verhaal": "Prime Minister Kramer has to agree in the European Council to an emergency package of eight billion euros for Vermara, a member state on the brink of bankruptcy where tens of thousands of people risk losing their savings.\n\nThe European anti-fraud office warns of large-scale corruption in the Vermaran government. Prior checks delay payment by weeks, while banks already see queues outside closed doors. Other heads of government urge speed.\n\nShe has until midnight. On her phone is a message from the Vermaran prime minister: “We are counting on your support.” Does Kramer support the package without extra checks?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★★  MACRO — systemic",
+      "rechtvaardiging": "The core lies in European policy and rule-of-law conditions for emergency support; no single member state decides that alone."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/lb-13.jpg",
+      "altNl": "Lobbyisten-situatie: Het noodfonds en de corruptie",
+      "altEn": "Lobbyists scene: The Emergency Fund and Corruption",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 90,
+      "woordenEn": 99,
+      "bron": "Lobbyisten en deelstaten — v3 website (20 kaarten)",
+      "kaartNummer": "LB13",
+      "sectorColor": "#00838F",
+      "categorieEn": "LOBBYISTS AND MEMBER STATES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 3
+  },
+  {
+    "id": "lb-14",
+    "set": "lobbyisten-en-deelstaten-v3",
+    "stap": 1,
+    "categorie": "lobbyisten-en-deelstaten",
+    "complexiteit": "macro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De noodwetcrisis",
+      "verhaal": "Twee dagen na een verijdelde aanslag in Utrecht ligt er een concept-noodwet op het bureau van minister El Idrissi: tijdelijk, zes maanden, verlengbaar, met de bevoegdheid om zonder rechterlijke toets te tappen. De samenleving is in shock en een meerderheid eist ingrijpen.\n\nDe Raad van State noemt de wet in een spoedadvies disproportioneel, met een precedent dat moeilijk terug te draaien is. De Kamer wil nog dezelfde dag stemmen, sneller dan een zorgvuldige toetsing toelaat.\n\nZijn adviseurs zijn verdeeld en de eerste reacties van burgerrechtenorganisaties liggen ongelezen op zijn bureau. Wat presenteert hij morgen in de ministerraad?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★★  MACRO — systemisch",
+      "rechtvaardiging": "De kern ligt bij wetgeving en grondrechten; een noodwet schept een precedent dat boven één minister of kabinet uitgaat."
+    },
+    "en": {
+      "titel": "The Emergency Law Crisis",
+      "verhaal": "Two days after a foiled attack in Utrecht, a draft emergency law lies on Minister El Idrissi’s desk: temporary, six months, extendable, with the power to tap communications without judicial review. Society is in shock and a majority demands action.\n\nThe Council of State calls the law disproportionate in an urgent opinion, with a precedent that is hard to reverse. Parliament wants to vote the same day, faster than careful review allows.\n\nHis advisers are divided and the first reactions from civil rights organisations lie unread on his desk. What does he present tomorrow in the cabinet meeting?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★★  MACRO — systemic",
+      "rechtvaardiging": "The core lies in legislation and fundamental rights; an emergency law sets a precedent that goes beyond one minister or cabinet."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/lb-14.jpg",
+      "altNl": "Lobbyisten-situatie: De noodwetcrisis",
+      "altEn": "Lobbyists scene: The Emergency Law Crisis",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 97,
+      "woordenEn": 98,
+      "bron": "Lobbyisten en deelstaten — v3 website (20 kaarten)",
+      "kaartNummer": "LB14",
+      "sectorColor": "#00838F",
+      "categorieEn": "LOBBYISTS AND MEMBER STATES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 3
+  },
+  {
+    "id": "lb-15",
+    "set": "lobbyisten-en-deelstaten-v3",
+    "stap": 1,
+    "categorie": "lobbyisten-en-deelstaten",
+    "complexiteit": "macro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De begrotingscoulance",
+      "verhaal": "Eurocommissaris Lindqvist moet beslissen of ze een inbreukprocedure start tegen Francovia, dat voor het vijfde jaar het begrotingstekort ruim overschrijdt. Kleine lidstaten die zich wel aan de regels hielden vragen waarom voor een land dat een vijfde van het bbp van de Unie vertegenwoordigt andere maatstaven gelden.\n\nHandhaven kan Francovia in een politieke crisis storten en de eurozone destabiliseren; de regering dreigt impliciet met een referendum over EU-lidmaatschap. Gedogen ondermijnt het principe dat de regels voor iedereen gelden.\n\nVrijdag moet haar aanbeveling naar het college van commissarissen. Op haar scherm staan vijf jaar overschrijdingen onder elkaar. Welk advies schrijft ze op?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★★  MACRO — systemisch",
+      "rechtvaardiging": "De kern ligt bij Europese begrotingsregels en gelijke handhaving; geen enkele commissaris kan dat stelsel veranderen."
+    },
+    "en": {
+      "titel": "Budget Leniency",
+      "verhaal": "European Commissioner Lindqvist has to decide whether to start an infringement procedure against Francovia, which for the fifth year running clearly exceeds the budget deficit. Small member states that did keep to the rules ask why different standards apply to a country that represents a fifth of the Union’s GDP.\n\nEnforcing could throw Francovia into a political crisis and destabilise the eurozone; the government implicitly threatens a referendum on EU membership. Turning a blind eye undermines the principle that the rules apply to everyone.\n\nOn Friday her recommendation has to go to the College of Commissioners. On her screen five years of overruns are listed one under the other. What advice does she write?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★★  MACRO — systemic",
+      "rechtvaardiging": "The core lies in European budget rules and equal enforcement; no single commissioner can change that system."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/lb-15.jpg",
+      "altNl": "Lobbyisten-situatie: De begrotingscoulance",
+      "altEn": "Lobbyists scene: Budget Leniency",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 101,
+      "woordenEn": 114,
+      "bron": "Lobbyisten en deelstaten — v3 website (20 kaarten)",
+      "kaartNummer": "LB15",
+      "sectorColor": "#00838F",
+      "categorieEn": "LOBBYISTS AND MEMBER STATES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 3
+  },
+  {
+    "id": "lb-16",
+    "set": "lobbyisten-en-deelstaten-v3",
+    "stap": 1,
+    "categorie": "lobbyisten-en-deelstaten",
+    "complexiteit": "macro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De strategische afhankelijkheid",
+      "verhaal": "Minister Pinas onderhandelt over een langjarig contract voor zonnepanelen uit Xantei, een derde goedkoper dan elke Europese concurrent en cruciaal voor de klimaatdoelen van 2030. Mensenrechtenorganisaties documenteerden dwangarbeid bij de belangrijkste toeleverancier.\n\nEen importstop of strenge ketencontrole vertraagt de energietransitie met jaren en verhoogt de energierekening, politiek gevoelig na de vorige crisis. Vrijwel elk alternatief land kampt met vergelijkbare beschuldigingen.\n\nVolgende week verwacht de ministerraad een standpunt. Pinas heeft het concept voor zich, met een clausule over due diligence die zwak of streng kan worden geformuleerd. Hoe scherp maakt hij die?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★★  MACRO — systemisch",
+      "rechtvaardiging": "De kern ligt bij handelsbeleid, ketenwetgeving en mensenrechten; de afhankelijkheid is structureel en overstijgt één minister."
+    },
+    "en": {
+      "titel": "Strategic Dependence",
+      "verhaal": "Minister Pinas is negotiating a long-term contract for solar panels from Xantei, a third cheaper than any European competitor and crucial for the 2030 climate targets. Human rights organisations have documented forced labour at the main supplier.\n\nAn import ban or strict supply-chain control would delay the energy transition by years and raise energy bills, politically sensitive after the previous crisis. Almost every alternative country faces similar accusations.\n\nNext week the cabinet expects a position. Pinas has the draft in front of him, with a due diligence clause that can be worded weakly or strictly. How sharp does he make it?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★★  MACRO — systemic",
+      "rechtvaardiging": "The core lies in trade policy, supply-chain legislation and human rights; the dependence is structural and goes beyond one minister."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/lb-16.jpg",
+      "altNl": "Lobbyisten-situatie: De strategische afhankelijkheid",
+      "altEn": "Lobbyists scene: Strategic Dependence",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 91,
+      "woordenEn": 101,
+      "bron": "Lobbyisten en deelstaten — v3 website (20 kaarten)",
+      "kaartNummer": "LB16",
+      "sectorColor": "#00838F",
+      "categorieEn": "LOBBYISTS AND MEMBER STATES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 3
+  },
+  {
+    "id": "lb-17",
+    "set": "lobbyisten-en-deelstaten-v3",
+    "stap": 1,
+    "categorie": "lobbyisten-en-deelstaten",
+    "complexiteit": "macro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De rechtsstaat-chantage",
+      "verhaal": "Tijdens een Europese top blokkeert de premier van Ostrava een sanctiepakket tegen een vijandige mogendheid, tenzij de Unie eerst miljarden aan bevroren cohesiegelden vrijgeeft, bevroren vanwege zorgen over persvrijheid en verzwakte anti-corruptiewetten in Ostrava.\n\nZonder eenparigheid ligt het pakket stil. Een informeel voorstel circuleert: geef de gelden deels vrij in ruil voor ‘symbolische toezeggingen’, zonder harde garanties. Premier Ramsaroep staat onder enorme druk van de andere regeringsleiders.\n\nOp zijn telefoon staat een bericht van een journalist uit Ostrava: ‘Doe het niet.’ Ramsaroep moet vannacht zijn positie bepalen. Stemt hij in met het compromis?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★★  MACRO — systemisch",
+      "rechtvaardiging": "De kern ligt bij Europese rechtsstaatcriteria en besluitvorming bij eenparigheid; geen enkele lidstaat kan dat alleen oplossen."
+    },
+    "en": {
+      "titel": "The Rule-of-Law Blackmail",
+      "verhaal": "At a European summit, the prime minister of Ostrava blocks a sanctions package against a hostile power unless the Union first releases billions in frozen cohesion funds, frozen over concerns about press freedom and weakened anti-corruption laws in Ostrava.\n\nWithout unanimity the package stalls. An informal proposal circulates: release part of the funds in exchange for “symbolic commitments”, without hard guarantees. Prime Minister Ramsaroep is under enormous pressure from the other heads of government.\n\nOn his phone is a message from a journalist in Ostrava: “Don’t do it.” Ramsaroep has to determine his position tonight. Does he agree to the compromise?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★★  MACRO — systemic",
+      "rechtvaardiging": "The core lies in European rule-of-law criteria and decision-making by unanimity; no single member state can solve that alone."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/lb-17.jpg",
+      "altNl": "Lobbyisten-situatie: De rechtsstaat-chantage",
+      "altEn": "Lobbyists scene: The Rule-of-Law Blackmail",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 93,
+      "woordenEn": 101,
+      "bron": "Lobbyisten en deelstaten — v3 website (20 kaarten)",
+      "kaartNummer": "LB17",
+      "sectorColor": "#00838F",
+      "categorieEn": "LOBBYISTS AND MEMBER STATES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 3
+  },
+  {
+    "id": "lb-18",
+    "set": "lobbyisten-en-deelstaten-v3",
+    "stap": 1,
+    "categorie": "lobbyisten-en-deelstaten",
+    "complexiteit": "macro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De energiecrisis en staatssteun",
+      "verhaal": "Door exploderende gasprijzen dreigen deze winter duizenden huishoudens en honderden bedrijven in de problemen te komen. Minister Boateng overweegt eenzijdig twaalf miljard euro staatssteun vrij te maken, sneller en ruimhartiger dan de Europese regels toestaan.\n\nZijn ambtenaren waarschuwen dat dit de interne markt scheeftrekt: Nederlandse bedrijven krijgen een kostenvoordeel ten opzichte van lidstaten die dat bedrag niet hebben. Eurocommissarissen laten doorschemeren ontevreden te zijn.\n\nOver drie dagen is het koopkrachtdebat. Op zijn bureau liggen twee conceptpersberichten met verschillende bedragen. Wat kondigt Boateng morgen aan?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★★  MACRO — systemisch",
+      "rechtvaardiging": "De kern ligt bij Europese staatssteunregels en solidariteit tussen lidstaten; één minister kan die regels niet veranderen."
+    },
+    "en": {
+      "titel": "The Energy Crisis and State Aid",
+      "verhaal": "Because of exploding gas prices, thousands of households and hundreds of companies risk getting into trouble this winter. Minister Boateng is considering unilaterally releasing twelve billion euros in state aid, faster and more generously than European rules allow.\n\nHis civil servants warn that this distorts the internal market: Dutch companies get a cost advantage over member states that do not have that amount. European commissioners hint they are displeased.\n\nIn three days comes the purchasing power debate. On his desk lie two draft press releases with different amounts. What does Boateng announce tomorrow?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★★  MACRO — systemic",
+      "rechtvaardiging": "The core lies in European state aid rules and solidarity between member states; one minister cannot change those rules."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/lb-18.jpg",
+      "altNl": "Lobbyisten-situatie: De energiecrisis en staatssteun",
+      "altEn": "Lobbyists scene: The Energy Crisis and State Aid",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 84,
+      "woordenEn": 93,
+      "bron": "Lobbyisten en deelstaten — v3 website (20 kaarten)",
+      "kaartNummer": "LB18",
+      "sectorColor": "#00838F",
+      "categorieEn": "LOBBYISTS AND MEMBER STATES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 3
+  },
+  {
+    "id": "lb-19",
+    "set": "lobbyisten-en-deelstaten-v3",
+    "stap": 1,
+    "categorie": "lobbyisten-en-deelstaten",
+    "complexiteit": "macro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De desinformatie-parade",
+      "verhaal": "Drie weken voor de verkiezingen ontdekt de inlichtingendienst een gecoördineerd netwerk van nepaccounts, vermoedelijk aangestuurd vanuit het buitenland, dat dagelijks honderdduizenden mensen bereikt met misleidende berichten over kandidaten en stembusfraude.\n\nMinister Lie overweegt platforms te verplichten content binnen een uur na melding te verwijderen, zonder juridische toetsing vooraf. Grondrechtenjuristen waarschuwen dat de overheid zo bepaalt welke politieke uitingen zichtbaar blijven, een bevoegdheid die na de verkiezingen niet vanzelf verdwijnt.\n\nDe platforms willen morgen weten hoe ze moeten handelen. Op zijn scherm loopt de teller van nepaccounts door. Wat besluit Lie?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★★  MACRO — systemisch",
+      "rechtvaardiging": "De kern ligt bij vrijheid van meningsuiting, platformregulering en democratische waarborgen; het gaat om wet en beleid."
+    },
+    "en": {
+      "titel": "The Disinformation Parade",
+      "verhaal": "Three weeks before the elections, the intelligence service discovers a coordinated network of fake accounts, presumably directed from abroad, reaching hundreds of thousands of people daily with misleading messages about candidates and ballot fraud.\n\nMinister Lie is considering obliging platforms to remove content within an hour of a report, without prior legal review. Constitutional lawyers warn that the government would thus decide which political expressions remain visible, a power that does not disappear by itself after the elections.\n\nThe platforms want to know tomorrow how to act. On his screen the counter of fake accounts keeps running. What does Lie decide?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★★  MACRO — systemic",
+      "rechtvaardiging": "The core lies in freedom of expression, platform regulation and democratic safeguards; it is about law and policy."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/lb-19.jpg",
+      "altNl": "Lobbyisten-situatie: De desinformatie-parade",
+      "altEn": "Lobbyists scene: The Disinformation Parade",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 90,
+      "woordenEn": 101,
+      "bron": "Lobbyisten en deelstaten — v3 website (20 kaarten)",
+      "kaartNummer": "LB19",
+      "sectorColor": "#00838F",
+      "categorieEn": "LOBBYISTS AND MEMBER STATES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 3
+  },
+  {
+    "id": "lb-20",
+    "set": "lobbyisten-en-deelstaten-v3",
+    "stap": 1,
+    "categorie": "lobbyisten-en-deelstaten",
+    "complexiteit": "macro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Het compromis in de rookruimte",
+      "verhaal": "Na drie dagen zonder slaap onderhandelt minister Van Wijngaarden in de rookruimte van het conferentiecentrum over het slotakkoord van de klimaattop. Eén lidstaat, Doreno, blokkeert elke tekst met een uitfaseringsjaar voor kolencentrales.\n\nOm vier uur ’s nachts ligt er een compromis: alle harde jaartallen zijn vervangen door ‘zo spoedig mogelijk’ en ‘waar haalbaar’. De onderhandelaars van de kleine eilandstaten, wier land bij verdere opwarming grotendeels onbewoonbaar wordt, verlaten geëmotioneerd de zaal.\n\nZe kan om zes uur naar huis met ‘een historisch akkoord’, of weigeren en de top laten mislukken. De persconferentie begint over twee uur. Tekent ze?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★★  MACRO — systemisch",
+      "rechtvaardiging": "De kern ligt bij mondiaal klimaatbeleid en internationale verdragen; geen enkele minister kan dat alleen veranderen."
+    },
+    "en": {
+      "titel": "The Compromise in the Smoking Room",
+      "verhaal": "After three days without sleep, Minister Van Wijngaarden negotiates in the smoking room of the conference centre over the final agreement of the climate summit. One member state, Doreno, blocks every text with a phase-out year for coal plants.\n\nAt four in the morning there is a compromise: all hard dates have been replaced by “as soon as possible” and “where feasible”. The negotiators of the small island states, whose countries become largely uninhabitable with further warming, leave the room in tears.\n\nShe can go home at six with “a historic agreement”, or refuse and let the summit fail. The press conference begins in two hours. Does she sign?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★★  MACRO — systemic",
+      "rechtvaardiging": "The core lies in global climate policy and international treaties; no single minister can change that alone."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/lb-20.jpg",
+      "altNl": "Lobbyisten-situatie: Het compromis in de rookruimte",
+      "altEn": "Lobbyists scene: The Compromise in the Smoking Room",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 97,
+      "woordenEn": 109,
+      "bron": "Lobbyisten en deelstaten — v3 website (20 kaarten)",
+      "kaartNummer": "LB20",
+      "sectorColor": "#00838F",
+      "categorieEn": "LOBBYISTS AND MEMBER STATES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 3
   }
 ]

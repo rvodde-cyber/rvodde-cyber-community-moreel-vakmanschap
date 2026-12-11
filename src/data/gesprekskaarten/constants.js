@@ -19,6 +19,7 @@ export const CARD_SET_ORDER = [
   "studentenleven-v3",
   "diversiteit-in-de-zorg-v3",
   "learning-lab-v3",
+  "lobbyisten-en-deelstaten-v3",
   "passende-zorg",
   "nucleaire-geneeskunde",
   "onderzoeksintegriteit",
@@ -73,6 +74,7 @@ export const CATEGORIE_SLUGS = [
   "afkomst",
   "diversiteit-in-de-zorg",
   "learning-lab",
+  "lobbyisten-en-deelstaten",
   "overheid",
   "hrm",
   "burgerschap",
@@ -119,6 +121,7 @@ export const CATEGORIE_KLEUREN = {
   burgerschap: "#B5651D",
   bestuurskunde: "#1F3F66",
   "learning-lab": "#A84448",
+  "lobbyisten-en-deelstaten": "#00838F",
 };
 
 export function getCategorieKleur(slug) {
@@ -196,6 +199,9 @@ export const CATEGORY_FROM_LEGACY = {
   "DIVERSITY IN HEALTHCARE": "diversiteit-in-de-zorg",
   "Learning Lab": "learning-lab",
   "LEARNING LAB": "learning-lab",
+  "Lobbyisten en deelstaten": "lobbyisten-en-deelstaten",
+  "Lobbyists and member states": "lobbyisten-en-deelstaten",
+  "LOBBYISTS AND MEMBER STATES": "lobbyisten-en-deelstaten",
 };
 
 export const TEASER_SET = {

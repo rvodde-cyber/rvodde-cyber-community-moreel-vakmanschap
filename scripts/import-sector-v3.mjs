@@ -226,12 +226,26 @@ const PACK_CONFIG = {
     altSceneEn: "Learning Lab scene",
     metaPath: path.join(root, "src/data/gesprekskaarten/learning-lab-meta.json"),
     bron: "Learning Lab jaarcongres — v3 website (20 kaarten)",
+  lobbyisten: {
+    packDir: "Cursor_lobbyisten en deelstaten",
+    jsonFile: "cards_lb.json",
+    categorie: "lobbyisten-en-deelstaten",
+    set: "lobbyisten-en-deelstaten-v3",
+    stap: 1,
+    status: "getest",
+    categorieEn: "LOBBYISTS AND MEMBER STATES",
+    useTitleAlt: true,
+    altSceneNl: "Lobbyisten-situatie",
+    altSceneEn: "Lobbyists scene",
+    metaPath: path.join(root, "src/data/gesprekskaarten/lobbyisten-en-deelstaten-meta.json"),
+    bron: "Lobbyisten en deelstaten — v3 website (20 kaarten)",
     cleanupIds: () => false,
   },
 };
 
 const SECTOR_HELP =
   "burgerschap|bestuurskunde|onderwijs|hbo-docenten|werk|social-media|neurodivergentie|mensen-met-een-beperking|toegepaste-psychologie|management|gender-en-seksualiteit|afkomst|studentenleven|diversiteit-in-de-zorg|learning-lab";
+  "burgerschap|bestuurskunde|onderwijs|hbo-docenten|werk|social-media|neurodivergentie|mensen-met-een-beperking|toegepaste-psychologie|management|gender-en-seksualiteit|lobbyisten";
 
 function splitReflection(text) {
   const t = (text || "").trim();
