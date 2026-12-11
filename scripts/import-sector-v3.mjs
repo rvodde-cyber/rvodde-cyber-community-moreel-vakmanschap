@@ -172,7 +172,7 @@ const PACK_CONFIG = {
     packDir: "Cursor_Technologie en psychologie",
     jsonFile: "cards_tn.json",
     categorie: "technologie-en-psychologie",
-    set: "technologie-psychologie-v3",
+    set: "technologie-en-psychologie-v3",
     stap: 1,
     status: "getest",
     categorieEn: "TECHNOLOGY AND PSYCHOLOGY",
