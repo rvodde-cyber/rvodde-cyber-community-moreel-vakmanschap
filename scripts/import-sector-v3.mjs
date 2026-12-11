@@ -168,10 +168,25 @@ const PACK_CONFIG = {
     bron: "Social media — v3 website (15 kaarten)",
     cleanupIds: (id) => id === "GK_MM_13" || id === "GK_MM_14",
   },
+  studentenleven: {
+    packDir: "Cursor_Studentenleven",
+    jsonFile: "cards_sl.json",
+    categorie: "studentenleven",
+    set: "studentenleven-v3",
+    stap: 1,
+    status: "getest",
+    categorieEn: "STUDENT LIFE",
+    useTitleAlt: true,
+    altSceneNl: "Studentenleven-situatie",
+    altSceneEn: "Student life scene",
+    metaPath: path.join(root, "src/data/gesprekskaarten/studentenleven-meta.json"),
+    bron: "Studentenleven — v3 website (15 kaarten)",
+    cleanupIds: () => false,
+  },
 };
 
 const SECTOR_HELP =
-  "burgerschap|bestuurskunde|onderwijs|hbo-docenten|werk|social-media|neurodivergentie|mensen-met-een-beperking|toegepaste-psychologie|management|gender-en-seksualiteit";
+  "burgerschap|bestuurskunde|onderwijs|hbo-docenten|werk|social-media|neurodivergentie|mensen-met-een-beperking|toegepaste-psychologie|management|gender-en-seksualiteit|studentenleven";
 
 function splitReflection(text) {
   const t = (text || "").trim();
