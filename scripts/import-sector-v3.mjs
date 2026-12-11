@@ -183,10 +183,25 @@ const PACK_CONFIG = {
     bron: "Afkomst — v3 website (15 kaarten)",
     cleanupIds: () => false,
   },
+  studentenleven: {
+    packDir: "Cursor_Studentenleven",
+    jsonFile: "cards_sl.json",
+    categorie: "studentenleven",
+    set: "studentenleven-v3",
+    stap: 1,
+    status: "getest",
+    categorieEn: "STUDENT LIFE",
+    useTitleAlt: true,
+    altSceneNl: "Studentenleven-situatie",
+    altSceneEn: "Student life scene",
+    metaPath: path.join(root, "src/data/gesprekskaarten/studentenleven-meta.json"),
+    bron: "Studentenleven — v3 website (15 kaarten)",
+    cleanupIds: () => false,
+  },
 };
 
 const SECTOR_HELP =
-  "burgerschap|bestuurskunde|onderwijs|hbo-docenten|werk|social-media|neurodivergentie|mensen-met-een-beperking|toegepaste-psychologie|management|gender-en-seksualiteit|afkomst";
+  "burgerschap|bestuurskunde|onderwijs|hbo-docenten|werk|social-media|neurodivergentie|mensen-met-een-beperking|toegepaste-psychologie|management|gender-en-seksualiteit|afkomst|studentenleven";
 
 function splitReflection(text) {
   const t = (text || "").trim();

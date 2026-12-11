@@ -144,42 +144,6 @@
     }
   },
   {
-    "id": "GK_MM_15",
-    "set": "morele-moed-teaser",
-    "stap": 4,
-    "categorie": "studentenleven",
-    "moeilijkheid": 1,
-    "complexiteit": "micro",
-    "taalniveau": "B2",
-    "status": "getest",
-    "nl": {
-      "titel": "Fijn groepswerk",
-      "verhaal": "Yip staart naar het gedeelde document, waar haar naam en die van Tijn allebei onder staan, terwijl zij de afgelopen twee weken vrijwel alles alleen heeft gedaan. Tijn, de charismatische ster van de opleiding, kwam twee keer niet opdagen voor de afspraak en stuurde zijn stuk uiteindelijk een dag te laat, half af.\n\nBij de eindpresentatie neemt hij moeiteloos het woord, boeit de hele zaal met zijn vlotte babbel, en incasseert de complimenten van de docent alsof het zijn project was. De groep krijgt een 8. Niemand van de docenten heeft enig idee hoe de taken werkelijk verdeeld waren.\n\nNa de les komt Tijn breed lachend naar haar toe: \"Zie je wel, kwam wel goed!\" Yip voelt de ergernis in haar keel opborrelen. Zegt ze nu iets tegen Tijn, meldt ze de werkverdeling bij de docent, of laat ze het gaan omdat het toch een goed cijfer werd?",
-      "vraag1": "Wat zou jij doen en waarom?",
-      "vraag2": "Welke waarden zijn hier in het spel?"
-    },
-    "en": {
-      "titel": "Great group work",
-      "verhaal": "Yip stares at the shared document, where her name and Tijn's both appear at the bottom, even though she has done almost everything alone over the past two weeks. Tijn, the charismatic star of the programme, twice failed to show up for the meeting and finally sent his part a day late, half finished.\n\nAt the final presentation he effortlessly takes the floor, captivates the whole room with his easy charm, and collects the teacher's compliments as if it were his project. The group gets an 8. None of the teachers has any idea how the tasks were really divided.\n\nAfter class Tijn comes over with a broad grin: \"See, it worked out fine!\" Yip feels the irritation rising in her throat. Does she say something to Tijn now, report the division of work to the teacher, or let it go because the grade turned out well?",
-      "vraag1": "What would you do, and why?",
-      "vraag2": "What values are at stake here?"
-    },
-    "assets": {
-      "afbeelding": "/images/gesprekskaarten/GK_MM_15.jpeg",
-      "fireflyPrompt": "A female student standing in a hallway after a presentation, arms crossed, looking at a confident male classmate being congratulated by others nearby, frustrated expression.. Photorealistic, editorial photography style, natural lighting with slight drama, shallow depth of field, real people in authentic settings, no text, no graphics, no illustrations, cinematic composition, suitable for A5 print, portrait orientation 3:4, bottom 20% slightly dark or uncluttered for text overlay.",
-      "pdfNl": null,
-      "pdfEn": null
-    },
-    "meta": {
-      "woordenNl": 148,
-      "woordenEn": 147,
-      "bron": "v3-docx: Studentenleven9 groepswerk.docx",
-      "tekstVersie": "3.0",
-      "afbeeldingStatus": "oud",
-      "sectorColor": "#8E44AD"
-    }
-  },
-  {
     "id": "GK_DL_01",
     "set": "dl-compleet-a5",
     "stap": 1,
@@ -13219,6 +13183,681 @@
       "kaartNummer": "AF15",
       "sectorColor": "#6D3B5E",
       "categorieEn": "ORIGIN",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 3
+  },
+  {
+    "id": "sl-01",
+    "set": "studentenleven-v3",
+    "stap": 1,
+    "categorie": "studentenleven",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Spieken en vriendschap",
+      "verhaal": "Sophie voelt het briefje al tegen haar knie schuren voordat Mark iets zegt. ‘Laat me even bij vraag zes en zeven kijken,’ fluistert hij, terwijl de surveillant twee rijen verderop loopt. Ze zijn al jaren beste vrienden, samen door elke crisis heen.\n\nSophie weet dat het oneerlijk is tegenover de rest, die net zo hard heeft geleerd. Weigeren betekent dat ze Mark voor het eerst teleurstelt. Als ze betrapt worden, staan ze er samen voor. Haar hart bonkt zo hard dat ze denkt dat Mark het ook kan horen.\n\nDe surveillant draait zich om. Schuift Sophie haar blad opzij, of fluistert ze een duidelijk nee?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "Sophie beslist zelf; het gaat om een directe keuze tussen vriendschap en eerlijkheid."
+    },
+    "en": {
+      "titel": "Cheating and Friendship",
+      "verhaal": "Sophie feels the note rubbing against her knee before Mark says anything. “Let me look at questions six and seven,” he whispers, while the invigilator walks two rows away. They have been best friends for years, through every crisis together.\n\nSophie knows it is unfair to the others, who studied just as hard. Refusing means disappointing Mark for the first time. If they are caught, they will face it together. Her heart pounds so loudly she thinks Mark can hear it too.\n\nThe invigilator turns around. Does Sophie slide her paper aside, or whisper a clear no?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "Sophie decides for herself; it is a direct choice between friendship and honesty."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/sl-01.jpg",
+      "altNl": "Studentenleven-situatie: Spieken en vriendschap",
+      "altEn": "Student life scene: Cheating and Friendship",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 105,
+      "woordenEn": 97,
+      "bron": "Studentenleven — v3 website (15 kaarten)",
+      "kaartNummer": "SL1",
+      "sectorColor": "#8E44AD",
+      "categorieEn": "STUDENT LIFE",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
+  },
+  {
+    "id": "sl-02",
+    "set": "studentenleven-v3",
+    "stap": 1,
+    "categorie": "studentenleven",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Het AI-essay",
+      "verhaal": "Tom staart naar een 6,5, na drie avonden ploeteren op zijn essay. In de klassenapp deelt Lisa trots haar 8,5 voor dezelfde opdracht. Hij weet, omdat ze het hem zelf liet zien, dat een AI het grootste deel schreef.\n\nLisa is geen slechte vriendin; ze had het druk met haar bijbaan. Tom vraagt zich af of hij overdreft, of dat eerlijk werken soms voelt als voor niets werken. Ze zit samen met hem in de bibliotheek, en het zou zo makkelijk zijn om het gewoon te laten.\n\nMorgen vraagt de docent om feedback op elkaars essays. Zijn cursor zweeft boven het veld. Zegt Tom iets, of laat hij het rusten?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "Tom beslist zelf wat hij met zijn wetenschap doet; geen organisatie of regel hoeft te veranderen om het dilemma op te lossen."
+    },
+    "en": {
+      "titel": "The AI Essay",
+      "verhaal": "Tom stares at a 6.5, after three evenings of struggling with his essay. In the class app, Lisa proudly shares her 8.5 for the same assignment. He knows, because she showed him herself, that an AI wrote most of it.\n\nLisa is not a bad friend; she was busy with her part-time job. Tom wonders whether he is overreacting, or whether working honestly sometimes feels like working for nothing. She sits with him in the library, and it would be so easy to just let it go.\n\nTomorrow the lecturer asks for feedback on each other’s essays. His cursor hovers over the field. Does Tom say something, or let it rest?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "Tom decides for himself what to do with what he knows; no organisation or rule has to change for the dilemma to be resolved."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/sl-02.jpg",
+      "altNl": "Studentenleven-situatie: Het AI-essay",
+      "altEn": "Student life scene: The AI Essay",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 110,
+      "woordenEn": 111,
+      "bron": "Studentenleven — v3 website (15 kaarten)",
+      "kaartNummer": "SL2",
+      "sectorColor": "#8E44AD",
+      "categorieEn": "STUDENT LIFE",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
+  },
+  {
+    "id": "sl-03",
+    "set": "studentenleven-v3",
+    "stap": 1,
+    "categorie": "studentenleven",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Buitensluiten",
+      "verhaal": "Emma ziet het elke pauze: haar vriendengroep loopt om de nieuwe student Ahmed heen alsof hij lucht is. Geen plek aan tafel, geen uitnodiging voor de groepsapp. Niemand zegt iets gemeens, juist dat maakt het moeilijk aan te wijzen.\n\nEmma voelt zich ongemakkelijk, maar ze is zelf pas kort bij de groep en haar plek is niet vast. Als ze iets zegt, richt de aandacht zich misschien op haar in plaats van op Ahmed. Ze herinnert zich nog hoe het voelde om zelf een keer als laatste te worden gekozen.\n\nVandaag zit Ahmed weer alleen. Spreekt Emma haar vriendinnen aan, gaat ze bij hem zitten, of loopt ze zwijgend mee?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "Emma kiest als individu tussen loyaliteit aan de groep en solidariteit met Ahmed."
+    },
+    "en": {
+      "titel": "Being Left Out",
+      "verhaal": "Emma sees it every break: her group of friends walks around the new student Ahmed as if he were air. No place at the table, no invitation to the group chat. Nobody says anything mean, which is exactly what makes it hard to point at.\n\nEmma feels uncomfortable, but she herself has only recently joined the group and her place is not secure. If she says something, the attention may turn to her instead of Ahmed. She still remembers how it felt to be chosen last herself once.\n\nToday Ahmed sits alone again. Does Emma speak to her friends, sit down with him, or silently walk along?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "Emma chooses as an individual between loyalty to the group and solidarity with Ahmed."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/sl-03.jpg",
+      "altNl": "Studentenleven-situatie: Buitensluiten",
+      "altEn": "Student life scene: Being Left Out",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 110,
+      "woordenEn": 107,
+      "bron": "Studentenleven — v3 website (15 kaarten)",
+      "kaartNummer": "SL3",
+      "sectorColor": "#8E44AD",
+      "categorieEn": "STUDENT LIFE",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
+  },
+  {
+    "id": "sl-04",
+    "set": "studentenleven-v3",
+    "stap": 1,
+    "categorie": "studentenleven",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Drugsgebruik",
+      "verhaal": "Lucas ziet het per toeval: Sarah geeft achter de fietsenstalling iets kleins aan een eerstejaars, in ruil voor een paar briefjes. Hij hoorde al langer geruchten, maar nu heeft hij het met eigen ogen gezien. Het ging snel en onopvallend, alsof het al vaker was gebeurd.\n\nHij denkt aan de eerstejaars en wat er mis kan gaan. Maar hij denkt ook aan Sarahs vrienden, die het niet lang zouden laten rusten als iemand haar aangaf. Zijn naam zou snel rondgaan.\n\nMorgen is er een gewoon mentoruur. Meldt Lucas het bij de mentor, spreekt hij Sarah zelf aan, of doet hij alsof hij niets zag?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "Naast Lucas spelen de mentor, de opleiding en de vriendengroep een rol; melden raakt de regels en cultuur van de opleiding."
+    },
+    "en": {
+      "titel": "Drug Use",
+      "verhaal": "Lucas sees it by chance: behind the bike shed, Sarah hands something small to a first-year in exchange for a few notes. He had heard rumours for a while, but now he has seen it with his own eyes. It went quickly and unobtrusively, as if it had happened before.\n\nHe thinks of the first-year and what could go wrong. But he also thinks of Sarah’s friends, who would not let it rest for long if someone reported her. His name would quickly go around.\n\nTomorrow there is a regular mentor hour. Does Lucas report it to the mentor, speak to Sarah himself, or pretend he saw nothing?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "Besides Lucas, the mentor, the programme and the friend group play a part; reporting touches the programme’s rules and culture."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/sl-04.jpg",
+      "altNl": "Studentenleven-situatie: Drugsgebruik",
+      "altEn": "Student life scene: Drug Use",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 104,
+      "woordenEn": 108,
+      "bron": "Studentenleven — v3 website (15 kaarten)",
+      "kaartNummer": "SL4",
+      "sectorColor": "#8E44AD",
+      "categorieEn": "STUDENT LIFE",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "sl-05",
+    "set": "studentenleven-v3",
+    "stap": 1,
+    "categorie": "studentenleven",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Mensen zoals jullie",
+      "verhaal": "Meneer Jansen maakt weer een opmerking, terloops, tussen twee onderdelen door: ‘mensen zoals jullie’, gericht aan twee studenten met een migratieachtergrond. Een paar studenten lachen ongemakkelijk, de meesten kijken naar hun tafel. Anna voelt haar maag samentrekken, niet voor het eerst.\n\nZe noemde het al eens voorzichtig bij de studieadviseur, die beloofde ernaar te kijken. Sindsdien is er niets veranderd. Jansen geeft ook het vak waarvoor Anna moet slagen. Het is stil in de zaal, en iedereen lijkt te wachten tot iemand anders iets zegt.\n\nDe twee studenten zeggen, zoals altijd, niets. Confronteert Anna hem nu, meldt ze het formeel bij de opleiding, of wacht ze tot na haar tentamens?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "Een docent, een afhankelijkheidsrelatie en de meldprocedure van de opleiding zijn betrokken; het dilemma ligt bij waarden versus cultuur en regels."
+    },
+    "en": {
+      "titel": "People Like You",
+      "verhaal": "Mr Jansen makes another remark, in passing, between two parts of the lesson: “people like you”, aimed at two students with a migration background. A few students laugh awkwardly, most look at their desks. Anna feels her stomach tighten, not for the first time.\n\nShe once carefully mentioned it to the study adviser, who promised to look into it. Nothing has changed since. Jansen also teaches the course Anna has to pass. The room is quiet, and everyone seems to be waiting for someone else to say something.\n\nThe two students say nothing, as always. Does Anna confront him now, report it formally to the programme, or wait until after her exams?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "A teacher, a relationship of dependence and the programme’s reporting procedure are involved; the dilemma lies in values versus culture and rules."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/sl-05.jpg",
+      "altNl": "Studentenleven-situatie: Mensen zoals jullie",
+      "altEn": "Student life scene: People Like You",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 110,
+      "woordenEn": 112,
+      "bron": "Studentenleven — v3 website (15 kaarten)",
+      "kaartNummer": "SL5",
+      "sectorColor": "#8E44AD",
+      "categorieEn": "STUDENT LIFE",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "sl-06",
+    "set": "studentenleven-v3",
+    "stap": 1,
+    "categorie": "studentenleven",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Een ongewenste relatie",
+      "verhaal": "David ziet het al een tijdje: Lisa verlaat na de les als laatste het lokaal van docent Verhoeven, haar telefoon licht ’s avonds vaker op, en op zijn vragen zegt ze te snel ‘niks bijzonders’. Toen hij het voorzichtig aankaartte, werd ze fel: ‘Bemoei je er niet mee.’\n\nDavid maakt zich zorgen over het machtsverschil, want Verhoeven beoordeelt haar afstudeerwerk. Maar hij is bang haar vertrouwen kwijt te raken als hij doorzet. Hij herinnert zich hoe zij vorig jaar nog vol plannen zat en ’s ochtends altijd als eerste in de collegezaal was.\n\nHij heeft geen bewijs, alleen onbehagen. Praat David nogmaals met Lisa, stapt hij naar de vertrouwenspersoon, of laat hij het aan haar over?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "Machtsverschil tussen docent en student en de rol van de vertrouwenspersoon maken dit een dilemma tussen vriendschap en institutionele verantwoordelijkheid."
+    },
+    "en": {
+      "titel": "An Unwanted Relationship",
+      "verhaal": "David has noticed it for a while: Lisa is always the last to leave teacher Verhoeven’s classroom, her phone lights up more often in the evening, and when he asks, she says “nothing special” a bit too fast. When he gently raised it, she snapped: “Mind your own business.”\n\nDavid is worried about the power imbalance, because Verhoeven assesses her graduation project. But he is afraid of losing her trust if he pushes on. He remembers how last year she was still full of plans and was always the first one in the lecture hall in the morning.\n\nHe has no proof, only unease. Does David talk to Lisa once more, go to the confidential adviser, or leave it to her?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "The power imbalance between teacher and student and the role of the confidential adviser make this a dilemma between friendship and institutional responsibility."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/sl-06.jpg",
+      "altNl": "Studentenleven-situatie: Een ongewenste relatie",
+      "altEn": "Student life scene: An Unwanted Relationship",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 116,
+      "woordenEn": 121,
+      "bron": "Studentenleven — v3 website (15 kaarten)",
+      "kaartNummer": "SL6",
+      "sectorColor": "#8E44AD",
+      "categorieEn": "STUDENT LIFE",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "sl-07",
+    "set": "studentenleven-v3",
+    "stap": 1,
+    "categorie": "studentenleven",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De groepsapp op de opleiding",
+      "verhaal": "In de groepsapp neemt het gesprek weer die bekende wending: nieuwe screenshots, gemene bijnamen, weer een grap ten koste van Ahmed. Lisa typt nooit zelf iets gemeens, maar leest alles en reageert met een lachende emoji om erbij te horen.\n\nVandaag zit de knoop in haar maag zwaarder: het gaat over iets dat ze zelf zag gebeuren. Haar vriendinnen wachten op haar reactie, duimpjes en lachjes stromen al binnen. Eén vriendin tikt al: ‘Reageer je nog of wat?’\n\nTypt Lisa mee zoals altijd, blijft ze stil, of schrijft ze voor het eerst dat ze het niet grappig vindt?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "Lisa beslist als individu of ze meedoet; er is geen organisatie of regel die de keuze voor haar maakt."
+    },
+    "en": {
+      "titel": "The Group Chat at Uni",
+      "verhaal": "In the group chat, the conversation takes that familiar turn again: new screenshots, nasty nicknames, another joke at Ahmed’s expense. Lisa never types anything mean herself, but she reads everything and responds with a laughing emoji to fit in.\n\nToday the knot in her stomach is heavier: it is about something she saw happen herself. Her friends are waiting for her reaction, thumbs-ups and laughs are already pouring in. One friend is already typing: “Are you going to respond or what?”\n\nDoes Lisa join in as usual, stay silent, or write for the first time that she does not find it funny?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "Lisa decides as an individual whether to join in; no organisation or rule makes the choice for her."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/sl-07.jpg",
+      "altNl": "Studentenleven-situatie: De groepsapp op de opleiding",
+      "altEn": "Student life scene: The Group Chat at Uni",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 98,
+      "woordenEn": 102,
+      "bron": "Studentenleven — v3 website (15 kaarten)",
+      "kaartNummer": "SL7",
+      "sectorColor": "#8E44AD",
+      "categorieEn": "STUDENT LIFE",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
+  },
+  {
+    "id": "sl-08",
+    "set": "studentenleven-v3",
+    "stap": 1,
+    "categorie": "studentenleven",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De antwoorden in de app",
+      "verhaal": "Op de avond voor de herkansing stuurt iemand de antwoorden van het tentamen in de groepsapp, afkomstig van een student die het vorig jaar deed. Frederique ziet de bestanden binnenkomen terwijl ze zelf drie weken heeft geleerd.\n\nEen deel van de groep gebruikt ze, zegt het openlijk. Gebruikt ze ze niet, dan kan ze lager scoren dan mensen die dat wel doen. Haar beste vriend David vraagt of ze samen de antwoorden doorlopen. In de groepsapp stijgt het aantal reacties met de minuut.\n\nHaar telefoon trilt weer. Opent Frederique de bestanden, vertelt ze David dat ze het niet doet, of meldt ze het bij de docent?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "Frederique beslist zelf of ze meedoet; de keuze is persoonlijk, hoewel de docent erbij kan komen."
+    },
+    "en": {
+      "titel": "The Answers in the App",
+      "verhaal": "On the evening before the resit, someone sends the exam answers in the group chat, from a student who took it last year. Frederique watches the files come in after studying for three weeks herself.\n\nPart of the group uses them and says so openly. If she does not, she may score lower than those who do. Her best friend David asks whether they can go through the answers together. In the group chat the number of reactions rises by the minute.\n\nHer phone buzzes again. Does Frederique open the files, tell David she is not doing it, or report it to the lecturer?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "Frederique decides for herself whether to take part; the choice is personal, although the lecturer may become involved."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/sl-08.jpg",
+      "altNl": "Studentenleven-situatie: De antwoorden in de app",
+      "altEn": "Student life scene: The Answers in the App",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 106,
+      "woordenEn": 104,
+      "bron": "Studentenleven — v3 website (15 kaarten)",
+      "kaartNummer": "SL8",
+      "sectorColor": "#8E44AD",
+      "categorieEn": "STUDENT LIFE",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
+  },
+  {
+    "id": "sl-09",
+    "set": "studentenleven-v3",
+    "stap": 1,
+    "categorie": "studentenleven",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Fijn groepswerk",
+      "verhaal": "Yip kijkt naar het gedeelde document, waar haar naam en die van Tijn onder staan, terwijl zij de afgelopen twee weken bijna alles deed. Tijn, de charismatische ster van de opleiding, kwam twee keer niet opdagen en stuurde zijn stuk een dag te laat, half af.\n\nBij de presentatie neemt hij moeiteloos het woord en incasseert de complimenten. De groep krijgt een 8. De docent weet niet hoe het werk echt was verdeeld. Ze weet dat Tijn bij de volgende opdracht weer in haar groepje zit.\n\nNa afloop zegt Tijn lachend: ‘Zie je wel, kwam goed!’ Zegt Yip nu iets tegen hem, meldt ze de werkverdeling bij de docent, of laat ze het gaan?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "De beoordeling door de docent, het groepscijfer en de werkafspraken van de opleiding spelen mee naast de vriendschapsvraag."
+    },
+    "en": {
+      "titel": "Nice Group Work",
+      "verhaal": "Yip looks at the shared document, where her name and Tijn’s are listed, while she did almost everything over the past two weeks. Tijn, the charismatic star of the programme, did not show up twice and sent his piece a day late, half finished.\n\nAt the presentation he effortlessly takes the floor and collects the compliments. The group gets an 8. The lecturer does not know how the work was really divided. She knows Tijn will be in her group again for the next assignment.\n\nAfterwards Tijn says with a laugh: “See, it worked out!” Does Yip say something to him now, report the division of work to the lecturer, or let it go?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "The lecturer’s assessment, the group grade and the programme’s working agreements play a part alongside the question of friendship."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/sl-09.jpg",
+      "altNl": "Studentenleven-situatie: Fijn groepswerk",
+      "altEn": "Student life scene: Nice Group Work",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 114,
+      "woordenEn": 114,
+      "bron": "Studentenleven — v3 website (15 kaarten)",
+      "kaartNummer": "SL9",
+      "sectorColor": "#8E44AD",
+      "categorieEn": "STUDENT LIFE",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "sl-10",
+    "set": "studentenleven-v3",
+    "stap": 1,
+    "categorie": "studentenleven",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Even doen",
+      "verhaal": "Ron, populair en al jaren de beste vriend van Ilse, ploft naast haar neer met een gezicht dat om hulp vraagt. Zijn paper moet morgenochtend binnen en hij heeft, zoals meestal, nog geen letter geschreven.\n\n‘Kun jij het niet even voor me doen?’ vraagt hij, met de glimlach waarmee hij overal mee wegkomt. Ilse zou het in een uur kunnen afronden. Maar ze heeft zelf twee opdrachten liggen en dit is niet de eerste keer. Ze weet ook dat hij het haar nooit zou vergeven als ze nee zegt, en dat dit juist is waarom ze het zo moeilijk vindt.\n\nHij kijkt haar afwachtend aan. Helpt Ilse hem deze ene keer, stelt ze voor om samen te werken, of weigert ze?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "De keuze ligt bij Ilse alleen, in een directe vriendschapsrelatie."
+    },
+    "en": {
+      "titel": "Just Do It",
+      "verhaal": "Ron, popular and Ilse’s best friend for years, drops down next to her with a face that asks for help. His paper is due tomorrow morning and, as usual, he has not written a word.\n\n“Can’t you just do it for me?” he asks, with the smile he gets away with everything with. Ilse could finish it in an hour. But she has two assignments of her own, and this is not the first time. She also knows he would never forgive her if she says no, and that is exactly why she finds it so hard.\n\nHe looks at her expectantly. Does Ilse help him this one time, suggest working together, or refuse?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "The choice lies with Ilse alone, in a direct friendship."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/sl-10.jpg",
+      "altNl": "Studentenleven-situatie: Even doen",
+      "altEn": "Student life scene: Just Do It",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 121,
+      "woordenEn": 114,
+      "bron": "Studentenleven — v3 website (15 kaarten)",
+      "kaartNummer": "SL10",
+      "sectorColor": "#8E44AD",
+      "categorieEn": "STUDENT LIFE",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
+  },
+  {
+    "id": "sl-11",
+    "set": "studentenleven-v3",
+    "stap": 1,
+    "categorie": "studentenleven",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De ontgroening",
+      "verhaal": "Het introductieweekend van de studievereniging is bijna voorbij. Bestuurslid Noa ziet dat een eerstejaars, Jesse, steeds stiller wordt tijdens de laatste opdracht: te veel drank, te weinig slaap, een rij die niet naar huis mag.\n\nHet is een traditie van veertig jaar en oud-leden noemen het ‘bindend’. Maar Noa merkt dat niemand durft te zeggen dat het te ver gaat, zijzelf ook niet. Zelf liep ze drie jaar geleden precies dezelfde route, en ze weet nog hoe goed het voelde toen het achter de rug was.\n\nDe eerstejaars kijken naar haar voor het teken. Grijpt Noa in en stopt ze de opdracht, of laat ze de traditie voltooien?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "De vereniging, haar tradities en de verwachtingen van oud-leden spelen mee naast Noa’s eigen oordeel."
+    },
+    "en": {
+      "titel": "The Initiation",
+      "verhaal": "The introduction weekend of the student association is almost over. Board member Noa sees that a first-year, Jesse, is growing quieter and quieter during the last task: too much drink, too little sleep, a row that is not allowed to go home.\n\nIt is a forty-year tradition and alumni call it “bonding”. But Noa notices that nobody dares say it is going too far, herself included. Three years ago she went through exactly the same route, and she still remembers how good it felt when it was over.\n\nThe first-years look at her for the signal. Does Noa step in and stop the task, or let the tradition run its course?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "The association, its traditions and the expectations of alumni play a part alongside Noa’s own judgement."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/sl-11.jpg",
+      "altNl": "Studentenleven-situatie: De ontgroening",
+      "altEn": "Student life scene: The Initiation",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 108,
+      "woordenEn": 111,
+      "bron": "Studentenleven — v3 website (15 kaarten)",
+      "kaartNummer": "SL11",
+      "sectorColor": "#8E44AD",
+      "categorieEn": "STUDENT LIFE",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "sl-12",
+    "set": "studentenleven-v3",
+    "stap": 1,
+    "categorie": "studentenleven",
+    "complexiteit": "macro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De bijbaan",
+      "verhaal": "Mei studeert in Nederland, ver van huis, en werkt voor de huur in een magazijn. Haar visum staat een maximum aantal uren toe, maar het magazijn heeft haar nog drie shifts extra gegeven en betaalt contant.\n\nZe weet dat het niet mag. Zonder het extra geld kan ze de huur niet betalen en haar ouders kunnen niet meer sturen. Een studiegenoot raadt haar aan gewoon te zwijgen. Ze hoeft niet te kiezen tussen goed en slecht, maar tussen twee dingen die ze allebei nodig heeft.\n\nHet rooster ligt klaar voor volgende week. Neemt Mei de extra shifts aan, blijft ze binnen haar uren, of vraagt ze de opleiding om hulp?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★★  MACRO — systemisch",
+      "rechtvaardiging": "De kern ligt bij wet- en regelgeving voor internationale studenten; Mei zelf of één organisatie kan dit niet veranderen."
+    },
+    "en": {
+      "titel": "The Side Job",
+      "verhaal": "Mei studies in the Netherlands, far from home, and works in a warehouse to pay her rent. Her visa allows a maximum number of hours, but the warehouse has given her three extra shifts and pays in cash.\n\nShe knows it is not allowed. Without the extra money she cannot pay the rent, and her parents cannot send more. A fellow student advises her to just keep quiet. She does not have to choose between right and wrong, but between two things she needs equally.\n\nThe schedule is ready for next week. Does Mei accept the extra shifts, stay within her hours, or ask the programme for help?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★★  MACRO — systemic",
+      "rechtvaardiging": "The core lies in legislation and regulations for international students; Mei herself or a single organisation cannot change this."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/sl-12.jpg",
+      "altNl": "Studentenleven-situatie: De bijbaan",
+      "altEn": "Student life scene: The Side Job",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 110,
+      "woordenEn": 108,
+      "bron": "Studentenleven — v3 website (15 kaarten)",
+      "kaartNummer": "SL12",
+      "sectorColor": "#8E44AD",
+      "categorieEn": "STUDENT LIFE",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 3
+  },
+  {
+    "id": "sl-13",
+    "set": "studentenleven-v3",
+    "stap": 1,
+    "categorie": "studentenleven",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De kamergenoot",
+      "verhaal": "Bram hoort zijn huisgenoot Kees om drie uur ’s nachts nog typen. Hij haalt bijna niets meer uit zijn handen, eet nauwelijks en zegt dat hij ‘gewoon even door moet’ tot de deadline van het hoofdvak.\n\nBram ziet de uitputting, maar Kees heeft hem laten beloven niets tegen anderen te zeggen. De studieadviseur zou kunnen helpen, maar dan heeft Bram zijn belofte gebroken. Hij is zelf ook moe, maar zijn zorgen om Kees blijven hem wakker houden.\n\nKees valt aan zijn bureau bijna in slaap. Praat Bram met hem, stapt hij naar de studieadviseur, of houdt hij zijn belofte?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "Naast de vriendschap spelen de opleiding, deadlinecultuur en studieadviseur een rol."
+    },
+    "en": {
+      "titel": "The Housemate",
+      "verhaal": "Bram hears his housemate Kees still typing at three in the morning. He barely gets anything done, hardly eats, and says he “just has to keep going” until the deadline for his major course.\n\nBram sees the exhaustion, but Kees made him promise not to tell anyone. The study adviser could help, but then Bram would have broken his promise. He is tired himself, but his worries about Kees keep him awake.\n\nKees nearly falls asleep at his desk. Does Bram talk to him, go to the study adviser, or keep his promise?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "Besides the friendship, the programme, the deadline culture and the study adviser play a part."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/sl-13.jpg",
+      "altNl": "Studentenleven-situatie: De kamergenoot",
+      "altEn": "Student life scene: The Housemate",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 99,
+      "woordenEn": 93,
+      "bron": "Studentenleven — v3 website (15 kaarten)",
+      "kaartNummer": "SL13",
+      "sectorColor": "#8E44AD",
+      "categorieEn": "STUDENT LIFE",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "sl-14",
+    "set": "studentenleven-v3",
+    "stap": 1,
+    "categorie": "studentenleven",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De rekening",
+      "verhaal": "Na het etentje van de studiegroep komt de rekening. Zeynep ziet dat Daan zijn pinpas weer niet tevoorschijn haalt en roept dat hij ‘het later wel terugstuurt’. Het is de vierde keer dit semester.\n\nZe weet dat Daan thuis weinig geld heeft en zijn bijbaan kwijt is. Ze wil hem niet voor schut zetten. Maar zelf heeft ze ook niet veel, en anderen beginnen te kijken. Een vriend schuift al zijn stoel naar achteren om te gaan staan.\n\nIedereen wacht. Betaalt Zeynep zijn deel, vraagt ze hem voor de groep om geld, of regelt ze het straks onder vier ogen?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "Een persoonlijke keuze van Zeynep tussen vriendschap, eerlijkheid en haar eigen budget."
+    },
+    "en": {
+      "titel": "The Bill",
+      "verhaal": "After the study group’s dinner, the bill arrives. Zeynep sees that Daan again does not take out his debit card and calls out that he will “transfer it later”. It is the fourth time this semester.\n\nShe knows Daan has little money at home and has lost his side job. She does not want to embarrass him. But she does not have much herself, and others are starting to look. A friend is already pushing his chair back to stand up.\n\nEveryone is waiting. Does Zeynep pay his share, ask him in front of the group for the money, or sort it out later in private?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "A personal choice by Zeynep between friendship, fairness and her own budget."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/sl-14.jpg",
+      "altNl": "Studentenleven-situatie: De rekening",
+      "altEn": "Student life scene: The Bill",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 100,
+      "woordenEn": 106,
+      "bron": "Studentenleven — v3 website (15 kaarten)",
+      "kaartNummer": "SL14",
+      "sectorColor": "#8E44AD",
+      "categorieEn": "STUDENT LIFE",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
+  },
+  {
+    "id": "sl-15",
+    "set": "studentenleven-v3",
+    "stap": 1,
+    "categorie": "studentenleven",
+    "complexiteit": "macro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De kamer die niet bestaat",
+      "verhaal": "Priya vindt na maanden zoeken eindelijk een kamer in de stad. De huurprijs ligt ver boven wat de huurcommissie toelaat, het contract is ‘tijdelijk’ en de verhuurder wil dat ze zich niet inschrijft op het adres.\n\nZe weet dat het niet klopt. Maar er zijn tweehonderd reacties op elke kamer en haar bed op de bank van een vriendin loopt af. Haar studiegenoten betalen dezelfde prijzen en klagen er niet over. De verhuurder staat al te wachten en kijkt niet weg.\n\nMorgen moet ze tekenen. Tekent Priya, weigert ze, of meldt ze de verhuurder bij de gemeente?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★★  MACRO — systemisch",
+      "rechtvaardiging": "De woningnood en regels over huur en inschrijving liggen buiten het bereik van Priya of één organisatie."
+    },
+    "en": {
+      "titel": "The Room That Does Not Exist",
+      "verhaal": "After months of searching, Priya finally finds a room in the city. The rent is far above what the rent tribunal allows, the contract is “temporary”, and the landlord wants her not to register at the address.\n\nShe knows it is not right. But there are two hundred responses to every room, and her bed on a friend’s sofa runs out. Her fellow students pay the same prices and do not complain. The landlord is already waiting and does not look away.\n\nTomorrow she has to sign. Does Priya sign, refuse, or report the landlord to the municipality?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★★  MACRO — systemic",
+      "rechtvaardiging": "The housing shortage and the rules on rent and registration are beyond the reach of Priya or any single organisation."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/sl-15.jpg",
+      "altNl": "Studentenleven-situatie: De kamer die niet bestaat",
+      "altEn": "Student life scene: The Room That Does Not Exist",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 97,
+      "woordenEn": 98,
+      "bron": "Studentenleven — v3 website (15 kaarten)",
+      "kaartNummer": "SL15",
+      "sectorColor": "#8E44AD",
+      "categorieEn": "STUDENT LIFE",
       "tekstVersie": "3.0",
       "afbeeldingStatus": "v3",
       "project": "Lectoraat Ethisch Werken"

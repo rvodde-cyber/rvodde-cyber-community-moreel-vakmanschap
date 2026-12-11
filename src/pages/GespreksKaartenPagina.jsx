@@ -29,6 +29,7 @@ import toegepastePsychologieMeta from '../data/gesprekskaarten/toegepaste-psycho
 import managementMeta from '../data/gesprekskaarten/management-meta.json'
 import genderEnSeksualiteitMeta from '../data/gesprekskaarten/gender-en-seksualiteit-meta.json'
 import afkomstMeta from '../data/gesprekskaarten/afkomst-meta.json'
+import studentenlevenMeta from '../data/gesprekskaarten/studentenleven-meta.json'
 import etzPassendeZorgMeta from '../data/gesprekskaarten/etz-passende-zorg-meta.json'
 import { ATTRIBUTION_COLOR, resolveCardSetId, resolveCategorieSlug } from '../data/gesprekskaarten/constants'
 
@@ -234,6 +235,7 @@ export default function GespreksKaartenPagina() {
     { set: 'management-v3', meta: managementMeta },
     { set: 'gender-en-seksualiteit-v3', meta: genderEnSeksualiteitMeta },
     { set: 'afkomst-v3', meta: afkomstMeta },
+    { set: 'studentenleven-v3', meta: studentenlevenMeta },
   ].filter((block) => displayCards.some((card) => card.set === block.set))
   const passendeZorgLabel =
     t.gesprekskaart.filters?.categorieLabels?.['passende-zorg'] ?? 'Passende zorg'

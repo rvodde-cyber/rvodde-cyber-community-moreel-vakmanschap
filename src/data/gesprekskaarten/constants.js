@@ -16,6 +16,7 @@ export const CARD_SET_ORDER = [
   "management-v3",
   "gender-en-seksualiteit-v3",
   "afkomst-v3",
+  "studentenleven-v3",
   "passende-zorg",
   "nucleaire-geneeskunde",
   "onderzoeksintegriteit",
@@ -224,7 +225,7 @@ export const STANDARD_VRAGEN = {
 };
 
 /** Rough complexity for teaser import — review when editing cards */
-/** Sync met kaarten in set morele-moed-teaser (na #82: GK_MM_07–09, _11, _15) */
-export const TEASER_MOEILIJKHEID = [1, 1, 1, 1, 1];
+/** Sync met kaarten in set morele-moed-teaser (GK_MM_07–09, _11 na #82+#83) */
+export const TEASER_MOEILIJKHEID = [1, 1, 1, 1];
 
 export const TEASER_TAALNIVEAU = "B2";
