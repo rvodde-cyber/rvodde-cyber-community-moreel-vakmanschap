@@ -1,4 +1,8 @@
 node_modules/
+
+# Lokale import- en backupmappen (niet committen)
+_import/
+_archief/local-backup-Cursor_Gender_en_seksualiteit/
 dist/
 public/workshop/kaartenatelier/
 tools/kaartenatelier/_ref_extract/
