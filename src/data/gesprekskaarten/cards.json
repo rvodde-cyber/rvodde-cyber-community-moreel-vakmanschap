@@ -108,42 +108,6 @@
     }
   },
   {
-    "id": "GK_MM_10",
-    "set": "morele-moed-teaser",
-    "stap": 4,
-    "categorie": "diversiteit-inclusie",
-    "moeilijkheid": 1,
-    "complexiteit": "micro",
-    "taalniveau": "B2",
-    "status": "getest",
-    "nl": {
-      "titel": "De anonieme sollicitatie",
-      "verhaal": "Daniel bladert door de laatste stapel cv's voor de functie van teamleider, twee dossiers apart gelegd: Jan de Vries en Ahmed Khalil. Op papier zijn ze identiek — zelfde opleiding, zelfde jaren ervaring, vergelijkbare aanbevelingen. Toch merkt Daniel iets in zichzelf op zodra hij de namen leest: Jan voelt vertrouwd, iemand die 'past', terwijl Ahmed een lichte aarzeling oproept die hij niet meteen kan verklaren.\n\nHij kent de cijfers over onbewuste vooroordelen bij werving, heeft de training zelfs zelf gegeven aan nieuwe collega's. Zijn directeur wacht op zijn voordracht voor het gesprek van morgen, en de tijdsdruk laat weinig ruimte voor een uitgebreide herbeoordeling.\n\nDaniel weet dat als hij nu voor Jan kiest, hij nooit zeker zal weten of het om de kwalificaties ging of om dat vage gevoel van vertrouwdheid. Legt hij beide dossiers naast elkaar voor een collega, of vertrouwt hij op zijn eigen oordeel?",
-      "vraag1": "Wat zou jij doen en waarom?",
-      "vraag2": "Welke waarden zijn hier in het spel?"
-    },
-    "en": {
-      "titel": "The anonymous job application",
-      "verhaal": "Daniel leafs through the last pile of CVs for the team leader position, two files set apart: Jan de Vries and Ahmed Khalil. On paper they are identical: same education, same years of experience, similar references. Yet as soon as he reads the names, Daniel notices something in himself: Jan feels familiar, someone who \"fits\", while Ahmed triggers a slight hesitation he cannot immediately explain.\n\nHe knows the figures on unconscious bias in recruitment and has even given the training to new colleagues himself. His director is waiting for his recommendation for tomorrow's meeting, and the time pressure leaves little room for a thorough reassessment.\n\nDaniel knows that if he chooses Jan now, he will never be sure whether it was about the qualifications or about that vague feeling of familiarity. Does he put both files in front of a colleague, or trust his own judgement?",
-      "vraag1": "What would you do, and why?",
-      "vraag2": "What values are at stake here?"
-    },
-    "assets": {
-      "afbeelding": "/images/gesprekskaarten/GK_MM_10.png",
-      "fireflyPrompt": "A hiring manager sitting at a desk comparing two nearly identical resumes side by side, thoughtful conflicted expression, neutral office lighting.. Photorealistic, editorial photography style, natural lighting with slight drama, shallow depth of field, real people in authentic settings, no text, no graphics, no illustrations, cinematic composition, suitable for A5 print, portrait orientation 3:4, bottom 20% slightly dark or uncluttered for text overlay.",
-      "pdfNl": null,
-      "pdfEn": null
-    },
-    "meta": {
-      "woordenNl": 147,
-      "woordenEn": 146,
-      "bron": "v3-docx: DEI 1.  Anoniem.docx",
-      "tekstVersie": "3.0",
-      "afbeeldingStatus": "oud",
-      "sectorColor": "#27AE60"
-    }
-  },
-  {
     "id": "GK_MM_11",
     "set": "morele-moed-teaser",
     "stap": 4,
@@ -174,42 +138,6 @@
       "woordenNl": 145,
       "woordenEn": 143,
       "bron": "v3-docx: DEI 6. Grappen.docx",
-      "tekstVersie": "3.0",
-      "afbeeldingStatus": "oud",
-      "sectorColor": "#27AE60"
-    }
-  },
-  {
-    "id": "GK_MM_12",
-    "set": "morele-moed-teaser",
-    "stap": 4,
-    "categorie": "diversiteit-inclusie",
-    "moeilijkheid": 1,
-    "complexiteit": "micro",
-    "taalniveau": "B2",
-    "status": "getest",
-    "nl": {
-      "titel": "De gemengde relatie",
-      "verhaal": "Naomi ligt naast Malik op de bank, zijn arm om haar heen, en voelt zich zoals ze zich in maanden niet heeft gevoeld: gezien, op haar gemak, volledig zichzelf. Malik komt uit een andere cultuur en een ander geloof dan haar familie, iets waar ze niet bij stilstond totdat ze het haar ouders vertelde.\n\nSindsdien belt haar moeder om de dag met subtiele opmerkingen, en weigert haar vader Maliks naam uit te spreken. Het kerstdiner staat gepland, en haar moeder heeft al laten doorschemeren dat Malik daar 'nog niet bij past'.\n\nNaomi moet kiezen tussen twee dingen waar ze van houdt: de familie die haar opvoedde en de relatie die haar gelukkig maakt. Nodigt ze Malik toch uit, tegen de wens van haar ouders in, of wacht ze nog een jaar?",
-      "vraag1": "Wat zou jij doen en waarom?",
-      "vraag2": "Welke waarden zijn hier in het spel?"
-    },
-    "en": {
-      "titel": "The intercultural relationship",
-      "verhaal": "Naomi lies next to Malik on the sofa, his arm around her, feeling the way she has not felt in months: seen, at ease, completely herself. Malik comes from a different culture and a different faith than her family, something she did not think about until she told her parents.\n\nSince then her mother calls every other day with subtle remarks, and her father refuses to say Malik's name. The Christmas dinner is planned, and her mother has already hinted that Malik \"doesn't fit in there yet\".\n\nNaomi has to choose between two things she loves: the family that raised her and the relationship that makes her happy. Does she invite Malik anyway, against her parents' wishes, or wait another year?",
-      "vraag1": "What would you do, and why?",
-      "vraag2": "What values are at stake here?"
-    },
-    "assets": {
-      "afbeelding": "/images/gesprekskaarten/GK_MM_12.png",
-      "fireflyPrompt": "A young woman sitting close with her partner on a sofa, phone in hand showing a missed call from a family member, warm but tense home lighting.. Photorealistic, editorial photography style, natural lighting with slight drama, shallow depth of field, real people in authentic settings, no text, no graphics, no illustrations, cinematic composition, suitable for A5 print, portrait orientation 3:4, bottom 20% slightly dark or uncluttered for text overlay.",
-      "pdfNl": null,
-      "pdfEn": null
-    },
-    "meta": {
-      "woordenNl": 131,
-      "woordenEn": 121,
-      "bron": "v3-docx: DEI 7. Relatie.docx",
       "tekstVersie": "3.0",
       "afbeeldingStatus": "oud",
       "sectorColor": "#27AE60"

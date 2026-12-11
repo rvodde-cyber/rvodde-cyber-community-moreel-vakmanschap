@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T12:19:09.445Z",
-  "count": 298,
+  "generatedAt": "2026-12-11T12:49:01.513Z",
+  "count": 296,
   "cards": [
     {
       "id": "GK_MM_07",
@@ -51,22 +51,6 @@
       "fireflyPrompt": "A researcher in a lab coat standing at a lab bench reviewing data on a laptop, thoughtful conflicted expression, clinical laboratory lighting.. Photorealistic, editorial photography style, natural lighting with slight drama, shallow depth of field, real people in authentic settings, no text, no graphics, no illustrations, cinematic composition, suitable for A5 print, portrait orientation 3:4, bottom 20% slightly dark or uncluttered for text overlay."
     },
     {
-      "id": "GK_MM_10",
-      "set": "morele-moed-teaser",
-      "stap": 4,
-      "categorie": "diversiteit-inclusie",
-      "moeilijkheid": 1,
-      "complexiteit": "micro",
-      "taalniveau": "B2",
-      "status": "getest",
-      "titelNl": "De anonieme sollicitatie",
-      "titelEn": "The anonymous job application",
-      "woordenNl": 147,
-      "woordenEn": 146,
-      "heeftAfbeelding": true,
-      "fireflyPrompt": "A hiring manager sitting at a desk comparing two nearly identical resumes side by side, thoughtful conflicted expression, neutral office lighting.. Photorealistic, editorial photography style, natural lighting with slight drama, shallow depth of field, real people in authentic settings, no text, no graphics, no illustrations, cinematic composition, suitable for A5 print, portrait orientation 3:4, bottom 20% slightly dark or uncluttered for text overlay."
-    },
-    {
       "id": "GK_MM_11",
       "set": "morele-moed-teaser",
       "stap": 4,
@@ -81,22 +65,6 @@
       "woordenEn": 143,
       "heeftAfbeelding": true,
       "fireflyPrompt": "A young man standing in a circle of friends holding a beer at an outdoor gathering, uneasy expression while others laugh, warm evening light.. Photorealistic, editorial photography style, natural lighting with slight drama, shallow depth of field, real people in authentic settings, no text, no graphics, no illustrations, cinematic composition, suitable for A5 print, portrait orientation 3:4, bottom 20% slightly dark or uncluttered for text overlay."
-    },
-    {
-      "id": "GK_MM_12",
-      "set": "morele-moed-teaser",
-      "stap": 4,
-      "categorie": "diversiteit-inclusie",
-      "moeilijkheid": 1,
-      "complexiteit": "micro",
-      "taalniveau": "B2",
-      "status": "getest",
-      "titelNl": "De gemengde relatie",
-      "titelEn": "The intercultural relationship",
-      "woordenNl": 131,
-      "woordenEn": 121,
-      "heeftAfbeelding": true,
-      "fireflyPrompt": "A young woman sitting close with her partner on a sofa, phone in hand showing a missed call from a family member, warm but tense home lighting.. Photorealistic, editorial photography style, natural lighting with slight drama, shallow depth of field, real people in authentic settings, no text, no graphics, no illustrations, cinematic composition, suitable for A5 print, portrait orientation 3:4, bottom 20% slightly dark or uncluttered for text overlay."
     },
     {
       "id": "GK_MM_15",
