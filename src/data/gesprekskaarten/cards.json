@@ -12621,5 +12621,545 @@
       "project": "Lectoraat Ethisch Werken"
     },
     "moeilijkheid": 1
+  },
+  {
+    "id": "tn-01",
+    "set": "technologie-psychologie-v3",
+    "stap": 1,
+    "categorie": "technologie-en-psychologie",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Het kwetsbare segment",
+      "verhaal": "Noor, data-analist bij een groot socialemediaplatform, opent op maandagochtend de resultaten van test 4.17. Het model herkent gebruikers van vijftien tot negentien met somber gedrag: nachtelijk scrollen, woorden als ‘moe’ en ‘nutteloos’. Krijgen zij extra fitness- en lifestylecontent, dan blijven ze gemiddeld 23 minuten langer per dag. Teamlead Jeroen maakte er al een slide van: ‘Engagement-uplift bij kwetsbaar segment.’\n\nNoor scrolt door de ruwe data. Eén account valt op: een meisje dat om 03.12 uur een foto van haar ontbijt verwijdert en daarna veertig minuten video’s van anderen bekijkt. Nergens staat dat dit verboden is.\n\nOm tien uur begint het overleg. Jeroen vraagt of zij de toelichting wil geven. Wat zegt Noor?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "Noors waarden botsen met de KPI’s en de vergadercultuur van haar organisatie; team, leiding en jonge gebruikers hebben elk andere belangen."
+    },
+    "en": {
+      "titel": "The Vulnerable Segment",
+      "verhaal": "Noor, a data analyst at a large social media platform, opens the results of test 4.17 on Monday morning. The model identifies users aged fifteen to nineteen with low-mood behaviour: night-time scrolling, words like “tired” and “worthless”. If they receive extra fitness and lifestyle content, they stay an average of 23 minutes longer per day. Team lead Jeroen already made a slide of it: “Engagement uplift in vulnerable segment.”\n\nNoor scrolls through the raw data. One account stands out: a girl who deletes a photo of her breakfast at 03:12 and then watches other people’s videos for forty minutes. Nowhere does it say this is forbidden.\n\nThe meeting starts at ten. Jeroen asks whether she wants to give the explanation. What does Noor say?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "Noor’s values clash with the KPIs and meeting culture of her organisation; team, management and young users each have different interests."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/tn-01.jpg",
+      "altNl": "Technologie en psychologie-situatie: Het kwetsbare segment",
+      "altEn": "Technology and psychology scene: The Vulnerable Segment",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 112,
+      "woordenEn": 124,
+      "bron": "Technologie en psychologie — v3 website (12 kaarten)",
+      "kaartNummer": "TN1",
+      "sectorColor": "#1D4E89",
+      "categorieEn": "TECHNOLOGY AND PSYCHOLOGY",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "tn-02",
+    "set": "technologie-psychologie-v3",
+    "stap": 1,
+    "categorie": "technologie-en-psychologie",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "02.40 uur",
+      "verhaal": "Femke is regiebehandelaar bij een ggz-instelling in Eindhoven. Wie op de wachtlijst staat, krijgt toegang tot ‘Mira’, een AI-gesprekspartner die dag en nacht beschikbaar is. Wie met Mira praat, telt als ‘in begeleiding’; de wachttijd daalde van veertien naar zes weken.\n\nVanochtend leest Femke de samenvatting van Joost, 34, die in oktober een vriend verloor. Elke nacht praat hij met Mira, soms drie uur. ‘Jij bent de enige die echt luistert,’ schreef hij om 02.40 uur. Over zijn vriend heeft hij het al weken niet meer.\n\nFemke heeft volgende week één intakeplek vrij, en elf mensen op de lijst die nog niets hebben. Haar manager noemt Joost een succesverhaal. Wie krijgt de plek?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "Het beleid van de instelling (de chatbot telt als begeleiding) botst met Femkes professionele oordeel; schaarste en meerdere cliënten spelen mee."
+    },
+    "en": {
+      "titel": "02:40",
+      "verhaal": "Femke is a lead practitioner at a mental health institution in Eindhoven. Anyone on the waiting list gets access to “Mira”, an AI conversation partner available day and night. Anyone who talks to Mira counts as “in care”; the waiting time dropped from fourteen to six weeks.\n\nThis morning Femke reads the summary of Joost, 34, who lost a friend in October. Every night he talks to Mira, sometimes for three hours. “You are the only one who really listens,” he wrote at 02:40. He has not mentioned his friend for weeks.\n\nFemke has one intake place free next week, and eleven people on the list who have nothing yet. Her manager calls Joost a success story. Who gets the place?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "The institution’s policy (the chatbot counts as care) clashes with Femke’s professional judgement; scarcity and several clients play a part."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/tn-02.jpg",
+      "altNl": "Technologie en psychologie-situatie: 02.40 uur",
+      "altEn": "Technology and psychology scene: 02:40",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 113,
+      "woordenEn": 121,
+      "bron": "Technologie en psychologie — v3 website (12 kaarten)",
+      "kaartNummer": "TN2",
+      "sectorColor": "#1D4E89",
+      "categorieEn": "TECHNOLOGY AND PSYCHOLOGY",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "tn-03",
+    "set": "technologie-psychologie-v3",
+    "stap": 1,
+    "categorie": "technologie-en-psychologie",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Rood op het dashboard",
+      "verhaal": "Sander leidt negen klantadviseurs bij een verzekeraar in Tilburg. Sinds deze maand draait ‘VitaalWerk’, software die typritme, pauzes en schermtijd analyseert om stress te signaleren. De medewerkers gingen akkoord via een pop-up. Maandagochtend kleurt het tegeltje van Aylin rood: ‘gesprek aanbevolen’.\n\nAylin zelf zegt niets. Ze lacht in de koffiehoek, haalde het hoogste klanttevredenheidscijfer en zit elke dinsdagmiddag bij haar moeder in het ziekenhuis, iets wat Sander alleen weet omdat ze het ooit terloops vertelde.\n\nSpreekt hij haar aan, dan weet ze dat hij meekijkt. Doet hij niets en valt ze uit, dan stond hij in het systeem gewaarschuwd. HR wil vrijdag een terugkoppeling. Wat doet Sander?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "Organisatiesoftware en HR-verwachtingen dringen een persoonlijke leidinggevende relatie binnen; Sander, Aylin en HR hebben andere belangen."
+    },
+    "en": {
+      "titel": "Red on the Dashboard",
+      "verhaal": "Sander leads nine customer advisers at an insurer in Tilburg. Since this month ‘VitaalWerk’ has been running, software that analyses typing rhythm, breaks and screen time to detect stress. The employees agreed via a pop-up. On Monday morning Aylin’s tile turns red: “conversation recommended”.\n\nAylin herself says nothing. She laughs in the coffee corner, achieved the highest customer satisfaction score and visits her mother in hospital every Tuesday afternoon, something Sander only knows because she once mentioned it in passing.\n\nIf he speaks to her, she will know he is watching. If he does nothing and she drops out, he was warned in the system. HR wants feedback on Friday. What does Sander do?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "Organisational software and HR expectations intrude on a personal management relationship; Sander, Aylin and HR have different interests."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/tn-03.jpg",
+      "altNl": "Technologie en psychologie-situatie: Rood op het dashboard",
+      "altEn": "Technology and psychology scene: Red on the Dashboard",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 107,
+      "woordenEn": 114,
+      "bron": "Technologie en psychologie — v3 website (12 kaarten)",
+      "kaartNummer": "TN3",
+      "sectorColor": "#1D4E89",
+      "categorieEn": "TECHNOLOGY AND PSYCHOLOGY",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "tn-04",
+    "set": "technologie-psychologie-v3",
+    "stap": 1,
+    "categorie": "technologie-en-psychologie",
+    "complexiteit": "macro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "71 procent",
+      "verhaal": "Daniëlle is senior recruiter bij een ingenieursbureau. Voor de functie van projectleider zijn twee kandidaten over. Samuel Owusu maakte de beste indruk: scherp, rustig, met een referentie die hem ‘onmisbaar’ noemt. Maar de nieuwe selectietool analyseert ook de openbare online voetafdruk. Achter zijn naam staat een oranje label: ‘uitvalrisico 71% binnen drie jaar’.\n\nWaarop dat getal rust, kan de leverancier niet zeggen. Daniëlle vindt een blog van vier jaar geleden waarin Samuel schrijft over een burn-out en zijn herstel. Overrulen mag, maar alleen met schriftelijke motivatie, en haar directeur vroeg onlangs nog naar het hoge verzuim op haar afdeling.\n\nDe andere kandidaat heeft een groen label. Het besluit moet vandaag naar de directie. Wat doet Daniëlle?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★★  MACRO — systemisch",
+      "rechtvaardiging": "Gezondheidsvoorspelling in werving raakt aan de AVG, de Europese AI-verordening en gelijke behandeling; een ondoorzichtig model maakt een zuivere oplossing onmogelijk."
+    },
+    "en": {
+      "titel": "71 Percent",
+      "verhaal": "Daniëlle is a senior recruiter at an engineering firm. For the project manager position two candidates remain. Samuel Owusu made the best impression: sharp, calm, with a reference who calls him “indispensable”. But the new selection tool also analyses the public online footprint. Behind his name is an orange label: “attrition risk 71% within three years”.\n\nWhat that number is based on, the supplier cannot say. Daniëlle finds a blog from four years ago in which Samuel writes about a burn-out and his recovery. Overruling is allowed, but only with a written justification, and her director recently asked about the high absenteeism in her department.\n\nThe other candidate has a green label. The decision has to go to management today. What does Daniëlle do?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★★  MACRO — systemic",
+      "rechtvaardiging": "Health prediction in recruitment touches the GDPR, the European AI Act and equal treatment; an opaque model makes a clean solution impossible."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/tn-04.jpg",
+      "altNl": "Technologie en psychologie-situatie: 71 procent",
+      "altEn": "Technology and psychology scene: 71 Percent",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 116,
+      "woordenEn": 124,
+      "bron": "Technologie en psychologie — v3 website (12 kaarten)",
+      "kaartNummer": "TN4",
+      "sectorColor": "#1D4E89",
+      "categorieEn": "TECHNOLOGY AND PSYCHOLOGY",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 3
+  },
+  {
+    "id": "tn-05",
+    "set": "technologie-psychologie-v3",
+    "stap": 1,
+    "categorie": "technologie-en-psychologie",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De reeks van 212 dagen",
+      "verhaal": "Bas is productowner van een rekenapp op honderden basisscholen. Sinds de update met dagelijkse reeksen, verrassingskisten en een vlammetje dat dooft als je een dag mist, is het gebruik verdrievoudigd. Scholen en investeerders zijn enthousiast.\n\nVanmiddag leest Bas een mail van een moeder uit Breda. Haar dochter van negen oefent om kwart over elf nog sommen onder de dekens, in paniek om haar reeks van 212 dagen. ‘Ze huilt als de wifi hapert.’ In de data ziet hij steeds meer kinderen na tienen actief. Hun rekenscores stijgen.\n\nVoor maandag staat een nieuwe functie gepland: een gouden kist, alleen op zondag te openen. De CEO steekt zijn hoofd om de deur: ‘Alles op schema?’ Wat antwoordt Bas?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "Groeicijfers, investeerders en scholen als klant staan tegenover het welzijn van kinderen; Bas moet binnen zijn organisatie positie kiezen."
+    },
+    "en": {
+      "titel": "The 212-Day Streak",
+      "verhaal": "Bas is product owner of a maths app used in hundreds of primary schools. Since the update with daily streaks, surprise chests and a little flame that goes out if you miss a day, usage has tripled. Schools and investors are enthusiastic.\n\nThis afternoon Bas reads an email from a mother in Breda. Her nine-year-old daughter is still practising sums under the covers at a quarter past eleven, in a panic about her streak of 212 days. “She cries when the wifi stutters.” In the data he sees more and more children active after ten. Their maths scores are rising.\n\nFor Monday a new feature is planned: a golden chest that can only be opened on Sundays. The CEO sticks his head round the door: “Everything on schedule?” What does Bas answer?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "Growth figures, investors and schools as clients stand against children’s wellbeing; Bas has to take a position within his organisation."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/tn-05.jpg",
+      "altNl": "Technologie en psychologie-situatie: De reeks van 212 dagen",
+      "altEn": "Technology and psychology scene: The 212-Day Streak",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 116,
+      "woordenEn": 132,
+      "bron": "Technologie en psychologie — v3 website (12 kaarten)",
+      "kaartNummer": "TN5",
+      "sectorColor": "#1D4E89",
+      "categorieEn": "TECHNOLOGY AND PSYCHOLOGY",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "tn-06",
+    "set": "technologie-psychologie-v3",
+    "stap": 1,
+    "categorie": "technologie-en-psychologie",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Papa’s stem",
+      "verhaal": "Rania belt haar moeder elke avond om acht uur. Sinds haar vader in maart overleed, neemt haar moeder steeds later op. Vanavond hoort Rania op de achtergrond een lage, bekende stem: ‘Heb je je pillen al genomen, habibti?’ Het is haar vader, of eigenlijk de avatar die broer Sami liet maken van zijn spraakberichten en dertig jaar WhatsApp.\n\nHaar moeder praat er uren mee, over de buren, over vroeger in Aleppo. Ze lacht weer en slaapt beter. Maar het graf bezocht ze sinds de begrafenis niet meer.\n\nMorgen verloopt het proefabonnement, op Rania’s creditcard. Haar moeder vraagt of ze ‘papa’ mag houden. Rania staat bij het betaalscherm. Verlengen of opzeggen?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "Een directe afweging binnen één gezin tussen troost en loslaten; de betrokkenen zijn bekend en de gevolgen direct zichtbaar."
+    },
+    "en": {
+      "titel": "Dad’s Voice",
+      "verhaal": "Rania calls her mother every evening at eight. Since her father died in March, her mother has been picking up later and later. This evening Rania hears a low, familiar voice in the background: “Have you taken your pills yet, habibti?” It is her father, or rather the avatar her brother Sami had made from his voice messages and thirty years of WhatsApp.\n\nHer mother talks to it for hours, about the neighbours, about the old days in Aleppo. She laughs again and sleeps better. But she has not visited the grave since the funeral.\n\nTomorrow the trial subscription expires, on Rania’s credit card. Her mother asks whether she may keep “papa”. Rania stands at the payment screen. Renew or cancel?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "A direct weighing within one family between comfort and letting go; those involved are known and the consequences directly visible."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/tn-06.jpg",
+      "altNl": "Technologie en psychologie-situatie: Papa’s stem",
+      "altEn": "Technology and psychology scene: Dad’s Voice",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 110,
+      "woordenEn": 121,
+      "bron": "Technologie en psychologie — v3 website (12 kaarten)",
+      "kaartNummer": "TN6",
+      "sectorColor": "#1D4E89",
+      "categorieEn": "TECHNOLOGY AND PSYCHOLOGY",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
+  },
+  {
+    "id": "tn-07",
+    "set": "technologie-psychologie-v3",
+    "stap": 1,
+    "categorie": "technologie-en-psychologie",
+    "complexiteit": "macro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Tweeduizend waarheden",
+      "verhaal": "Thomas is campagnestrateeg bij een communicatiebureau dat deze verkiezingen een landelijke partij begeleidt. Software maakt van elke kiezer een psychologisch profiel: angstig, verontwaardigd, nostalgisch, rationeel. Voor elk profiel schrijft een taalmodel een eigen boodschap. Dezelfde kandidaat belooft de ene groep strengere handhaving, de andere ‘ruimte en vertrouwen’.\n\nDe juristen zien geen bezwaar. De resultaten zijn uitzonderlijk, vooral bij twijfelaars. Tijdens de lunch krijgt Thomas’ zus een advertentie die haar precies raakt, in woorden die hij gisteren goedkeurde: ‘Eindelijk iemand die het snapt,’ zegt ze.\n\nDe partij wil de inzet verdubbelen. De opdrachtbevestiging ligt op zijn bureau. Tekent Thomas?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★★  MACRO — systemisch",
+      "rechtvaardiging": "Psychografische microtargeting raakt aan democratie, Europese regels voor politieke reclame en het publieke debat; er is geen schone oplossing."
+    },
+    "en": {
+      "titel": "Two Thousand Truths",
+      "verhaal": "Thomas is a campaign strategist at a communications agency supporting a national party in these elections. Software turns every voter into a psychological profile: anxious, indignant, nostalgic, rational. For each profile a language model writes its own message. The same candidate promises one group stricter enforcement, another “space and trust”.\n\nThe lawyers see no objection. The results are exceptional, especially among undecided voters. At lunch Thomas’s sister receives an ad that hits her exactly, in words he approved yesterday: “Finally someone who gets it,” she says.\n\nThe party wants to double the spend. The assignment confirmation lies on his desk. Does Thomas sign?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★★  MACRO — systemic",
+      "rechtvaardiging": "Psychographic microtargeting touches democracy, European rules on political advertising and public debate; there is no clean solution."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/tn-07.jpg",
+      "altNl": "Technologie en psychologie-situatie: Tweeduizend waarheden",
+      "altEn": "Technology and psychology scene: Two Thousand Truths",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 98,
+      "woordenEn": 103,
+      "bron": "Technologie en psychologie — v3 website (12 kaarten)",
+      "kaartNummer": "TN7",
+      "sectorColor": "#1D4E89",
+      "categorieEn": "TECHNOLOGY AND PSYCHOLOGY",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 3
+  },
+  {
+    "id": "tn-08",
+    "set": "technologie-psychologie-v3",
+    "stap": 1,
+    "categorie": "technologie-en-psychologie",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Vijf seconden",
+      "verhaal": "Dewi is UX-ontwerper bij een streamingdienst. De opdracht voor deze sprint: de aftelklok naar de volgende aflevering gaat van tien naar vijf seconden, en na middernacht verdwijnt de vraag ‘Kijk je nog?’ helemaal. Tests laten zien dat de kijktijd per sessie met achttien procent stijgt.\n\nDewi kent het zelf: nog eentje om half een, wakker om zeven. Vorige week las ze een onderzoek naar slaaptekort bij jongvolwassenen waarin precies deze functies werden genoemd. Ze stuurde het naar haar productmanager. Hij antwoordde met een duimpje: ‘interessant, nemen we mee’.\n\nNiets is illegaal. De ontwerpen moeten morgen om negen uur klaar zijn. De knop staat nog op het scherm. Wat doet Dewi?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "Dewi’s professionele geweten staat tegenover sprintdoelen en de norm in haar team; de gebruiker is afwezig in het gesprek."
+    },
+    "en": {
+      "titel": "Five Seconds",
+      "verhaal": "Dewi is a UX designer at a streaming service. The assignment for this sprint: the countdown to the next episode goes from ten to five seconds, and after midnight the question “Are you still watching?” disappears completely. Tests show that viewing time per session rises by eighteen percent.\n\nDewi knows it herself: just one more at half past twelve, awake at seven. Last week she read a study on sleep deprivation in young adults that named exactly these features. She sent it to her product manager. He replied with a thumbs-up: “interesting, we’ll take it into account”.\n\nNothing is illegal. The designs have to be ready at nine tomorrow. The button is still on the screen. What does Dewi do?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "Dewi’s professional conscience stands against sprint goals and the norm in her team; the user is absent from the conversation."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/tn-08.jpg",
+      "altNl": "Technologie en psychologie-situatie: Vijf seconden",
+      "altEn": "Technology and psychology scene: Five Seconds",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 110,
+      "woordenEn": 120,
+      "bron": "Technologie en psychologie — v3 website (12 kaarten)",
+      "kaartNummer": "TN8",
+      "sectorColor": "#1D4E89",
+      "categorieEn": "TECHNOLOGY AND PSYCHOLOGY",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "tn-09",
+    "set": "technologie-psychologie-v3",
+    "stap": 1,
+    "categorie": "technologie-en-psychologie",
+    "complexiteit": "macro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Risicoscore 8",
+      "verhaal": "Sharon is jeugdbeschermer in een middelgrote gemeente. Elk nieuw dossier krijgt een risicoscore van een systeem dat is getraind op twintig jaar historische zaken. Het gezin Van Dijk, een moeder met drie kinderen, een uitkering, een wijk met veel meldingen, scoort 8 uit 10. Advies: uithuisplaatsing onderzoeken.\n\nSharon was er gisteren. De koelkast was leeg, maar de kinderen lachten en de oudste las trots zijn spreekbeurt voor. Haar eigen inschatting is een 4. Een collega fluistert dat het model gezinnen uit die wijk structureel hoger inschat; het systeem legt zichzelf niet uit.\n\nWie afwijkt, moet dat onderbouwen. Om half tien begint het teamoverleg. Sharon heeft haar aantekeningen en het getal. Welke legt ze op tafel?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★★  MACRO — systemisch",
+      "rechtvaardiging": "Algoritmische risicotaxatie in de jeugdbescherming raakt aan grondrechten, gezinsleven, discriminatie en publieke verantwoording."
+    },
+    "en": {
+      "titel": "Risk Score 8",
+      "verhaal": "Sharon is a child protection worker in a medium-sized municipality. Every new case receives a risk score from a system trained on twenty years of historical cases. The Van Dijk family, a mother with three children, a benefit, a neighbourhood with many reports, scores 8 out of 10. Advice: investigate out-of-home placement.\n\nSharon was there yesterday. The fridge was empty, but the children were laughing and the eldest proudly read out his presentation. Her own assessment is a 4. A colleague whispers that the model structurally rates families from that neighbourhood higher; the system does not explain itself.\n\nAnyone who deviates has to justify it. At half past nine the team meeting begins. Sharon has her notes and the number. Which does she put on the table?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★★  MACRO — systemic",
+      "rechtvaardiging": "Algorithmic risk assessment in child protection touches fundamental rights, family life, discrimination and public accountability."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/tn-09.jpg",
+      "altNl": "Technologie en psychologie-situatie: Risicoscore 8",
+      "altEn": "Technology and psychology scene: Risk Score 8",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 115,
+      "woordenEn": 127,
+      "bron": "Technologie en psychologie — v3 website (12 kaarten)",
+      "kaartNummer": "TN9",
+      "sectorColor": "#1D4E89",
+      "categorieEn": "TECHNOLOGY AND PSYCHOLOGY",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 3
+  },
+  {
+    "id": "tn-10",
+    "set": "technologie-psychologie-v3",
+    "stap": 1,
+    "categorie": "technologie-en-psychologie",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Doorgestuurd",
+      "verhaal": "Het is dinsdagavond, half twaalf. Jesse, tweedejaars bedrijfskunde, ligt op bed als de app van zijn projectgroep oplicht. Een video van groepsgenote Mei: ze staat op een feest en zegt dingen die ze nooit zou zeggen, over docenten en medestudenten. Haar stem, haar lach, het klopt bijna. Maar Jesse was vrijdag bij haar thuis om de presentatie af te maken; ze was die avond niet uit.\n\nBinnen tien minuten staan er zeventien lachende emoji’s onder. Iemand stuurt de video door naar een grotere studentengroep. Mei is sinds acht uur niet online geweest.\n\nMorgen om negen uur presenteren ze samen. Zijn duim hangt boven het scherm. Wat doet Jesse?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "Een directe, persoonlijke keuze tussen loyaliteit aan een groepsgenote en de dynamiek van de groep; de gevolgen zijn onmiddellijk."
+    },
+    "en": {
+      "titel": "Forwarded",
+      "verhaal": "It is Tuesday evening, half past eleven. Jesse, a second-year business student, is lying on his bed when his project group’s app lights up. A video of group member Mei: she is at a party and says things she would never say, about lecturers and fellow students. Her voice, her laugh, it is almost right. But Jesse was at her place on Friday to finish the presentation; she was not out that evening.\n\nWithin ten minutes there are seventeen laughing emojis underneath. Someone forwards the video to a larger student group. Mei has not been online since eight.\n\nTomorrow at nine they present together. His thumb hovers over the screen. What does Jesse do?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "A direct, personal choice between loyalty to a group member and the dynamics of the group; the consequences are immediate."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/tn-10.jpg",
+      "altNl": "Technologie en psychologie-situatie: Doorgestuurd",
+      "altEn": "Technology and psychology scene: Forwarded",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 108,
+      "woordenEn": 114,
+      "bron": "Technologie en psychologie — v3 website (12 kaarten)",
+      "kaartNummer": "TN10",
+      "sectorColor": "#1D4E89",
+      "categorieEn": "TECHNOLOGY AND PSYCHOLOGY",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
+  },
+  {
+    "id": "tn-11",
+    "set": "technologie-psychologie-v3",
+    "stap": 1,
+    "categorie": "technologie-en-psychologie",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Het piekmoment",
+      "verhaal": "Evelien is afdelingsmanager bij een gemeentelijke dienst. Haar team test zes weken ‘FlowTime’, software die per medewerker berekent wanneer iemand cognitief op zijn scherpst is en dan taken en herinneringen stuurt. De productiviteit steeg met twaalf procent. De directie wil het na de zomer invoeren voor alle vierhonderd medewerkers.\n\nIn de data ziet Evelien dat Kevins piekmoment tussen negen en elf uur ’s avonds ligt; hij reageert altijd binnen minuten. Hij vindt het ‘wel prettig’, zei hij, hij heeft ’s avonds sinds zijn scheiding toch niets beters te doen. Niemand verplicht hem, het systeem telt het niet als overwerk.\n\nMorgen levert Evelien haar evaluatie in. Eén vakje telt: aanbevelen, ja of nee. Wat kiest ze?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "Eveliens advies bepaalt of een organisatiebreed systeem wordt ingevoerd; directiewensen, welzijn en ‘instemming’ lopen door elkaar."
+    },
+    "en": {
+      "titel": "The Peak Moment",
+      "verhaal": "Evelien is a department manager at a municipal service. Her team is testing ‘FlowTime’ for six weeks, software that calculates for each employee when they are cognitively sharpest and then sends tasks and reminders. Productivity rose by twelve percent. Management wants to introduce it after the summer for all four hundred employees.\n\nIn the data Evelien sees that Kevin’s peak moment lies between nine and eleven in the evening; he always responds within minutes. He finds it “rather nice”, he said; since his divorce he has nothing better to do in the evenings anyway. Nobody forces him, and the system does not count it as overtime.\n\nTomorrow Evelien hands in her evaluation. One box counts: recommend, yes or no. What does she choose?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "Evelien’s advice determines whether an organisation-wide system is introduced; management wishes, wellbeing and “consent” are intertwined."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/tn-11.jpg",
+      "altNl": "Technologie en psychologie-situatie: Het piekmoment",
+      "altEn": "Technology and psychology scene: The Peak Moment",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 115,
+      "woordenEn": 123,
+      "bron": "Technologie en psychologie — v3 website (12 kaarten)",
+      "kaartNummer": "TN11",
+      "sectorColor": "#1D4E89",
+      "categorieEn": "TECHNOLOGY AND PSYCHOLOGY",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "tn-12",
+    "set": "technologie-psychologie-v3",
+    "stap": 1,
+    "categorie": "technologie-en-psychologie",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "Akkoord",
+      "verhaal": "Yasmin solliciteert al vier maanden. Vandaag zit ze aan de keukentafel voor de online assessment van een groot energiebedrijf, een traineeship waarvan ze al sinds haar tweede studiejaar droomt. Het eerste scherm vraagt toegang tot haar camera. Haar gezichtsuitdrukkingen en oogbewegingen worden geanalyseerd op ‘emotionele stabiliteit’. Toestemming is vrijwillig, maar zonder camera ‘kan de beoordeling onvolledig zijn’.\n\nYasmin las dat gezichtsherkenning vaker fouten maakt bij een donkere huid, en ze lacht nerveus als ze gespannen is. Een vriendin weigerde bij een ander bedrijf en hoorde nooit meer iets.\n\nHaar moeder zette thee en liep zachtjes de kamer uit. Nog vier minuten. De cursor staat boven ‘Akkoord’. Klikt Yasmin?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "Een persoonlijke keuze van één kandidaat met direct voelbare gevolgen; de kaart laat zien hoe een systeem de ruimte voor die keuze bepaalt."
+    },
+    "en": {
+      "titel": "Agree",
+      "verhaal": "Yasmin has been applying for jobs for four months. Today she sits at the kitchen table for the online assessment of a large energy company, a traineeship she has dreamed of since her second year of study. The first screen asks for access to her camera. Her facial expressions and eye movements will be analysed for “emotional stability”. Consent is voluntary, but without a camera “the assessment may be incomplete”.\n\nYasmin read that facial recognition makes more errors with dark skin, and she laughs nervously when she is tense. A friend refused at another company and never heard anything again.\n\nHer mother put down tea and quietly left the room. Four minutes left. The cursor hovers over “Agree”. Does Yasmin click?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "A personal choice by one candidate with immediately tangible consequences; the card shows how a system determines the room for that choice."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/tn-12.jpg",
+      "altNl": "Technologie en psychologie-situatie: Akkoord",
+      "altEn": "Technology and psychology scene: Agree",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 108,
+      "woordenEn": 121,
+      "bron": "Technologie en psychologie — v3 website (12 kaarten)",
+      "kaartNummer": "TN12",
+      "sectorColor": "#1D4E89",
+      "categorieEn": "TECHNOLOGY AND PSYCHOLOGY",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
   }
 ]

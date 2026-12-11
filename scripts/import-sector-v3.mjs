@@ -168,10 +168,25 @@ const PACK_CONFIG = {
     bron: "Social media — v3 website (15 kaarten)",
     cleanupIds: (id) => id === "GK_MM_13" || id === "GK_MM_14",
   },
+  "technologie-psychologie": {
+    packDir: "Cursor_Technologie en psychologie",
+    jsonFile: "cards_tn.json",
+    categorie: "technologie-en-psychologie",
+    set: "technologie-psychologie-v3",
+    stap: 1,
+    status: "getest",
+    categorieEn: "TECHNOLOGY AND PSYCHOLOGY",
+    useTitleAlt: true,
+    altSceneNl: "Technologie en psychologie-situatie",
+    altSceneEn: "Technology and psychology scene",
+    metaPath: path.join(root, "src/data/gesprekskaarten/technologie-en-psychologie-meta.json"),
+    bron: "Technologie en psychologie — v3 website (12 kaarten)",
+    cleanupIds: () => false,
+  },
 };
 
 const SECTOR_HELP =
-  "burgerschap|bestuurskunde|onderwijs|hbo-docenten|werk|social-media|neurodivergentie|mensen-met-een-beperking|toegepaste-psychologie|management|gender-en-seksualiteit";
+  "burgerschap|bestuurskunde|onderwijs|hbo-docenten|werk|social-media|neurodivergentie|mensen-met-een-beperking|toegepaste-psychologie|management|gender-en-seksualiteit|technologie-psychologie";
 
 function splitReflection(text) {
   const t = (text || "").trim();

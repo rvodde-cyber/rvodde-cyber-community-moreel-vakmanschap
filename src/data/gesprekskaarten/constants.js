@@ -15,6 +15,7 @@ export const CARD_SET_ORDER = [
   "toegepaste-psychologie-v3",
   "management-v3",
   "gender-en-seksualiteit-v3",
+  "technologie-psychologie-v3",
   "passende-zorg",
   "nucleaire-geneeskunde",
   "onderzoeksintegriteit",
@@ -66,6 +67,7 @@ export const CATEGORIE_SLUGS = [
   "toegepaste-psychologie",
   "management",
   "gender-en-seksualiteit",
+  "technologie-en-psychologie",
   "overheid",
   "hrm",
   "burgerschap",
@@ -109,6 +111,7 @@ export const CATEGORIE_KLEUREN = {
   hrm: "#3949AB",
   burgerschap: "#B5651D",
   bestuurskunde: "#1F3F66",
+  "technologie-en-psychologie": "#1D4E89",
 };
 
 export function getCategorieKleur(slug) {
@@ -178,6 +181,9 @@ export const CATEGORY_FROM_LEGACY = {
   "Gender en seksualiteit": "gender-en-seksualiteit",
   "Gender and sexuality": "gender-en-seksualiteit",
   "GENDER AND SEXUALITY": "gender-en-seksualiteit",
+  "Technologie en psychologie": "technologie-en-psychologie",
+  "Technology and psychology": "technologie-en-psychologie",
+  "TECHNOLOGY AND PSYCHOLOGY": "technologie-en-psychologie",
 };
 
 export const TEASER_SET = {
