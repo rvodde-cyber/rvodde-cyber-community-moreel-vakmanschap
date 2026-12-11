@@ -15,6 +15,12 @@ export const CARD_SET_ORDER = [
   "toegepaste-psychologie-v3",
   "management-v3",
   "gender-en-seksualiteit-v3",
+  "afkomst-v3",
+  "studentenleven-v3",
+  "diversiteit-in-de-zorg-v3",
+  "learning-lab-v3",
+  "lobbyisten-en-deelstaten-v3",
+  "technologie-en-psychologie-v3",
   "passende-zorg",
   "nucleaire-geneeskunde",
   "onderzoeksintegriteit",
@@ -66,6 +72,11 @@ export const CATEGORIE_SLUGS = [
   "toegepaste-psychologie",
   "management",
   "gender-en-seksualiteit",
+  "afkomst",
+  "diversiteit-in-de-zorg",
+  "learning-lab",
+  "lobbyisten-en-deelstaten",
+  "technologie-en-psychologie",
   "overheid",
   "hrm",
   "burgerschap",
@@ -96,10 +107,12 @@ export const CATEGORIE_KLEUREN = {
   "toegepaste-psychologie": "#7A5195",
   management: "#3D5A73",
   "gender-en-seksualiteit": "#D6457A",
+  afkomst: "#6D3B5E",
   werk: "#e05a1a",
   "dagelijks-leven": "#e0a01a",
   duurzaamheid: "#c0392b",
   "diversiteit-inclusie": "#27ae60",
+  "diversiteit-in-de-zorg": "#27ae60",
   "social-media": "#e8820a",
   studentenleven: "#8e44ad",
   zorg: "#0f6e56",
@@ -109,6 +122,9 @@ export const CATEGORIE_KLEUREN = {
   hrm: "#3949AB",
   burgerschap: "#B5651D",
   bestuurskunde: "#1F3F66",
+  "learning-lab": "#A84448",
+  "lobbyisten-en-deelstaten": "#00838F",
+  "technologie-en-psychologie": "#1D4E89",
 };
 
 export function getCategorieKleur(slug) {
@@ -178,6 +194,20 @@ export const CATEGORY_FROM_LEGACY = {
   "Gender en seksualiteit": "gender-en-seksualiteit",
   "Gender and sexuality": "gender-en-seksualiteit",
   "GENDER AND SEXUALITY": "gender-en-seksualiteit",
+  Afkomst: "afkomst",
+  Origin: "afkomst",
+  ORIGIN: "afkomst",
+  "Diversiteit in de zorg": "diversiteit-in-de-zorg",
+  "Diversity in healthcare": "diversiteit-in-de-zorg",
+  "DIVERSITY IN HEALTHCARE": "diversiteit-in-de-zorg",
+  "Learning Lab": "learning-lab",
+  "LEARNING LAB": "learning-lab",
+  "Lobbyisten en deelstaten": "lobbyisten-en-deelstaten",
+  "Lobbyists and member states": "lobbyisten-en-deelstaten",
+  "LOBBYISTS AND MEMBER STATES": "lobbyisten-en-deelstaten",
+  "Technologie en psychologie": "technologie-en-psychologie",
+  "Technology and psychology": "technologie-en-psychologie",
+  "TECHNOLOGY AND PSYCHOLOGY": "technologie-en-psychologie",
 };
 
 export const TEASER_SET = {
@@ -218,6 +248,7 @@ export const STANDARD_VRAGEN = {
 };
 
 /** Rough complexity for teaser import — review when editing cards */
-export const TEASER_MOEILIJKHEID = [2, 3, 1, 2, 2, 3, 3, 2, 3, 2, 2, 2, 1, 2, 2];
+/** Sync met kaarten in set morele-moed-teaser (GK_MM_07–09, _11 na #82+#83) */
+export const TEASER_MOEILIJKHEID = [1, 1, 1, 1];
 
 export const TEASER_TAALNIVEAU = "B2";
