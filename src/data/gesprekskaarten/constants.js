@@ -20,6 +20,7 @@ export const CARD_SET_ORDER = [
   "diversiteit-in-de-zorg-v3",
   "learning-lab-v3",
   "lobbyisten-en-deelstaten-v3",
+  "technologie-en-psychologie-v3",
   "passende-zorg",
   "nucleaire-geneeskunde",
   "onderzoeksintegriteit",
@@ -75,6 +76,7 @@ export const CATEGORIE_SLUGS = [
   "diversiteit-in-de-zorg",
   "learning-lab",
   "lobbyisten-en-deelstaten",
+  "technologie-en-psychologie",
   "overheid",
   "hrm",
   "burgerschap",
@@ -122,6 +124,7 @@ export const CATEGORIE_KLEUREN = {
   bestuurskunde: "#1F3F66",
   "learning-lab": "#A84448",
   "lobbyisten-en-deelstaten": "#00838F",
+  "technologie-en-psychologie": "#1D4E89",
 };
 
 export function getCategorieKleur(slug) {
@@ -202,6 +205,9 @@ export const CATEGORY_FROM_LEGACY = {
   "Lobbyisten en deelstaten": "lobbyisten-en-deelstaten",
   "Lobbyists and member states": "lobbyisten-en-deelstaten",
   "LOBBYISTS AND MEMBER STATES": "lobbyisten-en-deelstaten",
+  "Technologie en psychologie": "technologie-en-psychologie",
+  "Technology and psychology": "technologie-en-psychologie",
+  "TECHNOLOGY AND PSYCHOLOGY": "technologie-en-psychologie",
 };
 
 export const TEASER_SET = {

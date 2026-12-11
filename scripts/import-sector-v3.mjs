@@ -243,10 +243,25 @@ const PACK_CONFIG = {
     bron: "Lobbyisten en deelstaten — v3 website (20 kaarten)",
     cleanupIds: () => false,
   },
+  "technologie-psychologie": {
+    packDir: "Cursor_Technologie en psychologie",
+    jsonFile: "cards_tn.json",
+    categorie: "technologie-en-psychologie",
+    set: "technologie-en-psychologie-v3",
+    stap: 1,
+    status: "getest",
+    categorieEn: "TECHNOLOGY AND PSYCHOLOGY",
+    useTitleAlt: true,
+    altSceneNl: "Technologie en psychologie-situatie",
+    altSceneEn: "Technology and psychology scene",
+    metaPath: path.join(root, "src/data/gesprekskaarten/technologie-en-psychologie-meta.json"),
+    bron: "Technologie en psychologie — v3 website (12 kaarten)",
+    cleanupIds: () => false,
+  },
 };
 
 const SECTOR_HELP =
-  "burgerschap|bestuurskunde|onderwijs|hbo-docenten|werk|social-media|neurodivergentie|mensen-met-een-beperking|toegepaste-psychologie|management|gender-en-seksualiteit|afkomst|studentenleven|diversiteit-in-de-zorg|learning-lab|lobbyisten";
+  "burgerschap|bestuurskunde|onderwijs|hbo-docenten|werk|social-media|neurodivergentie|mensen-met-een-beperking|toegepaste-psychologie|management|gender-en-seksualiteit|afkomst|studentenleven|diversiteit-in-de-zorg|learning-lab|lobbyisten|technologie-psychologie";
 
 function splitReflection(text) {
   const t = (text || "").trim();

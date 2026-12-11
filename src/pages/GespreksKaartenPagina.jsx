@@ -33,6 +33,7 @@ import studentenlevenMeta from '../data/gesprekskaarten/studentenleven-meta.json
 import diversiteitInDeZorgMeta from '../data/gesprekskaarten/diversiteit-in-de-zorg-meta.json'
 import learningLabMeta from '../data/gesprekskaarten/learning-lab-meta.json'
 import lobbyistenEnDeelstatenMeta from '../data/gesprekskaarten/lobbyisten-en-deelstaten-meta.json'
+import technologieEnPsychologieMeta from '../data/gesprekskaarten/technologie-en-psychologie-meta.json'
 import etzPassendeZorgMeta from '../data/gesprekskaarten/etz-passende-zorg-meta.json'
 import { ATTRIBUTION_COLOR, resolveCardSetId, resolveCategorieSlug } from '../data/gesprekskaarten/constants'
 
@@ -242,6 +243,7 @@ export default function GespreksKaartenPagina() {
     { set: 'diversiteit-in-de-zorg-v3', meta: diversiteitInDeZorgMeta },
     { set: 'learning-lab-v3', meta: learningLabMeta },
     { set: 'lobbyisten-en-deelstaten-v3', meta: lobbyistenEnDeelstatenMeta },
+    { set: 'technologie-en-psychologie-v3', meta: technologieEnPsychologieMeta },
   ].filter((block) => displayCards.some((card) => card.set === block.set))
   const passendeZorgLabel =
     t.gesprekskaart.filters?.categorieLabels?.['passende-zorg'] ?? 'Passende zorg'
