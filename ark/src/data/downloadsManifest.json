@@ -7,14 +7,14 @@
         "label": "Printset studenten (PDF)",
         "type": "PDF",
         "size": "2,7 MB",
-        "sizeBytes": 2832365
+        "sizeBytes": 2831635
       },
       {
         "href": "/downloads/werkbladen/MV_106/ARK_Printset_Docent_v5.3.pdf",
         "label": "Printset docent (PDF)",
         "type": "PDF",
         "size": "3,4 MB",
-        "sizeBytes": 3602478
+        "sizeBytes": 3601093
       }
     ]
   },
@@ -26,56 +26,56 @@
         "label": "Werkblad 1 — De Laatste Poort (Word)",
         "type": "Word",
         "size": "166 KB",
-        "sizeBytes": 169734
+        "sizeBytes": 169668
       },
       {
         "href": "/downloads/werkbladen/MV_106/ARK_Werkblad1_DeLaatstePoort_studentenversie.pdf",
         "label": "Werkblad 1 — De Laatste Poort (PDF)",
         "type": "PDF",
         "size": "304 KB",
-        "sizeBytes": 311292
+        "sizeBytes": 310985
       },
       {
         "href": "/downloads/werkbladen/MV_106/ARK_Werkblad2_Drukverlies_studentenversie.docx",
         "label": "Werkblad 2 — Drukverlies (Word)",
         "type": "Word",
         "size": "153 KB",
-        "sizeBytes": 156239
+        "sizeBytes": 156176
       },
       {
         "href": "/downloads/werkbladen/MV_106/ARK_Werkblad2_Drukverlies_studentenversie.pdf",
         "label": "Werkblad 2 — Drukverlies (PDF)",
         "type": "PDF",
         "size": "300 KB",
-        "sizeBytes": 307685
+        "sizeBytes": 307366
       },
       {
         "href": "/downloads/werkbladen/MV_106/ARK_Werkblad3_HetGewichtVanNamen_studentenversie.docx",
         "label": "Werkblad 3 — Het Gewicht van Namen (Word)",
         "type": "Word",
         "size": "217 KB",
-        "sizeBytes": 222573
+        "sizeBytes": 222507
       },
       {
         "href": "/downloads/werkbladen/MV_106/ARK_Werkblad3_HetGewichtVanNamen_studentenversie.pdf",
         "label": "Werkblad 3 — Het Gewicht van Namen (PDF)",
         "type": "PDF",
-        "size": "367 KB",
-        "sizeBytes": 375314
+        "size": "366 KB",
+        "sizeBytes": 374995
       },
       {
         "href": "/downloads/werkbladen/MV_106/ARK_Werkblad4_DeFoundersSelectie_studentenversie.docx",
         "label": "Werkblad 4 — De Founders-selectie (Word)",
         "type": "Word",
         "size": "125 KB",
-        "sizeBytes": 128199
+        "sizeBytes": 128130
       },
       {
         "href": "/downloads/werkbladen/MV_106/ARK_Werkblad4_DeFoundersSelectie_studentenversie.pdf",
         "label": "Werkblad 4 — De Founders-selectie (PDF)",
         "type": "PDF",
-        "size": "251 KB",
-        "sizeBytes": 256805
+        "size": "250 KB",
+        "sizeBytes": 256400
       }
     ]
   },
@@ -87,14 +87,14 @@
         "label": "Alle werkbladen student (Word)",
         "type": "Word",
         "size": "629 KB",
-        "sizeBytes": 644131
+        "sizeBytes": 643997
       },
       {
         "href": "/downloads/werkbladen/MV_106/ARK_Werkbladen_1-4_studentenversie.pdf",
         "label": "Alle werkbladen student (PDF)",
         "type": "PDF",
         "size": "1,0 MB",
-        "sizeBytes": 1091174
+        "sizeBytes": 1090304
       }
     ]
   },
@@ -106,14 +106,14 @@
         "label": "Docentenversie (Word)",
         "type": "Word",
         "size": "634 KB",
-        "sizeBytes": 648943
+        "sizeBytes": 648817
       },
       {
         "href": "/downloads/werkbladen/MV_106/ARK_Werkbladen_1-4_docentenversie.pdf",
         "label": "Docentenversie (PDF)",
         "type": "PDF",
         "size": "1,1 MB",
-        "sizeBytes": 1127163
+        "sizeBytes": 1126205
       }
     ]
   },
@@ -125,14 +125,14 @@
         "label": "Docentenhandleiding (Word)",
         "type": "Word",
         "size": "171 KB",
-        "sizeBytes": 175481
+        "sizeBytes": 175364
       },
       {
         "href": "/downloads/werkbladen/MV_106/ARK_Docentenhandleiding.pdf",
         "label": "Docentenhandleiding (PDF)",
         "type": "PDF",
         "size": "368 KB",
-        "sizeBytes": 377304
+        "sizeBytes": 376597
       }
     ]
   }
