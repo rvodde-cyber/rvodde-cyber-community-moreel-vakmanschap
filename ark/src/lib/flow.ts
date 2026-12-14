@@ -2,24 +2,20 @@ import type { FasePanel, Step, VariantKey } from '../types/ark'
 import { getVariant } from './content'
 
 function fasePanels(faseNummer: number): FasePanel[] {
-  const base: FasePanel[] = ['verhaal']
+  const verhaal: FasePanel[] = ['verhaalBeeld', 'verhaalStem', 'verhaalSlot']
   if (faseNummer === 1) {
-    base.push('kandidaten', 'opdracht', 'configuratie', 'ethischeKern', 'reflectie')
-    return base
+    return [...verhaal, 'kandidaten', 'opdracht', 'configuratie', 'ethischeKern', 'reflectie']
   }
   if (faseNummer === 2) {
-    base.push('teruglees', 'opdracht', 'ethischeKern', 'reflectie')
-    return base
+    return [...verhaal, 'teruglees', 'opdracht', 'ethischeKern', 'reflectie']
   }
   if (faseNummer === 3) {
-    base.push('stilte', 'opdracht', 'ethischeKern', 'reflectie')
-    return base
+    return [...verhaal, 'stilte', 'opdracht', 'ethischeKern', 'reflectie']
   }
   if (faseNummer === 4) {
-    base.push('opdracht', 'ethischeKern', 'reflectie', 'epiloog')
-    return base
+    return [...verhaal, 'opdracht', 'ethischeKern', 'reflectie', 'epiloog']
   }
-  return [...base, 'opdracht', 'ethischeKern', 'reflectie']
+  return [...verhaal, 'opdracht', 'ethischeKern', 'reflectie']
 }
 
 export function buildStepList(variant: VariantKey): Step[] {
@@ -48,5 +44,28 @@ export function stepLabel(step: Step): string {
   if (step.kind === 'pauze') return 'Pauze'
   if (step.kind === 'eindeLes1') return 'Einde les 1'
   if (step.kind === 'debrief') return 'Nabespreking'
-  return `Fase ${step.faseNummer} · ${step.panel}`
+  if (step.kind === 'fase') {
+    const panelLabels: Partial<Record<FasePanel, string>> = {
+      verhaalBeeld: 'Verhaal',
+      verhaalStem: 'Systeemstem',
+      verhaalSlot: 'Verhaal (slot)',
+    }
+    const p = panelLabels[step.panel] ?? step.panel
+    return `Fase ${step.faseNummer} · ${p}`
+  }
+  return '—'
+}
+
+export function variantDetails(variant: VariantKey): string {
+  const v = getVariant(variant)
+  const f = v.fases.join(', ')
+  const extra: string[] = []
+  if ('pauzeNaFase' in v && v.pauzeNaFase) {
+    extra.push(`pauze na fase ${v.pauzeNaFase}`)
+  }
+  if ('lesgrensNaFase' in v && v.lesgrensNaFase) {
+    extra.push(`einde les 1 na fase ${v.lesgrensNaFase}`)
+  }
+  const suffix = extra.length ? ` · ${extra.join(' · ')}` : ''
+  return `Fasen: ${f}${suffix}`
 }

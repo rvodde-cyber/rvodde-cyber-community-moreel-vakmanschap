@@ -23,6 +23,7 @@ export interface SessiePersist {
   teamConfigs: Record<number, TeamConfig>
   escalatieGetrokken: number[]
   epiloogGetoond: boolean
+  pauzeEndsAt: number | null
   timer: {
     running: boolean
     endsAt: number | null
@@ -40,7 +41,9 @@ export type Step =
   | { kind: 'debrief' }
 
 export type FasePanel =
-  | 'verhaal'
+  | 'verhaalBeeld'
+  | 'verhaalStem'
+  | 'verhaalSlot'
   | 'kandidaten'
   | 'configuratie'
   | 'teruglees'

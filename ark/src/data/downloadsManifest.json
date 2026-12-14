@@ -1,0 +1,139 @@
+[
+  {
+    "titel": "Printsets",
+    "items": [
+      {
+        "href": "/downloads/werkbladen/MV_106/ARK_Printset_Studenten_v5.2.pdf",
+        "label": "Printset studenten (PDF)",
+        "type": "PDF",
+        "size": "2,6 MB",
+        "sizeBytes": 2764493
+      },
+      {
+        "href": "/downloads/werkbladen/MV_106/ARK_Printset_Docent_v5.2.pdf",
+        "label": "Printset docent (PDF)",
+        "type": "PDF",
+        "size": "3,4 MB",
+        "sizeBytes": 3543068
+      }
+    ]
+  },
+  {
+    "titel": "Werkbladen 1 tot en met 4, studentenversie (PDF en Word)",
+    "items": [
+      {
+        "href": "/downloads/werkbladen/MV_106/ARK_Werkblad1_DeLaatstePoort_studentenversie.docx",
+        "label": "Werkblad 1 — De Laatste Poort (Word)",
+        "type": "Word",
+        "size": "202 KB",
+        "sizeBytes": 207236
+      },
+      {
+        "href": "/downloads/werkbladen/MV_106/ARK_Werkblad1_DeLaatstePoort_studentenversie.pdf",
+        "label": "Werkblad 1 — De Laatste Poort (PDF)",
+        "type": "PDF",
+        "size": "311 KB",
+        "sizeBytes": 318202
+      },
+      {
+        "href": "/downloads/werkbladen/MV_106/ARK_Werkblad2_Drukverlies_studentenversie.docx",
+        "label": "Werkblad 2 — Drukverlies (Word)",
+        "type": "Word",
+        "size": "189 KB",
+        "sizeBytes": 193741
+      },
+      {
+        "href": "/downloads/werkbladen/MV_106/ARK_Werkblad2_Drukverlies_studentenversie.pdf",
+        "label": "Werkblad 2 — Drukverlies (PDF)",
+        "type": "PDF",
+        "size": "307 KB",
+        "sizeBytes": 314604
+      },
+      {
+        "href": "/downloads/werkbladen/MV_106/ARK_Werkblad3_HetGewichtVanNamen_studentenversie.docx",
+        "label": "Werkblad 3 — Het Gewicht van Namen (Word)",
+        "type": "Word",
+        "size": "254 KB",
+        "sizeBytes": 260075
+      },
+      {
+        "href": "/downloads/werkbladen/MV_106/ARK_Werkblad3_HetGewichtVanNamen_studentenversie.pdf",
+        "label": "Werkblad 3 — Het Gewicht van Namen (PDF)",
+        "type": "PDF",
+        "size": "373 KB",
+        "sizeBytes": 382233
+      },
+      {
+        "href": "/downloads/werkbladen/MV_106/ARK_Werkblad4_DeFoundersSelectie_studentenversie.docx",
+        "label": "Werkblad 4 — De Founders-selectie (Word)",
+        "type": "Word",
+        "size": "162 KB",
+        "sizeBytes": 165701
+      },
+      {
+        "href": "/downloads/werkbladen/MV_106/ARK_Werkblad4_DeFoundersSelectie_studentenversie.pdf",
+        "label": "Werkblad 4 — De Founders-selectie (PDF)",
+        "type": "PDF",
+        "size": "258 KB",
+        "sizeBytes": 263741
+      }
+    ]
+  },
+  {
+    "titel": "Alle werkbladen in één document, studentenversie (PDF en Word)",
+    "items": [
+      {
+        "href": "/downloads/werkbladen/MV_106/ARK_Werkbladen_1-4_studentenversie.docx",
+        "label": "Alle werkbladen student (Word)",
+        "type": "Word",
+        "size": "666 KB",
+        "sizeBytes": 681633
+      },
+      {
+        "href": "/downloads/werkbladen/MV_106/ARK_Werkbladen_1-4_studentenversie.pdf",
+        "label": "Alle werkbladen student (PDF)",
+        "type": "PDF",
+        "size": "1,0 MB",
+        "sizeBytes": 1098618
+      }
+    ]
+  },
+  {
+    "titel": "Docentenversie met docentnotities (PDF en Word)",
+    "items": [
+      {
+        "href": "/downloads/werkbladen/MV_106/ARK_Werkbladen_1-4_docentenversie.docx",
+        "label": "Docentenversie (Word)",
+        "type": "Word",
+        "size": "670 KB",
+        "sizeBytes": 686551
+      },
+      {
+        "href": "/downloads/werkbladen/MV_106/ARK_Werkbladen_1-4_docentenversie.pdf",
+        "label": "Docentenversie (PDF)",
+        "type": "PDF",
+        "size": "1,1 MB",
+        "sizeBytes": 1135427
+      }
+    ]
+  },
+  {
+    "titel": "Docentenhandleiding met observatorformulier (PDF en Word)",
+    "items": [
+      {
+        "href": "/downloads/werkbladen/MV_106/ARK_Docentenhandleiding.docx",
+        "label": "Docentenhandleiding (Word)",
+        "type": "Word",
+        "size": "208 KB",
+        "sizeBytes": 212913
+      },
+      {
+        "href": "/downloads/werkbladen/MV_106/ARK_Docentenhandleiding.pdf",
+        "label": "Docentenhandleiding (PDF)",
+        "type": "PDF",
+        "size": "375 KB",
+        "sizeBytes": 384496
+      }
+    ]
+  }
+]

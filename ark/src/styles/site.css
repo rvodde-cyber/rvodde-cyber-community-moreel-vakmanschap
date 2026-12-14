@@ -120,3 +120,8 @@
   letter-spacing: 0.06em;
   color: var(--secundair);
 }
+
+.site-muted {
+  font-size: 0.9rem;
+  color: var(--secundair);
+}

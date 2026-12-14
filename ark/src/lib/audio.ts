@@ -2,15 +2,30 @@ let ctx: AudioContext | null = null
 let humOsc: OscillatorNode | null = null
 let humGain: GainNode | null = null
 let noiseNode: AudioBufferSourceNode | null = null
-let noiseGain: GainNode | null = null
+let sfeerEnabled = false
 
-function getCtx(): AudioContext {
+export function setSfeerEnabled(enabled: boolean): void {
+  sfeerEnabled = enabled
+  if (!enabled) {
+    stopSfeerlaag()
+    stopStilteRuis()
+  }
+}
+
+export function isSfeerEnabled(): boolean {
+  return sfeerEnabled
+}
+
+function getCtx(): AudioContext | null {
+  if (!sfeerEnabled) return null
   if (!ctx) ctx = new AudioContext()
   return ctx
 }
 
 export async function startSfeerlaag(): Promise<void> {
+  if (!sfeerEnabled) return
   const c = getCtx()
+  if (!c) return
   if (c.state === 'suspended') await c.resume()
 
   if (!humOsc) {
@@ -37,13 +52,17 @@ export function stopSfeerlaag(): void {
     humGain?.disconnect()
     humOsc = null
     humGain = null
-    noiseNode?.stop()
-    noiseNode = null
   }, 1100)
+  if (!sfeerEnabled) {
+    ctx?.close().catch(() => undefined)
+    ctx = null
+  }
 }
 
 export function intercomRuis(): void {
+  if (!sfeerEnabled) return
   const c = getCtx()
+  if (!c) return
   const bufferSize = c.sampleRate * 0.5
   const buffer = c.createBuffer(1, bufferSize, c.sampleRate)
   const data = buffer.getChannelData(0)
@@ -60,7 +79,9 @@ export function intercomRuis(): void {
 }
 
 export function stilteRuis(): void {
+  if (!sfeerEnabled) return
   const c = getCtx()
+  if (!c) return
   const bufferSize = c.sampleRate * 2
   const buffer = c.createBuffer(1, bufferSize, c.sampleRate)
   const data = buffer.getChannelData(0)
@@ -69,7 +90,7 @@ export function stilteRuis(): void {
   }
   noiseNode?.stop()
   noiseNode = c.createBufferSource()
-  noiseGain = c.createGain()
+  const noiseGain = c.createGain()
   noiseGain.gain.value = 0.08
   noiseNode.buffer = buffer
   noiseNode.loop = true

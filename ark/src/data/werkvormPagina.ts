@@ -68,6 +68,6 @@ export const werkvormPagina = {
     licentieUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.nl',
     browserNote: 'De sessie-app slaat niets op buiten je eigen browser.',
   },
-  terugkoppeling: 'Heb je A.R.K. gegeven? Laat via het contactformulier weten wat werkte en wat niet.',
+  terugkoppeling: `Heb je ${WERKVORM_NAAM} gegeven? Laat weten wat werkte en wat niet via e-mail.`,
   varianten: content.varianten,
 }

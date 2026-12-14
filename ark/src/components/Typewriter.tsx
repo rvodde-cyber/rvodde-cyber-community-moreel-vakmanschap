@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 
 type Props = {
   text: string
@@ -10,11 +10,13 @@ export function Typewriter({ text, onComplete }: Props) {
     typeof window !== 'undefined' &&
     window.matchMedia('(prefers-reduced-motion: reduce)').matches
   const [visible, setVisible] = useState(reduced ? text.length : 0)
+  const onCompleteRef = useRef(onComplete)
+  onCompleteRef.current = onComplete
 
   useEffect(() => {
     if (reduced) {
       setVisible(text.length)
-      onComplete?.()
+      onCompleteRef.current?.()
       return
     }
     setVisible(0)
@@ -24,11 +26,11 @@ export function Typewriter({ text, onComplete }: Props) {
       setVisible(i)
       if (i >= text.length) {
         window.clearInterval(id)
-        onComplete?.()
+        onCompleteRef.current?.()
       }
     }, 18)
     return () => window.clearInterval(id)
-  }, [text, reduced, onComplete])
+  }, [text, reduced])
 
   return (
     <span>

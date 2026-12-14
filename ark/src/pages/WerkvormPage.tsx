@@ -1,36 +1,12 @@
-import { MV_ID, WERKVORM_VOLUIT } from '../config'
+import { CONTACT_EMAIL, FASE_ALT, WERKVORM_VOLUIT } from '../config'
 import { werkvormPagina as p } from '../data/werkvormPagina'
+import downloadGroups from '../data/downloadsManifest.json'
 import { imageUrl } from '../lib/content'
+import { variantDetails } from '../lib/flow'
 
 const HOME = 'https://moreelvakmanschap.nl'
-const CONTACT = 'https://moreelvakmanschap.nl/contact'
-
-function downloadFiles(): { name: string; href: string }[] {
-  const base = `/downloads/werkbladen/${MV_ID}/`
-  const names = [
-    'ARK_Printset_Studenten_v5.2.pdf',
-    'ARK_Printset_Docent_v5.2.pdf',
-    'ARK_Werkblad1_DeLaatstePoort_studentenversie.docx',
-    'ARK_Werkblad1_DeLaatstePoort_studentenversie.pdf',
-    'ARK_Werkblad2_Drukverlies_studentenversie.docx',
-    'ARK_Werkblad2_Drukverlies_studentenversie.pdf',
-    'ARK_Werkblad3_HetGewichtVanNamen_studentenversie.docx',
-    'ARK_Werkblad3_HetGewichtVanNamen_studentenversie.pdf',
-    'ARK_Werkblad4_DeFoundersSelectie_studentenversie.docx',
-    'ARK_Werkblad4_DeFoundersSelectie_studentenversie.pdf',
-    'ARK_Werkbladen_1-4_studentenversie.docx',
-    'ARK_Werkbladen_1-4_studentenversie.pdf',
-    'ARK_Werkbladen_1-4_docentenversie.docx',
-    'ARK_Werkbladen_1-4_docentenversie.pdf',
-    'ARK_Docentenhandleiding.docx',
-    'ARK_Docentenhandleiding.pdf',
-  ]
-  return names.map((name) => ({ name, href: base + name }))
-}
 
 export function WerkvormPage() {
-  const downloads = downloadFiles()
-
   return (
     <div className="site-root">
       <header className="site-header">
@@ -39,7 +15,7 @@ export function WerkvormPage() {
       </header>
       <main className="site-main">
         <section className="site-hero">
-          <img src={imageUrl('fase-1.jpg')} alt="" width={1600} height={900} />
+          <img src={imageUrl('fase-1.jpg')} alt={FASE_ALT[1]} width={1600} height={900} />
           <h1>{p.titel}</h1>
           <p>{p.pitch}</p>
         </section>
@@ -83,6 +59,8 @@ export function WerkvormPage() {
             {Object.entries(p.varianten).map(([key, v]) => (
               <li key={key}>
                 <strong>{v.label}</strong>
+                <br />
+                <span className="site-muted">{variantDetails(key as keyof typeof p.varianten)}</span>
               </li>
             ))}
           </ul>
@@ -101,9 +79,9 @@ export function WerkvormPage() {
         <section className="site-card">
           <h2>Verloop</h2>
           <div className="fase-kaarten">
-            {p.verloop.map((row) => (
+            {p.verloop.map((row, i) => (
               <article key={row.fase} className="fase-kaart">
-                <img src={imageUrl(row.beeld)} alt="" loading="lazy" />
+                <img src={imageUrl(row.beeld)} alt={FASE_ALT[i + 1]} loading="lazy" />
                 <p className="model">{row.model}</p>
                 <h3>{row.fase}</h3>
                 <p>{row.zin}</p>
@@ -127,24 +105,26 @@ export function WerkvormPage() {
 
         <section className="site-card">
           <h2>Downloads</h2>
-          <ul>
-            {p.downloadsIntro.map((d) => (
-              <li key={d}>{d}</li>
-            ))}
-          </ul>
-          <ul style={{ marginTop: '1rem' }}>
-            {downloads.map((f) => (
-              <li key={f.name}>
-                <a href={f.href}>{f.name}</a>
-              </li>
-            ))}
-          </ul>
+          {downloadGroups.map((group) => (
+            <div key={group.titel} style={{ marginTop: '1rem' }}>
+              <h3>{group.titel}</h3>
+              <ul>
+                {group.items.map((item) => (
+                  <li key={item.href}>
+                    <a href={item.href}>
+                      {item.label} — {item.type} · {item.size}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
         </section>
 
         <section className="site-card">
           <h2>Sessie-app</h2>
           <p>{p.sessieApp}</p>
-          <a className="site-cta" href="sessie" target="_blank" rel="noopener noreferrer">
+          <a className="site-cta" href="/ark/sessie" target="_blank" rel="noopener noreferrer">
             Start de sessie-app
           </a>
         </section>
@@ -164,9 +144,7 @@ export function WerkvormPage() {
           <h2>Terugkoppeling</h2>
           <p>
             {p.terugkoppeling}{' '}
-            <a href={CONTACT} target="_blank" rel="noopener noreferrer">
-              Contactformulier
-            </a>
+            <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
           </p>
         </section>
       </main>
