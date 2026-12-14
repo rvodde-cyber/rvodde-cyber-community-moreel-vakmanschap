@@ -14,9 +14,9 @@ import WerkbladZieOok from "./WerkbladZieOok";
 
 const driedelingVoet = {
   nl:
-    "Indeling volgens de driedeling micro – meso – macro (werkdefinitie Lectoraat Ethisch Werken, Fontys; geïnspireerd op het werk van Meijer, 2023).",
+    "Indeling volgens de driedeling micro – meso – macro (werkdefinitie Lectoraat Ethisch Werken, Fontys).",
   en:
-    "Classified according to the micro – meso – macro distinction (working definition, Lectoraat Ethisch Werken / Professorship Ethical Work, Fontys; inspired by the work of Meijer, 2023).",
+    "Classified according to the micro – meso – macro distinction (working definition, Lectoraat Ethisch Werken / Professorship Ethical Work, Fontys).",
 };
 
 const uiTekst = {

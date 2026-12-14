@@ -15,7 +15,7 @@ const uiTekst = {
     licentieVolgt: "Licentie volgt met het werkblad",
     licentieBron: "Zie de licentie van de oorspronkelijke bron",
     driedeling:
-      "Indeling volgens de driedeling micro – meso – macro (werkdefinitie Lectoraat Ethisch Werken, Fontys; geïnspireerd op het werk van Meijer, 2023).",
+      "Indeling volgens de driedeling micro – meso – macro (werkdefinitie Lectoraat Ethisch Werken, Fontys).",
   },
   en: {
     statusBeschikbaar: "Available",
@@ -28,7 +28,7 @@ const uiTekst = {
     licentieVolgt: "Licence will be published with the worksheet",
     licentieBron: "See the licence of the original source",
     driedeling:
-      "Classified according to the micro – meso – macro distinction (working definition, Lectoraat Ethisch Werken / Professorship Ethical Work, Fontys; inspired by the work of Meijer, 2023).",
+      "Classified according to the micro – meso – macro distinction (working definition, Lectoraat Ethisch Werken / Professorship Ethical Work, Fontys).",
   },
 };
 

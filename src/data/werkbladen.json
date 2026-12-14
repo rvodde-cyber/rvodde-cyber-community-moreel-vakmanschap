@@ -4213,9 +4213,17 @@
     "duur": "Middag (ca. 3 uur), 2 × 90 min of compact 2 uur",
     "groep": "teams van 4–6, klas tot ca. 30",
     "oorspronkelijke_werkvorm": "Moreel dilemmaspel met rollen en tijdsdruk",
-    "bronnen_apa": [],
+    "bronnen_apa": [
+      "Aristotle. (2009). The Nicomachean ethics (D. Ross, Trans.; L. Brown, Ed.). Oxford University Press.",
+      "Cocking, D., & Kennett, J. (2000). Friendship and moral danger. The Journal of Philosophy, 97(5), 278–296. https://doi.org/10.2307/2678396",
+      "Kant, I. (2012). Groundwork of the metaphysics of morals (M. Gregor & J. Timmermann, Trans.; Rev. ed.). Cambridge University Press. (Original work published 1785)",
+      "Karssing, E. D. (2000). Morele competentie in organisaties. Van Gorcum.",
+      "Meijer, K. (2023). Impossible and inevitable: Reconstructing the critique of business ethics [Proefschrift, Tilburg University]. Ridderprint. https://research.tilburguniversity.edu/en/publications/impossible-and-inevitable-reconstructing-the-critique-of-business/",
+      "Mill, J. S. (1863). Utilitarianism. Parker, Son, and Bourn.",
+      "Tronto, J. C. (1993). Moral boundaries: A political argument for an ethic of care. Routledge."
+    ],
     "licentie": "CC BY-SA 4.0",
-    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "naamsvermelding": "Richard Voddé, Moreel Vakmanschap",
     "niveau": "concept",
     "bestanden": {
       "student_nl": "ARK_Werkbladen_1-4_studentenversie.docx",
