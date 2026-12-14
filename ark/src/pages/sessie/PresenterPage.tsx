@@ -3,6 +3,7 @@ import { stepLabel } from '../../lib/flow'
 import { useArkSessie } from './useArkSessie'
 import { SessieToolbar } from './SessieToolbar'
 import { formatMs } from './sessieUtils'
+import { VeiligheidDocent, herinnerVoorFase } from './Veiligheid'
 
 export function PresenterPage() {
   const s = useArkSessie('presenter')
@@ -23,6 +24,12 @@ export function PresenterPage() {
         <h2>Volgende</h2>
         <p>{stepLabel(next)}</p>
       </section>
+
+      {step.kind === 'fase' && step.panel === 'verhaalBeeld' && herinnerVoorFase(step.faseNummer) && (
+        <p className="presenter-herinnering">
+          <strong>Veiligheid:</strong> {content.veiligheidsafspraken.herinnering}
+        </p>
+      )}
 
       {fase && (
         <section className="presenter-docent">
@@ -63,6 +70,8 @@ export function PresenterPage() {
           Sfeerlaag: {s.sfeerAan ? 'aan' : 'uit'} — {content.sfeerlaag.label}
         </p>
       </section>
+
+      <VeiligheidDocent toonWanneer={step.kind === 'warning' || step.kind === 'veiligheid'} />
 
       <SessieToolbar {...s} showPresenter={false} />
     </div>

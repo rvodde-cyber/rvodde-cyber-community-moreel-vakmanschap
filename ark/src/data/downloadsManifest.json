@@ -3,18 +3,18 @@
     "titel": "Printsets",
     "items": [
       {
-        "href": "/downloads/werkbladen/MV_106/ARK_Printset_Studenten_v5.3.pdf",
+        "href": "/downloads/werkbladen/MV_106/ARK_Printset_Studenten_v5.4.pdf",
         "label": "Printset studenten (PDF)",
         "type": "PDF",
         "size": "2,7 MB",
-        "sizeBytes": 2831635
+        "sizeBytes": 2856586
       },
       {
-        "href": "/downloads/werkbladen/MV_106/ARK_Printset_Docent_v5.3.pdf",
+        "href": "/downloads/werkbladen/MV_106/ARK_Printset_Docent_v5.4.pdf",
         "label": "Printset docent (PDF)",
         "type": "PDF",
-        "size": "3,4 MB",
-        "sizeBytes": 3601093
+        "size": "3,5 MB",
+        "sizeBytes": 3657630
       }
     ]
   },
@@ -26,14 +26,14 @@
         "label": "Werkblad 1 — De Laatste Poort (Word)",
         "type": "Word",
         "size": "166 KB",
-        "sizeBytes": 169668
+        "sizeBytes": 170063
       },
       {
         "href": "/downloads/werkbladen/MV_106/ARK_Werkblad1_DeLaatstePoort_studentenversie.pdf",
         "label": "Werkblad 1 — De Laatste Poort (PDF)",
         "type": "PDF",
-        "size": "304 KB",
-        "sizeBytes": 310985
+        "size": "312 KB",
+        "sizeBytes": 319913
       },
       {
         "href": "/downloads/werkbladen/MV_106/ARK_Werkblad2_Drukverlies_studentenversie.docx",
@@ -87,14 +87,14 @@
         "label": "Alle werkbladen student (Word)",
         "type": "Word",
         "size": "629 KB",
-        "sizeBytes": 643997
+        "sizeBytes": 644396
       },
       {
         "href": "/downloads/werkbladen/MV_106/ARK_Werkbladen_1-4_studentenversie.pdf",
         "label": "Alle werkbladen student (PDF)",
         "type": "PDF",
         "size": "1,0 MB",
-        "sizeBytes": 1090304
+        "sizeBytes": 1099057
       }
     ]
   },
@@ -106,14 +106,14 @@
         "label": "Docentenversie (Word)",
         "type": "Word",
         "size": "634 KB",
-        "sizeBytes": 648817
+        "sizeBytes": 649449
       },
       {
         "href": "/downloads/werkbladen/MV_106/ARK_Werkbladen_1-4_docentenversie.pdf",
         "label": "Docentenversie (PDF)",
         "type": "PDF",
         "size": "1,1 MB",
-        "sizeBytes": 1126205
+        "sizeBytes": 1135814
       }
     ]
   },
@@ -124,15 +124,15 @@
         "href": "/downloads/werkbladen/MV_106/ARK_Docentenhandleiding.docx",
         "label": "Docentenhandleiding (Word)",
         "type": "Word",
-        "size": "171 KB",
-        "sizeBytes": 175364
+        "size": "173 KB",
+        "sizeBytes": 176722
       },
       {
         "href": "/downloads/werkbladen/MV_106/ARK_Docentenhandleiding.pdf",
         "label": "Docentenhandleiding (PDF)",
         "type": "PDF",
-        "size": "368 KB",
-        "sizeBytes": 376597
+        "size": "385 KB",
+        "sizeBytes": 394316
       }
     ]
   }

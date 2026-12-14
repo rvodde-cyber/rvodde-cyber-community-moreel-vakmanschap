@@ -300,3 +300,40 @@
     transition: none;
   }
 }
+/* v5.4 veiligheidsafspraken: stoplicht en look-down */
+.dot {
+  display: inline-block;
+  width: 0.7em;
+  height: 0.7em;
+  border-radius: 50%;
+  vertical-align: middle;
+}
+.dot-rood { background: #e0453a; }
+.dot-oranje { background: #f0a030; }
+.dot-groen { background: #3fb46a; }
+.dot-groot { width: 1.4em; height: 1.4em; flex: none; margin-top: 0.2em; }
+
+.stoplicht-dots { display: inline-flex; gap: 0.2em; margin-right: 0.45em; }
+.stoplicht-dots .dot { width: 0.6em; height: 0.6em; }
+
+.stoplicht-lijst { list-style: none; padding: 0; margin: 1rem 0; display: grid; gap: 1rem; }
+.sessie-panel.veiligheid { max-width: 90rem; }
+.veiligheid h2 { margin: 0 0 0.5rem; }
+.veiligheid > p { margin: 0.25rem 0; }
+@media (min-width: 1100px) {
+  .stoplicht-lijst { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.stoplicht-item { display: flex; gap: 1rem; align-items: flex-start; padding: 0.9rem 1.1rem; border: 1px solid #1c2830; border-left-width: 6px; background: rgba(12, 16, 22, 0.8); }
+.stoplicht-item p { margin: 0.35rem 0 0; font-size: 0.72em; line-height: 1.4; color: var(--ark-muted); }
+.stoplicht-rood { border-left-color: #e0453a; }
+.stoplicht-oranje { border-left-color: #f0a030; }
+.stoplicht-groen { border-left-color: #3fb46a; }
+.stoplicht-lookdown { border-left-color: var(--ark-teal-bright); }
+.lookdown-icoon { display: inline-block; width: 1em; height: 1em; vertical-align: middle; color: var(--ark-teal-bright); flex: none; }
+.lookdown-groot { width: 1.6em; height: 1.6em; }
+
+.stoplicht-overlay { top: 1rem; right: 1rem; bottom: auto; left: auto; max-width: 30rem; max-height: none; font-size: 1.15rem; }
+.stoplicht-overlay p { margin: 0.35rem 0; }
+
+.presenter-herinnering { border-left: 4px solid #f0a030; padding: 0.5rem 0.75rem; background: rgba(240, 160, 48, 0.08); }
+.presenter-veiligheid { border-top: 1px solid #24303a; margin-top: 1rem; padding-top: 0.5rem; }

@@ -101,6 +101,18 @@ export function WerkvormPage() {
           <p>
             <strong>Inhoudswaarschuwing:</strong> {p.inhoudswaarschuwing}
           </p>
+          <h3>{p.veiligheidsafspraken.titel}</h3>
+          <ul>
+            {p.veiligheidsafspraken.stoplicht.map((s) => (
+              <li key={s.kleur}>
+                <strong>{s.label.endsWith('?') ? s.label : `${s.label}:`}</strong> {s.tekst}
+              </li>
+            ))}
+            <li>
+              <strong>{p.veiligheidsafspraken.lookDown.label}:</strong> {p.veiligheidsafspraken.lookDown.tekst}
+            </li>
+          </ul>
+          <p>{p.veiligheidsafspraken.herkomst}</p>
         </section>
 
         <section className="site-card">

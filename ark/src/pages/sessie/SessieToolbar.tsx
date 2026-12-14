@@ -22,6 +22,8 @@ export function SessieToolbar(
     persist,
     setBrillenPanelOpen,
     brillenPanelOpen,
+    stoplichtOpen,
+    setStoplichtOpen,
   } = props
 
   return (
@@ -50,6 +52,21 @@ export function SessieToolbar(
         ))}
         <button type="button" aria-pressed={brillenPanelOpen} onClick={() => setBrillenPanelOpen((v) => !v)}>
           Denkbrillen (B)
+        </button>
+        <button
+          type="button"
+          className="btn-stoplicht"
+          aria-pressed={stoplichtOpen}
+          aria-label="Stoplicht (L)"
+          title={`${content.veiligheidsafspraken.titel} (L)`}
+          onClick={() => setStoplichtOpen((v) => !v)}
+        >
+          <span className="stoplicht-dots" aria-hidden="true">
+            <span className="dot dot-rood" />
+            <span className="dot dot-oranje" />
+            <span className="dot dot-groen" />
+          </span>
+          (L)
         </button>
         <button
           type="button"

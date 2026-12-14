@@ -37,6 +37,7 @@ export function useArkSessie(mode: 'beamer' | 'presenter') {
   const step = steps[Math.min(sessie.stepIndex, steps.length - 1)]
   const [openBrillen, setOpenBrillen] = useState<string[]>([])
   const [brillenPanelOpen, setBrillenPanelOpen] = useState(false)
+  const [stoplichtOpen, setStoplichtOpen] = useState(false)
   const [sfeerAan, setSfeerAan] = useState(() => localStorage.getItem(SFEER_KEY) === '1')
   const [faseOverview, setFaseOverview] = useState(false)
   const [escalatieIdx, setEscalatieIdx] = useState<number | null>(null)
@@ -69,10 +70,11 @@ export function useArkSessie(mode: 'beamer' | 'presenter') {
       step,
       openBrillen,
       brillenPanelOpen,
+      stoplichtOpen,
       timerDisplayMs: timerMs,
       sfeerAan,
     })
-  }, [sessie, step, openBrillen, brillenPanelOpen, timerMs, sfeerAan])
+  }, [sessie, step, openBrillen, brillenPanelOpen, stoplichtOpen, timerMs, sfeerAan])
 
   useEffect(() => {
     broadcast()
@@ -83,6 +85,7 @@ export function useArkSessie(mode: 'beamer' | 'presenter') {
       setSessie(p.sessie)
       setOpenBrillen(p.openBrillen)
       setBrillenPanelOpen(p.brillenPanelOpen)
+      setStoplichtOpen(p.stoplichtOpen ?? false)
       setSfeerAan(p.sfeerAan)
     })
   }, [])
@@ -180,6 +183,7 @@ export function useArkSessie(mode: 'beamer' | 'presenter') {
       if (ev.key.toLowerCase() === 't') setTimerPanelOpen((v) => !v)
       if (ev.key.toLowerCase() === 's') setSfeerAan((v) => !v)
       if (ev.key.toLowerCase() === 'b') setBrillenPanelOpen((v) => !v)
+      if (ev.key.toLowerCase() === 'l') setStoplichtOpen((v) => !v)
       if (ev.key.toLowerCase() === 'p' && mode === 'beamer') {
         openPresenterWindow()
       }
@@ -247,6 +251,8 @@ export function useArkSessie(mode: 'beamer' | 'presenter') {
       ),
     brillenPanelOpen,
     setBrillenPanelOpen,
+    stoplichtOpen,
+    setStoplichtOpen,
     sfeerAan,
     setSfeerAan,
     faseOverview,

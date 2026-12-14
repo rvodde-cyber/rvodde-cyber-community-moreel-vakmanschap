@@ -5,6 +5,7 @@ import { useArkSessie } from './useArkSessie'
 import { SetupForm, ResumeChoice, PauzeScreen } from './SessieShared'
 import { SessieToolbar } from './SessieToolbar'
 import { PresenterFallback } from './PresenterFallback'
+import { StoplichtOverlay, VeiligheidView } from './Veiligheid'
 
 export function SessiePage() {
   const s = useArkSessie('beamer')
@@ -34,6 +35,8 @@ export function SessiePage() {
     body = <SetupForm sessie={sessie} onStart={(next) => s.persist({ ...next, stepIndex: 1 })} />
   } else if (step.kind === 'warning') {
     body = <p>{content.inhoudswaarschuwing}</p>
+  } else if (step.kind === 'veiligheid') {
+    body = <VeiligheidView />
   } else if (step.kind === 'pauze') {
     body = <PauzeScreen endsAt={sessie.pauzeEndsAt} />
   } else if (step.kind === 'eindeLes1') {
@@ -106,6 +109,8 @@ export function SessiePage() {
           ))}
         </aside>
       )}
+
+      {s.stoplichtOpen && <StoplichtOverlay />}
 
       {s.presenterFallbackOpen && (
         <PresenterFallback onClose={() => s.setPresenterFallbackOpen(false)} sessie={sessie} step={step} steps={steps} />

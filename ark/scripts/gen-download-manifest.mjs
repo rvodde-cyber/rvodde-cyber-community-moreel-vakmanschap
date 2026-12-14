@@ -9,8 +9,8 @@ const groups = [
   {
     titel: 'Printsets',
     items: [
-      { file: 'ARK_Printset_Studenten_v5.3.pdf', label: 'Printset studenten (PDF)' },
-      { file: 'ARK_Printset_Docent_v5.3.pdf', label: 'Printset docent (PDF)' },
+      { file: 'ARK_Printset_Studenten_v5.4.pdf', label: 'Printset studenten (PDF)' },
+      { file: 'ARK_Printset_Docent_v5.4.pdf', label: 'Printset docent (PDF)' },
     ],
   },
   {

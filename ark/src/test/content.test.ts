@@ -21,3 +21,11 @@ describe('ark content', () => {
     expect(tekst).toContain(SYSTEEM_NAAM)
   })
 })
+describe('veiligheidsafspraken (v5.4)', () => {
+  it('heeft rood, oranje en groen plus look-down', () => {
+    const v = content.veiligheidsafspraken
+    expect(v.stoplicht.map((s) => s.kleur)).toEqual(['rood', 'oranje', 'groen'])
+    expect(v.lookDown.tekst.length).toBeGreaterThan(20)
+    expect(v.herinnerVoorFase).toEqual([3, 4])
+  })
+})
