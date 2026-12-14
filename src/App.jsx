@@ -32,6 +32,7 @@ import WelkomPagina from "./pages/WelkomPagina";
 import AppsPagina from "./pages/AppsPagina";
 import TillywoodHandleiding from "./pages/TillywoodHandleiding";
 import WoordenboekPagina from "./pages/WoordenboekPagina";
+import VerhalenPagina from "./pages/VerhalenPagina";
 import WorkshopLogin from "./pages/workshop/WorkshopLogin";
 import WorkshopHub from "./pages/workshop/WorkshopHub";
 import WorkshopUnavailable from "./pages/workshop/WorkshopUnavailable";
@@ -327,6 +328,32 @@ function AppRoutes() {
 
           <Route path="/conversation-cards" element={<PageRoute><GespreksKaartenPagina /></PageRoute>} />
 
+          <Route
+            path="/werkbladen"
+            element={
+              <PageRoute>
+                <Suspense fallback={null}>
+                  <WerkbladenOverzicht />
+                </Suspense>
+              </PageRoute>
+            }
+          />
+
+          <Route
+            path="/worksheets"
+            element={
+              <PageRoute>
+                <Suspense fallback={null}>
+                  <WerkbladenOverzicht />
+                </Suspense>
+              </PageRoute>
+            }
+          />
+
+          <Route path="/verhalen" element={<PageRoute><VerhalenPagina /></PageRoute>} />
+
+          <Route path="/stories" element={<PageRoute><VerhalenPagina /></PageRoute>} />
+
           <Route path="/woordenboek" element={<PageRoute><WoordenboekPagina /></PageRoute>} />
 
           <Route path="/dictionary" element={<PageRoute><WoordenboekPagina /></PageRoute>} />
@@ -352,28 +379,6 @@ function AppRoutes() {
               <PageRoute>
                 <Suspense fallback={null}>
                   <ZoekPagina />
-                </Suspense>
-              </PageRoute>
-            }
-          />
-
-          <Route
-            path="/bibliotheek/werkbladen"
-            element={
-              <PageRoute>
-                <Suspense fallback={null}>
-                  <WerkbladenOverzicht />
-                </Suspense>
-              </PageRoute>
-            }
-          />
-
-          <Route
-            path="/library/worksheets"
-            element={
-              <PageRoute>
-                <Suspense fallback={null}>
-                  <WerkbladenOverzicht />
                 </Suspense>
               </PageRoute>
             }

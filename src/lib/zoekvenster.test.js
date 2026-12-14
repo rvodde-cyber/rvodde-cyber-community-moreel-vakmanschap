@@ -25,7 +25,7 @@ const sampleItem = (overrides = {}) => ({
   groep: { min: 4, max: 8 },
   herkomst: null,
   doel: null,
-  link: { nl: "/bibliotheek/werkbladen#TEST", en: "/library/worksheets#TEST" },
+  link: { nl: "/werkbladen#TEST", en: "/worksheets#TEST" },
   licentie: "CC BY-NC-SA 4.0",
   zoektekst: normalizeZoek("dialoog oefenen practice dialogue"),
   ...overrides,

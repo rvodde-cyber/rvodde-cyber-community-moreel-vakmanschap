@@ -8,6 +8,8 @@ const routePairs = [
   ["/over", "/about"],
   ["/aanbod", "/what-we-offer"],
   ["/gesprekskaarten", "/conversation-cards"],
+  ["/werkbladen", "/worksheets"],
+  ["/verhalen", "/stories"],
   ["/woordenboek", "/dictionary"],
   ["/bibliotheek", "/library"],
   ["/zoeken", "/search"],
@@ -20,8 +22,15 @@ const stapSlugPairs = [
   ["wegen", "weighing"],
   ["handelen", "acting"],
   ["volhouden", "persisting"],
+  ["verhalen", "stories"],
   ["verhaal", "story-reflection"],
-  ["werkbladen", "worksheets"],
+];
+
+const legacyRedirects = [
+  ["/bibliotheek/werkbladen", "/werkbladen"],
+  ["/library/worksheets", "/worksheets"],
+  ["/bibliotheek/verhaal", "/bibliotheek/verhalen"],
+  ["/library/story-reflection", "/library/stories"],
 ];
 
 export default function TaalRouteSync() {
@@ -39,6 +48,13 @@ export default function TaalRouteSync() {
     if (location.pathname === "/" && !enRoutes) {
       navigate("/welkom", { replace: true });
       return;
+    }
+
+    for (const [from, to] of legacyRedirects) {
+      if (location.pathname === from) {
+        navigate(to, { replace: true });
+        return;
+      }
     }
 
     for (const [nlSlug, enSlug] of stapSlugPairs) {

@@ -8,18 +8,20 @@ const WerkbladenKiezerContent = lazy(() => import("./werkbladen/WerkbladenKiezer
 
 const uiTekst = {
   nl: {
-    terug: "← Terug naar bibliotheek",
-    titel: "Alle werkbladen",
+    label: "Materialen",
+    secundair: "Bibliotheek",
+    titel: "Werkbladen",
     subtitel:
-      "Zoek uit morele werkbladen uit de hele wereld — filter op fase, tijd, groep, niveau, regio en status.",
+      "Alle morele werkbladen op deze site — zoek wereldwijd, filter op fase, tijd, groep, niveau, regio en status.",
     werkbladSectie: "Gepubliceerde werkbladen op deze site",
     laden: "Werkbladen laden…",
   },
   en: {
-    terug: "← Back to library",
-    titel: "All worksheets",
+    label: "Materials",
+    secundair: "Library",
+    titel: "Worksheets",
     subtitel:
-      "Search moral worksheets from around the world — filter by phase, duration, group, level, region and status.",
+      "All moral worksheets on this site — search worldwide, filter by phase, duration, group, level, region and status.",
     werkbladSectie: "Published worksheets on this site",
     laden: "Loading worksheets…",
   },
@@ -39,7 +41,7 @@ export default function WerkbladenOverzicht() {
   const dataLang = getBibliotheekDataLang(taal);
   const ui = uiTekst[dataLang] ?? uiTekst.nl;
   const enRoutes = usesEnglishRoutes(taal);
-  const terugRoute = enRoutes ? "/library" : "/bibliotheek";
+  const bibRoute = enRoutes ? "/library" : "/bibliotheek";
 
   return (
     <main
@@ -50,16 +52,28 @@ export default function WerkbladenOverzicht() {
       }}
     >
       <section style={{ padding: "2rem 1.5rem 1rem", maxWidth: "1100px", margin: "0 auto" }}>
+        <p
+          style={{
+            fontSize: "0.75rem",
+            fontFamily: "DM Sans, sans-serif",
+            letterSpacing: "0.12em",
+            textTransform: "uppercase",
+            color: "#534ab7",
+            marginBottom: "0.5rem",
+          }}
+        >
+          {ui.label}
+        </p>
         <Link
-          to={terugRoute}
+          to={bibRoute}
           style={{
             fontFamily: "DM Sans, sans-serif",
             fontSize: "0.85rem",
-            color: "#534ab7",
+            color: "#5f5e5a",
             textDecoration: "none",
           }}
         >
-          {ui.terug}
+          ← {ui.secundair}
         </Link>
         <motion.h1
           variants={fadeUp}
