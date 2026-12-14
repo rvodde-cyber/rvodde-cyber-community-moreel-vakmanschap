@@ -1,9 +1,64 @@
 {
   "_meta": {
-    "bron": "ARK v5.2 (docentenversie en docentenhandleiding, 13 dec 2026). Teksten letterlijk; tokens {{SYSTEEM}}, {{STATION}}, {{WERKVORM}} vervangen uit config.",
-    "versie": "5.2"
+    "bron": "ARK v5.2 (docentenversie en docentenhandleiding, 13 dec 2026). Teksten letterlijk; tokens {{SYSTEEM}}, {{STATION}}, {{WERKVORM}} vervangen uit config. v5.4 (14 dec 2026): veiligheidsafspraken (stoplicht en look-down) toegevoegd; overige teksten ongewijzigd.",
+    "versie": "5.4"
   },
   "inhoudswaarschuwing": "{{WERKVORM}} is een verzonnen verhaal over keuzes op leven en dood. Jullie beslissen wie een plek krijgt en wie niet. Dat kan schuren, zeker als je zelf verlies, oorlog of vlucht hebt meegemaakt. Je mag op elk moment de rol van observator kiezen: je kijkt mee en vertelt straks wat je zag. Je hoeft niet uit te leggen waarom.",
+  "veiligheidsafspraken": {
+    "titel": "Veiligheidsafspraken: stoplicht en look-down",
+    "intro": "Voordat we beginnen, spreken we twee signalen af. Ze gelden de hele sessie, voor iedereen, ook voor de gespreksleider.",
+    "stoplicht": [
+      {
+        "kleur": "rood",
+        "label": "Rood",
+        "kort": "Stop. Voor mij is het nu klaar.",
+        "tekst": "Zeg ‘rood’. Voor jou, of voor jouw team, stopt het spel meteen. Niemand vraagt waarom. De gespreksleider komt bij je en blijft beschikbaar. De rest gaat daarna verder."
+      },
+      {
+        "kleur": "oranje",
+        "label": "Oranje",
+        "kort": "Tot hier, niet heftiger.",
+        "tekst": "Zeg ‘oranje’. Op dit niveau is het oké, maar het moet niet heftiger worden. De groep houdt het hierbij en zet niet verder aan."
+      },
+      {
+        "kleur": "groen",
+        "label": "Groen?",
+        "kort": "Check-in: gaat het nog?",
+        "tekst": "Merk je dat het gesprek heftig wordt, of weet je niet goed hoe een ander erbij zit? Vraag dan kort: ‘Groen?’ Het antwoord is ‘groen’ (ga gerust door) of ‘oranje’ (tot hier). Check liever te vaak dan te laat: wie ‘rood’ moet zeggen, had eigenlijk al eerder een check-in nodig."
+      }
+    ],
+    "lookDown": {
+      "label": "Look-down",
+      "kort": "Hand schuin boven je ogen: ik ben even uit het spel.",
+      "tekst": "Houd je hand schuin boven je ogen, als een afdakje. Dan sta je even buiten het spel, om welke reden dan ook: je moet naar de wc, je komt later binnen of je hebt even rust nodig. Niemand spreekt je aan en niemand vraagt waarom. Haal je hand weg als je weer meedoet."
+    },
+    "oefenen": "Oefen het één keer samen: vraag iemand naast je ‘groen?’ en maak één keer de look-down.",
+    "gespreksleider": [
+      {
+        "kop": "Bij rood.",
+        "tekst": "Stop het spel voor die persoon of dat team, stel geen vragen en ga erbij. Bied rust, een plek buiten de groep of de observatorrol. De rest gaat verder zodra dat kan."
+      },
+      {
+        "kop": "Bij oranje.",
+        "tekst": "Houd het niveau vast. Haal druk weg, bijvoorbeeld door de klok stil te zetten of terug te gaan naar argumenten."
+      },
+      {
+        "kop": "Bij een look-down.",
+        "tekst": "Niet aanspreken en niet benoemen. Laat de persoon zelf terugkomen."
+      },
+      {
+        "kop": "In de nabespreking.",
+        "tekst": "Noem niet wie rood of oranje gaf. De signalen zijn geen falen, maar zorg voor elkaar."
+      }
+    ],
+    "wanneer": "Introduceer beide signalen bij de start, direct na de inhoudswaarschuwing, en oefen ze één keer (ongeveer 2 minuten). Herinner er kort aan vóór fase 3 en vóór fase 4.",
+    "herinnering": "Herinner kort aan het stoplicht en de look-down, vóór het voorlezen van het verhaal.",
+    "herinnerVoorFase": [
+      3,
+      4
+    ],
+    "herkomst": "Beide signalen komen uit het live-rollenspel (LARP), waar ze worden gebruikt om spelers veilig te laten spelen."
+  },
   "varianten": {
     "middag": {
       "label": "Middag · ca. 3 uur met pauze",

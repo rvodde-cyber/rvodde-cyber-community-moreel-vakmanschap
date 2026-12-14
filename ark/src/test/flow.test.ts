@@ -16,3 +16,11 @@ describe('buildStepList verhaal split', () => {
     expect(steps.some((s) => s.kind === 'fase' && s.faseNummer === 3)).toBe(false)
   })
 })
+describe('veiligheidsscherm', () => {
+  it('komt direct na de inhoudswaarschuwing, in elke variant', () => {
+    for (const variant of ['middag', 'tweeLessen', 'compact'] as const) {
+      const kinds = buildStepList(variant).slice(0, 3).map((s) => s.kind)
+      expect(kinds).toEqual(['setup', 'warning', 'veiligheid'])
+    }
+  })
+})

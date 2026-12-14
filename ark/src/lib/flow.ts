@@ -20,7 +20,7 @@ function fasePanels(faseNummer: number): FasePanel[] {
 
 export function buildStepList(variant: VariantKey): Step[] {
   const v = getVariant(variant)
-  const steps: Step[] = [{ kind: 'setup' }, { kind: 'warning' }]
+  const steps: Step[] = [{ kind: 'setup' }, { kind: 'warning' }, { kind: 'veiligheid' }]
 
   for (const faseNummer of v.fases) {
     for (const panel of fasePanels(faseNummer)) {
@@ -41,6 +41,7 @@ export function buildStepList(variant: VariantKey): Step[] {
 export function stepLabel(step: Step): string {
   if (step.kind === 'setup') return 'Start'
   if (step.kind === 'warning') return 'Inhoudswaarschuwing'
+  if (step.kind === 'veiligheid') return 'Stoplicht en look-down'
   if (step.kind === 'pauze') return 'Pauze'
   if (step.kind === 'eindeLes1') return 'Einde les 1'
   if (step.kind === 'debrief') return 'Nabespreking'

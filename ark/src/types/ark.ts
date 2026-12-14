@@ -35,6 +35,7 @@ export interface SessiePersist {
 export type Step =
   | { kind: 'setup' }
   | { kind: 'warning' }
+  | { kind: 'veiligheid' }
   | { kind: 'fase'; faseNummer: number; panel: FasePanel }
   | { kind: 'pauze' }
   | { kind: 'eindeLes1' }

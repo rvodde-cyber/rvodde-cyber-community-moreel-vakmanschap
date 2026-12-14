@@ -53,8 +53,9 @@ export const werkvormPagina = {
     },
   ],
   gespreksleider: `Elke fase volgt vier stappen: eerst individueel, dan beargumenteren, dan begrip tonen, dan bespreken waar waarden botsen. De gespreksleider bewaakt die volgorde, leest de ${SYSTEEM_NAAM}-teksten vlak voor en bedient de app. De leerwinst zit in het gesprek, niet in een goede uitkomst.`,
-  veiligheidIntro: `${WERKVORM_NAAM} gaat over keuzes op leven en dood. Lees vooraf de inhoudswaarschuwing voor. Wie niet wil kiezen, doet mee als observator. De nabespreking duurt minstens 15 minuten en wordt nooit overgeslagen.`,
+  veiligheidIntro: `${WERKVORM_NAAM} gaat over keuzes op leven en dood. Lees vooraf de inhoudswaarschuwing voor. Wie niet wil kiezen, doet mee als observator. De nabespreking duurt minstens 15 minuten en wordt nooit overgeslagen. Bij de start spreek je twee signalen af: het stoplicht en de look-down.`,
   inhoudswaarschuwing: content.inhoudswaarschuwing,
+  veiligheidsafspraken: content.veiligheidsafspraken,
   downloadsIntro: [
     'Werkbladen 1 tot en met 4, studentenversie (PDF en Word)',
     'Alle werkbladen in één document, studentenversie (PDF en Word)',
@@ -64,7 +65,7 @@ export const werkvormPagina = {
   sessieApp:
     'Start de sessie-app op het digibord. De app toont het verhaal per fase, bewaart de configuratie per team, heeft een timer en de vijf denkbrillen, en sluit af met de nabespreking. De app slaat niets op buiten je eigen browser.',
   verantwoording: {
-    tekst: `${WERKVORM_NAAM} – ${WERKVORM_VOLUIT}, versie 5.3 (december 2026). Moreel Vakmanschap, moreelvakmanschap.nl. Licentie: CC BY-SA 4.0. Naamsvermelding: Richard Voddé, Moreel Vakmanschap. Tekst ontwikkeld met Claude, beelden met Adobe Firefly; inhoudelijk beoordeeld door de auteur.`,
+    tekst: `${WERKVORM_NAAM} – ${WERKVORM_VOLUIT}, versie 5.4 (december 2026). Moreel Vakmanschap, moreelvakmanschap.nl. Licentie: CC BY-SA 4.0. Naamsvermelding: Richard Voddé, Moreel Vakmanschap. Tekst ontwikkeld met Claude, beelden met Adobe Firefly; inhoudelijk beoordeeld door de auteur.`,
     licentieUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.nl',
     browserNote: 'De sessie-app slaat niets op buiten je eigen browser.',
   },

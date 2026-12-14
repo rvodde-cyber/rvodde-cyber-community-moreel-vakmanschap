@@ -7,6 +7,7 @@ export type SyncPayload = {
   step: Step
   openBrillen: string[]
   brillenPanelOpen: boolean
+  stoplichtOpen: boolean
   timerDisplayMs: number
   sfeerAan: boolean
   from: string
