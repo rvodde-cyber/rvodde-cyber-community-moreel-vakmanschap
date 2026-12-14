@@ -14,6 +14,13 @@ const tekst = {
       speel: "Speel Tillywood",
       handleiding: "Docentenhandleiding light",
     },
+    ark: {
+      naam: "A.R.K. – ASI Reddingskern",
+      tekst:
+        "Ruimtestation Wachter-7 stelt een superintelligent systeem in dat beslist wie de Dome in mag. Vier fasen, teams op papier, gespreksleider op het digibord.",
+      meta: "HBO · ca. 2–3 uur · werkvormpagina en sessie-app",
+      start: "Naar A.R.K.",
+    },
     jurist: {
       naam: "Juristenzelftest",
       tekst:
@@ -32,6 +39,13 @@ const tekst = {
       speel: "Play Tillywood",
       handleiding: "Teacher's guide, light",
     },
+    ark: {
+      naam: "A.R.K. – ASI Rescue Core",
+      tekst:
+        "Space station Wachter-7 configures a superintelligent system that decides who enters the Dome. Four phases, teams on paper, facilitator on the display.",
+      meta: "Higher education · about 2–3 hours · activity page and session app",
+      start: "Open A.R.K.",
+    },
     jurist: {
       naam: "Juristenzelftest",
       tekst:
@@ -45,6 +59,7 @@ export default function AppsPagina() {
   const { taal } = useTaal();
   const c = tekst[taal === "nl" ? "nl" : "en"];
   const tw = c.tillywood;
+  const ar = c.ark;
   const ju = c.jurist;
 
   return (
@@ -74,6 +89,20 @@ export default function AppsPagina() {
                   <BookOpen aria-hidden="true" size={18} /> {tw.handleiding}
                   <ArrowRight aria-hidden="true" size={16} />
                 </Link>
+              </div>
+            </article>
+
+            <article className="rounded-[2rem] border border-rand bg-white p-7 shadow-sm">
+              <h2 className="font-display text-3xl font-semibold text-primair">{ar.naam}</h2>
+              <p className="mt-4 leading-7 text-secundair">{ar.tekst}</p>
+              <p className="mt-3 text-sm text-secundair">{ar.meta}</p>
+              <div className="mt-6">
+                <a
+                  href="/ark/"
+                  className="inline-flex items-center gap-2 rounded-full bg-primair px-5 py-3 font-semibold text-white"
+                >
+                  <Play aria-hidden="true" size={18} /> {ar.start}
+                </a>
               </div>
             </article>
 

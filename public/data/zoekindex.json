@@ -1,7 +1,7 @@
 {
   "versie": 1,
-  "gegenereerd": "2026-12-11T13:23:01.658Z",
-  "aantal": 460,
+  "gegenereerd": "2026-12-14T10:35:25.988Z",
+  "aantal": 461,
   "items": [
     {
       "id": "werkblad:MV_23",
@@ -3482,6 +3482,54 @@
       },
       "licentie": "CC BY-NC-SA 4.0",
       "zoektekst": "het team dat alles won the team that won it all een nieuwe medewerker komt in een hecht succesvol team en ziet loyaliteit omslaan in medeplichtigheid. met de asabiyya-cyclus van ibn khaldun spiegelen studenten hun eigen team en maken afspraken om morele scherpte te houden. a new employee joins a close, successful team and sees loyalty turn into complicity. using ibn khaldun's asabiyya cycle, students mirror their own team and agree on how to keep their moral sharpness. arabische-wereld tunesie/noord-afrika ibn khaldun (1958) leiderschap en organisatiecultuur leadership and organisational culture morele cultuur beleid professionaliteit organisatie moral culture policy professionalism organisation waarden en integriteit values and integrity plicht gevolgen deugd overtuigingen duty consequences virtue beliefs"
+    },
+    {
+      "id": "werkblad:MV_106",
+      "type": "werkblad",
+      "titel": {
+        "nl": "A.R.K. – ASI Reddingskern",
+        "en": "A.R.K. – ASI Rescue Core"
+      },
+      "tekst": {
+        "nl": "Een superintelligent systeem beslist wie de laatste schuilplaats in mag, en jullie stellen het in. Vier fasen over kiezen, waarden en volhouden.",
+        "en": "A superintelligent system decides who gets into the last refuge, and you configure it. Four phases on choosing, values and perseverance."
+      },
+      "thema_ids": [
+        "afweging-besluitvorming",
+        "waarden-integriteit",
+        "empathie-perspectief"
+      ],
+      "fasen": [
+        "zien",
+        "voelen",
+        "wegen",
+        "handelen",
+        "volhouden"
+      ],
+      "complexiteit": "macro",
+      "niveaus": [
+        "HBO"
+      ],
+      "duur": {
+        "min": 30,
+        "max": 45
+      },
+      "groep": {
+        "min": 4,
+        "max": 30
+      },
+      "herkomst": {
+        "regio": "arabische-wereld",
+        "land": "Mekka",
+        "bron": "Watt (1953)"
+      },
+      "doel": null,
+      "link": {
+        "nl": "/bibliotheek/werkbladen#MV_106",
+        "en": "/library/worksheets#MV_106"
+      },
+      "licentie": "CC BY-SA 4.0",
+      "zoektekst": "a.r.k. – asi reddingskern a.r.k. – asi rescue core een superintelligent systeem beslist wie de laatste schuilplaats in mag, en jullie stellen het in. vier fasen over kiezen, waarden en volhouden. a superintelligent system decides who gets into the last refuge, and you configure it. four phases on choosing, values and perseverance. arabische-wereld mekka watt (1953) afweging en besluitvorming weighing and decision-making ethische afweging redeneren argumentatie morele toets ethical deliberation reasoning argumentation waarden en integriteit values and integrity plicht gevolgen deugd overtuigingen duty consequences virtue beliefs empathie en perspectief empathy and perspective perspectief nemen verbeelding perspective taking imagination"
     },
     {
       "id": "kaart:GK_MM_07",

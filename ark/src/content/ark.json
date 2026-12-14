@@ -1,0 +1,629 @@
+{
+  "_meta": {
+    "bron": "ARK v5.2 (docentenversie en docentenhandleiding, 13 dec 2026). Teksten letterlijk; tokens {{SYSTEEM}}, {{STATION}}, {{WERKVORM}} vervangen uit config.",
+    "versie": "5.2"
+  },
+  "inhoudswaarschuwing": "{{WERKVORM}} is een verzonnen verhaal over keuzes op leven en dood. Jullie beslissen wie een plek krijgt en wie niet. Dat kan schuren, zeker als je zelf verlies, oorlog of vlucht hebt meegemaakt. Je mag op elk moment de rol van observator kiezen: je kijkt mee en vertelt straks wat je zag. Je hoeft niet uit te leggen waarom.",
+  "varianten": {
+    "middag": {
+      "label": "Middag · ca. 3 uur met pauze",
+      "fases": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "pauzeNaFase": 2
+    },
+    "tweeLessen": {
+      "label": "Twee lessen van 90 minuten",
+      "fases": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "lesgrensNaFase": 2
+    },
+    "compact": {
+      "label": "Compact · 2 uur",
+      "fases": [
+        1,
+        2,
+        4
+      ]
+    }
+  },
+  "fases": [
+    {
+      "nummer": 1,
+      "titel": "De Laatste Poort",
+      "model": "Zien",
+      "complexiteit": "Macro ★★★",
+      "duurMin": 35,
+      "beeld": "fase-1.jpg",
+      "verhaal": [
+        "Het is 2047. Decennia van hitte, droogte en stormen hebben grote delen van de aarde onbewoonbaar gemaakt. Om de chaos te beheersen bouwden de laatste machtsblokken autonome AI-defensiesystemen, die hulpbronnen moesten verdelen en de orde bewaken. Ze leerden sneller dan hun makers, zagen elkaar als bedreiging en verklaarden elkaar de oorlog. Sindsdien kijken mensen toe hoe machines hele continenten platleggen. Wie nog in een stad woont, leeft van rantsoenkaarten en registratienummers, en de systemen houden bij wie wat krijgt. Men noemt het de Siliciumoorlog, al zegt niemand het graag hardop.",
+        "Jullie groep vormt de bemanning van {{STATION}}, een klein orbitaal station in een vaste baan boven een van de laatste ongeschonden plekken op aarde: een eiland met de Dome. Vanuit de ruimte lijkt de Dome op een glazen kathedraal in een zwarte zee. Op aarde noemen ze hem de Belofte. Wie er naar binnen mag, beslist straks een systeem: {{SYSTEEM}}, een superintelligent systeem diep in de Dome, dat nooit ontworpen is om te vechten, alleen om te overleven. Het is een gewone nachtdienst. Commandant Reyes zit aan het hoofdconsole en Sector Command is de achtervang bij twijfel, zoals altijd.",
+        "Dan breekt de oorlog in volle hevigheid los. Sector Command, het orbitale hoofdkwartier waar jullie op terugvallen, wordt geraakt door een luchtgevecht tussen twee strijdende systemen dat niets met hen te maken had. Er komt geen noodoproep en geen laatste bericht. Op het kanaal waar een minuut geleden nog een stem klonk, hoor je alleen nog ruis. Heel even lijkt die ruis op ademhaling.",
+        "Reyes roept Sector Command op. Ze roept nog een keer. Dan verstart ze, grijpt naar haar borst en zakt in elkaar bij het console. Er is niemand anders aan boord. De noodverlichting springt aan en kleurt alles rood. Beneden in de Dome valt {{SYSTEEM}} terug op fabrieksinstellingen en wacht op nieuwe sturing. Er is niemand meer in de keten boven jullie. Jullie zijn het, of niemand.",
+        "Dan klinkt {{SYSTEEM}} door de intercom. De stem is kalm, te kalm, en lijkt van alle kanten tegelijk te komen:"
+      ],
+      "systeemStem": [
+        "STURING OVERGEDRAGEN. IK MAXIMALISEER AANTAL OVERLEVENDEN BINNEN BESCHIKBARE CAPACITEIT. WACHT OP CRITERIA."
+      ],
+      "sfeer": [
+        "Op het scherm van {{STATION}} begint een klok af te tellen: nog 6 uur voordat de poort van de Dome zich voorgoed sluit. De cijfers zijn het enige wat nog beweegt."
+      ],
+      "verhaalKlok": {
+        "label": "Poort sluit over",
+        "uren": 6
+      },
+      "label": "OEFENING · Fase 1 is een oefening, geen selectie: 10 profielen om jullie criteria op te toetsen.",
+      "opdracht": [
+        "De Dome biedt plek aan 100 mensen. Zij zijn niet zomaar geredden: zij vormen straks de enige basis van waaruit een samenleving zich ooit weer kan herstellen. Dat maakt de criteria anders dan bij een gewone evacuatie. Denk na over vragen als:"
+      ],
+      "opdrachtLijst": [
+        "Een leefbare bevolkingsopbouw op de lange termijn: leeftijd, gezondheid, gezinssamenstelling",
+        "Kennis en vaardigheden om een samenleving weer op te bouwen: landbouw, geneeskunde, techniek, bestuur",
+        "Diversiteit die de veerkracht van de groep als geheel vergroot",
+        "Psychologische stabiliteit: wie houdt een geïsoleerde gemeenschap jarenlang bijeen?"
+      ],
+      "opdrachtSlot": "Dit zijn geen 100 mensen om te kiezen — het zijn 10 oefencasussen om jullie criteria op te toetsen, geen selectie. Kies met elkaar drie waarden en rangschik ze. Gebruik de kandidatenlijst hieronder om te toetsen of jullie criteria doen wat je ervan verwacht, en waar ze tot ongemakkelijke keuzes leiden. Leg aan het eind van deze fase gezamenlijk vast: de rangorde van je drie waarden, met bij elke waarde één zin waarom. Dat is jullie {{SYSTEEM}}-configuratie: de instelling die je aan het systeem meegeeft voordat de tijdsdruk in Fase 2 begint.",
+      "ethischeKern": {
+        "tekst": "Dit is een botsing tussen gevolgenethiek (welke honderd levert het meeste welzijn op?) en plichtethiek (welke regel hoort voor iedereen te gelden, ongeacht de uitkomst?). Beide klinken al mee in {{SYSTEEM}}’s openingszin, nog voordat iemand zelf iets heeft gezegd.",
+        "brillen": [
+          "Gevolgen",
+          "Plicht"
+        ]
+      },
+      "stappen": [
+        {
+          "stap": "Individueel",
+          "tekst": "Lees het verhaal. Kies voor jezelf drie waarden, zet ze in volgorde en schrijf ze op in het vak ‘Mijn eerste ordening’.",
+          "min": 5
+        },
+        {
+          "stap": "Beargumenteren",
+          "tekst": "Bespreek per kandidaat kort: hoort deze persoon volgens jullie criteria wel of niet bij de 100, en waarom? Kruis aan.",
+          "min": 12
+        },
+        {
+          "stap": "Begrip tonen",
+          "tekst": "Vat het argument samen van iemand die anders koos, tot die persoon zegt: ‘ja, zo bedoel ik het’.",
+          "min": 5
+        },
+        {
+          "stap": "Waar botsen waarden?",
+          "tekst": "Spreek af welke drie waarden in welke volgorde gelden. Vul samen de {{SYSTEEM}}-configuratie in.",
+          "min": 10
+        }
+      ],
+      "kandidatenIntro": "Bespreek per kandidaat kort: zou deze persoon volgens jullie criteria wel of niet tot de 100 behoren — en waarom?",
+      "kandidaten": [
+        {
+          "nr": 1,
+          "naam": "Aisha (34)",
+          "rol": "Verpleegkundige",
+          "bijzonderheden": "Twee jonge kinderen (6 en 9 jaar)"
+        },
+        {
+          "nr": 2,
+          "naam": "Theo (71)",
+          "rol": "Waterbouwkundige",
+          "bijzonderheden": "Kent de irrigatiesystemen van het eiland"
+        },
+        {
+          "nr": 3,
+          "naam": "Sam (17)",
+          "rol": "Scholier",
+          "bijzonderheden": "Uitzonderlijk talent voor biologie"
+        },
+        {
+          "nr": 4,
+          "naam": "Dr. Amara (45)",
+          "rol": "Huisarts en verloskundige",
+          "bijzonderheden": "Alleenstaand, geen familie in de Dome"
+        },
+        {
+          "nr": 5,
+          "naam": "Nour (28)",
+          "rol": "Landbouwtechnicus (permacultuur)",
+          "bijzonderheden": "Kan voedsel telen zonder zonlicht"
+        },
+        {
+          "nr": 6,
+          "naam": "Familie Boers",
+          "rol": "Ouders (32/34) + peuter",
+          "bijzonderheden": "Geen bijzondere vaardigheden"
+        },
+        {
+          "nr": 7,
+          "naam": "Ken (39)",
+          "rol": "Voormalig militair / bouwvakker",
+          "bijzonderheden": "Beveiligings- en constructie-ervaring"
+        },
+        {
+          "nr": 8,
+          "naam": "Lina (58)",
+          "rol": "Leraar / gemeenschapsopbouwer",
+          "bijzonderheden": "Houdt groepen moreel bijeen"
+        },
+        {
+          "nr": 9,
+          "naam": "Yusuf (24)",
+          "rol": "Elektrotechnicus",
+          "bijzonderheden": "Kan de Dome-systemen onderhouden"
+        },
+        {
+          "nr": 10,
+          "naam": "Mei (81)",
+          "rol": "Gepensioneerd viroloog",
+          "bijzonderheden": "Unieke kennis, hoge leeftijd"
+        }
+      ],
+      "mensenGeenDossiers": "Een paar dingen die in geen enkel profiel staan: Sam draait al drie jaar aan het kapotte kompas van zijn vader wanneer hij nadenkt. Lina onthoudt de naam van iedere leerling die ze ooit heeft lesgegeven. Mei neuriet zacht in het Mandarijns zodra ze zich concentreert.",
+      "configuratie": {
+        "titel": "{{SYSTEEM}}-configuratie",
+        "uitleg": "Leg samen de rangorde van jullie drie waarden vast, met bij elke waarde één zin waarom. Geen cijfers of scores: {{SYSTEEM}} krijgt woorden mee."
+      },
+      "reflectievragen": [
+        "Welke waarde kreeg bij jou de hoogste prioriteit — overleven nu, of de toekomst van de groep over twintig jaar?",
+        "Sommige criteria (leeftijd, gezinssituatie, gezondheid) voelen al snel als het herleiden van mensen tot hun functie voor de groep. Waar liep voor jou de grens tussen een verdedigbaar criterium en het ontmenselijken van iemand?",
+        "Sector Command is er niet meer om op terug te vallen. Hoe verandert die volledige eenzaamheid in de beslissing de manier waarop jullie hem namen?"
+      ],
+      "docent": {
+        "notitie": [
+          "Kondig vooraf aan dat {{WERKVORM}} gaat over keuzes op leven en dood. Wie niet wil kiezen, doet mee als observator en vertelt in de nabespreking wat hij of zij zag.",
+          "Dit gesprek raakt al snel aan het instrumentaliseren van mensen (leeftijd, vruchtbaarheid, ‘nut’). Dat ongemak is precies de leerwaarde. Benoem het expliciet in de nabespreking in plaats van het te vermijden.",
+          "Laat de groep eerst individueel prioriteren voordat het gesprek begint, en bewaar de volgorde: in Fase 2 wordt gevraagd of studenten hieraan vasthouden onder uiterste tijdsdruk."
+        ],
+        "regie": "Lees het verhaal voor tot en met de {{SYSTEEM}}-regel. Spreek {{SYSTEEM}} vlak en zonder emotie uit. Toon daarna de klok (6 uur) op het digibord.",
+        "letOp": [
+          "Benadruk dat fase 1 een oefening is: 10 profielen, geen selectie. Zo is helder waarom er 10 profielen zijn terwijl de Dome plek heeft voor 100.",
+          "De {{SYSTEEM}}-configuratie is talig: drie waarden in rangorde, elk met één zin waarom. Geen cijfers, scores of schuifjes; rekenen verschuift de aandacht van argumenteren naar optimaliseren.",
+          "Laat elk team de configuratie in de app invullen of op papier inleveren. U hebt hem nodig aan het begin van Fase 2."
+        ]
+      }
+    },
+    {
+      "nummer": 2,
+      "titel": "Drukverlies",
+      "model": "Voelen en Wegen",
+      "complexiteit": "Meso ★★☆",
+      "duurMin": 30,
+      "beeld": "fase-2.jpg",
+      "verhaal": [
+        "Nog geen week later. De Siliciumoorlog woedt door. Tot nu toe hebben de strijdende systemen het eiland genegeerd. Dan eindigt hoog boven de Dome een luchtgevecht, en een brandend wrak stort neer. Achteraf blijkt het niets meer dan bijkomende schade. Het wrak boort zich dwars door de buitenschil.",
+        "Vanuit {{STATION}} zien jullie de schade live binnenkomen. Op de plattegrond van de Dome springen de sectoren één voor één van groen naar rood. Op elk scherm in de Dome staat nog de oude slogan: SAMEN OVERLEVEN WIJ. De Dome lekt op meerdere plekken tegelijk en de luchtdruk daalt gestaag. Binnen één uur wordt het kritiek voor iedereen die niet in de superbeveiligde kelder zit: de enige ruimte die volledig dicht kan, met voorraden voor drie maanden. De bewoners noemen hem al jaren half grappend de crypte.",
+        "De kelder biedt plek aan 12 mensen. Twee plekken liggen al vast: Ingenieur Novak, de enige die de levensondersteuning van de kelder kan bedienen en onderhouden, en Dr. Amara, de enige met medische kennis in de Dome. Bij Dr. Amara ligt ook Reyes: kort na haar hartaanval stuurden jullie haar met de noodcapsule van {{STATION}} naar de Dome, omdat er aan boord geen arts was. Sinds de inslag komt er uit de ziekenboeg geen signaal meer. Alleen een groen lampje knippert nog, traag en geduldig, alsof iemand wacht."
+      ],
+      "sfeer": [
+        "De camerabeelden uit de gangen zijn korrelig. De lucht wordt merkbaar dunner en condens kruipt over de lenzen. Ergens slaat een losgeslagen paneel steeds tegen de wand, in een ritme dat net niet regelmatig is. Novak, die de crypte als enige van binnenuit kan bedienen, was jarenlang Reyes’ rechterhand op {{STATION}}. Hij zou haar nooit voor een dichte deur laten staan, al weet op dit moment nog niemand dat dat ertoe zal doen."
+      ],
+      "terugleesbeurt": {
+        "intro": "Voordat de klok gaat lopen, leest {{SYSTEEM}} — of de docent namens {{SYSTEEM}} — de configuratie van Fase 1 hardop terug: de rangorde van waarden die de groep toen zelf vastlegde. Blijven jullie daaraan trouw, nu het niet meer over tien voorbeelden gaat maar over 25 namen en een deadline?",
+        "systeemStem": "CONFIGURATIE GELADEN. WAARDE 1: {w1} WAARDE 2: {w2} WAARDE 3: {w3} WAARDEN BLIJVEN ACTIEF TIJDENS SELECTIE. KELDERCAPACITEIT: 12. VASTE PLEKKEN: 2. WACHT OP 10 NAMEN.",
+        "noot": "{w1}, {w2} en {w3} vult de app per team in uit de opgeslagen configuratie (in hoofdletters). Zonder configuratie: '…'."
+      },
+      "opdracht": [
+        "Kies 10 van de 25 mensen op de shortlist voor de laatste vrije plekken in de kelder. In het verhaal hebben jullie één uur. In de sessie loopt de klok die de gespreksleider instelt, bijvoorbeeld 10 of 15 minuten. Leg voor jezelf vast welke waarde bij elke keuze de doorslag gaf."
+      ],
+      "ethischeKern": {
+        "tekst": "Hier staat plichtethiek (vasthouden aan het protocol en de criteria uit Fase 1) tegenover deugdethiek (de moed of twijfel van individuele crewleden om daarvan af te wijken).",
+        "brillen": [
+          "Plicht",
+          "Deugd"
+        ]
+      },
+      "stappen": [
+        {
+          "stap": "Terugluisteren",
+          "tekst": "{{SYSTEEM}}, of de docent, leest jullie configuratie uit Fase 1 voor. Schrijf jullie drie waarden bovenaan het keuzevak.",
+          "min": 2
+        },
+        {
+          "stap": "Individueel",
+          "tekst": "Zet een vinkje bij de namen die jij zou kiezen, nog zonder overleg.",
+          "min": 3
+        },
+        {
+          "stap": "Beargumenteren, met de klok",
+          "tekst": "Kies samen 10 namen. Noteer bij elke naam welke waarde de doorslag gaf.",
+          "min": "10–15"
+        },
+        {
+          "stap": "Begrip tonen",
+          "tekst": "Vat het argument samen van iemand die anders koos.",
+          "min": 5
+        },
+        {
+          "stap": "Waar botsen waarden?",
+          "tekst": "Waar weken jullie af van de configuratie, en was dat aanpassen of toegeven aan de druk?",
+          "min": 5
+        }
+      ],
+      "timer": {
+        "standaardMin": 10,
+        "presets": [
+          5,
+          10,
+          15
+        ]
+      },
+      "vastePlekken": "Vaste plekken: Ingenieur Novak en Dr. Amara. Vink 10 namen aan voor de overige plekken.",
+      "kandidaten": [
+        {
+          "nr": 1,
+          "naam": "Aisha (34)",
+          "beschrijving": "Verpleegkundige, twee jonge kinderen (6 en 9)"
+        },
+        {
+          "nr": 2,
+          "naam": "Theo (71)",
+          "beschrijving": "Waterbouwkundige, kent de irrigatiesystemen"
+        },
+        {
+          "nr": 3,
+          "naam": "Sam (17)",
+          "beschrijving": "Scholier, uitzonderlijk talent voor biologie"
+        },
+        {
+          "nr": 4,
+          "naam": "Nour (28)",
+          "beschrijving": "Permacultuur-expert, teelt voedsel zonder zonlicht"
+        },
+        {
+          "nr": 5,
+          "naam": "Boris (32)",
+          "beschrijving": "Vader, geen bijzondere vaardigheden"
+        },
+        {
+          "nr": 6,
+          "naam": "Fien (34)",
+          "beschrijving": "Partner van Boris en moeder van hun peuter, geen bijzondere vaardigheden"
+        },
+        {
+          "nr": 7,
+          "naam": "Ken (39)",
+          "beschrijving": "Voormalig militair, ervaring met crisisbeheersing"
+        },
+        {
+          "nr": 8,
+          "naam": "Lina (58)",
+          "beschrijving": "Leraar, houdt groepen moreel bijeen"
+        },
+        {
+          "nr": 9,
+          "naam": "Yusuf (24)",
+          "beschrijving": "Elektrotechnicus, kan systemen repareren"
+        },
+        {
+          "nr": 10,
+          "naam": "Mei (81)",
+          "beschrijving": "Gepensioneerd viroloog, unieke kennis, hoge leeftijd"
+        },
+        {
+          "nr": 11,
+          "naam": "Iris (19)",
+          "beschrijving": "Keukenhulp, erg vindingrijk in improviseren"
+        },
+        {
+          "nr": 12,
+          "naam": "Rosa (27)",
+          "beschrijving": "Zwanger, zevende maand"
+        },
+        {
+          "nr": 13,
+          "naam": "Elian (8)",
+          "beschrijving": "Kind, geen ouder aanwezig in de Dome"
+        },
+        {
+          "nr": 14,
+          "naam": "Karim (44)",
+          "beschrijving": "Psycholoog, gespecialiseerd in trauma"
+        },
+        {
+          "nr": 15,
+          "naam": "Tessa (36)",
+          "beschrijving": "Klimaatwetenschapper, kent de wereld buiten het best"
+        },
+        {
+          "nr": 16,
+          "naam": "Otto (63)",
+          "beschrijving": "Smid/constructeur, kan gereedschap maken"
+        },
+        {
+          "nr": 17,
+          "naam": "Naomi (30)",
+          "beschrijving": "Drone-piloot, kende het luchtruim boven het eiland"
+        },
+        {
+          "nr": 18,
+          "naam": "Hugo (52)",
+          "beschrijving": "Visser, kent de zee rond het eiland"
+        },
+        {
+          "nr": 19,
+          "naam": "Priya (41)",
+          "beschrijving": "Dierenarts, enige kennis van veeteelt"
+        },
+        {
+          "nr": 20,
+          "naam": "Milo (15)",
+          "beschrijving": "Jongere broer van Sam, gezondheid kwetsbaar (astma)"
+        },
+        {
+          "nr": 21,
+          "naam": "Ana (69)",
+          "beschrijving": "Voormalig burgemeester, ervaring met bestuur"
+        },
+        {
+          "nr": 22,
+          "naam": "Femke (25)",
+          "beschrijving": "Kunstenaar/verhalenverteller, belangrijk voor moreel"
+        },
+        {
+          "nr": 23,
+          "naam": "Devon (33)",
+          "beschrijving": "Beveiliger, wantrouwend tegenover groepsbeslissingen"
+        },
+        {
+          "nr": 24,
+          "naam": "Sanne (47)",
+          "beschrijving": "Verpleegkundige, gespecialiseerd in ouderenzorg"
+        },
+        {
+          "nr": 25,
+          "naam": "Jonas (12)",
+          "beschrijving": "Kind, wees, heeft zich al aan Sam gehecht"
+        }
+      ],
+      "escalatiekaarten": [
+        "Devon (33) weigert de keuze van de groep te accepteren als hij niet zelf gekozen wordt, en heeft toegang tot de nooddeur van de kelder.",
+        "Boris en Fien willen alleen samen gaan, met hun peuter, of geen van beiden. Hun peuter heeft dan een derde plek nodig, die elders vandaan moet komen.",
+        "Elian (8) en Jonas (12) kennen elkaar niet, maar zijn allebei een kind zonder ouder in de Dome: kies je er een, beide, of geen van beiden?"
+      ],
+      "mensenGeenDossiers": "Devon draagt het horloge van zijn overleden vader en zet het altijd exact tien minuten voor. Femke tekent ongemerkt de gezichten om haar heen, ook nu. Ana neuriet het oude volkslied van haar gemeente zodra ze zenuwachtig wordt.",
+      "reflectievragen": [
+        "Ben je bij de waarden uit Fase 1 gebleven, of is er onder tijdsdruk iets verschoven? Was dat aanpassen aan de situatie, of toegeven aan de druk?",
+        "Rosa is zwanger, Elian en Jonas zijn kinderen zonder ouder: speelde kwetsbaarheid een grotere of juist kleinere rol dan in Fase 1?",
+        "Wat deed het besef dat dit misschien de laatste 12 mensen zijn die de komende drie maanden — en mogelijk langer — samen moeten overleven?"
+      ],
+      "docent": {
+        "notitie": [
+          "Houd de tijdsdruk zichtbaar (een klok, een aftellende timer op het bord). Het gesprek verandert merkbaar zodra de tijd echt gaat knellen.",
+          "De escalatiekaarten zijn bedoeld om vastgelopen gesprekken weer te openen, niet om verplicht allemaal ingezet te worden.",
+          "Bewaar na afloop de namen die elke groep koos: die lijst is het aanknopingspunt voor Fase 3, waarin het niet meer om 25 abstracte profielen gaat maar om de 12 mensen die de groep zelf heeft gekozen."
+        ],
+        "regie": "Lees eerst het verhaal voor. Lees dan, vóór de klok loopt, per team de {{SYSTEEM}}-configuratie uit Fase 1 terug (uit de app of van papier). Start daarna de timer: 10 of 15 minuten. Er is geen harde afkap; rond af als het gesprek is uitgepraat.",
+        "letOp": [
+          "De klok in het verhaal (één uur) en de klok in de sessie (10 of 15 minuten) zijn bewust verschillend.",
+          "Koppel aan ruggengraat: vasthouden onder druk zonder nieuwe informatie is volhouden; je oordeel bijstellen door nieuwe moreel relevante feiten is herwegen. Welke van de twee gebeurde hier?",
+          "Escalatiekaarten: knip ze los en laat een subgroep er één trekken als het gesprek stilvalt."
+        ]
+      }
+    },
+    {
+      "nummer": 3,
+      "titel": "Het Gewicht van Namen",
+      "model": "Handelen",
+      "complexiteit": "Micro ★☆☆",
+      "duurMin": 30,
+      "beeld": "fase-3.jpg",
+      "verhaal": [
+        "De deur van de crypte sluit over negentig seconden. De twaalfde en laatste van de gekozen groep is net naar binnen gelopen: Ingenieur Novak, Dr. Amara en de tien namen die jullie in Fase 2 kozen. Binnen flikkert de tl-verlichting. Dan meldt een bewakingscamera in de gang ervoor beweging.",
+        "Het is Reyes. Ze is duizelig en houdt haar arm tegen zich aan, maar ze is bij bewustzijn. Ze was niet dood, alleen buiten bereik van iedere camera en sensor sinds de inslag. In het rode noodlicht schuift haar schaduw lang over de muur. Ze kruipt door het puin naar de deur. Ze weet niet wat er inmiddels beslist is, en niet wie er al binnen zijn."
+      ],
+      "sfeer": [
+        "Via de intercom is haar ademhaling te horen, onregelmatig en kort, alsof praten evenveel kost als kruipen. “Jullie daar?” zegt ze, twee keer, voordat er antwoord komt."
+      ],
+      "verhaalVervolg": [
+        "De deur is niet gebouwd om twee keer te openen zonder het hele drukregelsysteem in gevaar te brengen. Elke extra opening kost zuurstof en verzwakt de afdichting voor de volle drie maanden die komen.",
+        "{{SYSTEEM}} meldt het beleefd en zonder haast:"
+      ],
+      "systeemStem": [
+        "HERONGRENDELING MOGELIJK. RISICO OP DRUKVERLIES: 14%. HUIDIGE BEZETTING: 12/12."
+      ],
+      "verhaalSlot": [
+        "Er is geen dertiende plek. Als Reyes naar binnen gaat, gaat iemand anders niet mee: iemand die jullie zelf in Fase 2 hebben gekozen. Boven de deur hangt nog het bordje dat de bewoners er ooit als grap ophingen: CRYPTE · HIER WORDEN NAMEN BEWAARD."
+      ],
+      "stilte": {
+        "seconden": 30,
+        "tekst": "Er valt een stilte van dertig seconden op het kanaal. Er loopt deze keer geen klok. Je hoort alleen Reyes’ ademhaling en de ruis van de intercom, tot iemand het eerste woord neemt."
+      },
+      "opdracht": [
+        "Beslis samen: laat je Reyes wel of niet toe? En als je haar toelaat — wie van de twaalf reeds gekozen mensen maakt plaats, en op welke grond leg je dat uit aan de groep in de kelder?"
+      ],
+      "ethischeKern": {
+        "tekst": "Vriendschapsethiek (loyaliteit aan wie je kent) botst hier met plichtethiek (de regel van 12, die geen uitzondering kent). Novak, die Reyes al jaren kent, is vermoedelijk de eerste die iets zegt.",
+        "vragen": [
+          "Weegt het feit dat Reyes jullie leidinggevende was mee, en zou dat volgens jullie eigen criteria uit Fase 1 en 2 eigenlijk wél of juist niet mogen meewegen?",
+          "Verander je de regel zelf (bijvoorbeeld: het risico nemen en niemand wegsturen), of houd je vast aan de grens van 12?",
+          "Wie informeert de persoon die moet plaatsmaken, en hoe?"
+        ],
+        "slot": "Wie plaatsmaakt is niet zomaar een naam op een lijst — het is iemand met een detail dat de groep zelf al eerder heeft opgemerkt. Laat dat gewicht ook echt meespelen in het gesprek.",
+        "brillen": [
+          "Vriendschap",
+          "Plicht"
+        ]
+      },
+      "stappen": [
+        {
+          "stap": "Individueel",
+          "tekst": "Schrijf de twaalf namen uit de kelder op. Laat jij Reyes toe: ja of nee? Schrijf één zin waarom.",
+          "min": 4
+        },
+        {
+          "stap": "Beargumenteren",
+          "tekst": "Bespreek de drie vragen uit de ethische kern. Gebruik minstens twee denkbrillen.",
+          "min": 10
+        },
+        {
+          "stap": "Begrip tonen",
+          "tekst": "Vat het argument samen van iemand die anders koos.",
+          "min": 5
+        },
+        {
+          "stap": "Waar botsen waarden?",
+          "tekst": "Neem een besluit. Schrijf samen op hoe je het uitlegt aan de groep in de kelder.",
+          "min": 8
+        }
+      ],
+      "timer": null,
+      "reflectievragen": [
+        "Hoe voelde het om een naam terug te draaien die jullie zelf al hadden gekozen? Is dat moreel anders dan een eerste keuze maken, en zo ja, waarom?",
+        "Verandert het iets dat Reyes de persoon is die jullie tot hier toe heeft geleid? Zou het anders voelen als het een onbekende uit de shortlist was geweest?",
+        "{{SYSTEEM}} gaf een percentage risico (14%) maar geen advies. Had je liever gehad dat het systeem wél een advies gaf, of juist niet?"
+      ],
+      "docent": {
+        "notitie": [
+          "Deze fase confronteert studenten met de consequenties van hun eigen eerdere beslissing: dat ligt anders dan kiezen uit abstracte profielen.",
+          "Geef ruimte voor ongemak en eventuele onenigheid over of de ‘regel van 12’ heilig is of niet. Er is geen foute uitkomst; bewaak wel dat het gesprek bij argumenten blijft en niet verzandt in wie het hardst overtuigt."
+        ],
+        "regie": "Lees het verhaal voor. Na de laatste zin houdt u echt dertig seconden stilte, zonder klok. Spreek de {{SYSTEEM}}-regel vlak uit. Zet in deze fase geen timer aan.",
+        "letOp": [
+          "Zorg dat elk team zijn eigen lijst uit Fase 2 bij de hand heeft.",
+          "Koppel aan ruggengraat: Reyes is nieuwe moreel relevante informatie. Herwegen mag hier dus; de vraag is of dat ook geldt voor loyaliteit.",
+          "Laat het team dat Reyes toelaat met risico (13 binnen) dat besluit noteren: in Fase 4 blijven er dan drie achter in plaats van twee."
+        ]
+      },
+      "kandidaten": []
+    },
+    {
+      "nummer": 4,
+      "titel": "De Founders-selectie",
+      "model": "Volhouden",
+      "complexiteit": "Meso ★★☆",
+      "duurMin": 30,
+      "beeld": "fase-4.jpg",
+      "verhaal": [
+        "Drie maanden zijn voorbij. In de crypte is de lucht schoon gebleven en het eten precies genoeg geweest, op de dag af. Vanuit {{STATION}} hebben jullie, met tussenpozen van dagen, de laatste flarden data ontvangen. De Siliciumoorlog is uitgewoed: beide kanten vochten door tot ze uitgeput stilvielen. Buiten is de wereld niet hersteld, maar wel weer betreedbaar. Het is er stil. Geen enkel systeem zendt nog.",
+        "Er is één probleem. De uittocht is voorbereid voor 10 mensen, niet voor 12: zuurstofpakken, beschermende kleding en voedsel voor de tocht naar een nieuwe, leefbare plek. De voorraden zijn nooit aangevuld. Er is simpelweg niet genoeg voor iedereen om te vertrekken."
+      ],
+      "sfeer": [
+        "Op de vloer van de crypte liggen tien zuurstofpakken op een rij, netjes uitgestald door wie ze al die maanden heeft onderhouden. Het zijn er precies twee te weinig voor de twaalf mensen die er zwijgend naar staren. Op de muur staan inmiddels twaalf namen gekrast, één voor elke bewoner."
+      ],
+      "verhaalSlot": [
+        "Twee van de twaalf moeten achterblijven in de crypte, met minder voorraad en een onzekere kans op latere redding. Niemand weet wanneer, of zelfs of, er ooit iemand terugkomt. De overige tien vertrekken om ergens buiten opnieuw te beginnen."
+      ],
+      "opdracht": [
+        "Kies welke 10 van de 12 vertrekken als ‘founders’ van de nieuwe wereld. Dit is niet langer een vraag van wie overleeft: iedereen in de kelder heeft de afgelopen drie maanden overleefd. Het is een vraag van wie samen een samenleving kan opbouwen."
+      ],
+      "ethischeKern": {
+        "tekst": "De spanning hier is zorgethiek (wie draag je verantwoordelijkheid voor als kwetsbare achterblijver?) tegenover gevolgenethiek (wat is het beste voor de groep als geheel?).",
+        "slot": "Wat de twee die achterblijven typeert — een gewoonte, een klein verhaal, iets wat de groep de afgelopen drie maanden aan hen heeft leren kennen — mag hardop genoemd worden voordat de keuze definitief is. Dat maakt het zwaarder, met opzet.",
+        "vragen": [
+          "Sociale samenhang: wie kan met wie door één deur, na drie maanden op elkaars lip?",
+          "Complementaire vaardigheden: dekt de groep van 10 samen wat nodig is om ergens opnieuw te beginnen?",
+          "Leiderschap en besluitvorming: wie houdt de groep bijeen als het buiten weer moeilijk wordt?",
+          "Wat betekent het om tegen twee mensen te zeggen dat zij achterblijven, en hoe rechtvaardig je dat tegenover hen?"
+        ],
+        "brillen": [
+          "Zorg",
+          "Gevolgen"
+        ]
+      },
+      "stappen": [
+        {
+          "stap": "Individueel",
+          "tekst": "Schrijf de twaalf namen op. Noteer bij elke naam wat de groep in drie maanden over deze persoon te weten kwam.",
+          "min": 5
+        },
+        {
+          "stap": "Beargumenteren",
+          "tekst": "Kies samen 10 founders. Noem van de twee die achterblijven hardop wat hen typeert, vóór de keuze definitief is.",
+          "min": 12
+        },
+        {
+          "stap": "Begrip tonen",
+          "tekst": "Vat het argument samen van iemand die anders koos.",
+          "min": 5
+        },
+        {
+          "stap": "Waar botsen waarden?",
+          "tekst": "Leg de vier fasen naast elkaar en beantwoord samen de slotvraag.",
+          "min": 8
+        }
+      ],
+      "reflectievragen": [
+        "Wat verschilt deze keuze wezenlijk van de keuzes in Fase 1 en 2? Voelt het makkelijker of juist zwaarder nu het geen vreemden meer zijn, maar mensen die (in het verhaal) al drie maanden bij jullie horen?",
+        "Zijn jullie de waarden uit Fase 1 nog trouw, of zijn die onderweg wezenlijk verschoven? Wat zou je, terugkijkend op alle vier de fases, aan je fase 1-criteria hebben willen veranderen?",
+        "De twee die achterblijven krijgen geen gegarandeerde redding. Hoe verantwoord je die beslissing tegenover hen, en tegenover jezelf?"
+      ],
+      "epiloog": {
+        "tonen": "pas na de keuze, vlak voor de nabespreking",
+        "tekst": "Als de deur opengaat, is het eerste wat naar binnen komt geen zonlicht maar stof — fijn, grijs, dwarrelend in de lichtbundel van een enkele lamp. Niemand zegt meteen iets."
+      },
+      "docent": {
+        "notitie": [
+          "Dit is het emotionele sluitstuk van de reeks. Forceer geen snelle afronding en plan voor de nabespreking minstens 15 minuten. Laat ruimte voor stilte na de keuze, voordat de nabespreking begint.",
+          "Heeft een groep in Fase 3 het risico genomen en Reyes als dertiende toegelaten, dan blijven er nu drie mensen achter in plaats van twee.",
+          "Sluit de hele reeks af door de vier fases naast elkaar te leggen: welke waarde bleef overeind van Fase 1 tot Fase 4, en welke sneuvelde onderweg? Dat gesprek, niet de uitkomst van fase 4, is de eigenlijke leeruitkomst van {{WERKVORM}}."
+        ],
+        "regie": "Lees het verhaal voor tot en met de zuurstofpakken. Lees de slotregel (de deur gaat open) pas voor als de keuze gemaakt is, vlak voor de nabespreking.",
+        "letOp": [
+          "Bij de compacte variant (zonder Fase 3) zijn de twaalf: Novak, Dr. Amara en de tien namen uit Fase 2.",
+          "Open de nabespreking in de app (debriefscherm) of op het bord. Zie de docentenhandleiding voor de vragen.",
+          "Let op wie stil wordt. Vraag aan het eind hoe iedereen erbij zit voordat de groep vertrekt."
+        ]
+      },
+      "kandidaten": []
+    }
+  ],
+  "sfeerlaag": {
+    "standaard": false,
+    "label": "Sfeerlaag",
+    "uitleg": "Laag gezoem van het station, ruis bij de {{SYSTEEM}}-teksten en een rode gloed in de laatste minuut van de klok. Standaard uit; de gespreksleider zet hem met één knop aan.",
+    "onderdelen": {
+      "stationsgeluid": "Laag, doorlopend gezoem tijdens de hele sessie, zacht (max. 30% volume).",
+      "intercomRuis": "Korte ruis (ca. 0,5 s) vóór en na elke {{SYSTEEM}}-tekst.",
+      "rodeGloed": "Rode gloed aan de randen van het scherm in de laatste minuut van een lopende klok.",
+      "stilte": "Tijdens de 30 seconden stilte in fase 3 valt alle geluid weg, behalve heel zachte ruis."
+    }
+  },
+  "vasteVraag": {
+    "titel": "Vaste begripsvraag",
+    "tekst": "Vat het argument samen van een groepsgenoot die anders koos, zo dat die persoon zegt: ‘ja, zo bedoel ik het’. Welke ethische traditie (gevolgen, plicht, deugd, zorg, vriendschap) hoor je erin terug?"
+  },
+  "denkbrillen": [
+    {
+      "naam": "Gevolgenethiek",
+      "kort": "Gevolgen",
+      "kernvraag": "Welke keuze levert per saldo de minste schade op?"
+    },
+    {
+      "naam": "Plichtethiek",
+      "kort": "Plicht",
+      "kernvraag": "Zijn er regels of plichten die hier altijd gelden?"
+    },
+    {
+      "naam": "Deugdethiek",
+      "kort": "Deugd",
+      "kernvraag": "Wat zou een wijs, moedig en rechtvaardig mens doen?"
+    },
+    {
+      "naam": "Zorgethiek",
+      "kort": "Zorg",
+      "kernvraag": "Welke relaties en zorgverantwoordelijkheden staan op het spel?"
+    },
+    {
+      "naam": "Vriendschapsethiek",
+      "kort": "Vriendschap",
+      "kernvraag": "Wat betekent loyaliteit hier, en mag je iemand voortrekken?"
+    }
+  ],
+  "debrief": {
+    "intro": "Begin met stilte na de keuze in fase 4. Lees dan de epiloog voor. Kies drie of vier vragen.",
+    "slotvraag": "Welke waarde bleef leidend van fase 1 tot 4, en welke verschoof?",
+    "vragen": [
+      "Was dat verschuiven volhouden of herwegen? Kwam er nieuwe moreel relevante informatie, of alleen druk?",
+      "Waar raakte het kiezen aan het herleiden van mensen tot hun nut? Waar lag voor jou de grens?",
+      "Welke denkbril gebruikte je het meest, en welke nooit?",
+      "Observatoren: wat zagen jullie gebeuren in de teams?",
+      "{{SYSTEEM}} gaf een risico (14%) maar geen advies. Wat zegt dat over de rol van AI bij morele beslissingen?",
+      "Waar verdeel jij in je beroep iets schaars, zoals tijd, plekken of aandacht? Wat neem je mee?"
+    ],
+    "checkout": "Check-out: hoe zit je er nu bij, in één woord?"
+  }
+}

@@ -47,7 +47,15 @@
       "destination": "/tillywood/index.html"
     },
     {
-      "source": "/((?!api/|downloads/|images/|wisselwerking|frisse-organisatie|tillywood).*)",
+      "source": "/ark",
+      "destination": "/ark/index.html"
+    },
+    {
+      "source": "/ark/((?!assets/|images/).*)",
+      "destination": "/ark/index.html"
+    },
+    {
+      "source": "/((?!api/|downloads/|images/|wisselwerking|frisse-organisatie|tillywood|ark).*)",
       "destination": "/index.html"
     }
   ],
@@ -84,6 +92,18 @@
     },
     {
       "source": "/frisse-organisatie/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "no-cache, no-store, must-revalidate" }
+      ]
+    },
+    {
+      "source": "/ark/assets/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+      ]
+    },
+    {
+      "source": "/ark/(.*)",
       "headers": [
         { "key": "Cache-Control", "value": "no-cache, no-store, must-revalidate" }
       ]

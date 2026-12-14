@@ -1,0 +1,5 @@
+export const WERKVORM_NAAM = 'A.R.K.'
+export const WERKVORM_VOLUIT = 'ASI Reddingskern'
+export const SYSTEEM_NAAM = 'ARK'
+export const STATION_NAAM = 'Wachter-7'
+export const MV_ID = 'MV_106'

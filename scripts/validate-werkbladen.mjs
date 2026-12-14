@@ -207,6 +207,11 @@ for (const item of raw) {
       fail(`${id}: werkblad_code "${item.werkblad_code}" past niet bij het registerpatroon`);
     }
   }
+  if (item.app_pad !== undefined) {
+    if (typeof item.app_pad !== "string" || !item.app_pad.startsWith("/")) {
+      fail(`${id}: app_pad moet een pad zijn dat begint met /`);
+    }
+  }
   if (item.zieOok !== undefined) {
     if (!Array.isArray(item.zieOok) || item.zieOok.length > 3) {
       fail(`${id}: zieOok moet een array zijn met max. 3 id's`);

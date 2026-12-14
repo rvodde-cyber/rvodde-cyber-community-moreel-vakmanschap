@@ -1,0 +1,193 @@
+:root {
+  --ark-bg: #050608;
+  --ark-teal: #3d8b9a;
+  --ark-red: #9b2c2c;
+  --ark-text: #e8eef2;
+  --ark-muted: #95a3ad;
+  --ark-body: clamp(1.25rem, 1.15rem + 0.6vw, 1.85rem);
+}
+
+.sessie-root {
+  min-height: 100vh;
+  background: var(--ark-bg);
+  color: var(--ark-text);
+  font-family: 'DM Sans', sans-serif;
+  font-size: var(--ark-body);
+  line-height: 1.45;
+}
+
+.sessie-screen {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem 2rem 6rem;
+  box-sizing: border-box;
+}
+
+.sessie-vignet {
+  box-shadow: inset 0 0 120px rgba(155, 44, 44, 0.45);
+}
+
+.sessie-header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: baseline;
+  margin-bottom: 1rem;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ark-teal);
+}
+
+.sessie-terminal {
+  font-family: ui-monospace, 'Cascadia Code', monospace;
+  border: 1px solid var(--ark-teal);
+  background: rgba(0, 20, 24, 0.65);
+  padding: 1rem 1.25rem;
+  margin: 1rem 0;
+  font-size: clamp(1rem, 1vw + 0.9rem, 1.5rem);
+}
+
+.sessie-beeld {
+  width: min(48rem, 100%);
+  border-radius: 0.5rem;
+  border: 1px solid #1a2a33;
+  margin: 0.5rem 0 1rem;
+}
+
+.sessie-toolbar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  background: rgba(5, 6, 8, 0.94);
+  border-top: 1px solid #1c2830;
+  z-index: 20;
+}
+
+.sessie-toolbar button,
+.sessie-toolbar .btn-nav {
+  font-size: 0.95rem;
+  padding: 0.55rem 0.9rem;
+  border-radius: 0.5rem;
+  border: 1px solid #2a3a44;
+  background: #0d1218;
+  color: var(--ark-text);
+  cursor: pointer;
+}
+
+.sessie-toolbar button[aria-pressed='true'] {
+  border-color: var(--ark-teal);
+  color: var(--ark-teal);
+}
+
+.sessie-toolbar .btn-nav-primary {
+  background: var(--ark-teal);
+  color: #041014;
+  font-weight: 600;
+  border: none;
+  min-width: 6rem;
+}
+
+.sessie-timer {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+.sessie-timer.overloop {
+  color: var(--ark-red);
+}
+
+.kandidaten-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.kandidaten-grid--2col {
+  grid-template-columns: 1fr 1fr;
+}
+
+.kandidaat {
+  border: 1px solid #26343d;
+  padding: 0.65rem 0.75rem;
+  border-radius: 0.4rem;
+  font-size: 0.9em;
+}
+
+.config-team {
+  border: 1px solid #26343d;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  margin-top: 1rem;
+}
+
+.config-row {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.config-row input,
+.config-row textarea {
+  width: 100%;
+  background: #0a0f14;
+  border: 1px solid #2a3a44;
+  color: var(--ark-text);
+  padding: 0.5rem;
+  font: inherit;
+}
+
+.stilte-balk {
+  height: 0.35rem;
+  background: #1a2830;
+  margin-top: 2rem;
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.stilte-balk > span {
+  display: block;
+  height: 100%;
+  background: var(--ark-teal);
+  transition: width 1s linear;
+}
+
+.presenter-panel {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: min(24rem, 100%);
+  max-height: 100vh;
+  overflow: auto;
+  background: #0c1016;
+  border-left: 1px solid #24303a;
+  padding: 1rem;
+  font-size: 0.9rem;
+  z-index: 30;
+}
+
+.presenter-panel h2 {
+  font-size: 1rem;
+  margin: 0 0 0.5rem;
+  color: var(--ark-teal);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .typewriter-cursor {
+    display: none;
+  }
+  .stilte-balk > span {
+    transition: none;
+  }
+}
+
+.reduced-motion-vignet {
+  box-shadow: inset 0 0 0 4px var(--ark-red);
+}
