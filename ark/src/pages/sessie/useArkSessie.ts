@@ -8,6 +8,7 @@ import {
   loadSessie,
   resetVoortgang,
   saveSessie,
+  swapWaarden,
   type SessiePersist,
 } from '../../lib/storage'
 import {
@@ -207,9 +208,7 @@ export function useArkSessie(mode: 'beamer' | 'presenter') {
     const cfg = teamConfig(team)
     const to = from + dir
     if (to < 0 || to > 2) return
-    const waarden = [...cfg.waarden] as TeamConfig['waarden']
-    ;[waarden[from], waarden[to]] = [waarden[to], waarden[from]]
-    updateTeamConfig(team, { waarden })
+    updateTeamConfig(team, { waarden: swapWaarden(cfg.waarden, from, to) })
   }
 
   function trekEscalatie() {

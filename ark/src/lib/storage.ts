@@ -1,6 +1,34 @@
-import type { SessiePersist, TeamConfig } from '../types/ark'
+import type { SessiePersist, TeamConfig, TeamWaarde } from '../types/ark'
 
-export type { SessiePersist, TeamConfig } from '../types/ark'
+export type { SessiePersist, TeamConfig, TeamWaarde } from '../types/ark'
+
+export function cloneWaarden(w: TeamConfig['waarden']): TeamConfig['waarden'] {
+  return [
+    { ...w[0] },
+    { ...w[1] },
+    { ...w[2] },
+  ]
+}
+
+export function patchWaarde(
+  w: TeamConfig['waarden'],
+  index: number,
+  patch: Partial<TeamWaarde>,
+): TeamConfig['waarden'] {
+  const next = cloneWaarden(w)
+  next[index] = { ...next[index], ...patch }
+  return next
+}
+
+export function swapWaarden(
+  w: TeamConfig['waarden'],
+  from: number,
+  to: number,
+): TeamConfig['waarden'] {
+  const next = cloneWaarden(w)
+  ;[next[from], next[to]] = [next[to], next[from]]
+  return next
+}
 
 const KEY = 'ark-sessie-v2'
 

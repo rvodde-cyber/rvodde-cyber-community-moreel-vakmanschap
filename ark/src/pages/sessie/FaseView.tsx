@@ -2,7 +2,7 @@ import { FASE_ALT } from '../../config'
 import { ArkTerminal } from '../../components/ArkTerminal'
 import { content, getFase, imageUrl } from '../../lib/content'
 import type { Fase, FasePanel, SessiePersist, TeamConfig } from '../../types/ark'
-import { emptyTeamConfig } from '../../lib/storage'
+import { emptyTeamConfig, patchWaarde } from '../../lib/storage'
 
 type Props = {
   fase: Fase
@@ -262,9 +262,7 @@ function ConfigTeam({
           <input
             value={w.tekst}
             onChange={(ev) => {
-              const waarden = [...cfg.waarden] as TeamConfig['waarden']
-              waarden[wi] = { ...waarden[wi], tekst: ev.target.value }
-              onChange({ waarden })
+              onChange({ waarden: patchWaarde(cfg.waarden, wi, { tekst: ev.target.value }) })
             }}
             placeholder="Waarde"
           />
@@ -272,9 +270,7 @@ function ConfigTeam({
             rows={2}
             value={w.waarom}
             onChange={(ev) => {
-              const waarden = [...cfg.waarden] as TeamConfig['waarden']
-              waarden[wi] = { ...waarden[wi], waarom: ev.target.value }
-              onChange({ waarden })
+              onChange({ waarden: patchWaarde(cfg.waarden, wi, { waarom: ev.target.value }) })
             }}
             placeholder="In één zin: waarom"
           />
