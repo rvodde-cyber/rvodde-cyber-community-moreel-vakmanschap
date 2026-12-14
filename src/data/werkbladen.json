@@ -4176,5 +4176,61 @@
       "leiderschap-organisatiecultuur",
       "waarden-integriteit"
     ]
+  },
+  {
+    "id": "MV_106",
+    "werkblad_code": "WB-MW86-ALLE-NL",
+    "titel": {
+      "nl": "A.R.K. – ASI Reddingskern",
+      "en": "A.R.K. – ASI Rescue Core"
+    },
+    "omschrijving": {
+      "nl": "Een superintelligent systeem beslist wie de laatste schuilplaats in mag, en jullie stellen het in. Vier fasen over kiezen, waarden en volhouden.",
+      "en": "A superintelligent system decides who gets into the last refuge, and you configure it. Four phases on choosing, values and perseverance."
+    },
+    "themas": {
+      "nl": [
+        "Ethiek",
+        "Dilemma's",
+        "Teams"
+      ],
+      "en": [
+        "Ethics",
+        "Dilemmas",
+        "Teams"
+      ]
+    },
+    "fasen": [
+      "zien",
+      "voelen",
+      "wegen",
+      "handelen",
+      "volhouden"
+    ],
+    "opleidingsniveau": "HBO",
+    "vakgebied": "Alle opleidingen",
+    "complexiteit": "macro",
+    "duur": "Middag (ca. 3 uur), 2 × 90 min of compact 2 uur",
+    "groep": "teams van 4–6, klas tot ca. 30",
+    "oorspronkelijke_werkvorm": "Moreel dilemmaspel met rollen en tijdsdruk",
+    "bronnen_apa": [],
+    "licentie": "CC BY-SA 4.0",
+    "naamsvermelding": "Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen",
+    "niveau": "concept",
+    "bestanden": {
+      "student_nl": "ARK_Werkbladen_1-4_studentenversie.docx",
+      "docent_nl": "ARK_Werkbladen_1-4_docentenversie.docx",
+      "student_en": null,
+      "docent_en": null,
+      "student_nl_pdf": "ARK_Werkbladen_1-4_studentenversie.pdf",
+      "docent_nl_pdf": "ARK_Werkbladen_1-4_docentenversie.pdf"
+    },
+    "sfeerbeeld": "MV_106.jpg",
+    "app_pad": "/ark/",
+    "thema_ids": [
+      "afweging-besluitvorming",
+      "waarden-integriteit",
+      "empathie-perspectief"
+    ]
   }
 ]

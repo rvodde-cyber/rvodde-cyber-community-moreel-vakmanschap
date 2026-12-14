@@ -1,0 +1,302 @@
+:root {
+  --ark-bg: #050608;
+  --ark-teal: #2d7a86;
+  --ark-teal-bright: #5cb8c4;
+  --ark-red: #ff6b6b;
+  --ark-text: #e8eef2;
+  --ark-muted: #95a3ad;
+  --ark-body: clamp(1.75rem, 1.35rem + 0.85vw, 2rem);
+  --ark-toolbar-h: 5.5rem;
+}
+
+.sessie-root {
+  min-height: 100vh;
+  background: var(--ark-bg);
+  color: var(--ark-text);
+  font-family: 'DM Sans', sans-serif;
+  font-size: var(--ark-body);
+  line-height: 1.45;
+}
+
+.sessie-screen {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 1.25rem 2.5rem calc(var(--ark-toolbar-h) + 2rem);
+  box-sizing: border-box;
+}
+
+.sessie-panel {
+  max-width: 56rem;
+}
+
+.sessie-muted {
+  color: var(--ark-muted);
+  font-size: 0.95em;
+}
+
+.sessie-vignet {
+  box-shadow: inset 0 0 120px rgba(255, 107, 107, 0.35);
+}
+
+.sessie-vignet-static {
+  box-shadow: inset 0 0 0 6px var(--ark-red);
+}
+
+.sessie-header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: baseline;
+  margin-bottom: 1.25rem;
+  font-size: clamp(1.75rem, 1.5rem + 0.5vw, 2rem);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ark-teal-bright);
+}
+
+.sessie-model {
+  font-weight: 700;
+}
+
+.sessie-terminal {
+  font-family: ui-monospace, 'Cascadia Code', monospace;
+  border: 1px solid var(--ark-teal-bright);
+  background: rgba(0, 20, 24, 0.65);
+  padding: 1.25rem 1.5rem;
+  margin: 1rem 0;
+  font-size: clamp(2rem, 1.6rem + 0.8vw, 2.25rem);
+  line-height: 1.35;
+}
+
+.sessie-beeld {
+  width: min(48rem, 100%);
+  border-radius: 0.5rem;
+  border: 1px solid #1a2a33;
+  margin: 0.5rem 0 1.25rem;
+}
+
+.sessie-toolbar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  padding: 0.85rem 1.25rem;
+  background: rgba(5, 6, 8, 0.96);
+  border-top: 1px solid #1c2830;
+  z-index: 20;
+}
+
+.sessie-toolbar button,
+.btn-nav {
+  font-size: clamp(1.125rem, 1rem + 0.35vw, 1.375rem);
+  padding: 0.65rem 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid #2a3a44;
+  background: #0d1218;
+  color: var(--ark-text);
+  cursor: pointer;
+}
+
+.sessie-toolbar button[aria-pressed='true'] {
+  border-color: var(--ark-teal-bright);
+  color: var(--ark-teal-bright);
+}
+
+.btn-nav-primary {
+  background: var(--ark-teal);
+  color: #f5f9fa;
+  font-weight: 600;
+  border: none;
+  min-width: 7rem;
+}
+
+.sessie-timer {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  font-size: clamp(1.25rem, 1.1rem + 0.4vw, 1.5rem);
+}
+
+.sessie-timer.overloop {
+  color: var(--ark-red);
+}
+
+.kandidaten-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.kandidaten-grid--2col {
+  grid-template-columns: 1fr 1fr;
+}
+
+.kandidaat {
+  border: 1px solid #26343d;
+  padding: 0.75rem 0.85rem;
+  border-radius: 0.4rem;
+  font-size: clamp(1.25rem, 1.1rem + 0.35vw, 1.375rem);
+}
+
+.config-team {
+  border: 1px solid #26343d;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  margin-top: 1rem;
+}
+
+.config-row {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.config-row input,
+.config-row textarea {
+  width: 100%;
+  background: #0a0f14;
+  border: 1px solid #2a3a44;
+  color: var(--ark-text);
+  padding: 0.55rem;
+  font: inherit;
+  font-size: clamp(1.125rem, 1rem + 0.35vw, 1.375rem);
+}
+
+.stilte-balk {
+  height: 0.35rem;
+  background: #1a2830;
+  margin-top: 2rem;
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.stilte-balk > span {
+  display: block;
+  height: 100%;
+  background: var(--ark-teal-bright);
+  transition: width 1s linear;
+}
+
+.sessie-vaste-vraag {
+  margin-top: 1.5rem;
+  font-size: 0.95em;
+  color: var(--ark-muted);
+}
+
+.sessie-panel-overlay {
+  position: fixed;
+  right: 1rem;
+  bottom: calc(var(--ark-toolbar-h) + 0.5rem);
+  max-width: 22rem;
+  max-height: 40vh;
+  overflow: auto;
+  background: #0c1016;
+  border: 1px solid #24303a;
+  padding: 1rem;
+  z-index: 25;
+  font-size: 1rem;
+}
+
+.sessie-fase-menu {
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: var(--ark-toolbar-h);
+  width: min(20rem, 100%);
+  overflow: auto;
+  background: #0c1016;
+  border-right: 1px solid #24303a;
+  padding: 1rem;
+  z-index: 30;
+}
+
+.sessie-timer-panel {
+  position: fixed;
+  left: 1rem;
+  bottom: calc(var(--ark-toolbar-h) + 0.5rem);
+  background: #0c1016;
+  border: 1px solid #24303a;
+  padding: 1rem;
+  z-index: 25;
+}
+
+.presenter-root {
+  min-height: 100vh;
+  background: #0c1016;
+  color: var(--ark-text);
+  padding: 1rem 1.25rem calc(var(--ark-toolbar-h) + 1rem);
+  font-size: 1rem;
+}
+
+.presenter-header h1 {
+  font-size: 1.25rem;
+  margin: 0;
+}
+
+.presenter-docent {
+  margin: 1rem 0;
+  padding: 1rem;
+  border: 1px solid #24303a;
+  border-radius: 0.5rem;
+}
+
+.presenter-fallback {
+  position: fixed;
+  right: 0;
+  top: 0;
+  width: min(22rem, 100%);
+  max-height: 70vh;
+  overflow: auto;
+  background: #1a0a0a;
+  border: 2px solid var(--ark-red);
+  padding: 1rem;
+  z-index: 40;
+  font-size: 0.95rem;
+}
+
+.presenter-warn {
+  color: var(--ark-red);
+}
+
+.brillen-on {
+  margin-right: 0.5rem;
+  color: var(--ark-teal-bright);
+  font-weight: 700;
+}
+
+.brillen-off {
+  margin-right: 0.5rem;
+  color: var(--ark-muted);
+}
+
+.debrief-teams {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: 1rem;
+}
+
+.debrief-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.wissen-bevestig {
+  border: 1px solid var(--ark-red);
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .typewriter-cursor {
+    display: none;
+  }
+  .stilte-balk > span {
+    transition: none;
+  }
+}

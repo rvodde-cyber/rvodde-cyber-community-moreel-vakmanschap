@@ -31,6 +31,7 @@ const uiTekst = {
     registercode: "Registercode:",
     leeruitkomsten: "Leeruitkomsten",
     pdfSuffix: " (PDF)",
+    appWerkvorm: "Werkvormpagina en sessie-app",
   },
   en: {
     studentNl: "Studentenversie",
@@ -43,6 +44,7 @@ const uiTekst = {
     registercode: "Register code:",
     leeruitkomsten: "Learning outcomes",
     pdfSuffix: " (PDF)",
+    appWerkvorm: "Activity page and session app",
   },
 };
 
@@ -325,6 +327,28 @@ export default function WerkbladKaart({ item }) {
               ))}
             </ul>
           </div>
+        )}
+
+        {item.app_pad && (
+          <a
+            href={item.app_pad}
+            style={{
+              display: "inline-flex",
+              alignItems: "center",
+              justifyContent: "center",
+              padding: "0.55rem 1rem",
+              borderRadius: "999px",
+              backgroundColor: accent,
+              color: "#fff",
+              fontFamily: "DM Sans, sans-serif",
+              fontSize: "0.85rem",
+              fontWeight: 600,
+              textDecoration: "none",
+              width: "fit-content",
+            }}
+          >
+            {ui.appWerkvorm}
+          </a>
         )}
 
         <div style={{ display: "flex", flexDirection: "column", gap: "0.5rem", marginTop: "auto" }}>
