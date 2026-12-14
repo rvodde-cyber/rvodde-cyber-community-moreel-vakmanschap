@@ -64,7 +64,7 @@ export const werkvormPagina = {
   sessieApp:
     'Start de sessie-app op het digibord. De app toont het verhaal per fase, bewaart de configuratie per team, heeft een timer en de vijf denkbrillen, en sluit af met de nabespreking. De app slaat niets op buiten je eigen browser.',
   verantwoording: {
-    tekst: `${WERKVORM_NAAM} – ${WERKVORM_VOLUIT}, versie 5.2 (december 2026). Moreel Vakmanschap, moreelvakmanschap.nl. Licentie: CC BY-SA 4.0. Naamsvermelding: Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen. Tekst ontwikkeld met Claude, beelden met Adobe Firefly; inhoudelijk beoordeeld door de auteur.`,
+    tekst: `${WERKVORM_NAAM} – ${WERKVORM_VOLUIT}, versie 5.3 (december 2026). Moreel Vakmanschap, moreelvakmanschap.nl. Licentie: CC BY-SA 4.0. Naamsvermelding: Richard Voddé, Lectoraat Ethisch Werken, Fontys Hogescholen. Tekst ontwikkeld met Claude, beelden met Adobe Firefly; inhoudelijk beoordeeld door de auteur.`,
     licentieUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.nl',
     browserNote: 'De sessie-app slaat niets op buiten je eigen browser.',
   },
