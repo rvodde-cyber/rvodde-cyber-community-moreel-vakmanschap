@@ -57,8 +57,8 @@ export function bouwZoekItems() {
       herkomst: herkomstResolved,
       doel,
       link: {
-        nl: `/bibliotheek/werkbladen#${wb.id}`,
-        en: `/library/worksheets#${wb.id}`,
+        nl: `/werkbladen#${wb.id}`,
+        en: `/worksheets#${wb.id}`,
       },
       licentie: wb.licentie ?? null,
       zoektekst,

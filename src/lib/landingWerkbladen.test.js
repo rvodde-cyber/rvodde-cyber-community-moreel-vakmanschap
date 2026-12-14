@@ -117,21 +117,21 @@ describe("kiezerLinkVoorFase", () => {
   it("NL with beschikbare items", () => {
     assert.equal(
       kiezerLinkVoorFase("zien", "nl", 3),
-      "/bibliotheek/werkbladen?fasen=zien&status=beschikbaar",
+      "/werkbladen?fasen=zien&status=beschikbaar",
     );
   });
 
   it("EN with beschikbare items", () => {
     assert.equal(
       kiezerLinkVoorFase("wegen", "en", 10),
-      "/library/worksheets?fasen=wegen&status=beschikbaar",
+      "/worksheets?fasen=wegen&status=beschikbaar",
     );
   });
 
   it("omits status when count is zero", () => {
     assert.equal(
       kiezerLinkVoorFase("zien", "nl", 0),
-      "/bibliotheek/werkbladen?fasen=zien",
+      "/werkbladen?fasen=zien",
     );
   });
 });

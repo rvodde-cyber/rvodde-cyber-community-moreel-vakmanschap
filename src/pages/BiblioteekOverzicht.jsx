@@ -8,6 +8,7 @@ import { bibliotheekData } from "../data/bibliotheekData";
 import { loadKiezerBundle } from "../data/loadWerkvormenKiezer";
 import { getWerkbladenCount } from "../data/werkbladen";
 import { getBibliotheekDataLang, getLocalizedPageContent, usesEnglishRoutes } from "../data/vertalingen";
+import { werkbladenBasePath, verhalenBasePath } from "../lib/materialRoutes";
 import {
   bibliotheekZoekActief,
   buildKiezerUrl,
@@ -31,6 +32,7 @@ const uiTekst = {
     categorieLabel: "Categorie",
     disclaimerTitel: "Gebruik & bronvermelding",
     alleWerkbladen: "Alle werkbladen",
+    alleVerhalen: "Verhalen",
     materialenEn: "materiaal",
     materialenMeervoud: "materialen",
     zoekSectie: "Zoek in de bibliotheek",
@@ -56,6 +58,7 @@ const uiTekst = {
     categorieLabel: "Category",
     disclaimerTitel: "Use & attribution",
     alleWerkbladen: "All worksheets",
+    alleVerhalen: "Stories",
     materialenEn: "material",
     materialenMeervoud: "materials",
     zoekSectie: "Search the library",
@@ -174,7 +177,8 @@ export default function BiblioteekOverzicht() {
   const navigate = useNavigate();
   const [searchParams, setSearchParams] = useSearchParams();
   const werkbladenCount = getWerkbladenCount();
-  const werkbladenHref = usesEnglishRoutes(taal) ? "/library/worksheets" : "/bibliotheek/werkbladen";
+  const werkbladenHref = werkbladenBasePath(taal);
+  const verhalenHref = verhalenBasePath(taal);
   const enRoutes = usesEnglishRoutes(taal);
 
   const filters = useMemo(
@@ -304,14 +308,14 @@ export default function BiblioteekOverzicht() {
         >
           {ui.subtitel}
         </motion.p>
-        {werkbladenCount > 0 && (
-          <motion.div
-            variants={fadeUp}
-            initial="hidden"
-            animate="visible"
-            custom={3}
-            style={{ marginTop: "1.75rem" }}
-          >
+        <motion.div
+          variants={fadeUp}
+          initial="hidden"
+          animate="visible"
+          custom={3}
+          style={{ marginTop: "1.75rem", display: "flex", flexWrap: "wrap", gap: "0.75rem", justifyContent: "center" }}
+        >
+          {werkbladenCount > 0 && (
             <Link
               to={werkbladenHref}
               style={{
@@ -328,8 +332,25 @@ export default function BiblioteekOverzicht() {
             >
               {ui.alleWerkbladen} ({werkbladenCount})
             </Link>
-          </motion.div>
-        )}
+          )}
+          <Link
+            to={verhalenHref}
+            style={{
+              display: "inline-block",
+              padding: "0.65rem 1.25rem",
+              borderRadius: "8px",
+              backgroundColor: "#ffffff",
+              color: "#534ab7",
+              border: "1px solid #534ab7",
+              fontFamily: "DM Sans, sans-serif",
+              fontSize: "0.9rem",
+              fontWeight: 500,
+              textDecoration: "none",
+            }}
+          >
+            {ui.alleVerhalen}
+          </Link>
+        </motion.div>
       </section>
 
       <Zoekvenster compact />

@@ -57,7 +57,7 @@ export function resolveZieOokLink(id, dataLang, enRoutes) {
   if (wb) {
     const titel =
       dataLang === "en" && wb.titel?.en?.trim() ? wb.titel.en : wb.titel?.nl ?? id;
-    const base = enRoutes ? "/library/worksheets" : "/bibliotheek/werkbladen";
+    const base = enRoutes ? "/worksheets" : "/werkbladen";
     return { href: `${base}#${id}`, titel };
   }
   const bib = bibliotheekIndex.get(id);

@@ -1,7 +1,8 @@
 import { useTaal } from "../context/TaalContext";
 import LicentieRegel from "./LicentieRegel";
 import { FASE_KLEUREN, getFaseNaam, hoofdfaseKleur } from "../data/werkbladen";
-import { getBibliotheekDataLang, usesEnglishRoutes } from "../data/vertalingen";
+import { getBibliotheekDataLang } from "../data/vertalingen";
+import { werkbladHashHref as werkbladHashHrefFromRoutes } from "../lib/materialRoutes";
 
 const uiTekst = {
   nl: {
@@ -208,7 +209,5 @@ export default function WerkvormKiezerKaart({
 }
 
 export function werkbladHashHref(werkbladId, taal) {
-  const enRoutes = usesEnglishRoutes(taal);
-  const base = enRoutes ? "/library/worksheets" : "/bibliotheek/werkbladen";
-  return `${base}#${werkbladId}`;
+  return werkbladHashHrefFromRoutes(werkbladId, taal);
 }

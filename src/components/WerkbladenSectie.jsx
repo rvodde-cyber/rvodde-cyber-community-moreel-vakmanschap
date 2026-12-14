@@ -2,7 +2,8 @@ import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { motion, useReducedMotion } from "framer-motion";
 import { useTaal } from "../context/TaalContext";
-import { getBibliotheekDataLang, usesEnglishRoutes } from "../data/vertalingen";
+import { getBibliotheekDataLang } from "../data/vertalingen";
+import { werkbladenBasePath } from "../lib/materialRoutes";
 import { landingWerkbladenUi } from "../data/landingWerkbladenUi";
 import { loadKiezerBundle } from "../data/loadWerkvormenKiezer";
 import { FASE_KLEUREN, getFaseNaam, sfeerbeeldPad, hoofdfaseKleur } from "../data/werkbladen";
@@ -49,9 +50,7 @@ export default function WerkbladenSectie() {
   const dataLang = getBibliotheekDataLang(taal);
   const ui = landingWerkbladenUi[dataLang] ?? landingWerkbladenUi.nl;
   const reduceMotion = useReducedMotion();
-  const alleWerkbladenRoute = usesEnglishRoutes(taal)
-    ? "/library/worksheets"
-    : "/bibliotheek/werkbladen";
+  const alleWerkbladenRoute = werkbladenBasePath(taal);
 
   const [state, setState] = useState({ loading: true, items: [], failed: false });
 

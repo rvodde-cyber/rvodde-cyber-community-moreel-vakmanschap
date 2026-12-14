@@ -332,8 +332,8 @@ export const bibliotheekData = {
     },
     {
       stap: 'verhaal',
-      stapSlug: { nl: 'verhaal', en: 'story-reflection' },
-      stapNaam: 'Verhaal & Reflectie',
+      stapSlug: { nl: 'verhalen', en: 'stories' },
+      stapNaam: 'Verhalen',
       kleur: '#534ab7',
       intro: 'Verhalen die morele dilemma\'s tot leven brengen — te gebruiken als reflectie-instrument in de community. Lees, bespreek en verbind de fictie met je eigen praktijk.',
       materialen: [
@@ -433,8 +433,8 @@ export const bibliotheekData = {
     },
     {
       stap: 'verhaal',
-      stapSlug: { nl: 'verhaal', en: 'story-reflection' },
-      stapNaam: 'Story & Reflection',
+      stapSlug: { nl: 'verhalen', en: 'stories' },
+      stapNaam: 'Stories',
       kleur: '#534ab7',
       intro: 'Stories that bring moral dilemmas to life — for use as a reflective instrument in the community. Read, discuss and connect the fiction to your own practice.',
       materialen: [

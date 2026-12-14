@@ -1,4 +1,5 @@
 import { usesEnglishRoutes } from "../data/vertalingen.js";
+import { werkbladenBasePath } from "./materialRoutes.js";
 import {
   EMPTY_KIEZER_FILTERS,
   FASE_SLUGS,
@@ -89,7 +90,7 @@ export function kiesUitgelicht(items, { aantal = 5, vast = [] } = {}) {
 }
 
 export function kiezerLinkVoorFase(slug, taal, aantalBeschikbaar) {
-  const base = usesEnglishRoutes(taal) ? "/library/worksheets" : "/bibliotheek/werkbladen";
+  const base = werkbladenBasePath(taal);
   const params = new URLSearchParams({ fasen: slug });
   if (aantalBeschikbaar !== 0) {
     params.set("status", "beschikbaar");

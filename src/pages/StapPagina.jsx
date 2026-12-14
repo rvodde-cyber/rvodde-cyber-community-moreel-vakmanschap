@@ -32,6 +32,8 @@ const stapSlugNaarNummer = {
   persisting: 5,
   verhaal: "verhaal",
   "story-reflection": "verhaal",
+  verhalen: "verhaal",
+  stories: "verhaal",
 };
 
 const slugNaarAfbeelding = {
@@ -45,8 +47,10 @@ const slugNaarAfbeelding = {
   acting: "handelen",
   volhouden: "volhouden",
   persisting: "volhouden",
-  verhaal: "verhaal",
-  "story-reflection": "verhaal",
+  verhaal: "verhalen",
+  "story-reflection": "verhalen",
+  verhalen: "verhalen",
+  stories: "verhalen",
 };
 
 const combineerKoppelingen = {
