@@ -34,8 +34,8 @@ export const colors = {
 };
 
 export const fonts = {
-  voice: "'Source Serif Pro', Georgia, serif", // titels en reflectievragen
-  ui: "'Inter', -apple-system, sans-serif",     // labels, knoppen
+  voice: "'Fraunces', Georgia, serif", // titels en reflectievragen
+  ui: "'Instrument Sans', -apple-system, sans-serif",     // labels, knoppen
 };
 
 export const wheelGeometry = {

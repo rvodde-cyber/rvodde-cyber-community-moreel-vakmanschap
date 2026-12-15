@@ -7,6 +7,12 @@
     color-scheme: light;
   }
 
+  h1,
+  h2,
+  h3 {
+    @apply font-display;
+  }
+
   html {
     -webkit-text-size-adjust: 100%;
   }
