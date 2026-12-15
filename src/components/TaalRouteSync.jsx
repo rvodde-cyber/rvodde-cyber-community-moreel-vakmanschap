@@ -10,6 +10,8 @@ const routePairs = [
   ["/gesprekskaarten", "/conversation-cards"],
   ["/werkbladen", "/worksheets"],
   ["/verhalen", "/stories"],
+  ["/artikelen", "/articles"],
+  ["/veld", "/field"],
   ["/woordenboek", "/dictionary"],
   ["/bibliotheek", "/library"],
   ["/zoeken", "/search"],
