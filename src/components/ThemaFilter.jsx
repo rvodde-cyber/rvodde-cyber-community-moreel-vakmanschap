@@ -83,7 +83,7 @@ export function ThemaChips({ themaIds, dataLang = "nl", max = 3 }) {
           style={{
             backgroundColor: "#eeecf9",
             color: "#534ab7",
-            fontFamily: "DM Sans, sans-serif",
+            fontFamily: "Instrument Sans, sans-serif",
           }}
         >
           {themaLabel(id, dataLang)}

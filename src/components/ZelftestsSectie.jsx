@@ -19,7 +19,7 @@ export default function ZelftestsSectie({ sectieTitel = "Zelftests" }) {
         whileInView="visible"
         viewport={{ once: true }}
         style={{
-          fontFamily: "Cormorant Garamond, serif",
+          fontFamily: "Fraunces, serif",
           fontSize: "clamp(1.75rem, 4vw, 2.25rem)",
           fontWeight: 600,
           color: "var(--tekst-primair, #1a2744)",

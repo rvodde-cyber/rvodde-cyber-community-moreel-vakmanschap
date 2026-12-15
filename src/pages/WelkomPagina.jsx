@@ -84,16 +84,16 @@ export default function WelkomPagina() {
       }}
     >
       <section
-        className="mx-auto grid max-w-6xl items-center gap-14 px-6 pb-16 pt-20 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)] lg:gap-10"
+        className="mx-auto grid max-w-5xl items-start gap-14 px-6 pb-16 pt-12 lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-16 lg:pt-16"
       >
-        <div className="text-center lg:text-left">
+        <div className="text-center lg:pt-10 lg:text-left">
         <motion.p
           variants={fadeUp}
           initial="hidden"
           animate="visible"
           style={{
             fontSize: "0.75rem",
-            fontFamily: "DM Sans, sans-serif",
+            fontFamily: "Instrument Sans, sans-serif",
             letterSpacing: "0.12em",
             textTransform: "uppercase",
             color: "#534ab7",
@@ -108,8 +108,8 @@ export default function WelkomPagina() {
           animate="visible"
           custom={1}
           style={{
-            fontFamily: "Cormorant Garamond, serif",
-            fontSize: "clamp(2.2rem, 5vw, 3.5rem)",
+            fontFamily: "Fraunces, serif",
+            fontSize: "clamp(2.1rem, 4.4vw, 3.1rem)",
             fontWeight: 600,
             lineHeight: 1.15,
             marginBottom: "1.5rem",
@@ -123,7 +123,7 @@ export default function WelkomPagina() {
           animate="visible"
           custom={2}
           style={{
-            fontFamily: "Cormorant Garamond, serif",
+            fontFamily: "Fraunces, serif",
             fontSize: "clamp(1.1rem, 2.5vw, 1.4rem)",
             fontStyle: "italic",
             color: "var(--tekst-secundair, #5f5e5a)",
@@ -146,7 +146,7 @@ export default function WelkomPagina() {
               padding: "0.875rem 2rem",
               backgroundColor: "#534ab7",
               color: "#ffffff",
-              fontFamily: "DM Sans, sans-serif",
+              fontFamily: "Instrument Sans, sans-serif",
               fontSize: "1rem",
               fontWeight: 500,
               borderRadius: "8px",
@@ -162,7 +162,7 @@ export default function WelkomPagina() {
               backgroundColor: "transparent",
               color: "#534ab7",
               border: "1.5px solid #534ab7",
-              fontFamily: "DM Sans, sans-serif",
+              fontFamily: "Instrument Sans, sans-serif",
               fontSize: "1rem",
               fontWeight: 500,
               borderRadius: "8px",
@@ -179,15 +179,8 @@ export default function WelkomPagina() {
         </Suspense>
       </section>
 
-      <Suspense fallback={<div style={{ minHeight: 520 }} aria-hidden="true" />}>
-        <WerkbladenSectie />
-      </Suspense>
 
-      <div style={{ maxWidth: "760px", margin: "0 auto", padding: "0 1.5rem" }}>
-        <div style={{ height: "1px", backgroundColor: "var(--rand, #d3d1c7)" }} />
-      </div>
-
-      <section style={{ padding: "3.5rem 1.5rem 5rem", maxWidth: "900px", margin: "0 auto" }}>
+      <section style={{ padding: "1rem 1.5rem 4rem", maxWidth: "900px", margin: "0 auto" }}>
         <div
           style={{
             display: "grid",
@@ -213,7 +206,7 @@ export default function WelkomPagina() {
             >
               <h2
                 style={{
-                  fontFamily: "Cormorant Garamond, serif",
+                  fontFamily: "Fraunces, serif",
                   fontSize: "1.3rem",
                   fontWeight: 600,
                   color: "#534ab7",
@@ -224,7 +217,7 @@ export default function WelkomPagina() {
               </h2>
               <p
                 style={{
-                  fontFamily: "DM Sans, sans-serif",
+                  fontFamily: "Instrument Sans, sans-serif",
                   fontSize: "0.95rem",
                   lineHeight: 1.8,
                   color: "var(--tekst-secundair, #5f5e5a)",
@@ -236,6 +229,14 @@ export default function WelkomPagina() {
           ))}
         </div>
       </section>
+
+      <div style={{ maxWidth: "760px", margin: "0 auto", padding: "0 1.5rem" }}>
+        <div style={{ height: "1px", backgroundColor: "var(--rand, #d3d1c7)" }} />
+      </div>
+
+      <Suspense fallback={<div style={{ minHeight: 520 }} aria-hidden="true" />}>
+        <WerkbladenSectie />
+      </Suspense>
     </main>
   );
 }

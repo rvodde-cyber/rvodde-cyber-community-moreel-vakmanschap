@@ -103,7 +103,7 @@ export default function WerkbladenSectie() {
         <p
           role="status"
           style={{
-            fontFamily: "DM Sans, sans-serif",
+            fontFamily: "Instrument Sans, sans-serif",
             fontSize: "0.95rem",
             color: "var(--tekst-secundair, #5f5e5a)",
           }}
@@ -122,7 +122,7 @@ export default function WerkbladenSectie() {
       <p
         style={{
           fontSize: "0.75rem",
-          fontFamily: "DM Sans, sans-serif",
+          fontFamily: "Instrument Sans, sans-serif",
           letterSpacing: "0.12em",
           textTransform: "uppercase",
           color: "#534ab7",
@@ -134,7 +134,7 @@ export default function WerkbladenSectie() {
       <h2
         id="werkbladen-kop"
         style={{
-          fontFamily: "Cormorant Garamond, serif",
+          fontFamily: "Fraunces, serif",
           fontSize: "clamp(1.75rem, 4vw, 2.5rem)",
           fontWeight: 600,
           marginBottom: "1rem",
@@ -145,7 +145,7 @@ export default function WerkbladenSectie() {
       </h2>
       <p
         style={{
-          fontFamily: "DM Sans, sans-serif",
+          fontFamily: "Instrument Sans, sans-serif",
           fontSize: "1rem",
           lineHeight: 1.75,
           color: "var(--tekst-secundair, #5f5e5a)",
@@ -159,7 +159,7 @@ export default function WerkbladenSectie() {
       {statussen && (
         <p
           style={{
-            fontFamily: "DM Sans, sans-serif",
+            fontFamily: "Instrument Sans, sans-serif",
             fontSize: "0.9rem",
             color: "var(--tekst-primair, #1a2744)",
             marginBottom: "2.5rem",
@@ -175,7 +175,7 @@ export default function WerkbladenSectie() {
 
       <h3
         style={{
-          fontFamily: "Cormorant Garamond, serif",
+          fontFamily: "Fraunces, serif",
           fontSize: "1.35rem",
           fontWeight: 600,
           marginBottom: "1rem",
@@ -212,7 +212,7 @@ export default function WerkbladenSectie() {
                 alignItems: "center",
                 gap: "0.5rem",
                 padding: "0.55rem 1rem",
-                fontFamily: "DM Sans, sans-serif",
+                fontFamily: "Instrument Sans, sans-serif",
                 fontSize: "0.875rem",
                 fontWeight: 500,
                 textDecoration: "none",
@@ -251,7 +251,7 @@ export default function WerkbladenSectie() {
         <>
           <h3
             style={{
-              fontFamily: "Cormorant Garamond, serif",
+              fontFamily: "Fraunces, serif",
               fontSize: "1.35rem",
               fontWeight: 600,
               marginBottom: "0.5rem",
@@ -262,7 +262,7 @@ export default function WerkbladenSectie() {
           </h3>
           <p
             style={{
-              fontFamily: "DM Sans, sans-serif",
+              fontFamily: "Instrument Sans, sans-serif",
               fontSize: "0.85rem",
               color: "var(--tekst-secundair, #5f5e5a)",
               marginBottom: "1.25rem",
@@ -351,7 +351,7 @@ export default function WerkbladenSectie() {
                           display: "flex",
                           alignItems: "center",
                           gap: "0.45rem",
-                          fontFamily: "DM Sans, sans-serif",
+                          fontFamily: "Instrument Sans, sans-serif",
                           fontSize: "0.8rem",
                           color: "var(--tekst-secundair, #5f5e5a)",
                         }}
@@ -369,7 +369,7 @@ export default function WerkbladenSectie() {
                       </div>
                       <h4
                         style={{
-                          fontFamily: "Cormorant Garamond, serif",
+                          fontFamily: "Fraunces, serif",
                           fontSize: "1.15rem",
                           fontWeight: 600,
                           margin: 0,
@@ -382,7 +382,7 @@ export default function WerkbladenSectie() {
                       {context && (
                         <p
                           style={{
-                            fontFamily: "DM Sans, sans-serif",
+                            fontFamily: "Instrument Sans, sans-serif",
                             fontSize: "0.85rem",
                             margin: 0,
                             color: "var(--tekst-secundair, #5f5e5a)",
@@ -394,7 +394,7 @@ export default function WerkbladenSectie() {
                       {item.regioNaam && (
                         <p
                           style={{
-                            fontFamily: "DM Sans, sans-serif",
+                            fontFamily: "Instrument Sans, sans-serif",
                             fontSize: "0.8rem",
                             margin: 0,
                             color: "var(--tekst-secundair, #5f5e5a)",
@@ -412,7 +412,7 @@ export default function WerkbladenSectie() {
                             borderRadius: "999px",
                             border: `1px solid ${COMPLEX_COLOR}`,
                             color: COMPLEX_COLOR,
-                            fontFamily: "DM Sans, sans-serif",
+                            fontFamily: "Instrument Sans, sans-serif",
                             fontSize: "0.75rem",
                             fontWeight: 500,
                           }}
@@ -437,7 +437,7 @@ export default function WerkbladenSectie() {
             padding: "0.875rem 2rem",
             backgroundColor: "#534ab7",
             color: "#ffffff",
-            fontFamily: "DM Sans, sans-serif",
+            fontFamily: "Instrument Sans, sans-serif",
             fontSize: "1rem",
             fontWeight: 500,
             borderRadius: "8px",

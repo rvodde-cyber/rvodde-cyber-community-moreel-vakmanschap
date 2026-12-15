@@ -70,7 +70,7 @@ export default function VerhalenPagina() {
           animate="visible"
           style={{
             fontSize: "0.75rem",
-            fontFamily: "DM Sans, sans-serif",
+            fontFamily: "Instrument Sans, sans-serif",
             letterSpacing: "0.12em",
             textTransform: "uppercase",
             color: "#534ab7",
@@ -85,7 +85,7 @@ export default function VerhalenPagina() {
           animate="visible"
           custom={1}
           style={{
-            fontFamily: "Cormorant Garamond, serif",
+            fontFamily: "Fraunces, serif",
             fontSize: "clamp(2.25rem, 5vw, 3.5rem)",
             fontWeight: 600,
             marginBottom: "1rem",
@@ -100,7 +100,7 @@ export default function VerhalenPagina() {
           animate="visible"
           custom={2}
           style={{
-            fontFamily: "DM Sans, sans-serif",
+            fontFamily: "Instrument Sans, sans-serif",
             fontSize: "1.05rem",
             lineHeight: 1.75,
             color: "var(--tekst-secundair, #5f5e5a)",
@@ -115,7 +115,7 @@ export default function VerhalenPagina() {
         <div style={{ maxWidth: "760px", margin: "0 auto 1.75rem" }}>
           <h2
             style={{
-              fontFamily: "Cormorant Garamond, serif",
+              fontFamily: "Fraunces, serif",
               fontSize: "1.9rem",
               fontWeight: 600,
               marginBottom: "0.5rem",
@@ -126,7 +126,7 @@ export default function VerhalenPagina() {
           </h2>
           <p
             style={{
-              fontFamily: "DM Sans, sans-serif",
+              fontFamily: "Instrument Sans, sans-serif",
               fontSize: "0.98rem",
               lineHeight: 1.7,
               color: "var(--tekst-secundair, #5f5e5a)",
@@ -179,7 +179,7 @@ export default function VerhalenPagina() {
                   <div style={{ padding: "1rem 1.15rem 1.2rem", display: "flex", flexDirection: "column", gap: "0.4rem", flex: 1 }}>
                     <span
                       style={{
-                        fontFamily: "Cormorant Garamond, serif",
+                        fontFamily: "Fraunces, serif",
                         fontSize: "1.3rem",
                         fontWeight: 600,
                         lineHeight: 1.25,
@@ -188,10 +188,10 @@ export default function VerhalenPagina() {
                     >
                       {v.titel[dataLang]}
                     </span>
-                    <span style={{ fontFamily: "DM Sans, sans-serif", fontSize: "0.8rem", color: "var(--tekst-secundair)", flex: 1 }}>
+                    <span style={{ fontFamily: "Instrument Sans, sans-serif", fontSize: "0.8rem", color: "var(--tekst-secundair)", flex: 1 }}>
                       <InlineCursief tekst={v.regio[dataLang]} />
                     </span>
-                    <span style={{ fontFamily: "DM Sans, sans-serif", fontSize: "0.85rem", fontWeight: 500, color: kleur, marginTop: "0.3rem" }}>
+                    <span style={{ fontFamily: "Instrument Sans, sans-serif", fontSize: "0.85rem", fontWeight: 500, color: kleur, marginTop: "0.3rem" }}>
                       {ui.lees} →
                     </span>
                   </div>
@@ -203,7 +203,7 @@ export default function VerhalenPagina() {
 
         <p
           style={{
-            fontFamily: "DM Sans, sans-serif",
+            fontFamily: "Instrument Sans, sans-serif",
             fontSize: "0.8rem",
             lineHeight: 1.6,
             color: "var(--tekst-secundair)",
@@ -223,7 +223,7 @@ export default function VerhalenPagina() {
         <section style={{ padding: "1rem 1.5rem 5rem", maxWidth: "900px", margin: "0 auto" }}>
           <h2
             style={{
-              fontFamily: "Cormorant Garamond, serif",
+              fontFamily: "Fraunces, serif",
               fontSize: "1.5rem",
               marginBottom: "1.25rem",
               color: "var(--tekst-primair)",
@@ -256,7 +256,7 @@ export default function VerhalenPagina() {
                       <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "0.5rem", marginBottom: "0.35rem" }}>
                         <span
                           style={{
-                            fontFamily: "Cormorant Garamond, serif",
+                            fontFamily: "Fraunces, serif",
                             fontSize: "1.2rem",
                             fontWeight: 600,
                             color: "var(--tekst-primair)",
@@ -268,7 +268,7 @@ export default function VerhalenPagina() {
                           <span
                             style={{
                               fontSize: "0.7rem",
-                              fontFamily: "DM Sans, sans-serif",
+                              fontFamily: "Instrument Sans, sans-serif",
                               padding: "0.15rem 0.55rem",
                               borderRadius: "99px",
                               backgroundColor: badge.bg,
@@ -282,7 +282,7 @@ export default function VerhalenPagina() {
                       {mat.omschrijving && (
                         <p
                           style={{
-                            fontFamily: "DM Sans, sans-serif",
+                            fontFamily: "Instrument Sans, sans-serif",
                             fontSize: "0.9rem",
                             lineHeight: 1.65,
                             color: "var(--tekst-secundair)",
@@ -295,7 +295,7 @@ export default function VerhalenPagina() {
                       <Link
                         to={`${bibHref}#${mat.id}`}
                         style={{
-                          fontFamily: "DM Sans, sans-serif",
+                          fontFamily: "Instrument Sans, sans-serif",
                           fontSize: "0.85rem",
                           fontWeight: 500,
                           color: kleur,

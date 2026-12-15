@@ -13,7 +13,7 @@
   min-height: 100vh;
   background: var(--ark-bg);
   color: var(--ark-text);
-  font-family: 'DM Sans', sans-serif;
+  font-family: 'Instrument Sans Variable', system-ui, sans-serif;
   font-size: var(--ark-body);
   line-height: 1.45;
 }

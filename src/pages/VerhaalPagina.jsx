@@ -64,7 +64,7 @@ export default function VerhaalPagina() {
   if (!verhaal) {
     return (
       <main style={{ backgroundColor: "var(--achtergrond, #fafaf8)", minHeight: "100vh", paddingTop: "120px" }}>
-        <div style={{ maxWidth: "680px", margin: "0 auto", padding: "0 1.5rem", fontFamily: "DM Sans, sans-serif" }}>
+        <div style={{ maxWidth: "680px", margin: "0 auto", padding: "0 1.5rem", fontFamily: "Instrument Sans, sans-serif" }}>
           <p style={{ color: "var(--tekst-secundair)" }}>{ui.nietGevonden}</p>
           <Link to={terugHref} style={{ color: KERN }}>
             ← {ui.terug}
@@ -81,7 +81,7 @@ export default function VerhaalPagina() {
   const volgende = index < verhalenMetEenMoraal.length - 1 ? verhalenMetEenMoraal[index + 1] : null;
 
   const tekstStijl = {
-    fontFamily: "DM Sans, sans-serif",
+    fontFamily: "Instrument Sans, sans-serif",
     fontSize: "1.08rem",
     lineHeight: 1.85,
     color: "var(--tekst-primair, #1a2744)",
@@ -97,7 +97,7 @@ export default function VerhaalPagina() {
             display: "inline-flex",
             alignItems: "center",
             gap: "0.35rem",
-            fontFamily: "DM Sans, sans-serif",
+            fontFamily: "Instrument Sans, sans-serif",
             fontSize: "0.88rem",
             color: KERN,
             textDecoration: "none",
@@ -121,7 +121,7 @@ export default function VerhaalPagina() {
         <p
           style={{
             fontSize: "0.75rem",
-            fontFamily: "DM Sans, sans-serif",
+            fontFamily: "Instrument Sans, sans-serif",
             letterSpacing: "0.12em",
             textTransform: "uppercase",
             color: KERN,
@@ -132,7 +132,7 @@ export default function VerhaalPagina() {
         </p>
         <h1
           style={{
-            fontFamily: "Cormorant Garamond, serif",
+            fontFamily: "Fraunces, serif",
             fontSize: "clamp(2rem, 5vw, 3rem)",
             fontWeight: 600,
             lineHeight: 1.15,
@@ -142,14 +142,14 @@ export default function VerhaalPagina() {
         >
           {verhaal.titel[dataLang]}
         </h1>
-        <p style={{ fontFamily: "DM Sans, sans-serif", fontSize: "0.9rem", color: "var(--tekst-secundair)", margin: "0 0 2rem" }}>
+        <p style={{ fontFamily: "Instrument Sans, sans-serif", fontSize: "0.9rem", color: "var(--tekst-secundair)", margin: "0 0 2rem" }}>
           <InlineCursief tekst={verhaal.regio[dataLang]} />
         </p>
         {isConcept && ui.conceptVertaling && (
           <p
             role="note"
             style={{
-              fontFamily: "DM Sans, sans-serif",
+              fontFamily: "Instrument Sans, sans-serif",
               fontSize: "0.85rem",
               lineHeight: 1.6,
               color: "#5f5e5a",
@@ -178,7 +178,7 @@ export default function VerhaalPagina() {
             display: "inline-flex",
             alignItems: "center",
             gap: "0.5rem",
-            fontFamily: "DM Sans, sans-serif",
+            fontFamily: "Instrument Sans, sans-serif",
             fontSize: "0.9rem",
             fontWeight: 500,
             color: "#ffffff",
@@ -191,7 +191,7 @@ export default function VerhaalPagina() {
           <Download size={16} aria-hidden /> {ui.pdf}
         </a>
         {ui.pdfAlleenNl && (
-          <p style={{ fontFamily: "DM Sans, sans-serif", fontSize: "0.8rem", color: "var(--tekst-secundair)", marginTop: "0.5rem" }}>
+          <p style={{ fontFamily: "Instrument Sans, sans-serif", fontSize: "0.8rem", color: "var(--tekst-secundair)", marginTop: "0.5rem" }}>
             {ui.pdfAlleenNl}
           </p>
         )}
@@ -201,7 +201,7 @@ export default function VerhaalPagina() {
             marginTop: "2.25rem",
             paddingTop: "1.25rem",
             borderTop: "1px solid var(--rand, #d3d1c7)",
-            fontFamily: "DM Sans, sans-serif",
+            fontFamily: "Instrument Sans, sans-serif",
             fontSize: "0.82rem",
             lineHeight: 1.65,
             color: "#5f5e5a",
@@ -221,7 +221,7 @@ export default function VerhaalPagina() {
 
         <nav
           aria-label={REEKS.titel[dataLang]}
-          style={{ display: "flex", justifyContent: "space-between", gap: "1rem", marginTop: "2.5rem", fontFamily: "DM Sans, sans-serif" }}
+          style={{ display: "flex", justifyContent: "space-between", gap: "1rem", marginTop: "2.5rem", fontFamily: "Instrument Sans, sans-serif" }}
         >
           {vorige ? (
             <Link to={verhaalPath(taal, vorige)} style={{ color: KERN, textDecoration: "none", fontSize: "0.88rem", maxWidth: "48%" }}>

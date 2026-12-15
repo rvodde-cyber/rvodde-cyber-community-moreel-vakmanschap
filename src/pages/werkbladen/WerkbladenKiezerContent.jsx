@@ -161,7 +161,7 @@ export default function WerkbladenKiezerContent({ ui }) {
         <h2
           id="werkbladen-gepubliceerd"
           style={{
-            fontFamily: "Cormorant Garamond, serif",
+            fontFamily: "Fraunces, serif",
             fontSize: "1.5rem",
             marginBottom: "1.25rem",
             color: "var(--tekst-primair)",

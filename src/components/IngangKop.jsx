@@ -22,7 +22,7 @@ export default function IngangKop({ label, titel, intro, children }) {
         animate="visible"
         style={{
           fontSize: "0.75rem",
-          fontFamily: "DM Sans, sans-serif",
+          fontFamily: "Instrument Sans, sans-serif",
           letterSpacing: "0.12em",
           textTransform: "uppercase",
           color: "#534ab7",
@@ -37,7 +37,7 @@ export default function IngangKop({ label, titel, intro, children }) {
         animate="visible"
         custom={1}
         style={{
-          fontFamily: "Cormorant Garamond, serif",
+          fontFamily: "Fraunces, serif",
           fontSize: "clamp(2.25rem, 5vw, 3.5rem)",
           fontWeight: 600,
           marginBottom: "1rem",
@@ -52,7 +52,7 @@ export default function IngangKop({ label, titel, intro, children }) {
         animate="visible"
         custom={2}
         style={{
-          fontFamily: "DM Sans, sans-serif",
+          fontFamily: "Instrument Sans, sans-serif",
           fontSize: "1.05rem",
           lineHeight: 1.75,
           color: "var(--tekst-secundair, #5f5e5a)",

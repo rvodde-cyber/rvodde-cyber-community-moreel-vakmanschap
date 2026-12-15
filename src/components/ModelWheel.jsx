@@ -93,7 +93,7 @@ export default function ModelWheel({
 
       <g aria-hidden="true">
         <circle cx="180" cy="180" r="46" fill="#F3EEFC" stroke="#6B4C9A" strokeWidth="3" />
-        <text textAnchor="middle" fill="#185FA5" fontFamily="DM Sans, Arial, sans-serif">
+        <text textAnchor="middle" fill="#185FA5" fontFamily="Instrument Sans, Arial, sans-serif">
           <tspan x="180" y="168" fontSize="15" fontWeight="700">
             {kern}
           </tspan>
@@ -143,7 +143,7 @@ export default function ModelWheel({
               stroke={style.stroke}
               strokeWidth={style.strokeWidth}
             />
-            <text textAnchor="middle" fill={style.text} fontFamily="DM Sans, Arial, sans-serif" pointerEvents="none">
+            <text textAnchor="middle" fill={style.text} fontFamily="Instrument Sans, Arial, sans-serif" pointerEvents="none">
               <tspan x={layout.cx} y={layout.cy - 4} fontSize="13" fontWeight="600">
                 {layout.nummer}
               </tspan>

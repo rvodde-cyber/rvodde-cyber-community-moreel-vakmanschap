@@ -196,7 +196,7 @@ export default function StapPagina() {
   if (!stapData) {
     return (
       <main style={{ padding: "6rem 1.5rem", textAlign: "center", minHeight: "100vh" }}>
-        <p style={{ fontFamily: "DM Sans, sans-serif" }}>{ui.nietGevonden}</p>
+        <p style={{ fontFamily: "Instrument Sans, sans-serif" }}>{ui.nietGevonden}</p>
       </main>
     );
   }
@@ -232,7 +232,7 @@ export default function StapPagina() {
             backdropFilter: "blur(8px)",
             border: "1px solid rgba(255,255,255,0.3)",
             color: "#ffffff",
-            fontFamily: "DM Sans, sans-serif",
+            fontFamily: "Instrument Sans, sans-serif",
             fontSize: "0.85rem",
             padding: "0.5rem 1rem",
             borderRadius: "99px",
@@ -254,7 +254,7 @@ export default function StapPagina() {
           <p
             style={{
               fontSize: "0.75rem",
-              fontFamily: "DM Sans, sans-serif",
+              fontFamily: "Instrument Sans, sans-serif",
               letterSpacing: "0.15em",
               textTransform: "uppercase",
               color: "rgba(255,255,255,0.75)",
@@ -265,7 +265,7 @@ export default function StapPagina() {
           </p>
           <h1
             style={{
-              fontFamily: "Cormorant Garamond, serif",
+              fontFamily: "Fraunces, serif",
               fontSize: "clamp(2.5rem, 6vw, 4rem)",
               fontWeight: 600,
               color: "#ffffff",
@@ -283,7 +283,7 @@ export default function StapPagina() {
           initial="hidden"
           animate="visible"
           style={{
-            fontFamily: "Cormorant Garamond, serif",
+            fontFamily: "Fraunces, serif",
             fontSize: "1.2rem",
             fontStyle: "italic",
             lineHeight: 1.75,
@@ -306,7 +306,7 @@ export default function StapPagina() {
                 borderRadius: "99px",
                 border: `1.5px solid ${stapData.kleur}`,
                 color: stapData.kleur,
-                fontFamily: "DM Sans, sans-serif",
+                fontFamily: "Instrument Sans, sans-serif",
                 fontSize: "0.85rem",
                 fontWeight: 500,
                 textDecoration: "none",
@@ -379,7 +379,7 @@ export default function StapPagina() {
                   style={{
                     alignSelf: "flex-start",
                     fontSize: "0.7rem",
-                    fontFamily: "DM Sans, sans-serif",
+                    fontFamily: "Instrument Sans, sans-serif",
                     fontWeight: 500,
                     padding: "0.2rem 0.6rem",
                     borderRadius: "99px",
@@ -393,7 +393,7 @@ export default function StapPagina() {
                 <span
                   style={{
                     fontSize: "0.7rem",
-                    fontFamily: "DM Sans, sans-serif",
+                    fontFamily: "Instrument Sans, sans-serif",
                     color: "var(--tekst-secundair)",
                   }}
                 >
@@ -403,7 +403,7 @@ export default function StapPagina() {
 
               <h3
                 style={{
-                  fontFamily: "Cormorant Garamond, serif",
+                  fontFamily: "Fraunces, serif",
                   fontSize: "1.1rem",
                   fontWeight: 600,
                   margin: 0,
@@ -416,7 +416,7 @@ export default function StapPagina() {
               {mat.omschrijving && (
                 <p
                   style={{
-                    fontFamily: "DM Sans, sans-serif",
+                    fontFamily: "Instrument Sans, sans-serif",
                     fontSize: "0.8rem",
                     lineHeight: 1.6,
                     color: "var(--tekst-secundair)",
@@ -433,7 +433,7 @@ export default function StapPagina() {
                     key={id}
                     style={{
                       fontSize: "0.7rem",
-                      fontFamily: "DM Sans, sans-serif",
+                      fontFamily: "Instrument Sans, sans-serif",
                       padding: "0.2rem 0.6rem",
                       borderRadius: "99px",
                       backgroundColor: "#eeecf9",
@@ -448,7 +448,7 @@ export default function StapPagina() {
                     key={thema}
                     style={{
                       fontSize: "0.7rem",
-                      fontFamily: "DM Sans, sans-serif",
+                      fontFamily: "Instrument Sans, sans-serif",
                       padding: "0.2rem 0.6rem",
                       borderRadius: "99px",
                       backgroundColor: "#f0eeea",
@@ -464,7 +464,7 @@ export default function StapPagina() {
                 <span
                   style={{
                     fontSize: "0.8rem",
-                    fontFamily: "DM Sans, sans-serif",
+                    fontFamily: "Instrument Sans, sans-serif",
                     color: "var(--tekst-secundair)",
                     fontStyle: "italic",
                     marginTop: "auto",
@@ -498,7 +498,7 @@ export default function StapPagina() {
                     <p
                       style={{
                         fontSize: "0.75rem",
-                        fontFamily: "DM Sans, sans-serif",
+                        fontFamily: "Instrument Sans, sans-serif",
                         color: "var(--tekst-secundair, #5f5e5a)",
                         margin: 0,
                         lineHeight: 1.6,
@@ -529,7 +529,7 @@ export default function StapPagina() {
           <div style={{ marginTop: "3rem" }}>
             <h2
               style={{
-                fontFamily: "Cormorant Garamond, serif",
+                fontFamily: "Fraunces, serif",
                 fontSize: "1.75rem",
                 fontWeight: 600,
                 marginBottom: "1.25rem",
@@ -571,7 +571,7 @@ export default function StapPagina() {
             whileInView="visible"
             viewport={{ once: true }}
             style={{
-              fontFamily: "Cormorant Garamond, serif",
+              fontFamily: "Fraunces, serif",
               fontSize: "clamp(1.8rem, 4vw, 2.5rem)",
               fontWeight: 600,
               color: "#ffffff",
@@ -587,7 +587,7 @@ export default function StapPagina() {
             viewport={{ once: true }}
             custom={1}
             style={{
-              fontFamily: "DM Sans, sans-serif",
+              fontFamily: "Instrument Sans, sans-serif",
               fontSize: "1rem",
               lineHeight: 1.75,
               color: "rgba(255,255,255,0.75)",
@@ -608,7 +608,7 @@ export default function StapPagina() {
               padding: "0.875rem 2rem",
               backgroundColor: "#534ab7",
               color: "#ffffff",
-              fontFamily: "DM Sans, sans-serif",
+              fontFamily: "Instrument Sans, sans-serif",
               fontSize: "1rem",
               fontWeight: 500,
               borderRadius: "8px",

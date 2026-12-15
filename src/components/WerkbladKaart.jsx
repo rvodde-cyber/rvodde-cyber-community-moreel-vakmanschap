@@ -181,7 +181,7 @@ export default function WerkbladKaart({ item }) {
         <span
           style={{
             fontSize: "0.7rem",
-            fontFamily: "DM Sans, sans-serif",
+            fontFamily: "Instrument Sans, sans-serif",
             color: "var(--tekst-secundair)",
           }}
         >
@@ -190,7 +190,7 @@ export default function WerkbladKaart({ item }) {
 
         <h3
           style={{
-            fontFamily: "Cormorant Garamond, serif",
+            fontFamily: "Fraunces, serif",
             fontSize: "1.1rem",
             fontWeight: 600,
             margin: 0,
@@ -203,7 +203,7 @@ export default function WerkbladKaart({ item }) {
         {item.ondertitel && (
           <p
             style={{
-              fontFamily: "DM Sans, sans-serif",
+              fontFamily: "Instrument Sans, sans-serif",
               fontSize: "0.85rem",
               fontStyle: "italic",
               color: "var(--tekst-secundair)",
@@ -217,7 +217,7 @@ export default function WerkbladKaart({ item }) {
         {item.omschrijving && (
           <p
             style={{
-              fontFamily: "DM Sans, sans-serif",
+              fontFamily: "Instrument Sans, sans-serif",
               fontSize: "0.8rem",
               lineHeight: 1.6,
               color: "var(--tekst-secundair)",
@@ -231,7 +231,7 @@ export default function WerkbladKaart({ item }) {
         {item.omschrijving_lang && (
           <p
             style={{
-              fontFamily: "DM Sans, sans-serif",
+              fontFamily: "Instrument Sans, sans-serif",
               fontSize: "0.8rem",
               lineHeight: 1.6,
               color: "var(--tekst-secundair)",
@@ -248,7 +248,7 @@ export default function WerkbladKaart({ item }) {
               key={fase}
               style={{
                 fontSize: "0.7rem",
-                fontFamily: "DM Sans, sans-serif",
+                fontFamily: "Instrument Sans, sans-serif",
                 padding: "0.2rem 0.6rem",
                 borderRadius: "99px",
                 backgroundColor: FASE_KLEUREN[fase] ?? accent,
@@ -263,7 +263,7 @@ export default function WerkbladKaart({ item }) {
               <span
                 style={{
                   fontSize: "0.7rem",
-                  fontFamily: "DM Sans, sans-serif",
+                  fontFamily: "Instrument Sans, sans-serif",
                   padding: "0.2rem 0.6rem",
                   borderRadius: "99px",
                   border: "1px solid var(--complexity-color, #993556)",
@@ -276,7 +276,7 @@ export default function WerkbladKaart({ item }) {
               <span
                 style={{
                   fontSize: "0.65rem",
-                  fontFamily: "DM Sans, sans-serif",
+                  fontFamily: "Instrument Sans, sans-serif",
                   fontStyle: "italic",
                   color: "#5F5E5A",
                   maxWidth: "28rem",
@@ -290,7 +290,7 @@ export default function WerkbladKaart({ item }) {
           <span
             style={{
               fontSize: "0.7rem",
-              fontFamily: "DM Sans, sans-serif",
+              fontFamily: "Instrument Sans, sans-serif",
               color: "var(--tekst-secundair)",
             }}
           >
@@ -304,7 +304,7 @@ export default function WerkbladKaart({ item }) {
               key={thema}
               style={{
                 fontSize: "0.7rem",
-                fontFamily: "DM Sans, sans-serif",
+                fontFamily: "Instrument Sans, sans-serif",
                 padding: "0.2rem 0.6rem",
                 borderRadius: "99px",
                 backgroundColor: "#f0eeea",
@@ -317,7 +317,7 @@ export default function WerkbladKaart({ item }) {
         </div>
 
         {item.leeruitkomsten?.length > 0 && (
-          <div style={{ fontFamily: "DM Sans, sans-serif", fontSize: "0.8rem" }}>
+          <div style={{ fontFamily: "Instrument Sans, sans-serif", fontSize: "0.8rem" }}>
             <p style={{ margin: "0 0 0.35rem", fontWeight: 600, color: "var(--tekst-primair)" }}>
               {ui.leeruitkomsten}
             </p>
@@ -340,7 +340,7 @@ export default function WerkbladKaart({ item }) {
               borderRadius: "999px",
               backgroundColor: accent,
               color: "#fff",
-              fontFamily: "DM Sans, sans-serif",
+              fontFamily: "Instrument Sans, sans-serif",
               fontSize: "0.85rem",
               fontWeight: 600,
               textDecoration: "none",
@@ -372,7 +372,7 @@ export default function WerkbladKaart({ item }) {
 
         {item.zieOok?.length > 0 && <WerkbladZieOok ids={item.zieOok} accentColor={accent} />}
 
-        <details style={{ fontFamily: "DM Sans, sans-serif", fontSize: "0.8rem" }}>
+        <details style={{ fontFamily: "Instrument Sans, sans-serif", fontSize: "0.8rem" }}>
           <summary style={{ cursor: "pointer", color: "var(--tekst-primair)", fontWeight: 500 }}>
             {ui.bronnen}
           </summary>
@@ -408,7 +408,7 @@ export default function WerkbladKaart({ item }) {
           <p
             style={{
               fontSize: "0.7rem",
-              fontFamily: "DM Sans, sans-serif",
+              fontFamily: "Instrument Sans, sans-serif",
               color: "var(--attribution-color, #5f5e5a)",
               margin: 0,
               lineHeight: 1.5,

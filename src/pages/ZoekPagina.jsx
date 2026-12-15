@@ -80,7 +80,7 @@ export default function ZoekPagina() {
           animate="visible"
           transition={{ delay: 0.05 }}
           className="mx-auto mt-4 max-w-xl text-base text-secundair"
-          style={{ fontFamily: "DM Sans, sans-serif", lineHeight: 1.75 }}
+          style={{ fontFamily: "Instrument Sans, sans-serif", lineHeight: 1.75 }}
         >
           {ui.paginaSubtitel}
         </motion.p>
