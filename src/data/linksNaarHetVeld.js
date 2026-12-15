@@ -9,16 +9,20 @@
  *   id    vaste sleutel (kebab-case)
  *   naam  officiële naam van de organisatie
  *   url   homepage, https, zonder tracking-parameters
- *   land  ISO-landcode of "int" voor internationaal
+ *   groep "nederland" | "internationaal" (bepaalt het kopje op de pagina)
+ *   land  ISO-landcode (nl, us) of "eu" voor een Europees netwerk
  *   nl / en  { omschrijving } — één of twee zinnen, feitelijk, in eigen woorden
  *
- * Nieuwe links: alleen na akkoord van Richard.
+ * Criteria voor internationale links: gevestigde universitaire centra of
+ * beroeps- en wetenschappelijke verenigingen, non-profit, met openbaar
+ * materiaal dat bruikbaar is voor ethiekonderwijs. Nieuwe links: alleen na akkoord van Richard.
  */
 export const linksNaarHetVeld = [
   {
     id: "isvw",
     naam: "ISVW – Internationale School voor Wijsbegeerte",
     url: "https://www.isvw.nl",
+    groep: "nederland",
     land: "nl",
     nl: {
       omschrijving:
@@ -33,6 +37,7 @@ export const linksNaarHetVeld = [
     id: "maand-van-de-filosofie",
     naam: "Maand van de Filosofie",
     url: "https://www.maandvandefilosofie.nl",
+    groep: "nederland",
     land: "nl",
     nl: {
       omschrijving:
@@ -41,6 +46,66 @@ export const linksNaarHetVeld = [
     en: {
       omschrijving:
         "Annual philosophy month in the Netherlands, built around one theme, with events across the country. A good occasion for a classroom conversation.",
+    },
+  },
+  {
+    id: "markkula-center",
+    naam: "Markkula Center for Applied Ethics (Santa Clara University)",
+    url: "https://www.scu.edu/ethics/",
+    groep: "internationaal",
+    land: "us",
+    nl: {
+      omschrijving:
+        "Universitair centrum voor toegepaste ethiek met een grote, vrij toegankelijke verzameling casussen en denkkaders voor onderwijs en beroepspraktijk.",
+    },
+    en: {
+      omschrijving:
+        "University centre for applied ethics with a large, freely available collection of cases and frameworks for teaching and professional practice.",
+    },
+  },
+  {
+    id: "appe",
+    naam: "Association for Practical and Professional Ethics (APPE)",
+    url: "https://www.appe-ethics.org/",
+    groep: "internationaal",
+    land: "us",
+    nl: {
+      omschrijving:
+        "Vereniging van docenten en onderzoekers in praktische en beroepsethiek; organiseert onder meer de Ethics Bowl, een gespreksvorm waarin studenten samen dilemma's onderzoeken.",
+    },
+    en: {
+      omschrijving:
+        "Association of teachers and researchers in practical and professional ethics; among other things it runs the Ethics Bowl, a format in which students explore dilemmas together.",
+    },
+  },
+  {
+    id: "societas-ethica",
+    naam: "Societas Ethica – European Society for Research in Ethics",
+    url: "https://www.societasethica.info/",
+    groep: "internationaal",
+    land: "eu",
+    nl: {
+      omschrijving:
+        "Europese wetenschappelijke vereniging voor ethiek, met een jaarlijkse conferentie en een open-access tijdschrift.",
+    },
+    en: {
+      omschrijving:
+        "European scholarly society for ethics, with an annual conference and an open-access journal.",
+    },
+  },
+  {
+    id: "hastings-center",
+    naam: "The Hastings Center",
+    url: "https://www.thehastingscenter.org/",
+    groep: "internationaal",
+    land: "us",
+    nl: {
+      omschrijving:
+        "Onafhankelijk onderzoeksinstituut voor bio-ethiek, met toegankelijke achtergrondstukken over ethiek in zorg, wetenschap en technologie.",
+    },
+    en: {
+      omschrijving:
+        "Independent bioethics research institute, with accessible briefings on ethics in health care, science and technology.",
     },
   },
 ];
