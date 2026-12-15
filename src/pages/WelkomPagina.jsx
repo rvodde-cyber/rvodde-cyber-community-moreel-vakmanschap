@@ -59,6 +59,7 @@ const content = {
 };
 
 const WerkbladenSectie = lazy(() => import("../components/WerkbladenSectie.jsx"));
+const LandingGesprekskaart = lazy(() => import("../components/LandingGesprekskaart.jsx"));
 
 const fadeUp = {
   hidden: { opacity: 0, y: 24 },
@@ -83,8 +84,9 @@ export default function WelkomPagina() {
       }}
     >
       <section
-        style={{ padding: "5rem 1.5rem 4rem", maxWidth: "760px", margin: "0 auto", textAlign: "center" }}
+        className="mx-auto grid max-w-6xl items-center gap-14 px-6 pb-16 pt-20 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)] lg:gap-10"
       >
+        <div className="text-center lg:text-left">
         <motion.p
           variants={fadeUp}
           initial="hidden"
@@ -136,7 +138,7 @@ export default function WelkomPagina() {
           initial="hidden"
           animate="visible"
           custom={3}
-          style={{ display: "flex", gap: "1rem", justifyContent: "center", flexWrap: "wrap" }}
+          className="flex flex-wrap justify-center gap-4 lg:justify-start"
         >
           <a
             href={aanmeldenHref}
@@ -170,6 +172,11 @@ export default function WelkomPagina() {
             {t.ctaSecundair}
           </a>
         </motion.div>
+        </div>
+
+        <Suspense fallback={<div style={{ minHeight: 480 }} aria-hidden="true" />}>
+          <LandingGesprekskaart />
+        </Suspense>
       </section>
 
       <Suspense fallback={<div style={{ minHeight: 520 }} aria-hidden="true" />}>
