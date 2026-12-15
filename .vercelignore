@@ -1,0 +1,35 @@
+# Lokale archieven, imports en side-projecten (niet nodig voor moreelvakmanschap.nl-build)
+_archief/
+_import/
+import/
+recept/
+wheel-of-privilege/
+Claude outputs/
+_aanlevering/
+
+# Losse lokale werk- en tijdelijke bestanden
+.tmp-*
+.tmp-import-tn.mjs
+Publicatiepakket*.zip
+
+# Documentatie / screenshots (niet in productie-output)
+docs/
+.cursor/
+
+# Dependencies en build-output worden op de builder geïnstalleerd gegenereerd
+node_modules
+**/node_modules
+dist
+
+# Secrets (ook in .gitignore; expliciet bij CLI-deploy vanuit werkmap)
+.env
+.env.*
+.env.local
+
+# Workshop-secrets
+workshop-secrets*.txt
+**/workshop-secrets*.txt
+
+# Kaartenatelier: lokaal gebouwd naar public/; ref-material niet uploaden
+tools/kaartenatelier/_ref_extract/
+public/downloads/gesprekskaarten/_extract/
