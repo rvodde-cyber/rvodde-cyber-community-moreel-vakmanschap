@@ -135,7 +135,7 @@ export default function WerkbladenSectie() {
         id="werkbladen-kop"
         style={{
           fontFamily: "Fraunces, serif",
-          fontSize: "clamp(1.75rem, 4vw, 2.5rem)",
+          fontSize: "clamp(1.5rem, 2.6vw, 1.9rem)",
           fontWeight: 600,
           marginBottom: "1rem",
           color: "var(--tekst-primair, #1a2744)",

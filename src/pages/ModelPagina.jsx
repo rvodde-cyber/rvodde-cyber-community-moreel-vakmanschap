@@ -11,7 +11,7 @@ export default function ModelPagina() {
       <CirkelModel />
       <section className="bg-achtergrond pb-16 md:pb-20">
         <div className="section-shell max-w-3xl">
-          <h2 className="font-display text-3xl font-semibold text-primair md:text-4xl">
+          <h2 className="font-display text-2xl font-semibold text-primair md:text-3xl">
             {t.gesprekskaart?.filters?.moeilijkheid ?? "Complexiteit"}
           </h2>
           <p className="mt-4 leading-8 text-secundair">{t.model.driedelingIntro}</p>

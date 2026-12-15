@@ -70,7 +70,7 @@ export default function ZoekPagina() {
           variants={fadeUp}
           initial="hidden"
           animate="visible"
-          className="font-display text-4xl font-semibold text-primair md:text-5xl"
+          className="pagina-titel"
         >
           {ui.paginaTitel}
         </motion.h1>

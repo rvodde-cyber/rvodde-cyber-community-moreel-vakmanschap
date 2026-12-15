@@ -34,7 +34,7 @@ export default function TillywoodHandleiding() {
         <Link to="/apps" className="inline-flex items-center gap-2 text-sm font-semibold text-secundair hover:underline">
           <ArrowLeft aria-hidden="true" size={16} /> {h.terug}
         </Link>
-        <h1 className="mt-6 font-display text-5xl font-semibold leading-tight text-primair md:text-6xl">{h.titel}</h1>
+        <h1 className="pagina-titel mt-6">{h.titel}</h1>
         <p className="mt-2 text-lg text-secundair">{h.ondertitel}</p>
         <p className="mt-6 text-lg leading-8 text-secundair">{h.intro}</p>
         <a

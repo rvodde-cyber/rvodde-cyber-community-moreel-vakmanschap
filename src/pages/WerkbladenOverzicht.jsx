@@ -81,7 +81,7 @@ export default function WerkbladenOverzicht() {
           animate="visible"
           style={{
             fontFamily: "Fraunces, serif",
-            fontSize: "clamp(2rem, 5vw, 3rem)",
+            fontSize: "clamp(1.9rem, 3.4vw, 2.6rem)",
             fontWeight: 600,
             margin: "1rem 0 0.5rem",
             color: "var(--tekst-primair)",

@@ -133,7 +133,7 @@ export default function VerhaalPagina() {
         <h1
           style={{
             fontFamily: "Fraunces, serif",
-            fontSize: "clamp(2rem, 5vw, 3rem)",
+            fontSize: "clamp(1.9rem, 3.4vw, 2.6rem)",
             fontWeight: 600,
             lineHeight: 1.15,
             margin: "0 0 0.75rem",

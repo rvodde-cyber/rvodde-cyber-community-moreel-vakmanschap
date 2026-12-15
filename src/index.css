@@ -103,7 +103,7 @@ details[open] > summary::after {
   }
   .pagina-titel {
     @apply font-display font-semibold leading-[1.1] text-primair;
-    font-size: clamp(2.25rem, 5vw, 3.5rem);
+    font-size: clamp(1.9rem, 3.4vw, 2.6rem);
   }
   .pagina-intro {
     @apply mt-4 max-w-2xl text-[1.05rem] leading-[1.75] text-secundair;

@@ -286,7 +286,7 @@ export default function BiblioteekOverzicht() {
           custom={1}
           style={{
             fontFamily: "Fraunces, serif",
-            fontSize: "clamp(2.5rem, 5vw, 4rem)",
+            fontSize: "clamp(1.9rem, 3.4vw, 2.6rem)",
             fontWeight: 600,
             marginBottom: "1.25rem",
             color: "var(--tekst-primair, #1a2744)",
