@@ -1,8 +1,8 @@
 import { motion } from "framer-motion";
-import { Compass, Sprout, Upload, Users } from "lucide-react";
+import { Compass, Upload, Users } from "lucide-react";
 import { useTaal } from "../context/TaalContext";
 
-const iconMap = { Upload, Users, Sprout, Compass };
+const iconMap = { Upload, Users, Compass };
 
 export default function WatBieden() {
   const { t } = useTaal();
@@ -20,7 +20,7 @@ export default function WatBieden() {
           <h1 className="pagina-titel">{t.bieden.titel}</h1>
         </div>
 
-        <div className="grid max-w-5xl gap-6 md:grid-cols-2">
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {t.bieden.items.map((item) => {
             const Icon = iconMap[item.icon];
 

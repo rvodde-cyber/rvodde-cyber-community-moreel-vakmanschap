@@ -20,6 +20,15 @@ const GROEPEN = [
   { sleutel: "lezen", hrefs: ["/verhalen", "/stories", "/artikelen", "/articles", "/veld", "/field"] },
 ];
 
+// SV, CS en DA zijn nog niet volledig vertaald (HEROES-partners kijken ze na).
+const BETA_UITLEG = {
+  nl: "Beta: nog niet alles is vertaald.",
+  en: "Beta: not everything is translated yet.",
+  sv: "Beta: allt är inte översatt ännu.",
+  cs: "Beta: zatím není vše přeloženo.",
+  da: "Beta: ikke alt er oversat endnu.",
+};
+
 const GROEPLABELS = {
   nl: { over: "Over", materiaal: "Materiaal", lezen: "Verder lezen", menu: "Menu", sluit: "Sluit", taal: "Taal" },
   en: { over: "About", materiaal: "Materials", lezen: "Further reading", menu: "Menu", sluit: "Close", taal: "Language" },
@@ -83,15 +92,18 @@ function Taalkeuze({ taal, setTaal, label, compact = false }) {
         }`}
       >
         {taal.toUpperCase()}
+        {SITE_TALEN.find((t) => t.code === taal)?.beta && (
+          <span className="text-[0.6rem] font-semibold uppercase tracking-wide text-secundair">beta</span>
+        )}
         <ChevronDown size={14} aria-hidden="true" />
       </button>
       {open && (
         <ul
           role="listbox"
           aria-label={label}
-          className="absolute right-0 top-full z-50 mt-2 min-w-[5.5rem] rounded-xl border border-rand bg-white p-1 shadow-warm"
+          className="absolute right-0 top-full z-50 mt-2 min-w-[7.5rem] rounded-xl border border-rand bg-white p-1 shadow-warm"
         >
-          {SITE_TALEN.map(({ code, label: codeLabel }) => (
+          {SITE_TALEN.map(({ code, label: codeLabel, beta }) => (
             <li key={code}>
               <button
                 type="button"
@@ -105,9 +117,17 @@ function Taalkeuze({ taal, setTaal, label, compact = false }) {
                 style={taal === code ? { backgroundColor: KERN, color: "#ffffff" } : { color: "#1a2744" }}
               >
                 {codeLabel}
+                {beta && (
+                  <span className="ml-2 rounded-full border border-current px-1.5 py-px text-[0.6rem] font-semibold uppercase tracking-wide opacity-70">
+                    beta
+                  </span>
+                )}
               </button>
             </li>
           ))}
+          <li className="mt-1 border-t border-rand px-3 pb-1 pt-2 text-[0.65rem] leading-4 text-secundair">
+            {BETA_UITLEG[taal] ?? BETA_UITLEG.en}
+          </li>
         </ul>
       )}
     </div>
