@@ -32,7 +32,8 @@ import WelkomPagina from "./pages/WelkomPagina";
 import AppsPagina from "./pages/AppsPagina";
 import TillywoodHandleiding from "./pages/TillywoodHandleiding";
 import WoordenboekPagina from "./pages/WoordenboekPagina";
-import VerhalenPagina from "./pages/VerhalenPagina";
+const VerhalenPagina = lazy(() => import("./pages/VerhalenPagina.jsx"));
+const VerhaalPagina = lazy(() => import("./pages/VerhaalPagina.jsx"));
 const ArtikelenPagina = lazy(() => import("./pages/ArtikelenPagina.jsx"));
 const VeldPagina = lazy(() => import("./pages/VeldPagina.jsx"));
 import WorkshopLogin from "./pages/workshop/WorkshopLogin";
@@ -352,9 +353,13 @@ function AppRoutes() {
             }
           />
 
-          <Route path="/verhalen" element={<PageRoute><VerhalenPagina /></PageRoute>} />
+          <Route path="/verhalen" element={<PageRoute><Suspense fallback={null}><VerhalenPagina /></Suspense></PageRoute>} />
 
-          <Route path="/stories" element={<PageRoute><VerhalenPagina /></PageRoute>} />
+          <Route path="/verhalen/:slug" element={<PageRoute><Suspense fallback={null}><VerhaalPagina /></Suspense></PageRoute>} />
+
+          <Route path="/stories" element={<PageRoute><Suspense fallback={null}><VerhalenPagina /></Suspense></PageRoute>} />
+
+          <Route path="/stories/:slug" element={<PageRoute><Suspense fallback={null}><VerhaalPagina /></Suspense></PageRoute>} />
 
           <Route path="/artikelen" element={<PageRoute><Suspense fallback={null}><ArtikelenPagina /></Suspense></PageRoute>} />
 
