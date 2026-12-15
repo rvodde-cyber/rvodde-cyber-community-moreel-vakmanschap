@@ -109,7 +109,7 @@ function handleImageError(event, kleur) {
 }
 
 const disclaimerParaStyle = {
-  fontFamily: "DM Sans, sans-serif",
+  fontFamily: "Instrument Sans, sans-serif",
   fontSize: "0.9rem",
   lineHeight: 1.75,
   color: "var(--tekst-secundair, #5f5e5a)",
@@ -270,7 +270,7 @@ export default function BiblioteekOverzicht() {
           animate="visible"
           style={{
             fontSize: "0.75rem",
-            fontFamily: "DM Sans, sans-serif",
+            fontFamily: "Instrument Sans, sans-serif",
             letterSpacing: "0.12em",
             textTransform: "uppercase",
             color: "#534ab7",
@@ -285,7 +285,7 @@ export default function BiblioteekOverzicht() {
           animate="visible"
           custom={1}
           style={{
-            fontFamily: "Cormorant Garamond, serif",
+            fontFamily: "Fraunces, serif",
             fontSize: "clamp(2.5rem, 5vw, 4rem)",
             fontWeight: 600,
             marginBottom: "1.25rem",
@@ -300,7 +300,7 @@ export default function BiblioteekOverzicht() {
           animate="visible"
           custom={2}
           style={{
-            fontFamily: "DM Sans, sans-serif",
+            fontFamily: "Instrument Sans, sans-serif",
             fontSize: "1.05rem",
             lineHeight: 1.75,
             color: "var(--tekst-secundair, #5f5e5a)",
@@ -324,7 +324,7 @@ export default function BiblioteekOverzicht() {
                 borderRadius: "8px",
                 backgroundColor: "#534ab7",
                 color: "#ffffff",
-                fontFamily: "DM Sans, sans-serif",
+                fontFamily: "Instrument Sans, sans-serif",
                 fontSize: "0.9rem",
                 fontWeight: 500,
                 textDecoration: "none",
@@ -342,7 +342,7 @@ export default function BiblioteekOverzicht() {
               backgroundColor: "#ffffff",
               color: "#534ab7",
               border: "1px solid #534ab7",
-              fontFamily: "DM Sans, sans-serif",
+              fontFamily: "Instrument Sans, sans-serif",
               fontSize: "0.9rem",
               fontWeight: 500,
               textDecoration: "none",
@@ -362,7 +362,7 @@ export default function BiblioteekOverzicht() {
         >
           <h2
             className="mb-4 text-lg font-semibold text-primair"
-            style={{ fontFamily: "Cormorant Garamond, serif", fontSize: "1.35rem" }}
+            style={{ fontFamily: "Fraunces, serif", fontSize: "1.35rem" }}
           >
             {ui.zoekSectie}
           </h2>
@@ -392,13 +392,13 @@ export default function BiblioteekOverzicht() {
         >
           <p
             className="mb-4 text-sm text-secundair"
-            style={{ fontFamily: "DM Sans, sans-serif" }}
+            style={{ fontFamily: "Instrument Sans, sans-serif" }}
           >
             {ui.resultaten.replace("{n}", String(gevondenMaterialen.length + (kiezerTelling.count ?? 0)))}
           </p>
 
           {geenResultatenInBeide(gevondenMaterialen, kiezerTelling) ? (
-            <p className="text-sm text-secundair" style={{ fontFamily: "DM Sans, sans-serif" }}>
+            <p className="text-sm text-secundair" style={{ fontFamily: "Instrument Sans, sans-serif" }}>
               {ui.geenResultaten}
             </p>
           ) : (
@@ -407,7 +407,7 @@ export default function BiblioteekOverzicht() {
                 <div className="mb-6">
                   <h3
                     className="mb-3 text-base font-semibold text-primair"
-                    style={{ fontFamily: "DM Sans, sans-serif" }}
+                    style={{ fontFamily: "Instrument Sans, sans-serif" }}
                   >
                     {ui.stappenbib}
                   </h3>
@@ -444,7 +444,7 @@ export default function BiblioteekOverzicht() {
                               textTransform: "uppercase",
                               letterSpacing: "0.08em",
                               color: mat.stapKleur,
-                              fontFamily: "DM Sans, sans-serif",
+                              fontFamily: "Instrument Sans, sans-serif",
                             }}
                           >
                             {typeof mat.stap === "number"
@@ -453,7 +453,7 @@ export default function BiblioteekOverzicht() {
                           </span>
                           <span
                             style={{
-                              fontFamily: "Cormorant Garamond, serif",
+                              fontFamily: "Fraunces, serif",
                               fontSize: "1.05rem",
                               fontWeight: 600,
                               color: "var(--tekst-primair)",
@@ -471,7 +471,7 @@ export default function BiblioteekOverzicht() {
                                   borderRadius: "99px",
                                   backgroundColor: "#eeecf9",
                                   color: "#534ab7",
-                                  fontFamily: "DM Sans, sans-serif",
+                                  fontFamily: "Instrument Sans, sans-serif",
                                 }}
                               >
                                 {themaLabel(id, dataLang)}
@@ -487,11 +487,11 @@ export default function BiblioteekOverzicht() {
 
               <div>
                 {kiezerTelling.loading ? (
-                  <p className="text-sm text-secundair" style={{ fontFamily: "DM Sans, sans-serif" }}>
+                  <p className="text-sm text-secundair" style={{ fontFamily: "Instrument Sans, sans-serif" }}>
                     {ui.kiezerLaden}
                   </p>
                 ) : kiezerTelling.count === 0 ? (
-                  <p className="text-sm text-secundair" style={{ fontFamily: "DM Sans, sans-serif" }}>
+                  <p className="text-sm text-secundair" style={{ fontFamily: "Instrument Sans, sans-serif" }}>
                     {ui.kiezerGeen}
                   </p>
                 ) : kiezerTelling.count > 0 ? (
@@ -503,7 +503,7 @@ export default function BiblioteekOverzicht() {
                       borderRadius: "8px",
                       backgroundColor: "#534ab7",
                       color: "#ffffff",
-                      fontFamily: "DM Sans, sans-serif",
+                      fontFamily: "Instrument Sans, sans-serif",
                       fontSize: "0.9rem",
                       fontWeight: 500,
                       textDecoration: "none",
@@ -573,7 +573,7 @@ export default function BiblioteekOverzicht() {
                   <span
                     style={{
                       fontSize: "0.7rem",
-                      fontFamily: "DM Sans, sans-serif",
+                      fontFamily: "Instrument Sans, sans-serif",
                       letterSpacing: "0.1em",
                       textTransform: "uppercase",
                       color: "rgba(255,255,255,0.8)",
@@ -585,7 +585,7 @@ export default function BiblioteekOverzicht() {
                   </span>
                   <span
                     style={{
-                      fontFamily: "Cormorant Garamond, serif",
+                      fontFamily: "Fraunces, serif",
                       fontSize: "1.6rem",
                       fontWeight: 600,
                       color: "#ffffff",
@@ -599,7 +599,7 @@ export default function BiblioteekOverzicht() {
               <div style={{ padding: "1.25rem 1.5rem 1.5rem" }}>
                 <p
                   style={{
-                    fontFamily: "DM Sans, sans-serif",
+                    fontFamily: "Instrument Sans, sans-serif",
                     fontSize: "0.875rem",
                     lineHeight: 1.7,
                     color: "var(--tekst-secundair, #5f5e5a)",
@@ -617,7 +617,7 @@ export default function BiblioteekOverzicht() {
                   <span
                     style={{
                       fontSize: "0.8rem",
-                      fontFamily: "DM Sans, sans-serif",
+                      fontFamily: "Instrument Sans, sans-serif",
                       color: "var(--tekst-secundair)",
                     }}
                   >
@@ -632,7 +632,7 @@ export default function BiblioteekOverzicht() {
                   <span
                     style={{
                       fontSize: "0.875rem",
-                      fontFamily: "DM Sans, sans-serif",
+                      fontFamily: "Instrument Sans, sans-serif",
                       color: stap.kleur,
                       fontWeight: 500,
                     }}
@@ -665,7 +665,7 @@ export default function BiblioteekOverzicht() {
             />
             <h2
               style={{
-                fontFamily: "Cormorant Garamond, serif",
+                fontFamily: "Fraunces, serif",
                 fontSize: "1.5rem",
                 fontWeight: 600,
                 margin: 0,

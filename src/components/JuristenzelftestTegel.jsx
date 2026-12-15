@@ -52,7 +52,7 @@ export default function JuristenzelftestTegel() {
       <div style={{ padding: "1.5rem 1.75rem 1.75rem" }}>
         <h3
           style={{
-            fontFamily: "Cormorant Garamond, serif",
+            fontFamily: "Fraunces, serif",
             fontSize: "1.5rem",
             fontWeight: 600,
             color: "var(--tekst-primair, #1a2744)",
@@ -63,7 +63,7 @@ export default function JuristenzelftestTegel() {
         </h3>
         <p
           style={{
-            fontFamily: "DM Sans, sans-serif",
+            fontFamily: "Instrument Sans, sans-serif",
             fontSize: "0.9rem",
             lineHeight: 1.75,
             color: "var(--tekst-secundair, #5f5e5a)",
@@ -80,7 +80,7 @@ export default function JuristenzelftestTegel() {
             borderRadius: "8px",
             backgroundColor: "#534ab7",
             color: "#ffffff",
-            fontFamily: "DM Sans, sans-serif",
+            fontFamily: "Instrument Sans, sans-serif",
             fontSize: "0.9rem",
             fontWeight: 500,
           }}

@@ -267,7 +267,7 @@ export default function GespreksKaartenPagina() {
           variants={fadeUp} initial="hidden" animate="visible" custom={0}
           style={{
             fontSize: '0.75rem',
-            fontFamily: 'DM Sans, sans-serif',
+            fontFamily: 'Instrument Sans, sans-serif',
             letterSpacing: '0.12em',
             textTransform: 'uppercase',
             color: '#534ab7',
@@ -280,7 +280,7 @@ export default function GespreksKaartenPagina() {
         <motion.h1
           variants={fadeUp} initial="hidden" animate="visible" custom={1}
           style={{
-            fontFamily: 'Cormorant Garamond, serif',
+            fontFamily: 'Fraunces, serif',
             fontSize: 'clamp(2.8rem, 6vw, 4.5rem)',
             fontWeight: 600,
             lineHeight: 1.1,
@@ -294,7 +294,7 @@ export default function GespreksKaartenPagina() {
         <motion.p
           variants={fadeUp} initial="hidden" animate="visible" custom={2}
           style={{
-            fontFamily: 'Cormorant Garamond, serif',
+            fontFamily: 'Fraunces, serif',
             fontSize: 'clamp(1.2rem, 2.5vw, 1.5rem)',
             fontStyle: 'italic',
             color: 'var(--tekst-secundair, #5f5e5a)',
@@ -307,7 +307,7 @@ export default function GespreksKaartenPagina() {
         <motion.p
           variants={fadeUp} initial="hidden" animate="visible" custom={3}
           style={{
-            fontFamily: 'DM Sans, sans-serif',
+            fontFamily: 'Instrument Sans, sans-serif',
             fontSize: '1.05rem',
             lineHeight: 1.75,
             color: 'var(--tekst-secundair, #5f5e5a)',
@@ -336,7 +336,7 @@ export default function GespreksKaartenPagina() {
           style={{
             cursor: 'pointer',
             listStyle: 'none',
-            fontFamily: 'DM Sans, sans-serif',
+            fontFamily: 'Instrument Sans, sans-serif',
             fontSize: '0.95rem',
             fontWeight: 500,
             color: '#534ab7',
@@ -354,7 +354,7 @@ export default function GespreksKaartenPagina() {
         <motion.h2
           variants={fadeUp} initial="hidden" whileInView="visible" viewport={{ once: true }}
           style={{
-            fontFamily: 'Cormorant Garamond, serif',
+            fontFamily: 'Fraunces, serif',
             fontSize: 'clamp(1.8rem, 3.5vw, 2.5rem)',
             fontWeight: 600,
             marginBottom: '2rem',
@@ -378,7 +378,7 @@ export default function GespreksKaartenPagina() {
               }}
             >
               <h3 style={{
-                fontFamily: 'Cormorant Garamond, serif',
+                fontFamily: 'Fraunces, serif',
                 fontSize: '1.25rem',
                 fontWeight: 600,
                 marginBottom: '0.75rem',
@@ -387,7 +387,7 @@ export default function GespreksKaartenPagina() {
                 {pijler.titel}
               </h3>
               <p style={{
-                fontFamily: 'DM Sans, sans-serif',
+                fontFamily: 'Instrument Sans, sans-serif',
                 fontSize: '0.95rem',
                 lineHeight: 1.7,
                 color: 'var(--tekst-secundair, #5f5e5a)',
@@ -411,7 +411,7 @@ export default function GespreksKaartenPagina() {
           <motion.h2
             variants={fadeUp} initial="hidden" whileInView="visible" viewport={{ once: true }}
             style={{
-              fontFamily: 'Cormorant Garamond, serif',
+              fontFamily: 'Fraunces, serif',
               fontSize: 'clamp(1.8rem, 3.5vw, 2.5rem)',
               fontWeight: 600,
               marginBottom: '1.25rem',
@@ -422,7 +422,7 @@ export default function GespreksKaartenPagina() {
 
           <motion.p
             variants={fadeUp} initial="hidden" whileInView="visible" viewport={{ once: true }} custom={1}
-            style={{ fontFamily: 'DM Sans, sans-serif', fontSize: '1rem', lineHeight: 1.75, marginBottom: '1.5rem', color: 'var(--tekst-secundair, #5f5e5a)' }}
+            style={{ fontFamily: 'Instrument Sans, sans-serif', fontSize: '1rem', lineHeight: 1.75, marginBottom: '1.5rem', color: 'var(--tekst-secundair, #5f5e5a)' }}
           >
             {copy.hoe.intro}
           </motion.p>
@@ -433,7 +433,7 @@ export default function GespreksKaartenPagina() {
           >
             {copy.hoe.vormen.map((vorm, i) => (
               <li key={i} style={{
-                fontFamily: 'DM Sans, sans-serif',
+                fontFamily: 'Instrument Sans, sans-serif',
                 fontSize: '0.95rem',
                 lineHeight: 1.7,
                 padding: '0.5rem 0 0.5rem 1.5rem',
@@ -449,7 +449,7 @@ export default function GespreksKaartenPagina() {
 
           <motion.p
             variants={fadeUp} initial="hidden" whileInView="visible" viewport={{ once: true }} custom={3}
-            style={{ fontFamily: 'DM Sans, sans-serif', fontSize: '0.95rem', lineHeight: 1.75, color: 'var(--tekst-secundair, #5f5e5a)', fontStyle: 'italic', marginBottom: '0.75rem' }}
+            style={{ fontFamily: 'Instrument Sans, sans-serif', fontSize: '0.95rem', lineHeight: 1.75, color: 'var(--tekst-secundair, #5f5e5a)', fontStyle: 'italic', marginBottom: '0.75rem' }}
           >
             {copy.hoe.niveaus}
           </motion.p>
@@ -473,7 +473,7 @@ export default function GespreksKaartenPagina() {
             }}
           >
             <h3 style={{
-              fontFamily: 'Cormorant Garamond, serif',
+              fontFamily: 'Fraunces, serif',
               fontSize: '1.25rem',
               fontWeight: 600,
               marginBottom: '0.5rem',
@@ -482,7 +482,7 @@ export default function GespreksKaartenPagina() {
               {copy.hoe.werkbladTitel}
             </h3>
             <p style={{
-              fontFamily: 'DM Sans, sans-serif',
+              fontFamily: 'Instrument Sans, sans-serif',
               fontSize: '0.95rem',
               lineHeight: 1.7,
               color: 'var(--tekst-secundair, #5f5e5a)',
@@ -497,7 +497,7 @@ export default function GespreksKaartenPagina() {
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '0.5rem',
-                fontFamily: 'DM Sans, sans-serif',
+                fontFamily: 'Instrument Sans, sans-serif',
                 fontSize: '0.9rem',
                 fontWeight: 500,
                 color: '#0f6e56',
@@ -516,7 +516,7 @@ export default function GespreksKaartenPagina() {
         <motion.h2
           variants={fadeUp} initial="hidden" whileInView="visible" viewport={{ once: true }}
           style={{
-            fontFamily: 'Cormorant Garamond, serif',
+            fontFamily: 'Fraunces, serif',
             fontSize: 'clamp(1.8rem, 3.5vw, 2.5rem)',
             fontWeight: 600,
             textAlign: 'center',
@@ -529,7 +529,7 @@ export default function GespreksKaartenPagina() {
         <motion.p
           variants={fadeUp} initial="hidden" whileInView="visible" viewport={{ once: true }} custom={1}
           style={{
-            fontFamily: 'DM Sans, sans-serif',
+            fontFamily: 'Instrument Sans, sans-serif',
             fontSize: '0.9rem',
             textAlign: 'center',
             color: 'var(--tekst-secundair, #5f5e5a)',
@@ -560,7 +560,7 @@ export default function GespreksKaartenPagina() {
           <h3
             id="gesprekskaarten-print-tip-titel"
             style={{
-              fontFamily: 'DM Sans, sans-serif',
+              fontFamily: 'Instrument Sans, sans-serif',
               fontSize: '0.95rem',
               fontWeight: 600,
               color: 'var(--tekst-primair, #1a2744)',
@@ -571,7 +571,7 @@ export default function GespreksKaartenPagina() {
           </h3>
           <p
             style={{
-              fontFamily: 'DM Sans, sans-serif',
+              fontFamily: 'Instrument Sans, sans-serif',
               fontSize: '0.9rem',
               lineHeight: 1.7,
               color: 'var(--tekst-secundair, #5f5e5a)',
@@ -649,7 +649,7 @@ export default function GespreksKaartenPagina() {
         <motion.h2
           variants={fadeUp} initial="hidden" whileInView="visible" viewport={{ once: true }}
           style={{
-            fontFamily: 'Cormorant Garamond, serif',
+            fontFamily: 'Fraunces, serif',
             fontSize: 'clamp(1.8rem, 3.5vw, 2.5rem)',
             fontWeight: 600,
             color: '#ffffff',
@@ -662,7 +662,7 @@ export default function GespreksKaartenPagina() {
         <motion.p
           variants={fadeUp} initial="hidden" whileInView="visible" viewport={{ once: true }} custom={1}
           style={{
-            fontFamily: 'DM Sans, sans-serif',
+            fontFamily: 'Instrument Sans, sans-serif',
             fontSize: '1rem',
             lineHeight: 1.8,
             color: 'rgba(255,255,255,0.75)',
@@ -681,7 +681,7 @@ export default function GespreksKaartenPagina() {
             padding: '0.875rem 2.5rem',
             backgroundColor: '#534ab7',
             color: '#ffffff',
-            fontFamily: 'DM Sans, sans-serif',
+            fontFamily: 'Instrument Sans, sans-serif',
             fontSize: '1rem',
             fontWeight: 500,
             borderRadius: '8px',

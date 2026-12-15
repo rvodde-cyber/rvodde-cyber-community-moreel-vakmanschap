@@ -17,7 +17,7 @@ export default function WerkbladZieOok({ ids, accentColor = "var(--tekst-primair
   if (items.length === 0) return null;
 
   return (
-    <div style={{ fontFamily: "DM Sans, sans-serif", fontSize: "0.8rem" }}>
+    <div style={{ fontFamily: "Instrument Sans, sans-serif", fontSize: "0.8rem" }}>
       <p
         style={{
           margin: "0 0 0.35rem",

@@ -4,8 +4,8 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        display: ["Cormorant Garamond", "serif"],
-        sans: ["DM Sans", "sans-serif"]
+        display: ["Fraunces", "serif"],
+        sans: ["Instrument Sans", "sans-serif"]
       },
       colors: {
         achtergrond: "var(--achtergrond)",
