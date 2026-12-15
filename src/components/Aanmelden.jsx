@@ -32,7 +32,7 @@ export default function Aanmelden() {
   };
 
   return (
-    <section id="aanmelden" className="bg-surface-muted py-16 md:py-24">
+    <section id="aanmelden" className="bg-achtergrond pb-16 pt-12 md:pb-24 md:pt-16">
       <motion.div
         className="section-shell"
         initial={{ opacity: 0, y: 24 }}
@@ -42,9 +42,7 @@ export default function Aanmelden() {
       >
         <div className="grid gap-10 rounded-[2.5rem] border border-rand bg-surface p-7 shadow-warm md:p-10 lg:grid-cols-[0.9fr_1.1fr] lg:p-12">
           <div>
-            <h2 className="font-display text-5xl font-semibold leading-tight text-primair md:text-6xl">
-              {a.titel}
-            </h2>
+            <h1 className="pagina-titel">{a.titel}</h1>
             <p className="mt-4 text-lg leading-8 text-secundair">{a.subtitel}</p>
             {!GOOGLE_FORM_URL && (
               <p className="mt-4 text-sm leading-7 text-secundair">{a.hint}</p>

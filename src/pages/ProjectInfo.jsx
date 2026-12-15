@@ -16,7 +16,7 @@ export default function ProjectInfo() {
   const { overPagina } = t;
 
   return (
-    <main style={{ background: "#fafaf8", minHeight: "100vh", paddingTop: "80px" }}>
+    <main style={{ background: "var(--achtergrond)", minHeight: "100vh", paddingTop: "80px" }}>
       <motion.section
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}

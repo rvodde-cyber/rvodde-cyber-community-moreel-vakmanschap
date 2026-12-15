@@ -1,3 +1,4 @@
+import IngangKop from "../components/IngangKop";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { BookOpen } from "lucide-react";
@@ -63,56 +64,10 @@ export default function VerhalenPagina() {
   const licentie = getLicentie(REEKS.licentie);
   return (
     <main style={{ backgroundColor: "var(--achtergrond, #fafaf8)", minHeight: "100vh", paddingTop: "80px" }}>
-      <section style={{ padding: "3rem 1.5rem 1.5rem", maxWidth: "760px", margin: "0 auto" }}>
-        <motion.p
-          variants={fadeUp}
-          initial="hidden"
-          animate="visible"
-          style={{
-            fontSize: "0.75rem",
-            fontFamily: "Instrument Sans, sans-serif",
-            letterSpacing: "0.12em",
-            textTransform: "uppercase",
-            color: "#534ab7",
-            marginBottom: "0.75rem",
-          }}
-        >
-          {ui.label}
-        </motion.p>
-        <motion.h1
-          variants={fadeUp}
-          initial="hidden"
-          animate="visible"
-          custom={1}
-          style={{
-            fontFamily: "Fraunces, serif",
-            fontSize: "clamp(2.25rem, 5vw, 3.5rem)",
-            fontWeight: 600,
-            marginBottom: "1rem",
-            color: "var(--tekst-primair, #1a2744)",
-          }}
-        >
-          {ui.titel}
-        </motion.h1>
-        <motion.p
-          variants={fadeUp}
-          initial="hidden"
-          animate="visible"
-          custom={2}
-          style={{
-            fontFamily: "Instrument Sans, sans-serif",
-            fontSize: "1.05rem",
-            lineHeight: 1.75,
-            color: "var(--tekst-secundair, #5f5e5a)",
-            marginBottom: "0.5rem",
-          }}
-        >
-          {ui.subtitel}
-        </motion.p>
-      </section>
+      <IngangKop label={ui.label} titel={ui.titel} intro={ui.subtitel} />
 
-      <section style={{ padding: "0.5rem 1.5rem 3rem", maxWidth: "1100px", margin: "0 auto" }}>
-        <div style={{ maxWidth: "760px", margin: "0 auto 1.75rem" }}>
+      <section className="section-shell pb-12 pt-2">
+        <div style={{ maxWidth: "760px", marginBottom: "1.75rem" }}>
           <h2
             style={{
               fontFamily: "Fraunces, serif",
@@ -220,7 +175,7 @@ export default function VerhalenPagina() {
       </section>
 
       {overige.length > 0 && (
-        <section style={{ padding: "1rem 1.5rem 5rem", maxWidth: "900px", margin: "0 auto" }}>
+        <section className="section-shell pb-20 pt-4"><div className="max-w-4xl">
           <h2
             style={{
               fontFamily: "Fraunces, serif",
@@ -310,7 +265,7 @@ export default function VerhalenPagina() {
               );
             })}
           </ul>
-        </section>
+        </div></section>
       )}
     </main>
   );

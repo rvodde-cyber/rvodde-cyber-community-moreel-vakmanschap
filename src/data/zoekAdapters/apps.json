@@ -1,23 +1,152 @@
 {
   "versie": 1,
-  "items": [],
+  "items": [
+    {
+      "id": "app:tillywood",
+      "type": "app",
+      "titel": {
+        "nl": "Tillywood",
+        "en": "Tillywood"
+      },
+      "tekst": {
+        "nl": "Een familiebedrijf in parket, vijf jaren, vijf dilemma's. Groepjes lezen, kiezen en verdedigen hun keuze langs het Model Moreel Vakmanschap.",
+        "en": "A family business in parquet, five years, five dilemmas. Groups read, choose and defend their choice along the Moral Craftsmanship Model."
+      },
+      "thema_ids": [
+        "afweging-besluitvorming",
+        "waarden-integriteit",
+        "dialoog"
+      ],
+      "fasen": [
+        "zien",
+        "voelen",
+        "wegen",
+        "handelen",
+        "volhouden"
+      ],
+      "complexiteit": "meso",
+      "niveaus": [
+        "MBO",
+        "HBO",
+        "WO"
+      ],
+      "duur": {
+        "min": 90,
+        "max": 90
+      },
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/apps",
+        "en": "/apps"
+      },
+      "licentie": "CC BY-NC-SA 4.0"
+    },
+    {
+      "id": "app:ark",
+      "type": "app",
+      "titel": {
+        "nl": "A.R.K. – ASI Reddingskern",
+        "en": "A.R.K. – ASI Rescue Core"
+      },
+      "tekst": {
+        "nl": "Ruimtestation Wachter-7 stelt een superintelligent systeem in dat beslist wie de Dome in mag. Vier fasen, teams op papier, gespreksleider op het digibord.",
+        "en": "Space station Wachter-7 configures a superintelligent system that decides who enters the Dome. Four phases, teams on paper, facilitator on the display."
+      },
+      "thema_ids": [
+        "afweging-besluitvorming",
+        "waarden-integriteit",
+        "empathie-perspectief"
+      ],
+      "fasen": [
+        "zien",
+        "voelen",
+        "wegen",
+        "handelen",
+        "volhouden"
+      ],
+      "complexiteit": "macro",
+      "niveaus": [
+        "HBO"
+      ],
+      "duur": {
+        "min": 120,
+        "max": 180
+      },
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/apps",
+        "en": "/apps"
+      },
+      "licentie": "CC BY-NC-SA 4.0"
+    },
+    {
+      "id": "app:juristenzelftest",
+      "type": "app",
+      "titel": {
+        "nl": "Juristenzelftest",
+        "en": "Juristenzelftest (lawyers' self-test)"
+      },
+      "tekst": {
+        "nl": "Wat voor jurist ben jij? Een kaartspel van mr. dr. A.G. Mein (Hogeschool van Amsterdam). Reflectie-instrument, niet bedoeld voor selectie of beoordeling.",
+        "en": "What kind of lawyer are you? A card game by mr. dr. A.G. Mein (Amsterdam University of Applied Sciences). A reflection tool, not for selection or assessment."
+      },
+      "thema_ids": [
+        "zelfkennis-reflectie",
+        "waarden-integriteit"
+      ],
+      "fasen": [
+        "zien",
+        "volhouden"
+      ],
+      "complexiteit": "micro",
+      "niveaus": [
+        "HBO",
+        "WO"
+      ],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/apps",
+        "en": "/apps"
+      },
+      "licentie": null
+    }
+  ],
   "_voorbeeld": {
     "id": "app:voorbeeld-demo",
     "type": "app",
-    "titel": { "nl": "Voorbeeld-app", "en": "Example app" },
+    "titel": {
+      "nl": "Voorbeeld-app",
+      "en": "Example app"
+    },
     "tekst": {
       "nl": "Korte beschrijving van een interactieve tool op moreelvakmanschap.nl.",
       "en": "Short description of an interactive tool on moreelvakmanschap.nl."
     },
-    "thema_ids": ["dialoog"],
-    "fasen": ["wegen"],
+    "thema_ids": [
+      "dialoog"
+    ],
+    "fasen": [
+      "wegen"
+    ],
     "complexiteit": "meso",
-    "niveaus": ["HBO"],
+    "niveaus": [
+      "HBO"
+    ],
     "duur": null,
     "groep": null,
     "herkomst": null,
     "doel": null,
-    "link": { "nl": "/voorbeeld-app", "en": "/example-app" },
+    "link": {
+      "nl": "/voorbeeld-app",
+      "en": "/example-app"
+    },
     "licentie": "CC BY-NC-SA 4.0",
     "zoektekst": "voorbeeld app dialoog"
   }
