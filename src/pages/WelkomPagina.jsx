@@ -179,15 +179,8 @@ export default function WelkomPagina() {
         </Suspense>
       </section>
 
-      <Suspense fallback={<div style={{ minHeight: 520 }} aria-hidden="true" />}>
-        <WerkbladenSectie />
-      </Suspense>
 
-      <div style={{ maxWidth: "760px", margin: "0 auto", padding: "0 1.5rem" }}>
-        <div style={{ height: "1px", backgroundColor: "var(--rand, #d3d1c7)" }} />
-      </div>
-
-      <section style={{ padding: "3.5rem 1.5rem 5rem", maxWidth: "900px", margin: "0 auto" }}>
+      <section style={{ padding: "1rem 1.5rem 4rem", maxWidth: "900px", margin: "0 auto" }}>
         <div
           style={{
             display: "grid",
@@ -236,6 +229,14 @@ export default function WelkomPagina() {
           ))}
         </div>
       </section>
+
+      <div style={{ maxWidth: "760px", margin: "0 auto", padding: "0 1.5rem" }}>
+        <div style={{ height: "1px", backgroundColor: "var(--rand, #d3d1c7)" }} />
+      </div>
+
+      <Suspense fallback={<div style={{ minHeight: 520 }} aria-hidden="true" />}>
+        <WerkbladenSectie />
+      </Suspense>
     </main>
   );
 }
