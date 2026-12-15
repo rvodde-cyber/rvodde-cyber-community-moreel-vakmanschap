@@ -1,7 +1,7 @@
 {
   "versie": 1,
-  "gegenereerd": "2026-12-14T13:58:30.438Z",
-  "aantal": 461,
+  "gegenereerd": "2026-12-15T13:16:36.501Z",
+  "aantal": 464,
   "items": [
     {
       "id": "werkblad:MV_23",
@@ -14086,6 +14086,125 @@
       },
       "licentie": null,
       "zoektekst": "akkoord agree yasmin solliciteert al vier maanden. vandaag zit ze aan de keukentafel voor de online assessment van een groot energiebedrijf, een traineeship waarvan ze al sinds haar tweede studiejaar droomt. het eerste scherm vraagt toegang tot haar camera. haar gezichtsuitdrukkingen en oogbewegingen worden… yasmin has been applying for jobs for four months. today she sits at the kitchen table for the online assessment of a large energy company, a traineeship she has dreamed of since her second year of study. the first screen asks for access to her camera. her facial expressions and eye movements will… technologie-en-psychologie technologie-en-psychologie-v3"
+    },
+    {
+      "id": "app:tillywood",
+      "type": "app",
+      "titel": {
+        "nl": "Tillywood",
+        "en": "Tillywood"
+      },
+      "tekst": {
+        "nl": "Een familiebedrijf in parket, vijf jaren, vijf dilemma's. Groepjes lezen, kiezen en verdedigen hun keuze langs het Model Moreel Vakmanschap.",
+        "en": "A family business in parquet, five years, five dilemmas. Groups read, choose and defend their choice along the Moral Craftsmanship Model."
+      },
+      "thema_ids": [
+        "afweging-besluitvorming",
+        "waarden-integriteit",
+        "dialoog"
+      ],
+      "fasen": [
+        "zien",
+        "voelen",
+        "wegen",
+        "handelen",
+        "volhouden"
+      ],
+      "complexiteit": "meso",
+      "niveaus": [
+        "MBO",
+        "HBO",
+        "WO"
+      ],
+      "duur": {
+        "min": 90,
+        "max": 90
+      },
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/apps",
+        "en": "/apps"
+      },
+      "licentie": "CC BY-NC-SA 4.0",
+      "zoektekst": "tillywood tillywood een familiebedrijf in parket, vijf jaren, vijf dilemma's. groepjes lezen, kiezen en verdedigen hun keuze langs het model moreel vakmanschap. a family business in parquet, five years, five dilemmas. groups read, choose and defend their choice along the moral craftsmanship model."
+    },
+    {
+      "id": "app:ark",
+      "type": "app",
+      "titel": {
+        "nl": "A.R.K. – ASI Reddingskern",
+        "en": "A.R.K. – ASI Rescue Core"
+      },
+      "tekst": {
+        "nl": "Ruimtestation Wachter-7 stelt een superintelligent systeem in dat beslist wie de Dome in mag. Vier fasen, teams op papier, gespreksleider op het digibord.",
+        "en": "Space station Wachter-7 configures a superintelligent system that decides who enters the Dome. Four phases, teams on paper, facilitator on the display."
+      },
+      "thema_ids": [
+        "afweging-besluitvorming",
+        "waarden-integriteit",
+        "empathie-perspectief"
+      ],
+      "fasen": [
+        "zien",
+        "voelen",
+        "wegen",
+        "handelen",
+        "volhouden"
+      ],
+      "complexiteit": "macro",
+      "niveaus": [
+        "HBO"
+      ],
+      "duur": {
+        "min": 120,
+        "max": 180
+      },
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/apps",
+        "en": "/apps"
+      },
+      "licentie": "CC BY-NC-SA 4.0",
+      "zoektekst": "a.r.k. – asi reddingskern a.r.k. – asi rescue core ruimtestation wachter-7 stelt een superintelligent systeem in dat beslist wie de dome in mag. vier fasen, teams op papier, gespreksleider op het digibord. space station wachter-7 configures a superintelligent system that decides who enters the dome. four phases, teams on paper, facilitator on the display."
+    },
+    {
+      "id": "app:juristenzelftest",
+      "type": "app",
+      "titel": {
+        "nl": "Juristenzelftest",
+        "en": "Juristenzelftest (lawyers' self-test)"
+      },
+      "tekst": {
+        "nl": "Wat voor jurist ben jij? Een kaartspel van mr. dr. A.G. Mein (Hogeschool van Amsterdam). Reflectie-instrument, niet bedoeld voor selectie of beoordeling.",
+        "en": "What kind of lawyer are you? A card game by mr. dr. A.G. Mein (Amsterdam University of Applied Sciences). A reflection tool, not for selection or assessment."
+      },
+      "thema_ids": [
+        "zelfkennis-reflectie",
+        "waarden-integriteit"
+      ],
+      "fasen": [
+        "zien",
+        "volhouden"
+      ],
+      "complexiteit": "micro",
+      "niveaus": [
+        "HBO",
+        "WO"
+      ],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/apps",
+        "en": "/apps"
+      },
+      "licentie": null,
+      "zoektekst": "juristenzelftest juristenzelftest (lawyers' self-test) wat voor jurist ben jij? een kaartspel van mr. dr. a.g. mein (hogeschool van amsterdam). reflectie-instrument, niet bedoeld voor selectie of beoordeling. what kind of lawyer are you? a card game by mr. dr. a.g. mein (amsterdam university of applied sciences). a reflection tool, not for selection or assessment."
     }
   ]
 }

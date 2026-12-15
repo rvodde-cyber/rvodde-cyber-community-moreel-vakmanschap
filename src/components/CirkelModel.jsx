@@ -33,21 +33,17 @@ export default function CirkelModel() {
     (dataLang === "nl" ? "Bekijk materialen in de bibliotheek →" : "View materials in the library →");
 
   return (
-    <section id="model" className="bg-achtergrond py-20 md:py-28">
+    <section id="model" className="bg-achtergrond pb-20 pt-12 md:pb-28 md:pt-16">
       <motion.div
         className="section-shell"
         initial={{ opacity: 0, y: 24 }}
         whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, amount: 0.25 }}
+        viewport={{ once: true, amount: 0.05 }}
         transition={{ duration: 0.7, ease: "easeOut" }}
       >
         <div className="mb-12 max-w-3xl">
-          <p className="mb-3 text-sm font-semibold uppercase tracking-[0.22em] text-secundair">
-            {t.model.titel}
-          </p>
-          <h2 className="font-display text-5xl font-semibold leading-tight text-primair md:text-6xl">
-            {t.model.subtitel}
-          </h2>
+          <h1 className="pagina-titel">{t.model.titel}</h1>
+          <p className="pagina-intro">{t.model.subtitel}</p>
         </div>
 
         <div className="hidden gap-10 md:grid lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] lg:items-center">

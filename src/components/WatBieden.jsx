@@ -8,7 +8,7 @@ export default function WatBieden() {
   const { t } = useTaal();
 
   return (
-    <section id="aanbod" className="bg-white py-20 md:py-28">
+    <section id="aanbod" className="bg-achtergrond pb-20 pt-12 md:pb-28 md:pt-16">
       <motion.div
         className="section-shell"
         initial={{ opacity: 0, y: 24 }}
@@ -17,19 +17,17 @@ export default function WatBieden() {
         transition={{ duration: 0.7, ease: "easeOut" }}
       >
         <div className="mb-12 max-w-3xl">
-          <h2 className="font-display text-5xl font-semibold leading-tight text-primair md:text-6xl">
-            {t.bieden.titel}
-          </h2>
+          <h1 className="pagina-titel">{t.bieden.titel}</h1>
         </div>
 
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="grid max-w-5xl gap-6 md:grid-cols-2">
           {t.bieden.items.map((item) => {
             const Icon = iconMap[item.icon];
 
             return (
               <article
                 key={item.titel}
-                className="rounded-[2rem] border border-rand bg-achtergrond p-7 shadow-sm transition hover:-translate-y-1 hover:shadow-warm"
+                className="rounded-[2rem] border border-rand bg-white p-7 shadow-sm transition hover:-translate-y-1 hover:shadow-warm"
               >
                 <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-full bg-[#eeedfe] text-[#534ab7]">
                   <Icon aria-hidden="true" size={28} strokeWidth={1.8} />
