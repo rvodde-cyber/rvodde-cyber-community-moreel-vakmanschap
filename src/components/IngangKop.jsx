@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 
-/** [community] Gedeelde kop voor de ingangen Verhalen-familie (Artikelen & uitgaven, Links naar het veld). */
+/** [community] Gedeelde paginakop (bovenregel, H1, intro), uitgelijnd op het logo. */
 
 const fadeUp = {
   hidden: { opacity: 0, y: 20 },
@@ -13,55 +13,26 @@ const fadeUp = {
 
 export { fadeUp };
 
-export default function IngangKop({ label, titel, intro, children }) {
+export default function IngangKop({ label, titel, intro, children, as: Kop = "h1" }) {
+  const MotionKop = Kop === "h1" ? motion.h1 : motion.h2;
   return (
-    <section style={{ padding: "3rem 1.5rem 2rem", maxWidth: "760px", margin: "0 auto" }}>
-      <motion.p
-        variants={fadeUp}
-        initial="hidden"
-        animate="visible"
-        style={{
-          fontSize: "0.75rem",
-          fontFamily: "Instrument Sans, sans-serif",
-          letterSpacing: "0.12em",
-          textTransform: "uppercase",
-          color: "#534ab7",
-          marginBottom: "0.75rem",
-        }}
-      >
-        {label}
-      </motion.p>
-      <motion.h1
-        variants={fadeUp}
-        initial="hidden"
-        animate="visible"
-        custom={1}
-        style={{
-          fontFamily: "Fraunces, serif",
-          fontSize: "clamp(2.25rem, 5vw, 3.5rem)",
-          fontWeight: 600,
-          marginBottom: "1rem",
-          color: "var(--tekst-primair, #1a2744)",
-        }}
-      >
-        {titel}
-      </motion.h1>
-      <motion.p
-        variants={fadeUp}
-        initial="hidden"
-        animate="visible"
-        custom={2}
-        style={{
-          fontFamily: "Instrument Sans, sans-serif",
-          fontSize: "1.05rem",
-          lineHeight: 1.75,
-          color: "var(--tekst-secundair, #5f5e5a)",
-          marginBottom: "1rem",
-        }}
-      >
-        {intro}
-      </motion.p>
-      {children}
+    <section className="section-shell pb-8 pt-12 md:pt-16">
+      <div className="max-w-3xl">
+        {label && (
+          <motion.p variants={fadeUp} initial="hidden" animate="visible" className="pagina-label">
+            {label}
+          </motion.p>
+        )}
+        <MotionKop variants={fadeUp} initial="hidden" animate="visible" custom={1} className="pagina-titel">
+          {titel}
+        </MotionKop>
+        {intro && (
+          <motion.p variants={fadeUp} initial="hidden" animate="visible" custom={2} className="pagina-intro">
+            {intro}
+          </motion.p>
+        )}
+        {children}
+      </div>
     </section>
   );
 }

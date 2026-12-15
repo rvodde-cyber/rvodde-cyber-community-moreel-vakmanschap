@@ -53,7 +53,7 @@ export default function ArtikelenPagina() {
     <main style={{ backgroundColor: "var(--achtergrond, #fafaf8)", minHeight: "100vh", paddingTop: "80px" }}>
       <IngangKop label={ui.label} titel={ui.titel} intro={ui.intro} />
 
-      <section style={{ padding: "1rem 1.5rem 5rem", maxWidth: "900px", margin: "0 auto" }}>
+      <section className="section-shell pb-20 pt-4"><div className="max-w-4xl">
         <h2 className="mb-5 font-display text-2xl text-primair">{ui.kop}</h2>
 
         {items.length === 0 ? (
@@ -133,7 +133,7 @@ export default function ArtikelenPagina() {
             </ul>
           </div>
         )}
-      </section>
+      </div></section>
     </main>
   );
 }

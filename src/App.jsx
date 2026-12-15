@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect, useState } from "react";
+import { lazy, Suspense } from "react";
 
 import { BrowserRouter, Navigate, Route, Routes, useLocation } from "react-router-dom";
 
@@ -6,10 +6,11 @@ import DocumentTaal from "./components/DocumentTaal";
 
 import TaalRouteSync from "./components/TaalRouteSync";
 
-import TaalSchakelaar from "./components/TaalSchakelaar";
 
 import { TaalProvider, useTaal } from "./context/TaalContext";
-import { getNavItems, usesEnglishRoutes } from "./data/vertalingen";
+import Navigatie, { navGroepen } from "./components/Navigatie";
+import { LICENTIE, STANDAARD_NAAMSVERMELDING } from "./data/licentie";
+import NietGevonden from "./pages/NietGevonden";
 
 import AanbodPagina from "./pages/AanbodPagina";
 
@@ -43,157 +44,67 @@ import { isWorkshopHubEnabledClient } from "./config/workshopHub";
 
 
 
-function Navigatie() {
-
-  const { taal, t } = useTaal();
-
-  const [scrolled, setScrolled] = useState(false);
-
-  const items = getNavItems(taal);
-
-  const homeHref = usesEnglishRoutes(taal) ? "/welcome" : "/welkom";
-
-
-
-  useEffect(() => {
-
-    const onScroll = () => setScrolled(window.scrollY > 12);
-
-    onScroll();
-
-    window.addEventListener("scroll", onScroll);
-
-
-
-    return () => window.removeEventListener("scroll", onScroll);
-
-  }, []);
-
-
-
-  return (
-
-    <header
-
-      className={`fixed inset-x-0 top-0 z-50 bg-achtergrond/95 backdrop-blur transition-shadow ${
-
-        scrolled ? "shadow-md" : "shadow-none"
-
-      }`}
-
-    >
-
-      <nav className="section-shell flex min-h-20 flex-col items-start justify-center gap-3 py-4 sm:flex-row sm:items-center sm:justify-between">
-
-        <a href={homeHref} className="font-display text-3xl font-semibold tracking-tight text-primair">
-
-          {t.hero.titel}
-
-        </a>
-
-        <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm font-semibold text-secundair sm:justify-end">
-
-          {items.map((item) =>
-
-            item.knop ? (
-
-              <a
-
-                key={item.href}
-
-                className="rounded-lg border px-4 py-1.5 transition hover:text-white"
-
-                style={{ borderColor: "#534ab7", color: "#534ab7" }}
-
-                href={item.href}
-
-                onMouseEnter={(e) => {
-
-                  e.currentTarget.style.backgroundColor = "#534ab7";
-
-                  e.currentTarget.style.color = "#ffffff";
-
-                }}
-
-                onMouseLeave={(e) => {
-
-                  e.currentTarget.style.backgroundColor = "transparent";
-
-                  e.currentTarget.style.color = "#534ab7";
-
-                }}
-
-              >
-
-                {item.label}
-
-              </a>
-
-            ) : (
-
-              <a key={item.href} className="transition hover:text-primair" href={item.href}>
-
-                {item.label}
-
-              </a>
-
-            ),
-
-          )}
-
-          <TaalSchakelaar />
-
-        </div>
-
-      </nav>
-
-    </header>
-
-  );
-
-}
-
-
+const FOOTER_EXTRA = {
+  nl: { licentie: "Licentie", contact: "Contact" },
+  en: { licentie: "Licence", contact: "Contact" },
+};
 
 function Footer() {
-
-  const { t } = useTaal();
-
-
+  const { taal, t } = useTaal();
+  const extra = FOOTER_EXTRA[taal] ?? FOOTER_EXTRA.en;
+  const licLang = taal === "nl" ? "nl" : "en";
+  const groepen = navGroepen(taal);
+  const [kernzin, ...rest] = t.footer.kernzin.split(/(?<=[.!?])\s+(?=[A-ZÀ-Ý])/);
 
   return (
-
-    <footer className="border-t border-rand bg-achtergrond py-10">
-
-      <div className="section-shell grid gap-6 text-sm text-secundair md:grid-cols-2 md:items-center">
-
-        <div className="leading-7">
-
-          <p className="font-semibold text-primair">{t.footer.lectoraat}</p>
-
-          <a className="transition hover:text-primair" href={`mailto:${t.footer.contact}`}>
-
-            {t.footer.contact}
-
-          </a>
-
+    <footer className="border-t border-rand bg-achtergrond pb-10 pt-14">
+      <div className="section-shell">
+        <div className="max-w-3xl">
+          <p className="font-display text-2xl italic leading-snug text-primair md:text-[1.7rem]">{kernzin}</p>
+          {rest.length > 0 && (
+            <p className="mt-4 text-sm leading-7 text-secundair">{rest.join(" ")}</p>
+          )}
         </div>
 
-        <p className="font-display text-xl italic leading-8 text-primair md:text-right">
-
-          {t.footer.kernzin}
-
-        </p>
-
+        <div className="mt-12 grid gap-8 border-t border-rand pt-8 text-sm text-secundair sm:grid-cols-2 lg:grid-cols-5">
+          <div className="leading-7 lg:col-span-2">
+            <p className="font-semibold text-primair">{t.footer.lectoraat}</p>
+            <a className="transition hover:text-primair" href={`mailto:${t.footer.contact}`}>
+              {t.footer.contact}
+            </a>
+            <p className="mt-4 text-xs leading-6">
+              {extra.licentie}:{" "}
+              <a
+                className="underline decoration-rand underline-offset-2 transition hover:text-primair"
+                href={LICENTIE.url[licLang]}
+                rel="license noopener noreferrer"
+                target="_blank"
+              >
+                {LICENTIE.code}
+              </a>
+              {" · "}
+              {STANDAARD_NAAMSVERMELDING}
+            </p>
+          </div>
+          {groepen.map((groep) => (
+            <nav key={groep.sleutel} aria-label={groep.label}>
+              <p className="mb-2 text-xs font-semibold uppercase tracking-[0.16em] text-primair">{groep.label}</p>
+              <ul className="space-y-1.5">
+                {groep.items.map((item) => (
+                  <li key={item.href}>
+                    <a className="transition hover:text-primair" href={item.href}>
+                      {item.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          ))}
+        </div>
       </div>
-
     </footer>
-
   );
-
 }
-
-
 
 function PageRoute({ children }) {
 
@@ -406,6 +317,8 @@ function AppRoutes() {
           <Route path="/aanmelden" element={<PageRoute><AanmeldenPagina /></PageRoute>} />
 
           <Route path="/join" element={<PageRoute><AanmeldenPagina /></PageRoute>} />
+
+          <Route path="*" element={<PageRoute><NietGevonden /></PageRoute>} />
 
         </Routes>
 
