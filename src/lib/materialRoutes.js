@@ -19,3 +19,8 @@ export function verhalenBibliotheekPath(taal) {
   const slug = usesEnglishRoutes(taal) ? "stories" : "verhalen";
   return usesEnglishRoutes(taal) ? `/library/${slug}` : `/bibliotheek/${slug}`;
 }
+/** Leespagina van één verhaal (reeks Verhalen met een moraal) */
+export function verhaalPath(taal, verhaal) {
+  const en = usesEnglishRoutes(taal);
+  return `${verhalenBasePath(taal)}/${en ? verhaal.slug.en : verhaal.slug.nl}`;
+}
