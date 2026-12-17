@@ -266,7 +266,7 @@ export default function StapPagina() {
           <h1
             style={{
               fontFamily: "Fraunces, serif",
-              fontSize: "clamp(2.5rem, 6vw, 4rem)",
+              fontSize: "clamp(1.9rem, 3.4vw, 2.6rem)",
               fontWeight: 600,
               color: "#ffffff",
               margin: 0,
@@ -572,7 +572,7 @@ export default function StapPagina() {
             viewport={{ once: true }}
             style={{
               fontFamily: "Fraunces, serif",
-              fontSize: "clamp(1.8rem, 4vw, 2.5rem)",
+              fontSize: "clamp(1.5rem, 2.6vw, 1.9rem)",
               fontWeight: 600,
               color: "#ffffff",
               marginBottom: "1rem",

@@ -64,34 +64,9 @@ export default function VerhalenPagina() {
   const licentie = getLicentie(REEKS.licentie);
   return (
     <main style={{ backgroundColor: "var(--achtergrond, #fafaf8)", minHeight: "100vh", paddingTop: "80px" }}>
-      <IngangKop label={ui.label} titel={ui.titel} intro={ui.subtitel} />
+      <IngangKop label={ui.titel} titel={REEKS.titel[dataLang]} intro={ui.reeksIntro} />
 
       <section className="section-shell pb-12 pt-2">
-        <div style={{ maxWidth: "760px", marginBottom: "1.75rem" }}>
-          <h2
-            style={{
-              fontFamily: "Fraunces, serif",
-              fontSize: "1.9rem",
-              fontWeight: 600,
-              marginBottom: "0.5rem",
-              color: "var(--tekst-primair, #1a2744)",
-            }}
-          >
-            {REEKS.titel[dataLang]}
-          </h2>
-          <p
-            style={{
-              fontFamily: "Instrument Sans, sans-serif",
-              fontSize: "0.98rem",
-              lineHeight: 1.7,
-              color: "var(--tekst-secundair, #5f5e5a)",
-              marginBottom: "0",
-            }}
-          >
-            {ui.reeksIntro}
-          </p>
-        </div>
-
         <ul
           style={{
             listStyle: "none",

@@ -281,7 +281,7 @@ export default function GespreksKaartenPagina() {
           variants={fadeUp} initial="hidden" animate="visible" custom={1}
           style={{
             fontFamily: 'Fraunces, serif',
-            fontSize: 'clamp(2.8rem, 6vw, 4.5rem)',
+            fontSize: 'clamp(1.9rem, 3.4vw, 2.6rem)',
             fontWeight: 600,
             lineHeight: 1.1,
             color: '#534ab7',
@@ -355,7 +355,7 @@ export default function GespreksKaartenPagina() {
           variants={fadeUp} initial="hidden" whileInView="visible" viewport={{ once: true }}
           style={{
             fontFamily: 'Fraunces, serif',
-            fontSize: 'clamp(1.8rem, 3.5vw, 2.5rem)',
+            fontSize: 'clamp(1.5rem, 2.6vw, 1.9rem)',
             fontWeight: 600,
             marginBottom: '2rem',
             textAlign: 'center',
@@ -412,7 +412,7 @@ export default function GespreksKaartenPagina() {
             variants={fadeUp} initial="hidden" whileInView="visible" viewport={{ once: true }}
             style={{
               fontFamily: 'Fraunces, serif',
-              fontSize: 'clamp(1.8rem, 3.5vw, 2.5rem)',
+              fontSize: 'clamp(1.5rem, 2.6vw, 1.9rem)',
               fontWeight: 600,
               marginBottom: '1.25rem',
             }}
@@ -517,7 +517,7 @@ export default function GespreksKaartenPagina() {
           variants={fadeUp} initial="hidden" whileInView="visible" viewport={{ once: true }}
           style={{
             fontFamily: 'Fraunces, serif',
-            fontSize: 'clamp(1.8rem, 3.5vw, 2.5rem)',
+            fontSize: 'clamp(1.5rem, 2.6vw, 1.9rem)',
             fontWeight: 600,
             textAlign: 'center',
             marginBottom: '0.5rem',
@@ -650,7 +650,7 @@ export default function GespreksKaartenPagina() {
           variants={fadeUp} initial="hidden" whileInView="visible" viewport={{ once: true }}
           style={{
             fontFamily: 'Fraunces, serif',
-            fontSize: 'clamp(1.8rem, 3.5vw, 2.5rem)',
+            fontSize: 'clamp(1.5rem, 2.6vw, 1.9rem)',
             fontWeight: 600,
             color: '#ffffff',
             marginBottom: '1.25rem',

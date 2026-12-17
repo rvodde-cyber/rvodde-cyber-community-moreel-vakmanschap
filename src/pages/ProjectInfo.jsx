@@ -38,8 +38,8 @@ export default function ProjectInfo() {
         <h1
           style={{
             fontFamily: "Fraunces",
-            fontSize: "3rem",
-            fontWeight: 700,
+            fontSize: "clamp(1.9rem, 3.4vw, 2.6rem)",
+            fontWeight: 600,
             color: "#1a2744",
             lineHeight: 1.15,
             marginBottom: "1.5rem"
