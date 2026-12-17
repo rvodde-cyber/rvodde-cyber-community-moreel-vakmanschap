@@ -14,6 +14,7 @@ import {
 import { WORK_FORMS_DOWNLOADS } from '../data/gesprekskaarten/constants'
 import { getCardContentLang, getLocalizedPageContent, usesEnglishRoutes } from '../data/vertalingen'
 import { useTaal } from '../context/TaalContext'
+import { resolveDownloadHref } from '../lib/resolveDownloadHref'
 import DriedelingBronvermelding from '../components/DriedelingBronvermelding'
 import Zoekvenster from '../components/Zoekvenster'
 import praktijkschokHrmMeta from '../data/gesprekskaarten/praktijkschok-hrm-meta.json'
@@ -219,7 +220,7 @@ export default function GespreksKaartenPagina() {
   const aanmeldenHref = usesEnglishRoutes(taal) ? '/join' : '/aanmelden'
   const werkvormenHref = usesEnglishRoutes(taal) ? '/library/acting' : '/bibliotheek/handelen'
   const teaserDownload = {
-    href: TEASER_DOWNLOADS[getCardContentLang(taal)].href,
+    href: resolveDownloadHref(TEASER_DOWNLOADS[getCardContentLang(taal)].href),
     filename: TEASER_DOWNLOADS[getCardContentLang(taal)].filename,
     label: t.gesprekskaart.downloadTeaserSet,
   }
@@ -491,7 +492,7 @@ export default function GespreksKaartenPagina() {
               {copy.hoe.werkbladTekst}
             </p>
             <a
-              href={werkbladDownload.href}
+              href={resolveDownloadHref(werkbladDownload.href)}
               download={werkbladDownload.filename}
               style={{
                 display: 'inline-flex',

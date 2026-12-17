@@ -1,5 +1,7 @@
+import { resolveDownloadHref } from "../lib/resolveDownloadHref";
+
 function downloadUrlFromMap(map, bestand) {
-  return `/downloads/${map}/${bestand}`;
+  return resolveDownloadHref(`/downloads/${map}/${bestand}`);
 }
 
 export default function DownloadKnop({
@@ -40,7 +42,7 @@ export default function DownloadKnop({
   }
 
   const filled = variant === "filled";
-  const url = href ?? downloadUrlFromMap(map, bestand);
+  const url = resolveDownloadHref(href ?? `/downloads/${map}/${bestand}`);
 
   return (
     <a

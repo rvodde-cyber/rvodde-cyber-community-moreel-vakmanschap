@@ -1,6 +1,7 @@
 import { CONTACT_EMAIL, FASE_ALT, WERKVORM_VOLUIT } from '../config'
 import { werkvormPagina as p } from '../data/werkvormPagina'
 import downloadGroups from '../data/downloadsManifest.json'
+import { resolveDownloadHref } from '../lib/resolveDownloadHref'
 import { imageUrl } from '../lib/content'
 import { variantDetails } from '../lib/flow'
 
@@ -15,7 +16,7 @@ export function WerkvormPage() {
       </header>
       <main className="site-main">
         <section className="site-hero">
-          <img src={imageUrl('fase-1.jpg')} alt={FASE_ALT[1]} width={1600} height={900} />
+          <img src={imageUrl('fase-1.webp')} alt={FASE_ALT[1]} width={1600} height={900} loading="lazy" decoding="async" />
           <h1>{p.titel}</h1>
           <p>{p.pitch}</p>
         </section>
@@ -123,7 +124,7 @@ export function WerkvormPage() {
               <ul>
                 {group.items.map((item) => (
                   <li key={item.href}>
-                    <a href={item.href}>
+                    <a href={resolveDownloadHref(item.href)}>
                       {item.label} — {item.type} · {item.size}
                     </a>
                   </li>

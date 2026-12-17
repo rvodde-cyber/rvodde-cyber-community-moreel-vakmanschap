@@ -47,7 +47,7 @@ export const verhalenMetEenMoraal = nl.map((v) => {
     regio: { nl: v.regio, en: e.regio },
     alineas: { nl: v.alineas, en: e.alineas },
     bron: { nl: v.bron, en: e.bron },
-    beeld: `/verhalen/beelden/verhaal-${pad2(v.nr)}.jpg`,
+    beeld: `/verhalen/beelden/verhaal-${pad2(v.nr)}.webp`,
     pdfNl: `/downloads/verhaal/verhalen-met-een-moraal/${pad2(v.nr)}-${v.slug}.pdf`,
     vertalingStatus: { nl: "origineel", en: EN_VERTALING_STATUS },
   };

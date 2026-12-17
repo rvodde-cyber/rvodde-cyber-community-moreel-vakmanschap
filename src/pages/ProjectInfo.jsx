@@ -254,7 +254,7 @@ export default function ProjectInfo() {
             whileInView="visible"
             viewport={{ once: true }}
             custom={2}
-            src="/images/Richard Voddé.jpeg"
+            src="/images/Richard Voddé.webp"
             alt={t.maker.titel}
             style={{
               width: "160px",

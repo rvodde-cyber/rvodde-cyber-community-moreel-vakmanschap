@@ -207,8 +207,11 @@ export default function StapPagina() {
     <main style={{ backgroundColor: "var(--achtergrond, #fafaf8)", minHeight: "100vh" }}>
       <section style={{ position: "relative", height: "360px", overflow: "hidden", backgroundColor: stapData.kleur }}>
         <img
-          src={`/images/bibliotheek/stap-${afbeeldingSlug}.jpg`}
+          src={`/images/bibliotheek/stap-${afbeeldingSlug}.webp`}
           alt={stapData.stapNaam}
+          width={1600}
+          height={900}
+          decoding="async"
           style={{ width: "100%", height: "100%", objectFit: "cover" }}
           onError={(event) => handleImageError(event, stapData.kleur)}
         />
