@@ -1,7 +1,7 @@
 {
   "versie": 1,
-  "gegenereerd": "2026-12-17T10:00:36.568Z",
-  "aantal": 464,
+  "gegenereerd": "2026-12-17T10:12:13.067Z",
+  "aantal": 484,
   "items": [
     {
       "id": "werkblad:MV_23",
@@ -14086,6 +14086,566 @@
       },
       "licentie": null,
       "zoektekst": "akkoord agree yasmin solliciteert al vier maanden. vandaag zit ze aan de keukentafel voor de online assessment van een groot energiebedrijf, een traineeship waarvan ze al sinds haar tweede studiejaar droomt. het eerste scherm vraagt toegang tot haar camera. haar gezichtsuitdrukkingen en oogbewegingen worden… yasmin has been applying for jobs for four months. today she sits at the kitchen table for the online assessment of a large energy company, a traineeship she has dreamed of since her second year of study. the first screen asks for access to her camera. her facial expressions and eye movements will… technologie-en-psychologie technologie-en-psychologie-v3"
+    },
+    {
+      "id": "kaart:ls-01",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "De betweterige micromanager",
+        "en": "The Know-It-All Micromanager"
+      },
+      "tekst": {
+        "nl": "Nadia, HR-coach, ziet het patroon al weken: teamleider Mark controleert elk document driemaal, schrijft voor hoe medewerkers hun e-mail opmaken en trekt taken terug zodra een deadline nadert. Het team voelt zich niet serieus genomen en de motivatie zakt zichtbaar. Mark is ervan overtuigd dat juist…",
+        "en": "Nadia, an HR coach, has seen the pattern for weeks: team leader Mark checks every document three times, prescribes how staff should format their emails and takes tasks back as soon as a deadline approaches. The team feels it is not taken seriously and motivation is visibly dropping. Mark is…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "meso",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=leiderschapsstijlen-v3&zoek=De%20betweterige%20micromanager",
+        "en": "/conversation-cards?set=leiderschapsstijlen-v3&zoek=The%20Know-It-All%20Micromanager"
+      },
+      "licentie": null,
+      "zoektekst": "de betweterige micromanager the know-it-all micromanager nadia, hr-coach, ziet het patroon al weken: teamleider mark controleert elk document driemaal, schrijft voor hoe medewerkers hun e-mail opmaken en trekt taken terug zodra een deadline nadert. het team voelt zich niet serieus genomen en de motivatie zakt zichtbaar. mark is ervan overtuigd dat juist… nadia, an hr coach, has seen the pattern for weeks: team leader mark checks every document three times, prescribes how staff should format their emails and takes tasks back as soon as a deadline approaches. the team feels it is not taken seriously and motivation is visibly dropping. mark is… leiderschapsstijlen leiderschapsstijlen-v3"
+    },
+    {
+      "id": "kaart:ls-02",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "De vriendenclub",
+        "en": "The Friends' Club"
+      },
+      "tekst": {
+        "nl": "Directeur Peter bekijkt voor de derde keer op rij de tegenvallende kwartaalcijfers van Lisa’s afdeling. Lisa is geliefd: iedereen voelt zich op zijn gemak, conflicten worden nooit uitgevochten en prestatie-afspraken blijven vaag om de sfeer te sparen. Peter waardeert de warme cultuur die elders in…",
+        "en": "For the third quarter in a row, director Peter looks at the disappointing figures of Lisa’s department. Lisa is well liked: everyone feels at ease, conflicts are never fought out and performance agreements stay vague to protect the atmosphere. Peter values the warm culture that is sorely missed…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "meso",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=leiderschapsstijlen-v3&zoek=De%20vriendenclub",
+        "en": "/conversation-cards?set=leiderschapsstijlen-v3&zoek=The%20Friends'%20Club"
+      },
+      "licentie": null,
+      "zoektekst": "de vriendenclub the friends' club directeur peter bekijkt voor de derde keer op rij de tegenvallende kwartaalcijfers van lisa’s afdeling. lisa is geliefd: iedereen voelt zich op zijn gemak, conflicten worden nooit uitgevochten en prestatie-afspraken blijven vaag om de sfeer te sparen. peter waardeert de warme cultuur die elders in… for the third quarter in a row, director peter looks at the disappointing figures of lisa’s department. lisa is well liked: everyone feels at ease, conflicts are never fought out and performance agreements stay vague to protect the atmosphere. peter values the warm culture that is sorely missed… leiderschapsstijlen leiderschapsstijlen-v3"
+    },
+    {
+      "id": "kaart:ls-03",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "De flexibele kameleon",
+        "en": "The Flexible Chameleon"
+      },
+      "tekst": {
+        "nl": "Joyce geeft leiding aan zowel onervaren stagiairs als doorgewinterde specialisten. Bij de stagiairs is ze direct en instruerend en controleert ze elke stap; bij de specialisten laat ze de teugels vieren en vertrouwt ze op hun expertise. Stagiair Noah merkt het verschil en voelt zich behandeld als…",
+        "en": "Joyce manages both inexperienced interns and seasoned specialists. With the interns she is direct and instructive and checks every step; with the specialists she gives them free rein and relies on their expertise. Intern Noah notices the difference and feels treated like a child. He understands…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "meso",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=leiderschapsstijlen-v3&zoek=De%20flexibele%20kameleon",
+        "en": "/conversation-cards?set=leiderschapsstijlen-v3&zoek=The%20Flexible%20Chameleon"
+      },
+      "licentie": null,
+      "zoektekst": "de flexibele kameleon the flexible chameleon joyce geeft leiding aan zowel onervaren stagiairs als doorgewinterde specialisten. bij de stagiairs is ze direct en instruerend en controleert ze elke stap; bij de specialisten laat ze de teugels vieren en vertrouwt ze op hun expertise. stagiair noah merkt het verschil en voelt zich behandeld als… joyce manages both inexperienced interns and seasoned specialists. with the interns she is direct and instructive and checks every step; with the specialists she gives them free rein and relies on their expertise. intern noah notices the difference and feels treated like a child. he understands… leiderschapsstijlen leiderschapsstijlen-v3"
+    },
+    {
+      "id": "kaart:ls-04",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "De vastgeroeste autoriteit",
+        "en": "The Entrenched Authority"
+      },
+      "tekst": {
+        "nl": "Layla zit in haar exitgesprek na amper elf maanden. Directeur Gerard stuurt al twintig jaar op dezelfde manier: hij bedenkt de strategie, de afdeling voert uit, en tegenspraak wordt niet op prijs gesteld. Layla is niet de eerste die na een jaar vertrekt; ze weet van minstens drie collega’s met…",
+        "en": "Layla is in her exit interview after barely eleven months. For twenty years director Gerard has managed in the same way: he devises the strategy, the department carries it out, and disagreement is not appreciated. Layla is not the first to leave after a year; she knows of at least three colleagues…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "meso",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=leiderschapsstijlen-v3&zoek=De%20vastgeroeste%20autoriteit",
+        "en": "/conversation-cards?set=leiderschapsstijlen-v3&zoek=The%20Entrenched%20Authority"
+      },
+      "licentie": null,
+      "zoektekst": "de vastgeroeste autoriteit the entrenched authority layla zit in haar exitgesprek na amper elf maanden. directeur gerard stuurt al twintig jaar op dezelfde manier: hij bedenkt de strategie, de afdeling voert uit, en tegenspraak wordt niet op prijs gesteld. layla is niet de eerste die na een jaar vertrekt; ze weet van minstens drie collega’s met… layla is in her exit interview after barely eleven months. for twenty years director gerard has managed in the same way: he devises the strategy, the department carries it out, and disagreement is not appreciated. layla is not the first to leave after a year; she knows of at least three colleagues… leiderschapsstijlen leiderschapsstijlen-v3"
+    },
+    {
+      "id": "kaart:ls-05",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "De onzichtbare roerganger",
+        "en": "The Invisible Helmsman"
+      },
+      "tekst": {
+        "nl": "Idris ziet het project met de week verder afglijden. Projectleider Tom laat zijn team volledig vrij: ‘zoek het maar uit, jullie zijn professionals.’ Maar zonder kaders, deadlines of budgetoverzicht valt het team uiteen in eilandjes die langs elkaar heen werken. Idris heeft het overzicht dat de rest…",
+        "en": "Idris sees the project slipping further every week. Project leader Tom gives his team complete freedom: “figure it out, you’re professionals.” But without frameworks, deadlines or a budget overview, the team falls apart into little islands working past each other. Idris has the overview the others…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "micro",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=leiderschapsstijlen-v3&zoek=De%20onzichtbare%20roerganger",
+        "en": "/conversation-cards?set=leiderschapsstijlen-v3&zoek=The%20Invisible%20Helmsman"
+      },
+      "licentie": null,
+      "zoektekst": "de onzichtbare roerganger the invisible helmsman idris ziet het project met de week verder afglijden. projectleider tom laat zijn team volledig vrij: ‘zoek het maar uit, jullie zijn professionals.’ maar zonder kaders, deadlines of budgetoverzicht valt het team uiteen in eilandjes die langs elkaar heen werken. idris heeft het overzicht dat de rest… idris sees the project slipping further every week. project leader tom gives his team complete freedom: “figure it out, you’re professionals.” but without frameworks, deadlines or a budget overview, the team falls apart into little islands working past each other. idris has the overview the others… leiderschapsstijlen leiderschapsstijlen-v3"
+    },
+    {
+      "id": "kaart:ls-06",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "De visionair",
+        "en": "The Visionary"
+      },
+      "tekst": {
+        "nl": "Dana, operationeel coördinator, luistert weer naar Ewouts bevlogen verhaal over de stip op de horizon: innovatie en maatschappelijke impact. Het team is geïnspireerd door zijn energie, maar niemand weet hoe de dagelijkse administratieve chaos moet worden opgelost. Ewout reageert enthousiast op elk…",
+        "en": "Dana, operations coordinator, once again listens to Ewout’s passionate story about the point on the horizon: innovation and social impact. The team is inspired by his energy, but nobody knows how the daily administrative chaos is to be solved. Ewout responds enthusiastically to every new idea, but…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "meso",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=leiderschapsstijlen-v3&zoek=De%20visionair",
+        "en": "/conversation-cards?set=leiderschapsstijlen-v3&zoek=The%20Visionary"
+      },
+      "licentie": null,
+      "zoektekst": "de visionair the visionary dana, operationeel coordinator, luistert weer naar ewouts bevlogen verhaal over de stip op de horizon: innovatie en maatschappelijke impact. het team is geinspireerd door zijn energie, maar niemand weet hoe de dagelijkse administratieve chaos moet worden opgelost. ewout reageert enthousiast op elk… dana, operations coordinator, once again listens to ewout’s passionate story about the point on the horizon: innovation and social impact. the team is inspired by his energy, but nobody knows how the daily administrative chaos is to be solved. ewout responds enthusiastically to every new idea, but… leiderschapsstijlen leiderschapsstijlen-v3"
+    },
+    {
+      "id": "kaart:ls-07",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "De automatische piloot",
+        "en": "The Autopilot"
+      },
+      "tekst": {
+        "nl": "Farid heeft een idee dat de afdeling echt vooruit kan helpen, iets creatiefs buiten de gebruikelijke targets en KPI’s. Maar teamleider Rob beloont en corrigeert puur op cijfers: wie zijn uren haalt krijgt een schouderklopje, wie afwijkt een correctie. Toen de markt stabiel was, werkte dat prima. Nu…",
+        "en": "Farid has an idea that could really move the department forward, something creative beyond the usual targets and KPIs. But team leader Rob rewards and corrects purely on numbers: whoever meets their hours gets a pat on the back, whoever deviates gets a correction. When the market was stable, that…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "micro",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=leiderschapsstijlen-v3&zoek=De%20automatische%20piloot",
+        "en": "/conversation-cards?set=leiderschapsstijlen-v3&zoek=The%20Autopilot"
+      },
+      "licentie": null,
+      "zoektekst": "de automatische piloot the autopilot farid heeft een idee dat de afdeling echt vooruit kan helpen, iets creatiefs buiten de gebruikelijke targets en kpi’s. maar teamleider rob beloont en corrigeert puur op cijfers: wie zijn uren haalt krijgt een schouderklopje, wie afwijkt een correctie. toen de markt stabiel was, werkte dat prima. nu… farid has an idea that could really move the department forward, something creative beyond the usual targets and kpis. but team leader rob rewards and corrects purely on numbers: whoever meets their hours gets a pat on the back, whoever deviates gets a correction. when the market was stable, that… leiderschapsstijlen leiderschapsstijlen-v3"
+    },
+    {
+      "id": "kaart:ls-08",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "De beschermende ‘vader’",
+        "en": "The Protective ‘Father’"
+      },
+      "tekst": {
+        "nl": "Sara staat aan de telefoon met een boze klant en voelt de paniek opkomen. Manager Ahmed, die vanaf zijn bureau meeluistert, staat al half op om het gesprek over te nemen, zoals hij altijd doet zodra het moeilijk wordt. Sara weet dat hij het goed bedoelt: hij lost de problemen van zijn team het…",
+        "en": "Sara is on the phone with an angry customer and feels panic rising. Manager Ahmed, listening in from his desk, is already half out of his chair to take over the call, as he always does as soon as things get difficult. Sara knows he means well: out of genuine care, he prefers to solve his team’s…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "micro",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=leiderschapsstijlen-v3&zoek=De%20beschermende%20%E2%80%98vader%E2%80%99",
+        "en": "/conversation-cards?set=leiderschapsstijlen-v3&zoek=The%20Protective%20%E2%80%98Father%E2%80%99"
+      },
+      "licentie": null,
+      "zoektekst": "de beschermende ‘vader’ the protective ‘father’ sara staat aan de telefoon met een boze klant en voelt de paniek opkomen. manager ahmed, die vanaf zijn bureau meeluistert, staat al half op om het gesprek over te nemen, zoals hij altijd doet zodra het moeilijk wordt. sara weet dat hij het goed bedoelt: hij lost de problemen van zijn team het… sara is on the phone with an angry customer and feels panic rising. manager ahmed, listening in from his desk, is already half out of his chair to take over the call, as he always does as soon as things get difficult. sara knows he means well: out of genuine care, he prefers to solve his team’s… leiderschapsstijlen leiderschapsstijlen-v3"
+    },
+    {
+      "id": "kaart:ls-09",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "De dienende kracht",
+        "en": "The Servant Force"
+      },
+      "tekst": {
+        "nl": "Hoofd verpleging Sarah loopt voor de derde keer deze week een extra dienst mee, bovenop haar eigen volle agenda, om haar verpleegkundigen te ontlasten van administratieve rompslomp. Haar collega Vera ziet de donkere kringen onder Sarahs ogen groeien, week na week. Vera bewondert hoe Sarah zich voor…",
+        "en": "For the third time this week, head of nursing Sarah works an extra shift on top of her own full schedule, to relieve her nurses of administrative hassle. Her colleague Vera sees the dark circles under Sarah’s eyes grow, week after week. Vera admires how Sarah commits herself to her team and rolls…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "micro",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=leiderschapsstijlen-v3&zoek=De%20dienende%20kracht",
+        "en": "/conversation-cards?set=leiderschapsstijlen-v3&zoek=The%20Servant%20Force"
+      },
+      "licentie": null,
+      "zoektekst": "de dienende kracht the servant force hoofd verpleging sarah loopt voor de derde keer deze week een extra dienst mee, bovenop haar eigen volle agenda, om haar verpleegkundigen te ontlasten van administratieve rompslomp. haar collega vera ziet de donkere kringen onder sarahs ogen groeien, week na week. vera bewondert hoe sarah zich voor… for the third time this week, head of nursing sarah works an extra shift on top of her own full schedule, to relieve her nurses of administrative hassle. her colleague vera sees the dark circles under sarah’s eyes grow, week after week. vera admires how sarah commits herself to her team and rolls… leiderschapsstijlen leiderschapsstijlen-v3"
+    },
+    {
+      "id": "kaart:ls-10",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "De politiek handige strateeg",
+        "en": "The Politically Savvy Strategist"
+      },
+      "tekst": {
+        "nl": "Bestuurslid Yvonne zit op één dag in twee vergaderingen. ’s Ochtends hoort ze directeur Karel tegen de raad van bestuur spreken in harde rendementstermen: cijfers, efficiëntie, besparingen. ’s Middags spreekt hij zorgmedewerkers toe over warmte en nabijheid. Yvonne begrijpt dat een directeur…",
+        "en": "Board member Yvonne attends two meetings in one day. In the morning she hears director Karel address the board in hard terms of returns: figures, efficiency, savings. In the afternoon he speaks to care staff about warmth and closeness. Yvonne understands that a director has to serve different…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "meso",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=leiderschapsstijlen-v3&zoek=De%20politiek%20handige%20strateeg",
+        "en": "/conversation-cards?set=leiderschapsstijlen-v3&zoek=The%20Politically%20Savvy%20Strategist"
+      },
+      "licentie": null,
+      "zoektekst": "de politiek handige strateeg the politically savvy strategist bestuurslid yvonne zit op een dag in twee vergaderingen. ’s ochtends hoort ze directeur karel tegen de raad van bestuur spreken in harde rendementstermen: cijfers, efficientie, besparingen. ’s middags spreekt hij zorgmedewerkers toe over warmte en nabijheid. yvonne begrijpt dat een directeur… board member yvonne attends two meetings in one day. in the morning she hears director karel address the board in hard terms of returns: figures, efficiency, savings. in the afternoon he speaks to care staff about warmth and closeness. yvonne understands that a director has to serve different… leiderschapsstijlen leiderschapsstijlen-v3"
+    },
+    {
+      "id": "kaart:ls-11",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "De charisma-valkuil",
+        "en": "The Charisma Trap"
+      },
+      "tekst": {
+        "nl": "Maaike zit in de vergaderzaal terwijl Olaf, charismatisch en dominant, met vuur zijn nieuwe strategische plan presenteert. Het team knikt goedkeurend, meegesleept door zijn verhaal. Maaike, die de cijfers wel doorrekende, ziet dat het plan financieel niet haalbaar is. Niemand durft kritische vragen…",
+        "en": "Maaike sits in the meeting room while Olaf, charismatic and dominant, passionately presents his new strategic plan. The team nods approvingly, carried away by his story. Maaike, who did run the numbers, sees that the plan is not financially feasible. Nobody dares to ask critical questions; Olaf’s…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "meso",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=leiderschapsstijlen-v3&zoek=De%20charisma-valkuil",
+        "en": "/conversation-cards?set=leiderschapsstijlen-v3&zoek=The%20Charisma%20Trap"
+      },
+      "licentie": null,
+      "zoektekst": "de charisma-valkuil the charisma trap maaike zit in de vergaderzaal terwijl olaf, charismatisch en dominant, met vuur zijn nieuwe strategische plan presenteert. het team knikt goedkeurend, meegesleept door zijn verhaal. maaike, die de cijfers wel doorrekende, ziet dat het plan financieel niet haalbaar is. niemand durft kritische vragen… maaike sits in the meeting room while olaf, charismatic and dominant, passionately presents his new strategic plan. the team nods approvingly, carried away by his story. maaike, who did run the numbers, sees that the plan is not financially feasible. nobody dares to ask critical questions; olaf’s… leiderschapsstijlen leiderschapsstijlen-v3"
+    },
+    {
+      "id": "kaart:ls-12",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "De regelfetisjist",
+        "en": "The Rule Fetishist"
+      },
+      "tekst": {
+        "nl": "Emiel staat voor een klantsituatie die niet precies in het handboek past. Afdelingsmanager Vera grijpt bij elke afwijking terug op het protocol; ruimte voor maatwerk of menselijke afweging is er bij haar niet, hoe uitzonderlijk de situatie ook is. Emiel voelt dat de klant door de letterlijke…",
+        "en": "Emiel faces a customer situation that does not quite fit the handbook. Department manager Vera falls back on the protocol at every deviation; with her there is no room for customisation or human judgement, however exceptional the situation. Emiel feels that the literal application of the rules puts…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "micro",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=leiderschapsstijlen-v3&zoek=De%20regelfetisjist",
+        "en": "/conversation-cards?set=leiderschapsstijlen-v3&zoek=The%20Rule%20Fetishist"
+      },
+      "licentie": null,
+      "zoektekst": "de regelfetisjist the rule fetishist emiel staat voor een klantsituatie die niet precies in het handboek past. afdelingsmanager vera grijpt bij elke afwijking terug op het protocol; ruimte voor maatwerk of menselijke afweging is er bij haar niet, hoe uitzonderlijk de situatie ook is. emiel voelt dat de klant door de letterlijke… emiel faces a customer situation that does not quite fit the handbook. department manager vera falls back on the protocol at every deviation; with her there is no room for customisation or human judgement, however exceptional the situation. emiel feels that the literal application of the rules puts… leiderschapsstijlen leiderschapsstijlen-v3"
+    },
+    {
+      "id": "kaart:ls-13",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "De meester-coach",
+        "en": "The Master Coach"
+      },
+      "tekst": {
+        "nl": "Teamleider Paula geeft zelden pasklare opdrachten; ze stelt liever vragen, coacht haar medewerkers naar eigen oplossingen en helpt hen groeien. Boris heeft daar normaal veel baat bij, tot vandaag, wanneer een spoedklus binnenkomt met een deadline van twee uur. Boris heeft geen tijd voor een…",
+        "en": "Team leader Paula rarely gives ready-made instructions; she prefers to ask questions, coach her staff towards their own solutions and help them grow. Boris normally benefits a great deal from this, until today, when a rush job comes in with a two-hour deadline. Boris has no time for a coaching…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "meso",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=leiderschapsstijlen-v3&zoek=De%20meester-coach",
+        "en": "/conversation-cards?set=leiderschapsstijlen-v3&zoek=The%20Master%20Coach"
+      },
+      "licentie": null,
+      "zoektekst": "de meester-coach the master coach teamleider paula geeft zelden pasklare opdrachten; ze stelt liever vragen, coacht haar medewerkers naar eigen oplossingen en helpt hen groeien. boris heeft daar normaal veel baat bij, tot vandaag, wanneer een spoedklus binnenkomt met een deadline van twee uur. boris heeft geen tijd voor een… team leader paula rarely gives ready-made instructions; she prefers to ask questions, coach her staff towards their own solutions and help them grow. boris normally benefits a great deal from this, until today, when a rush job comes in with a two-hour deadline. boris has no time for a coaching… leiderschapsstijlen leiderschapsstijlen-v3"
+    },
+    {
+      "id": "kaart:ls-14",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "De verbinder in de storm",
+        "en": "The Connector in the Storm"
+      },
+      "tekst": {
+        "nl": "Tijdens de zoveelste dialoogsessie van deze reorganisatieweek voelt Jasper zich gehoord, net als de rest van het team. Manager Monique luistert empathisch, erkent ieders onrust en houdt de groep emotioneel bij elkaar, een kwaliteit waar hij haar om waardeert. Maar na drie weken gesprekken over…",
+        "en": "During yet another dialogue session in this week of reorganisation, Jasper feels heard, just like the rest of the team. Manager Monique listens empathetically, acknowledges everyone’s unease and keeps the group together emotionally, a quality he values in her. But after three weeks of conversations…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "meso",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=leiderschapsstijlen-v3&zoek=De%20verbinder%20in%20de%20storm",
+        "en": "/conversation-cards?set=leiderschapsstijlen-v3&zoek=The%20Connector%20in%20the%20Storm"
+      },
+      "licentie": null,
+      "zoektekst": "de verbinder in de storm the connector in the storm tijdens de zoveelste dialoogsessie van deze reorganisatieweek voelt jasper zich gehoord, net als de rest van het team. manager monique luistert empathisch, erkent ieders onrust en houdt de groep emotioneel bij elkaar, een kwaliteit waar hij haar om waardeert. maar na drie weken gesprekken over… during yet another dialogue session in this week of reorganisation, jasper feels heard, just like the rest of the team. manager monique listens empathetically, acknowledges everyone’s unease and keeps the group together emotionally, a quality he values in her. but after three weeks of conversations… leiderschapsstijlen leiderschapsstijlen-v3"
+    },
+    {
+      "id": "kaart:ls-15",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "De drukmaker",
+        "en": "The Pressure Maker"
+      },
+      "tekst": {
+        "nl": "Zolang alles rustig verloopt, is manager Frank de aangenaamste leidinggevende die Wendy ooit had. Maar zodra er een deadline nadert, slaat hij om: schreeuwen, de teugels aantrekken, elke vorm van inspraak verbieden. Het team weet nooit welke Frank ze vandaag treffen. Wendy merkt dat collega’s zich…",
+        "en": "As long as things run smoothly, manager Frank is the most pleasant boss Wendy has ever had. But as soon as a deadline approaches, he flips: shouting, tightening the reins, forbidding any form of input. The team never knows which Frank they will meet today. Wendy notices that colleagues call in sick…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "meso",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=leiderschapsstijlen-v3&zoek=De%20drukmaker",
+        "en": "/conversation-cards?set=leiderschapsstijlen-v3&zoek=The%20Pressure%20Maker"
+      },
+      "licentie": null,
+      "zoektekst": "de drukmaker the pressure maker zolang alles rustig verloopt, is manager frank de aangenaamste leidinggevende die wendy ooit had. maar zodra er een deadline nadert, slaat hij om: schreeuwen, de teugels aantrekken, elke vorm van inspraak verbieden. het team weet nooit welke frank ze vandaag treffen. wendy merkt dat collega’s zich… as long as things run smoothly, manager frank is the most pleasant boss wendy has ever had. but as soon as a deadline approaches, he flips: shouting, tightening the reins, forbidding any form of input. the team never knows which frank they will meet today. wendy notices that colleagues call in sick… leiderschapsstijlen leiderschapsstijlen-v3"
+    },
+    {
+      "id": "kaart:ls-16",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "De vernieuwer",
+        "en": "The Innovator"
+      },
+      "tekst": {
+        "nl": "Innovatiemanager Bram praat vol vuur over AI, nieuwe businessmodellen en strategische vergezichten, en Merel bewondert zijn visie. Maar terwijl hij naar de toekomst kijkt, stapelen de facturen zich op en is de planning al weken niet bijgewerkt. Merel kan de gaten dichten door zelf de controle te…",
+        "en": "Innovation manager Bram talks passionately about AI, new business models and strategic horizons, and Merel admires his vision. But while he looks to the future, the invoices pile up and the planning has not been updated for weeks. Merel could close the gaps by taking control herself, outside her…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "meso",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=leiderschapsstijlen-v3&zoek=De%20vernieuwer",
+        "en": "/conversation-cards?set=leiderschapsstijlen-v3&zoek=The%20Innovator"
+      },
+      "licentie": null,
+      "zoektekst": "de vernieuwer the innovator innovatiemanager bram praat vol vuur over ai, nieuwe businessmodellen en strategische vergezichten, en merel bewondert zijn visie. maar terwijl hij naar de toekomst kijkt, stapelen de facturen zich op en is de planning al weken niet bijgewerkt. merel kan de gaten dichten door zelf de controle te… innovation manager bram talks passionately about ai, new business models and strategic horizons, and merel admires his vision. but while he looks to the future, the invoices pile up and the planning has not been updated for weeks. merel could close the gaps by taking control herself, outside her… leiderschapsstijlen leiderschapsstijlen-v3"
+    },
+    {
+      "id": "kaart:ls-17",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "De solist op de burcht",
+        "en": "The Soloist in the Castle"
+      },
+      "tekst": {
+        "nl": "Manager Karin neemt alle beslissingen over strategie en personeelsbezetting alleen op haar kamer. Vandaag kondigt ze een reorganisatie aan zonder enige toelichting vooraf. Op de afdeling ontstaat meteen onrust: niemand begrijpt waarom voor deze aanpak is gekozen. Freek, een van de meest ervaren…",
+        "en": "Manager Karin takes every decision on strategy and staffing alone in her office. Today she announces a reorganisation without any prior explanation. Unrest breaks out in the department at once: nobody understands why this approach was chosen. Freek, one of the most experienced employees, notices…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "meso",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=leiderschapsstijlen-v3&zoek=De%20solist%20op%20de%20burcht",
+        "en": "/conversation-cards?set=leiderschapsstijlen-v3&zoek=The%20Soloist%20in%20the%20Castle"
+      },
+      "licentie": null,
+      "zoektekst": "de solist op de burcht the soloist in the castle manager karin neemt alle beslissingen over strategie en personeelsbezetting alleen op haar kamer. vandaag kondigt ze een reorganisatie aan zonder enige toelichting vooraf. op de afdeling ontstaat meteen onrust: niemand begrijpt waarom voor deze aanpak is gekozen. freek, een van de meest ervaren… manager karin takes every decision on strategy and staffing alone in her office. today she announces a reorganisation without any prior explanation. unrest breaks out in the department at once: nobody understands why this approach was chosen. freek, one of the most experienced employees, notices… leiderschapsstijlen leiderschapsstijlen-v3"
+    },
+    {
+      "id": "kaart:ls-18",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "De mentor voor de junior",
+        "en": "The Mentor for the Junior"
+      },
+      "tekst": {
+        "nl": "Senior specialist Wilma ontfermt zich al maanden over Sam, een startende collega: ze neemt hem mee naar complexe klantgesprekken, deelt haar netwerk en geeft gerichte feedback. Sam groeit zichtbaar sneller dan zijn lichting. Zoë, een andere junior die net zo hard werkt maar die aandacht niet…",
+        "en": "For months senior specialist Wilma has taken Sam, a new colleague, under her wing: she takes him along to complex client meetings, shares her network and gives him targeted feedback. Sam is visibly growing faster than his peers. Zoë, another junior who works just as hard but does not get that…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "meso",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=leiderschapsstijlen-v3&zoek=De%20mentor%20voor%20de%20junior",
+        "en": "/conversation-cards?set=leiderschapsstijlen-v3&zoek=The%20Mentor%20for%20the%20Junior"
+      },
+      "licentie": null,
+      "zoektekst": "de mentor voor de junior the mentor for the junior senior specialist wilma ontfermt zich al maanden over sam, een startende collega: ze neemt hem mee naar complexe klantgesprekken, deelt haar netwerk en geeft gerichte feedback. sam groeit zichtbaar sneller dan zijn lichting. zoe, een andere junior die net zo hard werkt maar die aandacht niet… for months senior specialist wilma has taken sam, a new colleague, under her wing: she takes him along to complex client meetings, shares her network and gives him targeted feedback. sam is visibly growing faster than his peers. zoe, another junior who works just as hard but does not get that… leiderschapsstijlen leiderschapsstijlen-v3"
+    },
+    {
+      "id": "kaart:ls-19",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "De vriend van iedereen",
+        "en": "Everybody's Friend"
+      },
+      "tekst": {
+        "nl": "Karlijn en haar collega Bas verschillen van mening over de aanpak van een project. Via via horen ze allebei dat manager Erik de een groot gelijk gaf en de volgende dag de ander precies het tegenovergestelde beaamde. Karlijn kan het bijna niet geloven, maar de appjes liegen niet. Ze begrijpt dat…",
+        "en": "Karlijn and her colleague Bas disagree about how to approach a project. Through the grapevine they both hear that manager Erik told one of them they were completely right, and the next day agreed with the other on exactly the opposite. Karlijn can hardly believe it, but the messages don’t lie. She…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "micro",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=leiderschapsstijlen-v3&zoek=De%20vriend%20van%20iedereen",
+        "en": "/conversation-cards?set=leiderschapsstijlen-v3&zoek=Everybody's%20Friend"
+      },
+      "licentie": null,
+      "zoektekst": "de vriend van iedereen everybody's friend karlijn en haar collega bas verschillen van mening over de aanpak van een project. via via horen ze allebei dat manager erik de een groot gelijk gaf en de volgende dag de ander precies het tegenovergestelde beaamde. karlijn kan het bijna niet geloven, maar de appjes liegen niet. ze begrijpt dat… karlijn and her colleague bas disagree about how to approach a project. through the grapevine they both hear that manager erik told one of them they were completely right, and the next day agreed with the other on exactly the opposite. karlijn can hardly believe it, but the messages don’t lie. she… leiderschapsstijlen leiderschapsstijlen-v3"
+    },
+    {
+      "id": "kaart:ls-20",
+      "type": "gesprekskaart",
+      "titel": {
+        "nl": "De bulldozer",
+        "en": "The Bulldozer"
+      },
+      "tekst": {
+        "nl": "HR-adviseur Tessa ziet het cijfer op haar scherm en schrikt: het verzuim op directeur Hans’ afdeling is dit kwartaal weer flink gestegen. Hans kijkt alleen naar kwartaalcijfers en output; wie privéproblemen heeft, moet ‘er even doorheen’. Tessa weet dat de burn-outs zich opstapelen en dat twee…",
+        "en": "HR adviser Tessa sees the figure on her screen and is shocked: absenteeism in director Hans’ department has risen sharply again this quarter. Hans looks only at quarterly figures and output; anyone with personal problems just has to “push through”. Tessa knows the burnouts are piling up and that…"
+      },
+      "thema_ids": [],
+      "fasen": [
+        "zien"
+      ],
+      "complexiteit": "meso",
+      "niveaus": [],
+      "duur": null,
+      "groep": null,
+      "herkomst": null,
+      "doel": null,
+      "link": {
+        "nl": "/gesprekskaarten?set=leiderschapsstijlen-v3&zoek=De%20bulldozer",
+        "en": "/conversation-cards?set=leiderschapsstijlen-v3&zoek=The%20Bulldozer"
+      },
+      "licentie": null,
+      "zoektekst": "de bulldozer the bulldozer hr-adviseur tessa ziet het cijfer op haar scherm en schrikt: het verzuim op directeur hans’ afdeling is dit kwartaal weer flink gestegen. hans kijkt alleen naar kwartaalcijfers en output; wie priveproblemen heeft, moet ‘er even doorheen’. tessa weet dat de burn-outs zich opstapelen en dat twee… hr adviser tessa sees the figure on her screen and is shocked: absenteeism in director hans’ department has risen sharply again this quarter. hans looks only at quarterly figures and output; anyone with personal problems just has to “push through”. tessa knows the burnouts are piling up and that… leiderschapsstijlen leiderschapsstijlen-v3"
     },
     {
       "id": "app:tillywood",

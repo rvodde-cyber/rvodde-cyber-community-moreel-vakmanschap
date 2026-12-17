@@ -243,6 +243,21 @@ const PACK_CONFIG = {
     bron: "Lobbyisten en deelstaten — v3 website (20 kaarten)",
     cleanupIds: () => false,
   },
+  leiderschapsstijlen: {
+    packDir: "Cursor_Leiderschapsstijlen",
+    jsonFile: "cards_ls.json",
+    categorie: "leiderschapsstijlen",
+    set: "leiderschapsstijlen-v3",
+    stap: 1,
+    status: "getest",
+    categorieEn: "LEADERSHIP STYLES",
+    useTitleAlt: true,
+    altSceneNl: "Leiderschapssituatie",
+    altSceneEn: "Leadership scene",
+    metaPath: path.join(root, "src/data/gesprekskaarten/leiderschapsstijlen-meta.json"),
+    bron: "Leiderschapsstijlen — v3 website (20 kaarten)",
+    cleanupIds: () => false,
+  },
   "technologie-psychologie": {
     packDir: "Cursor_Technologie en psychologie",
     jsonFile: "cards_tn.json",
@@ -261,7 +276,7 @@ const PACK_CONFIG = {
 };
 
 const SECTOR_HELP =
-  "burgerschap|bestuurskunde|onderwijs|hbo-docenten|werk|social-media|neurodivergentie|mensen-met-een-beperking|toegepaste-psychologie|management|gender-en-seksualiteit|afkomst|studentenleven|diversiteit-in-de-zorg|learning-lab|lobbyisten|technologie-psychologie";
+  "burgerschap|bestuurskunde|onderwijs|hbo-docenten|werk|social-media|neurodivergentie|mensen-met-een-beperking|toegepaste-psychologie|management|gender-en-seksualiteit|afkomst|studentenleven|diversiteit-in-de-zorg|learning-lab|lobbyisten|leiderschapsstijlen|technologie-psychologie";
 
 function splitReflection(text) {
   const t = (text || "").trim();
