@@ -16878,5 +16878,905 @@
       "project": "Lectoraat Ethisch Werken"
     },
     "moeilijkheid": 1
+  },
+  {
+    "id": "ls-01",
+    "set": "leiderschapsstijlen-v3",
+    "stap": 1,
+    "categorie": "leiderschapsstijlen",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De betweterige micromanager",
+      "verhaal": "Nadia, HR-coach, ziet het patroon al weken: teamleider Mark controleert elk document driemaal, schrijft voor hoe medewerkers hun e-mail opmaken en trekt taken terug zodra een deadline nadert. Het team voelt zich niet serieus genomen en de motivatie zakt zichtbaar.\n\nMark is ervan overtuigd dat juist zijn precisie de afdeling overeind houdt. Hij vroeg Nadia om coaching voor zijn team, niet voor zichzelf, en reageert prikkelbaar zodra iemand zijn aanpak ter discussie stelt. Vanochtend hoort ze weer een medewerker klagen bij de koffieautomaat.\n\nConfronteert Nadia Mark nu met zijn eigen aandeel, coacht ze eerst het team om grenzen te stellen, of wacht ze tot hij er zelf naar vraagt?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "Een leidinggevende, zijn team en de coachopdracht van HR spelen mee; het gaat om sturing binnen de organisatie."
+    },
+    "en": {
+      "titel": "The Know-It-All Micromanager",
+      "verhaal": "Nadia, an HR coach, has seen the pattern for weeks: team leader Mark checks every document three times, prescribes how staff should format their emails and takes tasks back as soon as a deadline approaches. The team feels it is not taken seriously and motivation is visibly dropping.\n\nMark is convinced that it is precisely his precision that keeps the department afloat. He asked Nadia to coach his team, not himself, and reacts irritably whenever anyone questions his approach. This morning she again hears an employee complaining at the coffee machine.\n\nDoes Nadia confront Mark with his own part in it now, does she first coach the team to set boundaries, or does she wait until he asks for it himself?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "A manager, his team and HR’s coaching assignment all play a role; it is about steering within the organisation."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ls-01.webp",
+      "altNl": "Leiderschapssituatie: De betweterige micromanager",
+      "altEn": "Leadership scene: The Know-It-All Micromanager",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 109,
+      "woordenEn": 121,
+      "bron": "Leiderschapsstijlen — v3 website (20 kaarten)",
+      "kaartNummer": "LS1",
+      "sectorColor": "#2D6A4F",
+      "categorieEn": "LEADERSHIP STYLES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "ls-02",
+    "set": "leiderschapsstijlen-v3",
+    "stap": 1,
+    "categorie": "leiderschapsstijlen",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De vriendenclub",
+      "verhaal": "Directeur Peter bekijkt voor de derde keer op rij de tegenvallende kwartaalcijfers van Lisa’s afdeling. Lisa is geliefd: iedereen voelt zich op zijn gemak, conflicten worden nooit uitgevochten en prestatie-afspraken blijven vaag om de sfeer te sparen.\n\nPeter waardeert de warme cultuur die elders in het bedrijf node wordt gemist. Maar de doelen worden structureel niet gehaald en de raad van bestuur dringt aan op ingrijpen. Een scherpe boodschap kan die sfeer breken.\n\nMorgen staat het functioneringsgesprek gepland. Spreekt Peter Lisa scherp aan op de ontbrekende sturing, laat hij haar eerst zelf een plan maken, of accepteert hij de warme cultuur als resultaat op zich?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "De raad van bestuur, de afdelingscultuur en de prestatienormen van de organisatie botsen."
+    },
+    "en": {
+      "titel": "The Friends' Club",
+      "verhaal": "For the third quarter in a row, director Peter looks at the disappointing figures of Lisa’s department. Lisa is well liked: everyone feels at ease, conflicts are never fought out and performance agreements stay vague to protect the atmosphere.\n\nPeter values the warm culture that is sorely missed elsewhere in the company. But the targets are structurally missed and the board is pressing for action. A sharp message could break that atmosphere.\n\nThe performance review is scheduled for tomorrow. Does Peter confront Lisa firmly about the lack of direction, does he first let her draw up a plan herself, or does he accept the warm culture as a result in itself?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "The board, the department’s culture and the organisation’s performance standards clash."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ls-02.webp",
+      "altNl": "Leiderschapssituatie: De vriendenclub",
+      "altEn": "Leadership scene: The Friends' Club",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 105,
+      "woordenEn": 111,
+      "bron": "Leiderschapsstijlen — v3 website (20 kaarten)",
+      "kaartNummer": "LS2",
+      "sectorColor": "#2D6A4F",
+      "categorieEn": "LEADERSHIP STYLES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "ls-03",
+    "set": "leiderschapsstijlen-v3",
+    "stap": 1,
+    "categorie": "leiderschapsstijlen",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De flexibele kameleon",
+      "verhaal": "Joyce geeft leiding aan zowel onervaren stagiairs als doorgewinterde specialisten. Bij de stagiairs is ze direct en instruerend en controleert ze elke stap; bij de specialisten laat ze de teugels vieren en vertrouwt ze op hun expertise.\n\nStagiair Noah merkt het verschil en voelt zich behandeld als een kind. Hij begrijpt dat hij nog moet leren, maar het voelt oneerlijk dat anderen de vrijheid krijgen die hij mist. Hij twijfelt of hij het durft aan te kaarten, bang dat ze hem dan lastig vindt.\n\nJoyce buigt zich weer over zijn laptop. Vraagt Noah haar om meer vrijheid, vraagt hij uit te leggen waarom het verschil er is, of laat hij het zoals het is?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "De stijl van de leidinggevende, de verschillen tussen groepen en de verwachtingen in het team spelen mee."
+    },
+    "en": {
+      "titel": "The Flexible Chameleon",
+      "verhaal": "Joyce manages both inexperienced interns and seasoned specialists. With the interns she is direct and instructive and checks every step; with the specialists she gives them free rein and relies on their expertise.\n\nIntern Noah notices the difference and feels treated like a child. He understands that he still has things to learn, but it feels unfair that others get the freedom he lacks. He doubts whether he dares to raise it, afraid she will find him difficult.\n\nJoyce leans over his laptop once again. Does Noah ask her for more freedom, does he ask her to explain why the difference exists, or does he leave things as they are?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "The manager’s style, the differences between groups and the expectations within the team all play a role."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ls-03.webp",
+      "altNl": "Leiderschapssituatie: De flexibele kameleon",
+      "altEn": "Leadership scene: The Flexible Chameleon",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 114,
+      "woordenEn": 110,
+      "bron": "Leiderschapsstijlen — v3 website (20 kaarten)",
+      "kaartNummer": "LS3",
+      "sectorColor": "#2D6A4F",
+      "categorieEn": "LEADERSHIP STYLES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "ls-04",
+    "set": "leiderschapsstijlen-v3",
+    "stap": 1,
+    "categorie": "leiderschapsstijlen",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De vastgeroeste autoriteit",
+      "verhaal": "Layla zit in haar exitgesprek na amper elf maanden. Directeur Gerard stuurt al twintig jaar op dezelfde manier: hij bedenkt de strategie, de afdeling voert uit, en tegenspraak wordt niet op prijs gesteld.\n\nLayla is niet de eerste die na een jaar vertrekt; ze weet van minstens drie collega’s met hetzelfde verhaal. Ze twijfelt of ze Gerard eerlijk moet vertellen waarom ze gaat, of dat een beleefde, vage reden makkelijker is voor beiden.\n\nGerard kijkt haar aan en vraagt oprecht: ‘Wat had ik anders kunnen doen?’ Vertelt Layla de ongemakkelijke waarheid, geeft ze een vaag antwoord, of stelt ze voor dat Gerard dit met meer vertrekkers bespreekt?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "De cultuur van de organisatie en het gezag van een directeur spelen mee naast Laylas eerlijkheid."
+    },
+    "en": {
+      "titel": "The Entrenched Authority",
+      "verhaal": "Layla is in her exit interview after barely eleven months. For twenty years director Gerard has managed in the same way: he devises the strategy, the department carries it out, and disagreement is not appreciated.\n\nLayla is not the first to leave after a year; she knows of at least three colleagues with the same story. She wonders whether to tell Gerard honestly why she is leaving, or whether a polite, vague reason is easier for both of them.\n\nGerard looks at her and asks sincerely: “What could I have done differently?” Does Layla tell the uncomfortable truth, does she give a vague answer, or does she suggest that Gerard discuss this with more people who are leaving?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "The organisation’s culture and a director’s authority play a role alongside Layla’s honesty."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ls-04.webp",
+      "altNl": "Leiderschapssituatie: De vastgeroeste autoriteit",
+      "altEn": "Leadership scene: The Entrenched Authority",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 107,
+      "woordenEn": 118,
+      "bron": "Leiderschapsstijlen — v3 website (20 kaarten)",
+      "kaartNummer": "LS4",
+      "sectorColor": "#2D6A4F",
+      "categorieEn": "LEADERSHIP STYLES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "ls-05",
+    "set": "leiderschapsstijlen-v3",
+    "stap": 1,
+    "categorie": "leiderschapsstijlen",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De onzichtbare roerganger",
+      "verhaal": "Idris ziet het project met de week verder afglijden. Projectleider Tom laat zijn team volledig vrij: ‘zoek het maar uit, jullie zijn professionals.’ Maar zonder kaders, deadlines of budgetoverzicht valt het team uiteen in eilandjes die langs elkaar heen werken.\n\nIdris heeft het overzicht dat de rest mist en zou de planning zo kunnen trekken. Maar dat is officieel Toms taak, en ongevraagd de leiding overnemen kan ondermijnend overkomen. Niets doen betekent dat de deadline volgende week wordt gemist.\n\nHet teamoverleg van vandaag verloopt weer zonder richting. Neemt Idris zelf het initiatief, spreekt hij Tom eerst aan, of wacht hij af tot het misgaat?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "Idris beslist als individu of hij het initiatief neemt; het speelt tussen twee collega’s."
+    },
+    "en": {
+      "titel": "The Invisible Helmsman",
+      "verhaal": "Idris sees the project slipping further every week. Project leader Tom gives his team complete freedom: “figure it out, you’re professionals.” But without frameworks, deadlines or a budget overview, the team falls apart into little islands working past each other.\n\nIdris has the overview the others lack and could easily take charge of the planning. But that is officially Tom’s job, and taking over the lead unasked could come across as undermining. Doing nothing means next week’s deadline will be missed.\n\nToday’s team meeting again goes by without direction. Does Idris take the initiative himself, does he speak to Tom first, or does he wait until it goes wrong?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "Idris decides as an individual whether to take the initiative; it plays out between two colleagues."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ls-05.webp",
+      "altNl": "Leiderschapssituatie: De onzichtbare roerganger",
+      "altEn": "Leadership scene: The Invisible Helmsman",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 104,
+      "woordenEn": 109,
+      "bron": "Leiderschapsstijlen — v3 website (20 kaarten)",
+      "kaartNummer": "LS5",
+      "sectorColor": "#2D6A4F",
+      "categorieEn": "LEADERSHIP STYLES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
+  },
+  {
+    "id": "ls-06",
+    "set": "leiderschapsstijlen-v3",
+    "stap": 1,
+    "categorie": "leiderschapsstijlen",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De visionair",
+      "verhaal": "Dana, operationeel coördinator, luistert weer naar Ewouts bevlogen verhaal over de stip op de horizon: innovatie en maatschappelijke impact. Het team is geïnspireerd door zijn energie, maar niemand weet hoe de dagelijkse administratieve chaos moet worden opgelost.\n\nEwout reageert enthousiast op elk nieuw idee, maar wordt ongeduldig zodra het over facturen, roosters of deadlines gaat: ‘dat lossen we later wel op.’ Dana voelt de spanning tussen zijn aanstekelijke visie en de praktijk die vastloopt.\n\nNaast haar groeit de stapel dossiers tijdens zijn presentatie. Onderbreekt Dana hem met de problemen, wacht ze tot na afloop, of lost ze de chaos stilletjes zelf op?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "De visie van de leidinggevende, de operatie en het team botsen binnen de organisatie."
+    },
+    "en": {
+      "titel": "The Visionary",
+      "verhaal": "Dana, operations coordinator, once again listens to Ewout’s passionate story about the point on the horizon: innovation and social impact. The team is inspired by his energy, but nobody knows how the daily administrative chaos is to be solved.\n\nEwout responds enthusiastically to every new idea, but grows impatient as soon as the talk turns to invoices, rosters or deadlines: “we’ll sort that out later.” Dana feels the tension between his infectious vision and a practice that is grinding to a halt.\n\nBeside her, the pile of files grows during his presentation. Does Dana interrupt him with the problems, does she wait until afterwards, or does she quietly solve the chaos herself?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "The manager’s vision, the operation and the team clash within the organisation."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ls-06.webp",
+      "altNl": "Leiderschapssituatie: De visionair",
+      "altEn": "Leadership scene: The Visionary",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 102,
+      "woordenEn": 112,
+      "bron": "Leiderschapsstijlen — v3 website (20 kaarten)",
+      "kaartNummer": "LS6",
+      "sectorColor": "#2D6A4F",
+      "categorieEn": "LEADERSHIP STYLES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "ls-07",
+    "set": "leiderschapsstijlen-v3",
+    "stap": 1,
+    "categorie": "leiderschapsstijlen",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De automatische piloot",
+      "verhaal": "Farid heeft een idee dat de afdeling echt vooruit kan helpen, iets creatiefs buiten de gebruikelijke targets en KPI’s. Maar teamleider Rob beloont en corrigeert puur op cijfers: wie zijn uren haalt krijgt een schouderklopje, wie afwijkt een correctie.\n\nToen de markt stabiel was, werkte dat prima. Nu vernieuwing nodig is, strandt elk creatief voorstel bij Rob op ‘hoe past dit in de KPI’s?’ Farid opperde het idee al twee keer voorzichtig, zonder resultaat.\n\nNu staat hij met zijn voorstel voor de deur van de directeur, buiten Rob om. Klopt Farid aan, probeert hij het nog één keer via Rob, of laat hij het idee rusten?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "Farid beslist zelf of hij het idee buiten zijn leidinggevende om inbrengt."
+    },
+    "en": {
+      "titel": "The Autopilot",
+      "verhaal": "Farid has an idea that could really move the department forward, something creative beyond the usual targets and KPIs. But team leader Rob rewards and corrects purely on numbers: whoever meets their hours gets a pat on the back, whoever deviates gets a correction.\n\nWhen the market was stable, that worked fine. Now that renewal is needed, every creative proposal founders with Rob on “how does this fit the KPIs?” Farid has cautiously raised the idea twice already, without result.\n\nNow he stands with his proposal at the director’s door, going around Rob. Does Farid knock, does he try once more through Rob, or does he let the idea rest?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "Farid decides for himself whether to put the idea forward without going through his manager."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ls-07.webp",
+      "altNl": "Leiderschapssituatie: De automatische piloot",
+      "altEn": "Leadership scene: The Autopilot",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 106,
+      "woordenEn": 110,
+      "bron": "Leiderschapsstijlen — v3 website (20 kaarten)",
+      "kaartNummer": "LS7",
+      "sectorColor": "#2D6A4F",
+      "categorieEn": "LEADERSHIP STYLES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
+  },
+  {
+    "id": "ls-08",
+    "set": "leiderschapsstijlen-v3",
+    "stap": 1,
+    "categorie": "leiderschapsstijlen",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De beschermende ‘vader’",
+      "verhaal": "Sara staat aan de telefoon met een boze klant en voelt de paniek opkomen. Manager Ahmed, die vanaf zijn bureau meeluistert, staat al half op om het gesprek over te nemen, zoals hij altijd doet zodra het moeilijk wordt.\n\nSara weet dat hij het goed bedoelt: hij lost de problemen van zijn team het liefst zelf op, uit oprechte zorg. Maar ze merkt dat ze zo nooit heeft geleerd zulke gesprekken zelf tot een goed einde te brengen. De klant wordt met de seconde ongeduldiger.\n\nAhmed steekt zijn hand al uit naar de telefoon. Geeft Sara het gesprek aan hem over, houdt ze het zelf vast en wuift ze zijn hulp weg, of vraagt ze hem erbij te blijven zonder het over te nemen?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "Sara beslist in een direct moment tussen zichzelf en haar manager."
+    },
+    "en": {
+      "titel": "The Protective ‘Father’",
+      "verhaal": "Sara is on the phone with an angry customer and feels panic rising. Manager Ahmed, listening in from his desk, is already half out of his chair to take over the call, as he always does as soon as things get difficult.\n\nSara knows he means well: out of genuine care, he prefers to solve his team’s problems himself. But she realises that this way she has never learned to bring such conversations to a good end on her own. The customer grows more impatient by the second.\n\nAhmed is already reaching for the phone. Does Sara hand the call over to him, does she hold on to it and wave his help away, or does she ask him to stay close without taking over?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "Sara decides in an immediate moment between herself and her manager."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ls-08.webp",
+      "altNl": "Leiderschapssituatie: De beschermende ‘vader’",
+      "altEn": "Leadership scene: The Protective ‘Father’",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 124,
+      "woordenEn": 125,
+      "bron": "Leiderschapsstijlen — v3 website (20 kaarten)",
+      "kaartNummer": "LS8",
+      "sectorColor": "#2D6A4F",
+      "categorieEn": "LEADERSHIP STYLES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
+  },
+  {
+    "id": "ls-09",
+    "set": "leiderschapsstijlen-v3",
+    "stap": 1,
+    "categorie": "leiderschapsstijlen",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De dienende kracht",
+      "verhaal": "Hoofd verpleging Sarah loopt voor de derde keer deze week een extra dienst mee, bovenop haar eigen volle agenda, om haar verpleegkundigen te ontlasten van administratieve rompslomp. Haar collega Vera ziet de donkere kringen onder Sarahs ogen groeien, week na week.\n\nVera bewondert hoe Sarah zich voor haar team inzet en zelf de handen uit de mouwen steekt. Maar ze maakt zich zorgen: Sarah lijkt haar eigen grenzen structureel te negeren en niemand in het team durft het aan te kaarten.\n\nVandaag neemt Sarah weer een dienst over die niet van haar is. Spreekt Vera haar direct aan op haar welzijn, wacht ze tot Sarah er zelf over begint, of meldt ze haar zorgen bij Sarahs leidinggevende?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "Vera beslist als collega hoe ze met haar zorg omgaat."
+    },
+    "en": {
+      "titel": "The Servant Force",
+      "verhaal": "For the third time this week, head of nursing Sarah works an extra shift on top of her own full schedule, to relieve her nurses of administrative hassle. Her colleague Vera sees the dark circles under Sarah’s eyes grow, week after week.\n\nVera admires how Sarah commits herself to her team and rolls up her own sleeves. But she is worried: Sarah seems to ignore her own limits structurally, and nobody in the team dares to raise it.\n\nToday Sarah again takes over a shift that is not hers. Does Vera speak to her directly about her wellbeing, does she wait until Sarah brings it up herself, or does she report her concerns to Sarah’s manager?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "Vera decides, as a colleague, how to deal with her concern."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ls-09.webp",
+      "altNl": "Leiderschapssituatie: De dienende kracht",
+      "altEn": "Leadership scene: The Servant Force",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 117,
+      "woordenEn": 116,
+      "bron": "Leiderschapsstijlen — v3 website (20 kaarten)",
+      "kaartNummer": "LS9",
+      "sectorColor": "#2D6A4F",
+      "categorieEn": "LEADERSHIP STYLES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
+  },
+  {
+    "id": "ls-10",
+    "set": "leiderschapsstijlen-v3",
+    "stap": 1,
+    "categorie": "leiderschapsstijlen",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De politiek handige strateeg",
+      "verhaal": "Bestuurslid Yvonne zit op één dag in twee vergaderingen. ’s Ochtends hoort ze directeur Karel tegen de raad van bestuur spreken in harde rendementstermen: cijfers, efficiëntie, besparingen. ’s Middags spreekt hij zorgmedewerkers toe over warmte en nabijheid.\n\nYvonne begrijpt dat een directeur verschillende doelgroepen moet bedienen. Maar het contrast voelt te groot, en via via hoort ze dat medewerkers Karel steeds vaker ongeloofwaardig en opportunistisch vinden.\n\nBij de volgende bestuursvergadering staat zijn functioneren op de agenda. Brengt Yvonne haar observatie ter sprake, spreekt ze Karel eerst onder vier ogen aan, of vindt ze dit passend bij zijn functie?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "Het bestuur, de directie en de medewerkers vragen elk iets anders; het gaat om governance en cultuur."
+    },
+    "en": {
+      "titel": "The Politically Savvy Strategist",
+      "verhaal": "Board member Yvonne attends two meetings in one day. In the morning she hears director Karel address the board in hard terms of returns: figures, efficiency, savings. In the afternoon he speaks to care staff about warmth and closeness.\n\nYvonne understands that a director has to serve different audiences. But the contrast feels too great, and through the grapevine she hears that staff increasingly find Karel unconvincing and opportunistic.\n\nHis performance is on the agenda of the next board meeting. Does Yvonne raise her observation, does she first speak to Karel privately, or does she consider this fitting for his role?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "The board, the management and the staff each ask for something different; it is about governance and culture."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ls-10.webp",
+      "altNl": "Leiderschapssituatie: De politiek handige strateeg",
+      "altEn": "Leadership scene: The Politically Savvy Strategist",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 98,
+      "woordenEn": 101,
+      "bron": "Leiderschapsstijlen — v3 website (20 kaarten)",
+      "kaartNummer": "LS10",
+      "sectorColor": "#2D6A4F",
+      "categorieEn": "LEADERSHIP STYLES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "ls-11",
+    "set": "leiderschapsstijlen-v3",
+    "stap": 1,
+    "categorie": "leiderschapsstijlen",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De charisma-valkuil",
+      "verhaal": "Maaike zit in de vergaderzaal terwijl Olaf, charismatisch en dominant, met vuur zijn nieuwe strategische plan presenteert. Het team knikt goedkeurend, meegesleept door zijn verhaal. Maaike, die de cijfers wel doorrekende, ziet dat het plan financieel niet haalbaar is.\n\nNiemand durft kritische vragen te stellen; Olafs eerdere successen gaven hem een soort onaantastbaarheid. Maaike weet dat het plan de organisatie in problemen kan brengen, maar voelt hoezeer de groep achter Olaf staat.\n\nOlaf vraagt enthousiast om instemming voor de volgende stap. Steekt Maaike haar hand op met haar bezwaren, spreekt ze Olaf na afloop onder vier ogen, of zwijgt ze zoals de rest?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "De groepsdynamiek, de positie van de leider en de cultuur rond tegenspraak spelen mee."
+    },
+    "en": {
+      "titel": "The Charisma Trap",
+      "verhaal": "Maaike sits in the meeting room while Olaf, charismatic and dominant, passionately presents his new strategic plan. The team nods approvingly, carried away by his story. Maaike, who did run the numbers, sees that the plan is not financially feasible.\n\nNobody dares to ask critical questions; Olaf’s earlier successes have given him a kind of untouchability. Maaike knows the plan could get the organisation into trouble, but feels how strongly the group stands behind Olaf.\n\nOlaf enthusiastically asks for approval of the next step. Does Maaike raise her hand with her objections, does she speak to Olaf privately afterwards, or does she stay silent like the rest?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "The group dynamics, the leader’s position and the culture around dissent all play a role."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ls-11.webp",
+      "altNl": "Leiderschapssituatie: De charisma-valkuil",
+      "altEn": "Leadership scene: The Charisma Trap",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 103,
+      "woordenEn": 107,
+      "bron": "Leiderschapsstijlen — v3 website (20 kaarten)",
+      "kaartNummer": "LS11",
+      "sectorColor": "#2D6A4F",
+      "categorieEn": "LEADERSHIP STYLES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "ls-12",
+    "set": "leiderschapsstijlen-v3",
+    "stap": 1,
+    "categorie": "leiderschapsstijlen",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De regelfetisjist",
+      "verhaal": "Emiel staat voor een klantsituatie die niet precies in het handboek past. Afdelingsmanager Vera grijpt bij elke afwijking terug op het protocol; ruimte voor maatwerk of menselijke afweging is er bij haar niet, hoe uitzonderlijk de situatie ook is.\n\nEmiel voelt dat de klant door de letterlijke regeltoepassing onnodig wordt benadeeld en dat een beetje flexibiliteit veel zou schelen. Maar afwijken zonder Vera’s goedkeuring kan hem in de problemen brengen, zeker als het misgaat.\n\nDe klant wacht ongeduldig aan de balie. Volgt Emiel strikt het protocol, gebruikt hij zijn eigen inschatting en wijkt hij af, of belt hij Vera eerst en laat hij de klant wachten?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "Emiel beslist in het moment zelf tussen regel en maatwerk; de keuze ligt bij hem."
+    },
+    "en": {
+      "titel": "The Rule Fetishist",
+      "verhaal": "Emiel faces a customer situation that does not quite fit the handbook. Department manager Vera falls back on the protocol at every deviation; with her there is no room for customisation or human judgement, however exceptional the situation.\n\nEmiel feels that the literal application of the rules puts the customer at an unnecessary disadvantage and that a little flexibility would make a big difference. But deviating without Vera’s approval could get him into trouble, especially if it goes wrong.\n\nThe customer waits impatiently at the counter. Does Emiel strictly follow the protocol, does he use his own judgement and deviate, or does he call Vera first and keep the customer waiting?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "Emiel decides in the moment himself between the rule and a tailored solution; the choice is his."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ls-12.webp",
+      "altNl": "Leiderschapssituatie: De regelfetisjist",
+      "altEn": "Leadership scene: The Rule Fetishist",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 106,
+      "woordenEn": 111,
+      "bron": "Leiderschapsstijlen — v3 website (20 kaarten)",
+      "kaartNummer": "LS12",
+      "sectorColor": "#2D6A4F",
+      "categorieEn": "LEADERSHIP STYLES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
+  },
+  {
+    "id": "ls-13",
+    "set": "leiderschapsstijlen-v3",
+    "stap": 1,
+    "categorie": "leiderschapsstijlen",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De meester-coach",
+      "verhaal": "Teamleider Paula geeft zelden pasklare opdrachten; ze stelt liever vragen, coacht haar medewerkers naar eigen oplossingen en helpt hen groeien. Boris heeft daar normaal veel baat bij, tot vandaag, wanneer een spoedklus binnenkomt met een deadline van twee uur.\n\nBoris heeft geen tijd voor een coachend gesprek vol open vragen; hij heeft een duidelijk antwoord nodig. Maar Paula blijft uit gewoonte vragen stellen als ‘wat denk jij zelf dat de beste aanpak is?’, terwijl de klok doortikt.\n\nBoris voelt de paniek toenemen. Vraagt hij Paula ronduit te zeggen wat hij moet doen, besluit hij snel zelf, of legt hij de situatie eerst rustig aan haar uit?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "De leiderschapsstijl van Paula, de deadline van de klant en de teamcultuur spelen samen."
+    },
+    "en": {
+      "titel": "The Master Coach",
+      "verhaal": "Team leader Paula rarely gives ready-made instructions; she prefers to ask questions, coach her staff towards their own solutions and help them grow. Boris normally benefits a great deal from this, until today, when a rush job comes in with a two-hour deadline.\n\nBoris has no time for a coaching conversation full of open questions; he needs a clear answer. But out of habit Paula keeps asking questions like “what do you think the best approach is?”, while the clock keeps ticking.\n\nBoris feels the panic rising. Does he ask Paula straight out to tell him what to do, does he quickly decide for himself, or does he first calmly explain the situation to her?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "Paula’s leadership style, the client’s deadline and the team culture interact."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ls-13.webp",
+      "altNl": "Leiderschapssituatie: De meester-coach",
+      "altEn": "Leadership scene: The Master Coach",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 106,
+      "woordenEn": 115,
+      "bron": "Leiderschapsstijlen — v3 website (20 kaarten)",
+      "kaartNummer": "LS13",
+      "sectorColor": "#2D6A4F",
+      "categorieEn": "LEADERSHIP STYLES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "ls-14",
+    "set": "leiderschapsstijlen-v3",
+    "stap": 1,
+    "categorie": "leiderschapsstijlen",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De verbinder in de storm",
+      "verhaal": "Tijdens de zoveelste dialoogsessie van deze reorganisatieweek voelt Jasper zich gehoord, net als de rest van het team. Manager Monique luistert empathisch, erkent ieders onrust en houdt de groep emotioneel bij elkaar, een kwaliteit waar hij haar om waardeert.\n\nMaar na drie weken gesprekken over gevoelens heeft Jasper vooral concrete antwoorden nodig: blijft zijn functie bestaan, wat gebeurt er met zijn team? Die vragen blijven onbeantwoord terwijl de sessies doorgaan.\n\nMonique begint alweer met een open vraag over hoe iedereen zich voelt. Vraagt Jasper ronduit om een concreet tijdspad, laat hij het proces zijn gang gaan, of bespreekt hij zijn behoefte eerst onder vier ogen met haar?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "De reorganisatie, het team en de leidinggevende bepalen samen wat er mogelijk is."
+    },
+    "en": {
+      "titel": "The Connector in the Storm",
+      "verhaal": "During yet another dialogue session in this week of reorganisation, Jasper feels heard, just like the rest of the team. Manager Monique listens empathetically, acknowledges everyone’s unease and keeps the group together emotionally, a quality he values in her.\n\nBut after three weeks of conversations about feelings, what Jasper needs above all are concrete answers: will his job remain, what will happen to his team? Those questions remain unanswered while the sessions continue.\n\nMonique opens once again with an open question about how everyone is feeling. Does Jasper ask straight out for a concrete timeline, does he let the process run its course, or does he first discuss his need with her privately?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "The reorganisation, the team and the manager together determine what is possible."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ls-14.webp",
+      "altNl": "Leiderschapssituatie: De verbinder in de storm",
+      "altEn": "Leadership scene: The Connector in the Storm",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 107,
+      "woordenEn": 113,
+      "bron": "Leiderschapsstijlen — v3 website (20 kaarten)",
+      "kaartNummer": "LS14",
+      "sectorColor": "#2D6A4F",
+      "categorieEn": "LEADERSHIP STYLES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "ls-15",
+    "set": "leiderschapsstijlen-v3",
+    "stap": 1,
+    "categorie": "leiderschapsstijlen",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De drukmaker",
+      "verhaal": "Zolang alles rustig verloopt, is manager Frank de aangenaamste leidinggevende die Wendy ooit had. Maar zodra er een deadline nadert, slaat hij om: schreeuwen, de teugels aantrekken, elke vorm van inspraak verbieden. Het team weet nooit welke Frank ze vandaag treffen.\n\nWendy merkt dat collega’s zich rond deadlines vaker ziekmelden, al bespreekt niemand het hardop. Frank lijkt zich niet bewust van hoe zijn gedrag onder druk overkomt en presteert uitstekend in de ogen van de directie.\n\nDe volgende grote deadline is over twee weken. Meldt Wendy het patroon formeel bij HR, spreekt ze Frank in een rustig moment aan, of wacht ze af en hoopt ze dat het meevalt?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "HR, de directie en de resultaten van de afdeling spelen mee bij hoe een patroon in leiderschap bespreekbaar wordt."
+    },
+    "en": {
+      "titel": "The Pressure Maker",
+      "verhaal": "As long as things run smoothly, manager Frank is the most pleasant boss Wendy has ever had. But as soon as a deadline approaches, he flips: shouting, tightening the reins, forbidding any form of input. The team never knows which Frank they will meet today.\n\nWendy notices that colleagues call in sick more often around deadlines, although nobody says so out loud. Frank seems unaware of how his behaviour under pressure comes across, and in the eyes of management he performs excellently.\n\nThe next big deadline is in two weeks. Does Wendy formally report the pattern to HR, does she talk to Frank at a calm moment, or does she wait and hope it will not be too bad?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "HR, management and the department’s results all affect how a pattern in leadership can be raised."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ls-15.webp",
+      "altNl": "Leiderschapssituatie: De drukmaker",
+      "altEn": "Leadership scene: The Pressure Maker",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 109,
+      "woordenEn": 119,
+      "bron": "Leiderschapsstijlen — v3 website (20 kaarten)",
+      "kaartNummer": "LS15",
+      "sectorColor": "#2D6A4F",
+      "categorieEn": "LEADERSHIP STYLES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "ls-16",
+    "set": "leiderschapsstijlen-v3",
+    "stap": 1,
+    "categorie": "leiderschapsstijlen",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De vernieuwer",
+      "verhaal": "Innovatiemanager Bram praat vol vuur over AI, nieuwe businessmodellen en strategische vergezichten, en Merel bewondert zijn visie. Maar terwijl hij naar de toekomst kijkt, stapelen de facturen zich op en is de planning al weken niet bijgewerkt.\n\nMerel kan de gaten dichten door zelf de controle te nemen, buiten haar functieomschrijving. Maar dat betekent extra werk zonder erkenning, en het risico dat Bram het aan haar overlaat zonder ooit zelf bij te sturen.\n\nVandaag komt er een boze mail van een leverancier over een gemiste factuur. Escaleert Merel naar de directie boven Bram, neemt ze stilzwijgend de operatie over, of confronteert ze Bram met de gevolgen?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "Rollen, verantwoordelijkheden en de directie boven Bram maken dit een organisatorisch dilemma."
+    },
+    "en": {
+      "titel": "The Innovator",
+      "verhaal": "Innovation manager Bram talks passionately about AI, new business models and strategic horizons, and Merel admires his vision. But while he looks to the future, the invoices pile up and the planning has not been updated for weeks.\n\nMerel could close the gaps by taking control herself, outside her job description. But that means extra work without recognition, and the risk that Bram leaves it to her without ever correcting course himself.\n\nToday an angry email arrives from a supplier about a missed invoice. Does Merel escalate to the management above Bram, does she quietly take over the operation, or does she confront Bram with the consequences?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "Roles, responsibilities and the management above Bram make this an organisational dilemma."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ls-16.webp",
+      "altNl": "Leiderschapssituatie: De vernieuwer",
+      "altEn": "Leadership scene: The Innovator",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 106,
+      "woordenEn": 107,
+      "bron": "Leiderschapsstijlen — v3 website (20 kaarten)",
+      "kaartNummer": "LS16",
+      "sectorColor": "#2D6A4F",
+      "categorieEn": "LEADERSHIP STYLES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "ls-17",
+    "set": "leiderschapsstijlen-v3",
+    "stap": 1,
+    "categorie": "leiderschapsstijlen",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De solist op de burcht",
+      "verhaal": "Manager Karin neemt alle beslissingen over strategie en personeelsbezetting alleen op haar kamer. Vandaag kondigt ze een reorganisatie aan zonder enige toelichting vooraf. Op de afdeling ontstaat meteen onrust: niemand begrijpt waarom voor deze aanpak is gekozen.\n\nFreek, een van de meest ervaren medewerkers, merkt het wantrouwen groeien. Hij heeft redelijk goed contact met Karin en zou namens het team om uitleg kunnen vragen, maar twijfelt of dat als bemoeienis met haar gezag wordt gezien.\n\nHij staat voor haar gesloten deur. Vraagt Freek namens het team om een toelichtend gesprek, wacht hij tot Karin uit zichzelf uitleg geeft, of houdt hij de rust in het team zonder haar?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "Een leidinggevende die alleen beslist, een team en een reorganisatie: dit raakt de besluitvormingscultuur."
+    },
+    "en": {
+      "titel": "The Soloist in the Castle",
+      "verhaal": "Manager Karin takes every decision on strategy and staffing alone in her office. Today she announces a reorganisation without any prior explanation. Unrest breaks out in the department at once: nobody understands why this approach was chosen.\n\nFreek, one of the most experienced employees, notices the distrust growing. He has a fairly good relationship with Karin and could ask for an explanation on behalf of the team, but he wonders whether that would be seen as interfering with her authority.\n\nHe stands in front of her closed door. Does Freek ask on behalf of the team for a conversation to explain, does he wait until Karin explains of her own accord, or does he keep the team calm without her?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "A manager who decides alone, a team and a reorganisation: this touches on the decision-making culture."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ls-17.webp",
+      "altNl": "Leiderschapssituatie: De solist op de burcht",
+      "altEn": "Leadership scene: The Soloist in the Castle",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 108,
+      "woordenEn": 120,
+      "bron": "Leiderschapsstijlen — v3 website (20 kaarten)",
+      "kaartNummer": "LS17",
+      "sectorColor": "#2D6A4F",
+      "categorieEn": "LEADERSHIP STYLES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "ls-18",
+    "set": "leiderschapsstijlen-v3",
+    "stap": 1,
+    "categorie": "leiderschapsstijlen",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De mentor voor de junior",
+      "verhaal": "Senior specialist Wilma ontfermt zich al maanden over Sam, een startende collega: ze neemt hem mee naar complexe klantgesprekken, deelt haar netwerk en geeft gerichte feedback. Sam groeit zichtbaar sneller dan zijn lichting.\n\nZoë, een andere junior die net zo hard werkt maar die aandacht niet krijgt, voelt zich over het hoofd gezien. Wilma heeft simpelweg meer klik met Sam en ziet daar geen kwaad in: ze helpt wie bij haar aanklopt.\n\nDe teamleider overweegt Wilma’s aanpak als voorbeeld voor andere senioren te gebruiken. Formaliseert de organisatie dit mentorschap voor iedereen, laat ze het bij de persoonlijke klik, of vraagt ze Wilma ook tijd voor Zoë vrij te maken?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "Beleid rond mentorschap, gelijke kansen en persoonlijke klik raken de hele organisatie."
+    },
+    "en": {
+      "titel": "The Mentor for the Junior",
+      "verhaal": "For months senior specialist Wilma has taken Sam, a new colleague, under her wing: she takes him along to complex client meetings, shares her network and gives him targeted feedback. Sam is visibly growing faster than his peers.\n\nZoë, another junior who works just as hard but does not get that attention, feels overlooked. Wilma simply clicks better with Sam and sees no harm in it: she helps whoever comes knocking.\n\nThe team leader is considering using Wilma’s approach as an example for other seniors. Does the organisation formalise this mentoring for everyone, does it leave it to personal chemistry, or does it ask Wilma to free up time for Zoë as well?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "Policy on mentoring, equal opportunities and personal chemistry affect the whole organisation."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ls-18.webp",
+      "altNl": "Leiderschapssituatie: De mentor voor de junior",
+      "altEn": "Leadership scene: The Mentor for the Junior",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 109,
+      "woordenEn": 113,
+      "bron": "Leiderschapsstijlen — v3 website (20 kaarten)",
+      "kaartNummer": "LS18",
+      "sectorColor": "#2D6A4F",
+      "categorieEn": "LEADERSHIP STYLES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
+  },
+  {
+    "id": "ls-19",
+    "set": "leiderschapsstijlen-v3",
+    "stap": 1,
+    "categorie": "leiderschapsstijlen",
+    "complexiteit": "micro",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De vriend van iedereen",
+      "verhaal": "Karlijn en haar collega Bas verschillen van mening over de aanpak van een project. Via via horen ze allebei dat manager Erik de een groot gelijk gaf en de volgende dag de ander precies het tegenovergestelde beaamde.\n\nKarlijn kan het bijna niet geloven, maar de appjes liegen niet. Ze begrijpt dat Erik iedereen tevreden wil houden, maar voelt zich bedrogen en vraagt zich af of ze hem ooit nog kan vertrouwen.\n\nVandaag is er een teamoverleg met Erik erbij. Confronteert Karlijn hem openlijk in het bijzijn van Bas, spreekt ze hem eerst onder vier ogen aan, of laat ze het gaan voor de goede sfeer?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★☆☆  MICRO — persoonlijke keuze",
+      "rechtvaardiging": "Karlijn beslist zelf hoe ze met haar wantrouwen omgaat."
+    },
+    "en": {
+      "titel": "Everybody's Friend",
+      "verhaal": "Karlijn and her colleague Bas disagree about how to approach a project. Through the grapevine they both hear that manager Erik told one of them they were completely right, and the next day agreed with the other on exactly the opposite.\n\nKarlijn can hardly believe it, but the messages don’t lie. She understands that Erik wants to keep everyone happy, but she feels deceived and wonders whether she can ever trust him again.\n\nToday there is a team meeting with Erik present. Does Karlijn confront him openly in front of Bas, does she first speak to him privately, or does she let it go for the sake of a good atmosphere?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★☆☆  MICRO — personal choice",
+      "rechtvaardiging": "Karlijn decides for herself how to deal with her distrust."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ls-19.webp",
+      "altNl": "Leiderschapssituatie: De vriend van iedereen",
+      "altEn": "Leadership scene: Everybody's Friend",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 105,
+      "woordenEn": 111,
+      "bron": "Leiderschapsstijlen — v3 website (20 kaarten)",
+      "kaartNummer": "LS19",
+      "sectorColor": "#2D6A4F",
+      "categorieEn": "LEADERSHIP STYLES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 1
+  },
+  {
+    "id": "ls-20",
+    "set": "leiderschapsstijlen-v3",
+    "stap": 1,
+    "categorie": "leiderschapsstijlen",
+    "complexiteit": "meso",
+    "taalniveau": "B2",
+    "status": "getest",
+    "nl": {
+      "titel": "De bulldozer",
+      "verhaal": "HR-adviseur Tessa ziet het cijfer op haar scherm en schrikt: het verzuim op directeur Hans’ afdeling is dit kwartaal weer flink gestegen. Hans kijkt alleen naar kwartaalcijfers en output; wie privéproblemen heeft, moet ‘er even doorheen’.\n\nTessa weet dat de burn-outs zich opstapelen en dat twee medewerkers al langdurig uitvielen. Maar Hans is een invloedrijke directeur met uitstekende cijfers, en een melding over zijn stijl kan als aanval worden gezien.\n\nHet verzuimoverzicht moet vandaag naar de directie. Neemt Tessa het patroon met Hans’ naam in haar rapportage op, bespreekt ze het eerst met Hans zelf, of wacht ze tot het verzuim verder oploopt?",
+      "vraag1": "Wat zou jij doen en waarom?",
+      "vraag2": "Welke waarden zijn hier in het spel?",
+      "complexiteitLabel": "★★☆  MESO — organisatorisch",
+      "rechtvaardiging": "HR, de directie en de resultaatcultuur van de organisatie zijn betrokken."
+    },
+    "en": {
+      "titel": "The Bulldozer",
+      "verhaal": "HR adviser Tessa sees the figure on her screen and is shocked: absenteeism in director Hans’ department has risen sharply again this quarter. Hans looks only at quarterly figures and output; anyone with personal problems just has to “push through”.\n\nTessa knows the burnouts are piling up and that two employees are already on long-term sick leave. But Hans is an influential director with excellent figures, and a report about his style could be seen as an attack.\n\nThe absenteeism overview has to go to management today. Does Tessa include the pattern, with Hans’ name, in her report, does she first discuss it with Hans himself, or does she wait until absenteeism rises further?",
+      "vraag1": "What would you do and why?",
+      "vraag2": "Which values are at stake here?",
+      "complexiteitLabel": "★★☆  MESO — organisational",
+      "rechtvaardiging": "HR, management and the organisation’s results-driven culture are involved."
+    },
+    "assets": {
+      "afbeelding": "/images/gesprekskaarten/ls-20.webp",
+      "altNl": "Leiderschapssituatie: De bulldozer",
+      "altEn": "Leadership scene: The Bulldozer",
+      "fireflyPrompt": null,
+      "pdfNl": null,
+      "pdfEn": null
+    },
+    "meta": {
+      "woordenNl": 103,
+      "woordenEn": 114,
+      "bron": "Leiderschapsstijlen — v3 website (20 kaarten)",
+      "kaartNummer": "LS20",
+      "sectorColor": "#2D6A4F",
+      "categorieEn": "LEADERSHIP STYLES",
+      "tekstVersie": "3.0",
+      "afbeeldingStatus": "v3",
+      "project": "Lectoraat Ethisch Werken"
+    },
+    "moeilijkheid": 2
   }
 ]
