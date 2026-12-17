@@ -1,4 +1,5 @@
 import werkbladenRaw from "./werkbladen.json";
+import { resolveDownloadHref } from "../lib/resolveDownloadHref";
 import { bibliotheekData } from "./bibliotheekData.js";
 
 export const FASE_KLEUREN = {
@@ -61,7 +62,7 @@ export function getWerkbladenVoorStap(stapSlugNl, dataLang) {
 }
 
 export function downloadPad(id, bestand) {
-  return `/downloads/werkbladen/${id}/${bestand}`;
+  return resolveDownloadHref(`/downloads/werkbladen/${id}/${bestand}`);
 }
 
 export function sfeerbeeldPad(item) {
@@ -69,7 +70,7 @@ export function sfeerbeeldPad(item) {
     return `/images/werkbladen/${item.sfeerbeeld}`;
   }
   const hoofdfase = item.fasen?.[0] ?? "wegen";
-  return `/images/bibliotheek/stap-${hoofdfase}.jpg`;
+  return `/images/bibliotheek/stap-${hoofdfase}.webp`;
 }
 
 export function hoofdfaseKleur(item) {

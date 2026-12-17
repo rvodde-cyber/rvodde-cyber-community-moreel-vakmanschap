@@ -556,8 +556,12 @@ export default function BiblioteekOverzicht() {
             >
               <div style={{ position: "relative", height: "200px", overflow: "hidden", backgroundColor: stap.kleur }}>
                 <img
-                  src={`/images/bibliotheek/stap-${getStapImageSlug(stap)}.jpg`}
+                  src={`/images/bibliotheek/stap-${getStapImageSlug(stap)}.webp`}
                   alt={stap.stapNaam}
+                  width={1600}
+                  height={900}
+                  loading="lazy"
+                  decoding="async"
                   style={{ width: "100%", height: "100%", objectFit: "cover" }}
                   onError={(event) => handleImageError(event, stap.kleur)}
                 />

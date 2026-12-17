@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import { motion } from "framer-motion";
 import { Search } from "lucide-react";
 import { useTaal } from "../context/TaalContext";
+import { resolveDownloadHref } from "../lib/resolveDownloadHref";
 import { getLocalizedPageContent, usesEnglishRoutes } from "../data/vertalingen";
 import {
   clusterLabels,
@@ -88,9 +89,11 @@ export default function WoordenboekPagina() {
     [query, letter, cluster],
   );
 
-  const downloadHref = enRoutes
-    ? "/downloads/zien/MV_21_MoreelWoordenboek_Werkvormen_EN.docx"
-    : "/downloads/zien/MV_21_MoreelWoordenboek_Werkvormen_NL.docx";
+  const downloadHref = resolveDownloadHref(
+    enRoutes
+      ? "/downloads/zien/MV_21_MoreelWoordenboek_Werkvormen_EN.docx"
+      : "/downloads/zien/MV_21_MoreelWoordenboek_Werkvormen_NL.docx",
+  );
 
   return (
     <main className="bg-achtergrond pb-20 pt-28">

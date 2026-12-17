@@ -8,6 +8,7 @@ import {
   getFaseNaam,
   FASE_KLEUREN,
 } from "../data/werkbladen";
+import { afbeeldingDimensies } from "../lib/afbeeldingDimensies";
 import { getBibliotheekDataLang } from "../data/vertalingen";
 import { useTaal } from "../context/TaalContext";
 import WerkbladZieOok from "./WerkbladZieOok";
@@ -82,6 +83,7 @@ export default function WerkbladKaart({ item }) {
   const accent = hoofdfaseKleur(item);
   const complexLabels = t.gesprekskaart?.complexiteitLabels ?? {};
   const imgSrc = sfeerbeeldPad(item);
+  const imgDims = afbeeldingDimensies(imgSrc);
 
   const downloadRow = (studentKey, docentKey, studentPdfKey, docentPdfKey, studentLabel, docentLabel) => (
     <div style={{ display: "flex", flexWrap: "wrap", gap: "0.5rem" }}>
@@ -163,7 +165,10 @@ export default function WerkbladKaart({ item }) {
         <img
           src={imgSrc}
           alt={item.titel}
+          width={imgDims.width ?? 1600}
+          height={imgDims.height ?? 900}
           loading="lazy"
+          decoding="async"
           style={{ width: "100%", height: "100%", objectFit: "cover" }}
           onError={(e) => handleImageError(e, accent)}
         />

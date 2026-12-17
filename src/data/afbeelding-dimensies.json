@@ -1,0 +1,1974 @@
+{
+  "/images/bibliotheek/stap-handelen.webp": {
+    "width": 1600,
+    "height": 1244
+  },
+  "/images/bibliotheek/stap-voelen.webp": {
+    "width": 1600,
+    "height": 1244
+  },
+  "/images/bibliotheek/stap-volhouden.webp": {
+    "width": 1600,
+    "height": 1244
+  },
+  "/images/bibliotheek/stap-wegen.webp": {
+    "width": 1600,
+    "height": 1244
+  },
+  "/images/bibliotheek/stap-zien.webp": {
+    "width": 1600,
+    "height": 1244
+  },
+  "/images/gesprekskaarten/af-01.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/af-02.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/af-03.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/af-04.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/af-05.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/af-06.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/af-07.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/af-08.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/af-09.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/af-10.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/af-11.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/af-12.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/af-13.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/af-14.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/af-15.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/bg-01.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/bg-02.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/bg-03.webp": {
+    "width": 532,
+    "height": 330
+  },
+  "/images/gesprekskaarten/bg-04.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/bg-05.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/bg-06.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/bg-07.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/bg-08.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/bg-09.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/bg-10.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/bg-11.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/bg-12.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/bg-13.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/bg-14.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/bg-15.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/bk-01.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/bk-02.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/bk-03.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/bk-04.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/bk-05.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/bk-06.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/bk-07.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/bk-08.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/bk-09.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/bk-10.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/bk-11.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/bk-12.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/bk-13.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/bk-14.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/bk-15.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/dv-01.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/dv-02.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/dv-03.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/dv-04.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/dv-05.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/dv-06.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/dv-07.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/dv-08.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/dv-09.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/dv-10.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/dv-11.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/dv-12.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/dv-13.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/dv-14.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/dv-15.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/etz-kaart-01.webp": {
+    "width": 1200,
+    "height": 1701
+  },
+  "/images/gesprekskaarten/etz-kaart-02.webp": {
+    "width": 1200,
+    "height": 1704
+  },
+  "/images/gesprekskaarten/etz-kaart-06.webp": {
+    "width": 1200,
+    "height": 1704
+  },
+  "/images/gesprekskaarten/etz-kaart-09.webp": {
+    "width": 1200,
+    "height": 1704
+  },
+  "/images/gesprekskaarten/etz-kaart-11.webp": {
+    "width": 1200,
+    "height": 1701
+  },
+  "/images/gesprekskaarten/etz-kaart-14.webp": {
+    "width": 1200,
+    "height": 1701
+  },
+  "/images/gesprekskaarten/etz-kaart-16.webp": {
+    "width": 1200,
+    "height": 1704
+  },
+  "/images/gesprekskaarten/etz-kaart-18.webp": {
+    "width": 1200,
+    "height": 1704
+  },
+  "/images/gesprekskaarten/etz-kaart-21.webp": {
+    "width": 1200,
+    "height": 1701
+  },
+  "/images/gesprekskaarten/etz-kaart-23.webp": {
+    "width": 1200,
+    "height": 1704
+  },
+  "/images/gesprekskaarten/etz-kaart-26.webp": {
+    "width": 1200,
+    "height": 1704
+  },
+  "/images/gesprekskaarten/etz-kaart-28.webp": {
+    "width": 1200,
+    "height": 1704
+  },
+  "/images/gesprekskaarten/etz-kaart-31.webp": {
+    "width": 1200,
+    "height": 1701
+  },
+  "/images/gesprekskaarten/etz-kaart-33.webp": {
+    "width": 1200,
+    "height": 1704
+  },
+  "/images/gesprekskaarten/etz-kaart-36.webp": {
+    "width": 1200,
+    "height": 1704
+  },
+  "/images/gesprekskaarten/etz-kaart-42.webp": {
+    "width": 1200,
+    "height": 1704
+  },
+  "/images/gesprekskaarten/etz-kaart-43.webp": {
+    "width": 1200,
+    "height": 1704
+  },
+  "/images/gesprekskaarten/etz-kaart-46.webp": {
+    "width": 1200,
+    "height": 1704
+  },
+  "/images/gesprekskaarten/etz-kaart-47.webp": {
+    "width": 1200,
+    "height": 1701
+  },
+  "/images/gesprekskaarten/etz-kaart-49.webp": {
+    "width": 1200,
+    "height": 1704
+  },
+  "/images/gesprekskaarten/GK_DL_01.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/GK_DL_02.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/GK_DL_03.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/GK_DL_04.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/GK_DL_05.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/GK_DL_06.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/GK_DL_07.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/GK_DL_08.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/GK_DL_09.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/GK_DL_10.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/GK_DL_11.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/GK_DL_12.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/GK_DL_13.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/GK_DL_14.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/GK_DL_15.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/GK_MM_07.webp": {
+    "width": 591,
+    "height": 590
+  },
+  "/images/gesprekskaarten/GK_MM_08.webp": {
+    "width": 591,
+    "height": 590
+  },
+  "/images/gesprekskaarten/GK_MM_09.webp": {
+    "width": 591,
+    "height": 590
+  },
+  "/images/gesprekskaarten/GK_MM_10.webp": {
+    "width": 590,
+    "height": 590
+  },
+  "/images/gesprekskaarten/GK_MM_11.webp": {
+    "width": 591,
+    "height": 590
+  },
+  "/images/gesprekskaarten/GK_MM_12.webp": {
+    "width": 591,
+    "height": 590
+  },
+  "/images/gesprekskaarten/GK_MM_15.webp": {
+    "width": 900,
+    "height": 873
+  },
+  "/images/gesprekskaarten/GK_NM_01.webp": {
+    "width": 576,
+    "height": 448
+  },
+  "/images/gesprekskaarten/GK_NM_02.webp": {
+    "width": 576,
+    "height": 448
+  },
+  "/images/gesprekskaarten/GK_NM_03.webp": {
+    "width": 576,
+    "height": 448
+  },
+  "/images/gesprekskaarten/GK_NM_04.webp": {
+    "width": 576,
+    "height": 448
+  },
+  "/images/gesprekskaarten/GK_RI_01.webp": {
+    "width": 576,
+    "height": 448
+  },
+  "/images/gesprekskaarten/GK_RI_02.webp": {
+    "width": 576,
+    "height": 448
+  },
+  "/images/gesprekskaarten/GK_RI_03.webp": {
+    "width": 576,
+    "height": 448
+  },
+  "/images/gesprekskaarten/gs-01.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/gs-02.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/gs-03.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/gs-04.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/gs-05.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/gs-06.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/gs-07.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/gs-08.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/gs-09.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/gs-10.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/gs-11.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/gs-12.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/gs-13.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/gs-14.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/gs-15.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/hd-01.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/hd-02.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/hd-03.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/hd-04.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/hd-05.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/hd-06.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/hd-07.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/hd-08.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/hd-09.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/hd-10.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/lb-01.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/lb-02.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/lb-03.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/lb-04.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/lb-05.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/lb-06.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/lb-07.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/lb-08.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/lb-09.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/lb-10.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/lb-11.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/lb-12.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/lb-13.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/lb-14.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/lb-15.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/lb-16.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/lb-17.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/lb-18.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/lb-19.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/lb-20.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/ll-01.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/ll-02.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/ll-03.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/ll-04.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/ll-05.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/ll-06.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/ll-07.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/ll-08.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/ll-09.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/ll-10.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/ll-11.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/ll-12.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/ll-13.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/ll-14.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/ll-15.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/ll-16.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/ll-17.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/ll-18.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/ll-19.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/ll-20.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/mb-01.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/mb-02.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/mb-03.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/mb-04.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/mb-05.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/mb-06.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/mb-07.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/mb-08.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/mb-09.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/mb-10.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/mb-11.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/mb-12.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/mb-13.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/mb-14.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/mb-15.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/mg-01.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/mg-02.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/mg-03.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/mg-04.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/mg-05.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/mg-06.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/mg-07.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/mg-08.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/mg-09.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/mg-10.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/mg-11.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/mg-12.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/mg-13.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/mg-14.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/mg-15.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/mg-16.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/mg-17.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/mg-18.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/mg-19.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/mg-20.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/nd-01.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/nd-02.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/nd-03.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/nd-04.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/nd-05.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/nd-06.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/nd-07.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/nd-08.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/nd-09.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/nd-10.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/nd-11.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/nd-12.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/nd-13.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/nd-14.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/nd-15.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/ow-01.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/ow-02.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/ow-03.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/ow-04.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/ow-05.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/ow-06.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/ow-07.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/ow-08.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/ow-09.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/ow-10.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/ow-11.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/ow-12.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/PS01-drie-maanden-stilte.webp": {
+    "width": 1200,
+    "height": 689
+  },
+  "/images/gesprekskaarten/PS02-bertje-uittesten.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS03-de-koffieautomaat.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS04-een-op-de-drie.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS05-jong-mannelijk-commercieel.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS06-achter-de-ai-trein.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS07-hulp-van-de-neefjes.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS08-de-verbouwde-machine.webp": {
+    "width": 1200,
+    "height": 689
+  },
+  "/images/gesprekskaarten/PS09-het-flesje-van-de-band.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS10-de-laatste-met-wie.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS11-een-tweede-kans-op-sales.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS12-bevoegd-tot-betalen.webp": {
+    "width": 1200,
+    "height": 689
+  },
+  "/images/gesprekskaarten/PS13-geen-partij-kiezen.webp": {
+    "width": 1200,
+    "height": 689
+  },
+  "/images/gesprekskaarten/PS14-het-klusje.webp": {
+    "width": 1200,
+    "height": 689
+  },
+  "/images/gesprekskaarten/PS15-er-is-voorzien-in-de-vacature.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS16-coulant.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS17-welkom-aan-de-slag.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS18-een-vriend-van-de-rotary.webp": {
+    "width": 1200,
+    "height": 689
+  },
+  "/images/gesprekskaarten/PS19-het-gat-in-het-loongebouw.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS20-vijftig-brieven.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS21-een-bekend-gezicht.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS22-gratis-proefdraaien.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS23-werk-op-maat.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS24-representatief.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS25-het-vervuilende-deel.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS26-aan-de-verjaardagstafel.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS27-eerste-baan-eerste-klap.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS28-meteen-online.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS29-kritiek-op-tiktok.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS30-appjes-na-tienen.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS31-dezelfde-functie.webp": {
+    "width": 1200,
+    "height": 689
+  },
+  "/images/gesprekskaarten/PS32-goede-vrienden.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS33-voor-het-einde-van-de-maand.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS34-toegang-geweigerd.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS35-uitgerekend-nu.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS36-een-projectmap-en-een-mail.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS37-great-place-to-work.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS38-ziek-van-het-nieuws.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS39-onbereikbaar.webp": {
+    "width": 1200,
+    "height": 689
+  },
+  "/images/gesprekskaarten/PS40-pas-achteraf.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS41-yoga-tegen-werkdruk.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS42-je-komt-pas-net-kijken.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS43-de-lijst.webp": {
+    "width": 1200,
+    "height": 689
+  },
+  "/images/gesprekskaarten/PS44-schichtig.webp": {
+    "width": 1200,
+    "height": 689
+  },
+  "/images/gesprekskaarten/PS45-een-sterk-gevoel.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS46-op-hun-tandvlees.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS47-gewoon-een-grapje.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS48-topresultaten.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS49-het-archief.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS50-spanningsklachten.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS51-coachend-bedoeld.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS52-wat-zijn-mijn-rechten.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS53-achteraf-vastgelegd.webp": {
+    "width": 1200,
+    "height": 689
+  },
+  "/images/gesprekskaarten/PS54-na-de-pauze.webp": {
+    "width": 1200,
+    "height": 689
+  },
+  "/images/gesprekskaarten/PS55-thuis-voor-wie.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS56-de-ketenregeling.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS57-dubbel-werk.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS58-wie-schreef-dit.webp": {
+    "width": 1200,
+    "height": 689
+  },
+  "/images/gesprekskaarten/PS59-helemaal-niet-ziek.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS63-achteraf-verwerken.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS64-een-premie-voor-aanwezigheid.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS65-de-lege-stoelen.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS66-niet-ziek-wel-vast.webp": {
+    "width": 1200,
+    "height": 689
+  },
+  "/images/gesprekskaarten/PS67-in-goed-aanzien.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS68-precies-genoeg.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/PS69-uit-elkaar-gaan.webp": {
+    "width": 1200,
+    "height": 689
+  },
+  "/images/gesprekskaarten/PS70-tussen-twee-vestigingen.webp": {
+    "width": 1200,
+    "height": 688
+  },
+  "/images/gesprekskaarten/sl-01.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/sl-02.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/sl-03.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/sl-04.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/sl-05.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/sl-06.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/sl-07.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/sl-08.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/sl-09.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/sl-10.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/sl-11.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/sl-12.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/sl-13.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/sl-14.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/sl-15.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/sm-01.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/sm-02.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/sm-03.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/sm-04.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/sm-05.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/sm-06.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/sm-07.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/sm-08.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/sm-09.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/sm-10.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/sm-11.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/sm-12.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/sm-13.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/sm-14.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/sm-15.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/tn-01.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/tn-02.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/tn-03.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/tn-04.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/tn-05.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/tn-06.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/tn-07.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/tn-08.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/tn-09.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/tn-10.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/tn-11.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/tn-12.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/tp-01.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/tp-02.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/tp-03.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/tp-04.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/tp-05.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/tp-06.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/tp-07.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/tp-08.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/tp-09.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/tp-10.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/tp-11.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/tp-12.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/tp-13.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/tp-14.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/tp-15.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/tp-16.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/tp-17.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/tp-18.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/tp-19.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/tp-20.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/wk-01.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/wk-02.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/wk-03.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/wk-04.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/wk-05.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/wk-06.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/wk-07.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/wk-08.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/wk-09.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/wk-10.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/wk-11.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/wk-12.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/wk-13.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/wk-14.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/gesprekskaarten/wk-15.webp": {
+    "width": 1200,
+    "height": 744
+  },
+  "/images/Richard Voddé.webp": {
+    "width": 1200,
+    "height": 1600
+  },
+  "/images/werkbladen/MV_106.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-EX01-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-GK01-NL.webp": {
+    "width": 800,
+    "height": 450
+  },
+  "/images/werkbladen/WB-MW01-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW02-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW03-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW04-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW05-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW06-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW07-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW08-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW09-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW10-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW11-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW12-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW129-BESTUURSKUNDE-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW129-SOCIAALWERK-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW13-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW130-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW130-TECHNIEK-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW131-GEMEENTE-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW131-ZORG-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW132-DAILYLIFE-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW132-STUDENTLIFE-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW133-GEMEENTE-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW133-ONDERNEMEN-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW14-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW15-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW16-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW17-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW18-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW19-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW20-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW21-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW22-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW23-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW24-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW25-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW26-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW27-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW28-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW29-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW30-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW31-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW32-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW33-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW34-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW35-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW36-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW37-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW45-ONDERWIJS-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW46-SOCIAALWERK-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW47-HRM-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW48-BESTUURSKUNDE-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW49-PSYCHOLOGIE-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW50-FACILITAIR-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW51-ZORG-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW52-ONDERZOEKSINTEGRITEIT-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW53-OVERHEID-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW54-PEDAGOGIEK-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW55-MANAGEMENT-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW56-POLITIE-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW57-ZORG-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW58-SCHOONMAAK-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW60-DUURZAAMHEID-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW61-JURIDISCHEZAKEN-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW62-STUDENTENLEVEN-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW63-LOBBYISTEN-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW64-DIVERSITEIT-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW65-DAGELIJKSLEVEN-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW68-STUDENTENLEVEN-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW69-SOCIALMEDIA-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW70-OVERHEID-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW89-COMMUNICATIE-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW90-FACILITAIR-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW91-MANAGEMENT-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW92-ICT-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/images/werkbladen/WB-MW93-BESTUURSKUNDE-NL.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/verhalen/beelden/verhaal-01.webp": {
+    "width": 1200,
+    "height": 686
+  },
+  "/verhalen/beelden/verhaal-02.webp": {
+    "width": 1200,
+    "height": 686
+  },
+  "/verhalen/beelden/verhaal-03.webp": {
+    "width": 1200,
+    "height": 686
+  },
+  "/verhalen/beelden/verhaal-04.webp": {
+    "width": 1200,
+    "height": 686
+  },
+  "/verhalen/beelden/verhaal-05.webp": {
+    "width": 1200,
+    "height": 686
+  },
+  "/verhalen/beelden/verhaal-06.webp": {
+    "width": 1200,
+    "height": 686
+  },
+  "/verhalen/beelden/verhaal-07.webp": {
+    "width": 1200,
+    "height": 686
+  },
+  "/verhalen/beelden/verhaal-08.webp": {
+    "width": 1200,
+    "height": 686
+  },
+  "/verhalen/beelden/verhaal-09.webp": {
+    "width": 1200,
+    "height": 686
+  },
+  "/verhalen/beelden/verhaal-10.webp": {
+    "width": 1200,
+    "height": 686
+  },
+  "/verhalen/beelden/verhaal-11.webp": {
+    "width": 1200,
+    "height": 686
+  },
+  "/verhalen/beelden/verhaal-12.webp": {
+    "width": 1200,
+    "height": 686
+  },
+  "/verhalen/beelden/verhaal-13.webp": {
+    "width": 1200,
+    "height": 686
+  },
+  "/verhalen/beelden/verhaal-14.webp": {
+    "width": 1200,
+    "height": 686
+  },
+  "/verhalen/beelden/verhaal-15.webp": {
+    "width": 1200,
+    "height": 686
+  },
+  "/verhalen/beelden/verhaal-16.webp": {
+    "width": 1200,
+    "height": 686
+  },
+  "/verhalen/beelden/verhaal-17.webp": {
+    "width": 1200,
+    "height": 686
+  },
+  "/verhalen/beelden/verhaal-18.webp": {
+    "width": 1200,
+    "height": 686
+  },
+  "/verhalen/beelden/verhaal-19.webp": {
+    "width": 1200,
+    "height": 686
+  },
+  "/verhalen/beelden/verhaal-20.webp": {
+    "width": 1200,
+    "height": 686
+  },
+  "/verhalen/beelden/verhaal-21.webp": {
+    "width": 1200,
+    "height": 686
+  },
+  "/wisselwerking/images/finish-teamresultaat.webp": {
+    "width": 1600,
+    "height": 1244
+  },
+  "/wisselwerking/images/hero-stokje-doorgeven.webp": {
+    "width": 1600,
+    "height": 1244
+  },
+  "/wisselwerking/images/tussenbeeld-1-loper-onderweg.webp": {
+    "width": 1600,
+    "height": 1244
+  },
+  "/wisselwerking/images/tussenbeeld-2-stokje-overdracht.webp": {
+    "width": 1600,
+    "height": 1244
+  },
+  "/ark/images/fase-1.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/ark/images/fase-2.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/ark/images/fase-3.webp": {
+    "width": 1600,
+    "height": 900
+  },
+  "/ark/images/fase-4.webp": {
+    "width": 1600,
+    "height": 900
+  }
+}
