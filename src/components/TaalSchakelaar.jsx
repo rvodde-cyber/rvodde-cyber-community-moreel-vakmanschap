@@ -33,7 +33,7 @@ export default function TaalSchakelaar() {
               border: "none",
               background: active ? "#534ab7" : "transparent",
               cursor: "pointer",
-              fontFamily: "DM Sans, sans-serif",
+              fontFamily: "Instrument Sans, sans-serif",
               fontSize: "12px",
               fontWeight: 600,
               color: active ? "#ffffff" : "#1a2744",

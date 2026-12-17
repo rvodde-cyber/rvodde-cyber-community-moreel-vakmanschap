@@ -64,12 +64,12 @@ export default function AppsPagina() {
 
   return (
     <main className="bg-achtergrond pt-20">
-      <section className="py-16 md:py-24">
+      <section className="pb-16 pt-12 md:pb-24 md:pt-16">
         <div className="section-shell">
-          <h1 className="font-display text-5xl font-semibold leading-tight text-primair md:text-6xl">{c.titel}</h1>
-          <p className="mt-4 max-w-2xl text-lg leading-8 text-secundair">{c.intro}</p>
+          <h1 className="pagina-titel">{c.titel}</h1>
+          <p className="pagina-intro">{c.intro}</p>
 
-          <div className="mt-12 grid gap-6 md:grid-cols-2">
+          <div className="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
             <article className="rounded-[2rem] border border-rand bg-white p-7 shadow-sm">
               <h2 className="font-display text-3xl font-semibold text-primair">{tw.naam}</h2>
               <p className="mt-4 leading-7 text-secundair">{tw.tekst}</p>

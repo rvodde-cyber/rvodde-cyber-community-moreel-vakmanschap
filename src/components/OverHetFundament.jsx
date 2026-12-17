@@ -15,7 +15,7 @@ export default function OverHetFundament() {
       >
         <div className="rounded-[2.5rem] border border-rand bg-white/75 p-7 shadow-warm md:p-10 lg:p-12">
           <div className="mb-10 max-w-3xl">
-            <h2 className="font-display text-5xl font-semibold leading-tight text-primair md:text-6xl">
+            <h2 className="font-display text-2xl font-semibold leading-tight text-primair md:text-3xl">
               {t.fundament.titel}
             </h2>
             <p className="mt-6 font-display text-xl italic leading-8 text-primair md:text-2xl">

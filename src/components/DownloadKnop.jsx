@@ -16,7 +16,7 @@ export default function DownloadKnop({
 }) {
   const baseStyle = {
     padding: "0.45rem 0.9rem",
-    fontFamily: "DM Sans, sans-serif",
+    fontFamily: "Instrument Sans, sans-serif",
     fontSize: "0.8rem",
     borderRadius: "6px",
     fontWeight: 500,

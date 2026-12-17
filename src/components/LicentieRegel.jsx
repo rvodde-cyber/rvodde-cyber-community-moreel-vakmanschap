@@ -8,7 +8,7 @@ import {
 
 const herkomstStyle = {
   fontSize: "0.75rem",
-  fontFamily: "DM Sans, sans-serif",
+  fontFamily: "Instrument Sans, sans-serif",
   fontStyle: "italic",
   color: "var(--tekst-secundair, #5f5e5a)",
   margin: 0,
@@ -46,7 +46,7 @@ export default function LicentieRegel({
     <p
       style={{
         fontSize: "0.7rem",
-        fontFamily: "DM Sans, sans-serif",
+        fontFamily: "Instrument Sans, sans-serif",
         color: "var(--attribution-color, #5f5e5a)",
         margin: 0,
         lineHeight: 1.5,

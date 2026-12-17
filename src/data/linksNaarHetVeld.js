@@ -49,6 +49,21 @@ export const linksNaarHetVeld = [
     },
   },
   {
+    id: "het-neon",
+    naam: "Het Neon – Netwerk Ethiek Ondersteuning Nederland",
+    url: "https://www.hetneon.nl/",
+    groep: "nederland",
+    land: "nl",
+    nl: {
+      omschrijving:
+        "Landelijk netwerk voor ethiekondersteuning in de zorg, zoals moreel beraad en ethische commissies. Deelt kennis over de kwaliteit en competenties van ethiekondersteuning.",
+    },
+    en: {
+      omschrijving:
+        "Dutch national network for ethics support in health care, such as moral case deliberation and ethics committees. Shares knowledge on the quality of and competences for ethics support.",
+    },
+  },
+  {
     id: "markkula-center",
     naam: "Markkula Center for Applied Ethics (Santa Clara University)",
     url: "https://www.scu.edu/ethics/",

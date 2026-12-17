@@ -1,3 +1,4 @@
+import IngangKop from "../components/IngangKop";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { BookOpen } from "lucide-react";
@@ -63,80 +64,9 @@ export default function VerhalenPagina() {
   const licentie = getLicentie(REEKS.licentie);
   return (
     <main style={{ backgroundColor: "var(--achtergrond, #fafaf8)", minHeight: "100vh", paddingTop: "80px" }}>
-      <section style={{ padding: "3rem 1.5rem 1.5rem", maxWidth: "760px", margin: "0 auto" }}>
-        <motion.p
-          variants={fadeUp}
-          initial="hidden"
-          animate="visible"
-          style={{
-            fontSize: "0.75rem",
-            fontFamily: "DM Sans, sans-serif",
-            letterSpacing: "0.12em",
-            textTransform: "uppercase",
-            color: "#534ab7",
-            marginBottom: "0.75rem",
-          }}
-        >
-          {ui.label}
-        </motion.p>
-        <motion.h1
-          variants={fadeUp}
-          initial="hidden"
-          animate="visible"
-          custom={1}
-          style={{
-            fontFamily: "Cormorant Garamond, serif",
-            fontSize: "clamp(2.25rem, 5vw, 3.5rem)",
-            fontWeight: 600,
-            marginBottom: "1rem",
-            color: "var(--tekst-primair, #1a2744)",
-          }}
-        >
-          {ui.titel}
-        </motion.h1>
-        <motion.p
-          variants={fadeUp}
-          initial="hidden"
-          animate="visible"
-          custom={2}
-          style={{
-            fontFamily: "DM Sans, sans-serif",
-            fontSize: "1.05rem",
-            lineHeight: 1.75,
-            color: "var(--tekst-secundair, #5f5e5a)",
-            marginBottom: "0.5rem",
-          }}
-        >
-          {ui.subtitel}
-        </motion.p>
-      </section>
+      <IngangKop label={ui.titel} titel={REEKS.titel[dataLang]} intro={ui.reeksIntro} />
 
-      <section style={{ padding: "0.5rem 1.5rem 3rem", maxWidth: "1100px", margin: "0 auto" }}>
-        <div style={{ maxWidth: "760px", margin: "0 auto 1.75rem" }}>
-          <h2
-            style={{
-              fontFamily: "Cormorant Garamond, serif",
-              fontSize: "1.9rem",
-              fontWeight: 600,
-              marginBottom: "0.5rem",
-              color: "var(--tekst-primair, #1a2744)",
-            }}
-          >
-            {REEKS.titel[dataLang]}
-          </h2>
-          <p
-            style={{
-              fontFamily: "DM Sans, sans-serif",
-              fontSize: "0.98rem",
-              lineHeight: 1.7,
-              color: "var(--tekst-secundair, #5f5e5a)",
-              marginBottom: "0",
-            }}
-          >
-            {ui.reeksIntro}
-          </p>
-        </div>
-
+      <section className="section-shell pb-12 pt-2">
         <ul
           style={{
             listStyle: "none",
@@ -179,7 +109,7 @@ export default function VerhalenPagina() {
                   <div style={{ padding: "1rem 1.15rem 1.2rem", display: "flex", flexDirection: "column", gap: "0.4rem", flex: 1 }}>
                     <span
                       style={{
-                        fontFamily: "Cormorant Garamond, serif",
+                        fontFamily: "Fraunces, serif",
                         fontSize: "1.3rem",
                         fontWeight: 600,
                         lineHeight: 1.25,
@@ -188,10 +118,10 @@ export default function VerhalenPagina() {
                     >
                       {v.titel[dataLang]}
                     </span>
-                    <span style={{ fontFamily: "DM Sans, sans-serif", fontSize: "0.8rem", color: "var(--tekst-secundair)", flex: 1 }}>
+                    <span style={{ fontFamily: "Instrument Sans, sans-serif", fontSize: "0.8rem", color: "var(--tekst-secundair)", flex: 1 }}>
                       <InlineCursief tekst={v.regio[dataLang]} />
                     </span>
-                    <span style={{ fontFamily: "DM Sans, sans-serif", fontSize: "0.85rem", fontWeight: 500, color: kleur, marginTop: "0.3rem" }}>
+                    <span style={{ fontFamily: "Instrument Sans, sans-serif", fontSize: "0.85rem", fontWeight: 500, color: kleur, marginTop: "0.3rem" }}>
                       {ui.lees} →
                     </span>
                   </div>
@@ -203,7 +133,7 @@ export default function VerhalenPagina() {
 
         <p
           style={{
-            fontFamily: "DM Sans, sans-serif",
+            fontFamily: "Instrument Sans, sans-serif",
             fontSize: "0.8rem",
             lineHeight: 1.6,
             color: "var(--tekst-secundair)",
@@ -220,10 +150,10 @@ export default function VerhalenPagina() {
       </section>
 
       {overige.length > 0 && (
-        <section style={{ padding: "1rem 1.5rem 5rem", maxWidth: "900px", margin: "0 auto" }}>
+        <section className="section-shell pb-20 pt-4"><div className="max-w-4xl">
           <h2
             style={{
-              fontFamily: "Cormorant Garamond, serif",
+              fontFamily: "Fraunces, serif",
               fontSize: "1.5rem",
               marginBottom: "1.25rem",
               color: "var(--tekst-primair)",
@@ -256,7 +186,7 @@ export default function VerhalenPagina() {
                       <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "0.5rem", marginBottom: "0.35rem" }}>
                         <span
                           style={{
-                            fontFamily: "Cormorant Garamond, serif",
+                            fontFamily: "Fraunces, serif",
                             fontSize: "1.2rem",
                             fontWeight: 600,
                             color: "var(--tekst-primair)",
@@ -268,7 +198,7 @@ export default function VerhalenPagina() {
                           <span
                             style={{
                               fontSize: "0.7rem",
-                              fontFamily: "DM Sans, sans-serif",
+                              fontFamily: "Instrument Sans, sans-serif",
                               padding: "0.15rem 0.55rem",
                               borderRadius: "99px",
                               backgroundColor: badge.bg,
@@ -282,7 +212,7 @@ export default function VerhalenPagina() {
                       {mat.omschrijving && (
                         <p
                           style={{
-                            fontFamily: "DM Sans, sans-serif",
+                            fontFamily: "Instrument Sans, sans-serif",
                             fontSize: "0.9rem",
                             lineHeight: 1.65,
                             color: "var(--tekst-secundair)",
@@ -295,7 +225,7 @@ export default function VerhalenPagina() {
                       <Link
                         to={`${bibHref}#${mat.id}`}
                         style={{
-                          fontFamily: "DM Sans, sans-serif",
+                          fontFamily: "Instrument Sans, sans-serif",
                           fontSize: "0.85rem",
                           fontWeight: 500,
                           color: kleur,
@@ -310,7 +240,7 @@ export default function VerhalenPagina() {
               );
             })}
           </ul>
-        </section>
+        </div></section>
       )}
     </main>
   );

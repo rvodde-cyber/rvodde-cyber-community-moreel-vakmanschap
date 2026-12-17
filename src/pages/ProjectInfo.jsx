@@ -16,7 +16,7 @@ export default function ProjectInfo() {
   const { overPagina } = t;
 
   return (
-    <main style={{ background: "#fafaf8", minHeight: "100vh", paddingTop: "80px" }}>
+    <main style={{ background: "var(--achtergrond)", minHeight: "100vh", paddingTop: "80px" }}>
       <motion.section
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
@@ -25,7 +25,7 @@ export default function ProjectInfo() {
       >
         <p
           style={{
-            fontFamily: "DM Sans",
+            fontFamily: "Instrument Sans",
             fontSize: "13px",
             letterSpacing: "2px",
             color: "#534ab7",
@@ -37,9 +37,9 @@ export default function ProjectInfo() {
         </p>
         <h1
           style={{
-            fontFamily: "Cormorant Garamond",
-            fontSize: "3rem",
-            fontWeight: 700,
+            fontFamily: "Fraunces",
+            fontSize: "clamp(1.9rem, 3.4vw, 2.6rem)",
+            fontWeight: 600,
             color: "#1a2744",
             lineHeight: 1.15,
             marginBottom: "1.5rem"
@@ -49,7 +49,7 @@ export default function ProjectInfo() {
         </h1>
         <p
           style={{
-            fontFamily: "Cormorant Garamond",
+            fontFamily: "Fraunces",
             fontSize: "1.4rem",
             color: "#5f5e5a",
             fontStyle: "italic",
@@ -76,7 +76,7 @@ export default function ProjectInfo() {
         >
           <h2
             style={{
-              fontFamily: "Cormorant Garamond",
+              fontFamily: "Fraunces",
               fontSize: "1.8rem",
               fontWeight: 700,
               color: "#1a2744",
@@ -90,7 +90,7 @@ export default function ProjectInfo() {
             <p
               key={alinea}
               style={{
-                fontFamily: "DM Sans",
+                fontFamily: "Instrument Sans",
                 fontSize: "1rem",
                 color: "#5f5e5a",
                 lineHeight: 1.8,
@@ -120,7 +120,7 @@ export default function ProjectInfo() {
                         display: "flex",
                         alignItems: "center",
                         justifyContent: "center",
-                        fontFamily: "Cormorant Garamond",
+                        fontFamily: "Fraunces",
                         fontSize: "1.4rem",
                         fontWeight: 700,
                         color: "white"
@@ -131,7 +131,7 @@ export default function ProjectInfo() {
                     <div>
                       <p
                         style={{
-                          fontFamily: "DM Sans",
+                          fontFamily: "Instrument Sans",
                           fontWeight: 700,
                           color: kleur,
                           fontSize: "0.95rem",
@@ -143,7 +143,7 @@ export default function ProjectInfo() {
                       </p>
                       <p
                         style={{
-                          fontFamily: "DM Sans",
+                          fontFamily: "Instrument Sans",
                           fontSize: "0.9rem",
                           color: "#5f5e5a",
                           lineHeight: 1.6
@@ -153,7 +153,7 @@ export default function ProjectInfo() {
                       </p>
                       <p
                         style={{
-                          fontFamily: "DM Sans",
+                          fontFamily: "Instrument Sans",
                           fontSize: "0.8rem",
                           color: "#888780",
                           marginTop: "0.25rem"
@@ -169,7 +169,7 @@ export default function ProjectInfo() {
           )}
 
           {sectie.naStappen && (
-            <p style={{ fontFamily: "DM Sans", fontSize: "1rem", color: "#5f5e5a", lineHeight: 1.8 }}>
+            <p style={{ fontFamily: "Instrument Sans", fontSize: "1rem", color: "#5f5e5a", lineHeight: 1.8 }}>
               {sectie.naStappen}
             </p>
           )}
@@ -189,7 +189,7 @@ export default function ProjectInfo() {
       >
         <blockquote
           style={{
-            fontFamily: "Cormorant Garamond",
+            fontFamily: "Fraunces",
             fontSize: "1.35rem",
             fontStyle: "italic",
             color: "#534ab7",
@@ -201,7 +201,7 @@ export default function ProjectInfo() {
         >
           {t.footer.kernzin}
         </blockquote>
-        <p style={{ fontFamily: "DM Sans", fontSize: "0.9rem", color: "#888780", marginTop: "2rem" }}>
+        <p style={{ fontFamily: "Instrument Sans", fontSize: "0.9rem", color: "#888780", marginTop: "2rem" }}>
           {t.footer.lectoraat} · {t.footer.contact}
         </p>
       </motion.section>
@@ -220,7 +220,7 @@ export default function ProjectInfo() {
           viewport={{ once: true }}
           style={{
             fontSize: "0.75rem",
-            fontFamily: "DM Sans, sans-serif",
+            fontFamily: "Instrument Sans, sans-serif",
             letterSpacing: "0.12em",
             textTransform: "uppercase",
             color: "#534ab7",
@@ -237,7 +237,7 @@ export default function ProjectInfo() {
           viewport={{ once: true }}
           custom={1}
           style={{
-            fontFamily: "Cormorant Garamond, serif",
+            fontFamily: "Fraunces, serif",
             fontSize: "clamp(1.8rem, 3.5vw, 2.5rem)",
             fontWeight: 600,
             color: "var(--tekst-primair, #1a2744)",
@@ -275,7 +275,7 @@ export default function ProjectInfo() {
                 viewport={{ once: true }}
                 custom={i + 3}
                 style={{
-                  fontFamily: "DM Sans, sans-serif",
+                  fontFamily: "Instrument Sans, sans-serif",
                   fontSize: "1rem",
                   lineHeight: 1.8,
                   color: "var(--tekst-secundair, #5f5e5a)",
@@ -299,7 +299,7 @@ export default function ProjectInfo() {
                 padding: "0.625rem 1.5rem",
                 border: "1px solid #534ab7",
                 color: "#534ab7",
-                fontFamily: "DM Sans, sans-serif",
+                fontFamily: "Instrument Sans, sans-serif",
                 fontSize: "0.9rem",
                 borderRadius: "6px",
                 textDecoration: "none",
@@ -340,7 +340,7 @@ export default function ProjectInfo() {
           viewport={{ once: true }}
           style={{
             fontSize: "0.75rem",
-            fontFamily: "DM Sans, sans-serif",
+            fontFamily: "Instrument Sans, sans-serif",
             letterSpacing: "0.12em",
             textTransform: "uppercase",
             color: "#534ab7",
@@ -357,7 +357,7 @@ export default function ProjectInfo() {
           viewport={{ once: true }}
           custom={1}
           style={{
-            fontFamily: "Cormorant Garamond, serif",
+            fontFamily: "Fraunces, serif",
             fontSize: "clamp(1.8rem, 3.5vw, 2.5rem)",
             fontWeight: 600,
             color: "var(--tekst-primair, #1a2744)",
@@ -376,7 +376,7 @@ export default function ProjectInfo() {
             viewport={{ once: true }}
             custom={i + 2}
             style={{
-              fontFamily: "DM Sans, sans-serif",
+              fontFamily: "Instrument Sans, sans-serif",
               fontSize: "1rem",
               lineHeight: 1.8,
               color: "var(--tekst-secundair, #5f5e5a)",
@@ -403,7 +403,7 @@ export default function ProjectInfo() {
         >
           <p
             style={{
-              fontFamily: "Cormorant Garamond, serif",
+              fontFamily: "Fraunces, serif",
               fontSize: "1.2rem",
               fontStyle: "italic",
               lineHeight: 1.65,

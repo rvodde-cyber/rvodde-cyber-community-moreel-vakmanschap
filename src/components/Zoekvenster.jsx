@@ -203,12 +203,13 @@ export default function Zoekvenster({
     [resultaten, dataLang],
   );
 
-  const filtersActief =
+  const filtersActief = Boolean(
     activeFilters.types?.length ||
     activeFilters.themas?.length ||
     activeFilters.fasen?.length ||
     activeFilters.complexiteit?.length ||
-    activeFilters.niveaus?.length;
+    activeFilters.niveaus?.length,
+  );
 
   const wissen = () => {
     const cleared = { ...EMPTY_ZOEK_FILTERS, zoek: activeFilters.zoek ?? "" };

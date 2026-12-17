@@ -47,7 +47,7 @@ export default function VeldPagina() {
     <main style={{ backgroundColor: "var(--achtergrond, #fafaf8)", minHeight: "100vh", paddingTop: "80px" }}>
       <IngangKop label={ui.label} titel={ui.titel} intro={ui.intro} />
 
-      <section style={{ padding: "1rem 1.5rem 5rem", maxWidth: "900px", margin: "0 auto" }}>
+      <section className="section-shell pb-20 pt-4"><div className="max-w-4xl">
         {linksNaarHetVeld.length === 0 && <p className="text-secundair">{ui.leeg}</p>}
 
         {["nederland", "internationaal"].map((groep) => {
@@ -93,7 +93,7 @@ export default function VeldPagina() {
         })}
 
         <p className="mt-2 text-sm text-secundair">{ui.tip}{" "}<a className="underline-offset-2 hover:underline" href={`mailto:${t.footer.contact}`}>{t.footer.contact}</a>.</p>
-      </section>
+      </div></section>
     </main>
   );
 }

@@ -55,7 +55,7 @@ export default function WerkbladenOverzicht() {
         <p
           style={{
             fontSize: "0.75rem",
-            fontFamily: "DM Sans, sans-serif",
+            fontFamily: "Instrument Sans, sans-serif",
             letterSpacing: "0.12em",
             textTransform: "uppercase",
             color: "#534ab7",
@@ -67,7 +67,7 @@ export default function WerkbladenOverzicht() {
         <Link
           to={bibRoute}
           style={{
-            fontFamily: "DM Sans, sans-serif",
+            fontFamily: "Instrument Sans, sans-serif",
             fontSize: "0.85rem",
             color: "#5f5e5a",
             textDecoration: "none",
@@ -80,8 +80,8 @@ export default function WerkbladenOverzicht() {
           initial="hidden"
           animate="visible"
           style={{
-            fontFamily: "Cormorant Garamond, serif",
-            fontSize: "clamp(2rem, 5vw, 3rem)",
+            fontFamily: "Fraunces, serif",
+            fontSize: "clamp(1.9rem, 3.4vw, 2.6rem)",
             fontWeight: 600,
             margin: "1rem 0 0.5rem",
             color: "var(--tekst-primair)",
@@ -95,7 +95,7 @@ export default function WerkbladenOverzicht() {
           animate="visible"
           custom={1}
           style={{
-            fontFamily: "DM Sans, sans-serif",
+            fontFamily: "Instrument Sans, sans-serif",
             fontSize: "1rem",
             color: "var(--tekst-secundair)",
             maxWidth: "720px",

@@ -8,13 +8,27 @@ const STEP_LAYOUT = [
   { nummer: 5, cx: 73.5, cy: 145.5, solidWhenInactive: false },
 ];
 
-const ARROWS = [
-  "M 206 78 A 120 120 0 0 1 278 132",
-  "M 298 168 A 120 120 0 0 1 260 258",
-  "M 228 292 A 120 120 0 0 1 132 292",
-  "M 62 258 A 120 120 0 0 1 82 132",
-  "M 100 78 A 120 120 0 0 1 154 68",
-];
+// Pijlen over de ring (r = 112, gelijk aan de afstand van de stappen tot het midden),
+// met de klok mee van stap naar stap. De pijl van Volhouden naar Zien is gestippeld:
+// het proces is cyclisch.
+const RING = { cx: 180, cy: 180, r: 112 };
+const MARGE_GRADEN = 21;
+
+function puntOpRing(graden) {
+  const rad = (graden * Math.PI) / 180;
+  return [RING.cx + RING.r * Math.cos(rad), RING.cy + RING.r * Math.sin(rad)];
+}
+
+const ARROWS = [0, 1, 2, 3, 4].map((i) => {
+  const start = -90 + i * 72 + MARGE_GRADEN;
+  const eind = -90 + (i + 1) * 72 - MARGE_GRADEN;
+  const [x1, y1] = puntOpRing(start);
+  const [x2, y2] = puntOpRing(eind);
+  return {
+    d: `M ${x1.toFixed(1)} ${y1.toFixed(1)} A ${RING.r} ${RING.r} 0 0 1 ${x2.toFixed(1)} ${y2.toFixed(1)}`,
+    gestippeld: i === 4,
+  };
+});
 
 const DASH_LINES = [
   [180, 180, 180, 68],
@@ -22,14 +36,6 @@ const DASH_LINES = [
   [180, 180, 243, 270.5],
   [180, 180, 117, 270.5],
   [180, 180, 73.5, 145.5],
-];
-
-const STAR_TRIANGLES = [
-  { points: "180,122 158,168 206,168", fill: "#993C1D" },
-  { points: "238,146 198,178 218,218", fill: "#6B4C9A" },
-  { points: "226,238 178,218 178,268", fill: "#0F6E56" },
-  { points: "134,238 162,218 142,178", fill: "#993556" },
-  { points: "122,146 162,178 142,138", fill: "#854F0B" },
 ];
 
 function stepStyle(stap, layout, isActive) {
@@ -55,17 +61,13 @@ export default function ModelWheel({
   return (
     <svg viewBox="0 0 360 360" role="img" aria-label={ariaLabel} className="h-auto w-full">
       <defs>
-        <marker id="mv-arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
-          <path d="M0,0 L8,4 L0,8 Z" fill="#c4bdb2" />
+        <marker id="mv-arrow" markerWidth="5" markerHeight="5" refX="3.5" refY="2.5" orient="auto" markerUnits="strokeWidth">
+          <path d="M0,0 L5,2.5 L0,5 Z" fill="#b9b1a5" />
         </marker>
       </defs>
 
       <rect width="360" height="360" fill="#fdfcfa" rx="12" />
-      <circle cx="180" cy="180" r="126" fill="none" stroke="#e0dbd2" strokeWidth="1" />
-
-      {STAR_TRIANGLES.map((tri) => (
-        <polygon key={tri.points} points={tri.points} fill={tri.fill} opacity="0.85" />
-      ))}
+      <circle cx="180" cy="180" r="112" fill="none" stroke="#ebe6dd" strokeWidth="1" />
 
       {DASH_LINES.map(([x1, y1, x2, y2]) => (
         <line
@@ -80,20 +82,22 @@ export default function ModelWheel({
         />
       ))}
 
-      {ARROWS.map((d) => (
+      {ARROWS.map(({ d, gestippeld }) => (
         <path
           key={d}
           d={d}
           fill="none"
-          stroke="#c4bdb2"
-          strokeWidth="3"
+          stroke="#b9b1a5"
+          strokeWidth="2.5"
+          strokeLinecap="round"
+          strokeDasharray={gestippeld ? "5 5" : undefined}
           markerEnd="url(#mv-arrow)"
         />
       ))}
 
       <g aria-hidden="true">
-        <circle cx="180" cy="180" r="46" fill="#F3EEFC" stroke="#6B4C9A" strokeWidth="3" />
-        <text textAnchor="middle" fill="#185FA5" fontFamily="DM Sans, Arial, sans-serif">
+        <circle cx="180" cy="180" r="46" fill="#eeedfe" stroke="#534ab7" strokeWidth="2.5" />
+        <text textAnchor="middle" fill="#534ab7" fontFamily="Instrument Sans, Arial, sans-serif">
           <tspan x="180" y="168" fontSize="15" fontWeight="700">
             {kern}
           </tspan>
@@ -143,7 +147,7 @@ export default function ModelWheel({
               stroke={style.stroke}
               strokeWidth={style.strokeWidth}
             />
-            <text textAnchor="middle" fill={style.text} fontFamily="DM Sans, Arial, sans-serif" pointerEvents="none">
+            <text textAnchor="middle" fill={style.text} fontFamily="Instrument Sans, Arial, sans-serif" pointerEvents="none">
               <tspan x={layout.cx} y={layout.cy - 4} fontSize="13" fontWeight="600">
                 {layout.nummer}
               </tspan>

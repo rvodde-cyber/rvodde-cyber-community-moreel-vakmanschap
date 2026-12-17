@@ -33,7 +33,7 @@ function unavailableHtml() {
     body {
       margin: 0;
       min-height: 100vh;
-      font-family: "DM Sans", "Segoe UI", sans-serif;
+      font-family: "Instrument Sans", "Segoe UI", sans-serif;
       color: var(--text);
       background: linear-gradient(165deg, var(--bg) 0%, #e8f5f0 45%, #dff0ea 100%);
       display: flex;
