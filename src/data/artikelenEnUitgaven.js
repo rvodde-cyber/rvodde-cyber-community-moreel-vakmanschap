@@ -21,21 +21,23 @@
  */
 export const artikelenEnUitgaven = [
   {
-    id: "torringa-nieuw-boek",
+    id: "torringa-handreiking-ethiek",
     type: "boek",
-    stap: null, // PLACEHOLDER: Richard kiest de modelstap na het lezen
+    stap: "wegen", // voorstel; Richard bevestigt de modelstap
     auteurs: "Heleen Torringa",
-    jaar: null, // PLACEHOLDER
-    status: "in-voorbereiding",
-    apa: null, // PLACEHOLDER: APA 7-verwijzing volgt
-    url: null, // PLACEHOLDER: link naar uitgever
+    jaar: 2023,
+    status: "gepubliceerd",
+    apa: "Torringa, H. (2023). Handreiking ethiek: Wenken voor het integreren van ethiek in het hoger beroepsonderwijs. Avans Hogeschool. https://www.avans.nl/binaries/content/assets/nextweb/over-avans/organisatie/handreiking-ethiek-avans-2023.pdf",
+    url: "https://www.avans.nl/binaries/content/assets/nextweb/over-avans/organisatie/handreiking-ethiek-avans-2023.pdf",
     nl: {
-      titel: "Het nieuwe boek van Heleen Torringa", // PLACEHOLDER: echte titel
-      bespreking: null,
+      titel: "Handreiking ethiek: Wenken voor het integreren van ethiek in het hoger beroepsonderwijs",
+      bespreking:
+        "Een handreiking voor hbo-docenten zonder filosofische achtergrond die morele reflectie een plek willen geven in hun eigen onderwijs. Torringa pleit ervoor ethiek niet alleen in losse modules te stoppen, maar te verweven met het hele curriculum, met een mix van impliciet en expliciet ethiekonderwijs. Ze behandelt achtereenvolgens ethiek als argumentatie (de goede-redenenbenadering), elementaire begrippen als dilemma en waardeconflict, drie klassieke ethische theorieën, morele verbeelding en een driefasenmodel voor morele oordeelsvorming: beeldvorming, oordeelsvorming en standpuntbepaling. Elk hoofdstuk eindigt met didactische wenken. Het boek sluit vooral aan bij Wegen: het helpt studenten onder woorden brengen wat er botst en hun afweging met goede redenen te onderbouwen. Het is gratis te lezen via Avans (CC BY-NC-SA).",
     },
     en: {
-      titel: "The new book by Heleen Torringa", // PLACEHOLDER: real title
-      bespreking: null,
+      titel: "Handreiking ethiek [A guide to ethics: Tips for integrating ethics into higher professional education]",
+      bespreking:
+        "A Dutch-language guide for lecturers in higher professional education who have no background in philosophy but want to make room for moral reflection in their own teaching. Torringa argues that ethics should not be confined to separate modules but woven into the whole curriculum, combining implicit and explicit ethics teaching. She covers ethics as argumentation (the good-reasons approach), basic concepts such as dilemma and value conflict, three classical ethical theories, moral imagination, and a three-phase model of moral judgement: forming a picture, forming a judgement and taking a position. Each chapter ends with teaching tips. The book fits Weighing best: it helps students put into words what is in conflict and support their judgement with good reasons. It is free to read via Avans (CC BY-NC-SA).",
     },
   },
 ];
