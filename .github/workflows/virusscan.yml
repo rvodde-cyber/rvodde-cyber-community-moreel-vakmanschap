@@ -1,0 +1,43 @@
+# Scant alle bestanden van de site op virussen met ClamAV (gratis, open source).
+# Draait bij elke wijziging, en elke maandag opnieuw met de nieuwste virusdefinities.
+# Bij een treffer wordt de controle rood en stuurt GitHub een mail.
+name: Virusscan
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  virusscan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: ClamAV installeren en virusdefinities ophalen
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq clamav
+          sudo systemctl stop clamav-freshclam || true
+          sudo freshclam --quiet
+          clamscan --version
+
+      - name: Controleren of de scanner werkt (onschuldig EICAR-testbestand)
+        run: |
+          printf '%s%s' 'X5O!P%@AP[4\PZX54(P^)7CC)7}$EICAR-STANDARD-' 'ANTIVIRUS-TEST-FILE!$H+H*' > "$RUNNER_TEMP/eicar.txt"
+          if clamscan --no-summary "$RUNNER_TEMP/eicar.txt"; then
+            echo "::error::De scanner herkent het testbestand niet."
+            exit 1
+          fi
+
+      - name: Alle bestanden scannen
+        run: clamscan --recursive --infected --alert-macros=yes --max-filesize=200M --max-scansize=400M --exclude-dir='^\./\.git$' .
