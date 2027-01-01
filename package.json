@@ -3,8 +3,9 @@
   "scripts": {
     "dev": "vite",
     "prebuild": "npm run build:kaartenatelier",
-    "build": "node scripts/check-groottes.mjs && node scripts/validate-werkbladen.mjs && node scripts/validate-werkvormen.mjs && node scripts/generate-gesprekskaarten-catalog.mjs && node scripts/build-zoekindex.mjs && node scripts/sync-workshop-hub.mjs && vite build && npm run build:wisselwerking && npm run build:frisse-organisatie && npm run build:tillywood && npm run build:ark",
+    "build": "node scripts/check-groottes.mjs && node scripts/check-downloads.mjs && node scripts/validate-werkbladen.mjs && node scripts/validate-werkvormen.mjs && node scripts/generate-gesprekskaarten-catalog.mjs && node scripts/build-zoekindex.mjs && node scripts/sync-workshop-hub.mjs && vite build && npm run build:wisselwerking && npm run build:frisse-organisatie && npm run build:tillywood && npm run build:ark",
     "check:groottes": "node scripts/check-groottes.mjs",
+    "check:downloads": "node scripts/check-downloads.mjs",
     "optimaliseer": "node scripts/optimaliseer-afbeeldingen.mjs",
     "upload:blob": "node scripts/upload-naar-blob.mjs",
     "zoekindex": "node scripts/build-zoekindex.mjs",
@@ -58,6 +59,7 @@
     "@vercel/blob": "^2.9.0",
     "@vitejs/plugin-react": "^4.0.0",
     "autoprefixer": "^10.4.0",
+    "jszip": "^3.10.2",
     "mammoth": "^1.12.0",
     "postcss": "^8.4.0",
     "sharp": "^0.35.6",
